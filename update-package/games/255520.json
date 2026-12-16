@@ -1,0 +1,22 @@
+{
+  "appid": "255520",
+  "name": "Viscera Cleanup Detail: Shadow Warrior",
+  "curated": false,
+  "phases": [],
+  "achievements": [
+    {
+      "id": "EVCSW_CompleteCleanup",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "EVCSW_2Million",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    }
+  ]
+}

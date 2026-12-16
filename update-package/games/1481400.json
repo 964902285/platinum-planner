@@ -1,0 +1,57 @@
+{
+  "appid": "1481400",
+  "name": "Dagon: by H. P. Lovecraft",
+  "curated": false,
+  "phases": [],
+  "achievements": [
+    {
+      "id": "TRIVIA_01",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "STORY_01",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "STORY_02",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "STORY_03",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "TRIVIA_02",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "TRIVIA_03",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "MOON_01",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "appid": "2338770",
+  "name": "NBA 2K24",
+  "curated": false,
+  "phases": [],
+  "achievements": [
+    {
+      "id": "CAREER_1_GREEN_RELEASE_SHOT",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_3_ASSISTS",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_10_POINTS",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "PLAYNOW_WIN_NBA_QUICKGAME",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_VEHICLE_EQUIP",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_5_DEF_REBOUND",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_30_POINTS",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_3_STEALS",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_10_GREEN_RELEASE_SHOTS",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_DOUBLE_DOUBLE",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "MYLEAGUE_GO_TO_PLAYOFFS",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_5_THREE_POINTS",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    }
+  ]
+}

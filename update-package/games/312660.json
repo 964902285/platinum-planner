@@ -1,0 +1,858 @@
+{
+  "appid": "312660",
+  "name": "Sniper Elite 4",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "50-90（本体首周目收集与刷数约 30-40 + Authentic Plus 高难通关 10-20 + 四章 DLC 约 20-30；中文指南估全成就 80-100，PowerPyx 本体 43 杯估 20）",
+    "difficulty": 8,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=870932728",
+    "summary": "85 个成就（本体 52 + 四章 DLC 33），任务选择可随时重打任意关卡，没有真正永久错过的点。最关键的一条规则：难度成就全部叠加——只要用 Authentic Plus（人枪合一进阶）且不手动存档通关一次本体 8 关，学员/狙击兵/狙击精英/枪人合一及其无手动存档版本共 7 个难度成就一起跳，不必按难度各打一遍。首周目建议学员难度边推主线边做全收集与刷数：次要目标共 24 项、石鹰 30 个、狙击报告、三类信件，且收集总数包含 Overwatch 合作任务与 DLC 里的收集品（本体某几个有刷新 Bug，可用 DLC 的补足）。三个真正要提前规划的点：①Mission 8 结尾击落 Dorfmann 的飞机必须用栓式步枪，过了就只能重打这一关；②Authentic Plus 全程不能有任何手动存档/读档（检查点与自动存档允许），破了就得从头再来，双人合作有换人断线的取巧法；③生存模式会损坏存档，务必放最后并在玩前备份。剩下的 100 公里击杀距离、500 步枪击杀、50 级、武器精通都可读检查点反复刷，30 分钟左右能把 50 级刷满。多人里的 Control 模式几乎没人玩，Competitive Nature 和 Channel Changer 建议找人 1v1 互刷。"
+  },
+  "checkpoints": [
+    {
+      "id": "authentic-plus-no-save",
+      "severity": "caution",
+      "name": "Authentic Plus 不手动存档 · 一次拿全 7 个难度成就",
+      "warning": "这是全表最省时间也最容易翻车的规划点。难度成就是叠加的：用最高难度 Authentic Plus（人枪合一进阶）通关本体 8 关，学员/狙击兵/狙击精英/枪人合一 4 个难度成就会自动一起解锁；如果全程一次手动存档都不用，连 4 个「不手动存档」版本也一起跳。条件是不允许任何手动保存与读取，但重开检查点、读自动存档都算合法——游戏每隔几分钟自动存，所以可行。反过来第一遍若用低难度打了并手动存档，就得额外再打一遍高难。Authentic Plus 比 Authentic 更狠：没有快被发现的声音提示、敌人警觉范围更大、中枪倒地更快，被发现基本等于重来。",
+      "beforeAchievements": [
+        "SE_REWARD_COMPLETE_THE_CAMPAIGN_ON_AUTHENTIC_PLUS_DIFFICULTY",
+        "SE_REWARD_COMPLETE_THE_CAMPAIGN_ON_AUTHENTIC_PLUS_DIFFICULTY_WITH_NO_MANUAL_SAVES",
+        "SE_REWARD_COMPLETE_THE_CAMPAIGN_ON_AUTHENTIC_DIFFICULTY",
+        "SE_REWARD_COMPLETE_THE_CAMPAIGN_ON_AUTHENTIC_DIFFICULTY_WITH_NO_MANUAL_SAVES",
+        "SE_REWARD_COMPLETE_THE_CAMPAIGN_ON_SNIPER_ELITE_DIFFICULTY",
+        "SE_REWARD_COMPLETE_THE_CAMPAIGN_ON_MARKSMAN_DIFFICULTY",
+        "SE_REWARD_COMPLETE_THE_CAMPAIGN_ON_CADET_DIFFICULTY"
+      ],
+      "action": "首周目用学员难度做收集与刷数，把地图摸熟后再开 Authentic Plus 单程通关，从头到尾不按手动存档。允许在检查点重开和读自动存档；死后从最近检查点继续不算破功。觉得自己扛不住可以双人合作：主机躲好不开枪，队友负责清场，队友倒地就退出游戏再接受邀请重进，主机全程存活即可跳杯。第 8 关炸飞机阶段有系统自动存档，重试不影响成就。"
+    },
+    {
+      "id": "plane-bolt-action",
+      "severity": "caution",
+      "name": "Mission 8 击落飞机 · 必须栓式步枪",
+      "warning": "最大阻力之路要求用栓式步枪（Bolt Action）击落最终关 Dorfmann 乘的飞机，用半自动枪、火箭筒或手雷击落都不算。中文攻略直接把它标为「一个可能会 Miss 的成就」——它是通关流程里的一次性剧情窗口，当时没用对武器就跳不了。不过有任务选择，重打第 8 关即可补救，代价是一关的时间。",
+      "beforeAchievements": [
+        "SE_REWARD_DESTROY_PLANE_USING_BOLT_ACTION_RIFLE"
+      ],
+      "action": "进第 8 关前先装备一把标注 BOLT ACTION 的步枪，初始 M1903 Springfield 或 Carcano M91/41 都行（Gewehr 43、M1 不算）。结尾别打引擎，等飞机起飞后射它机翼下挂的导弹，让导弹爆炸把飞机带上天。如果追求快，也可以在跑道旁打爆油罐车引燃左翼发动机，再用冲锋枪扫射另一边；飞机飞走也不要紧，读检查点重来。"
+    },
+    {
+      "id": "survival-last",
+      "severity": "caution",
+      "name": "生存模式 · 全放最后并先备份存档",
+      "warning": "最适者生存要求在一场生存模式里连续撑过 12 波。真正的风险不是难度——用学员难度就能过，还能拉人帮忙——而是这个模式被大量玩家报告会损坏甚至清空全部存档，包括故事进度和成就记录。所以顺序上必须放在所有其他成就之后，且动手前先备份存档。",
+      "beforeAchievements": [
+        "SE_REWARD_SURVIVE_ALL_WAVES"
+      ],
+      "action": "先完成其余 84 项，再开生存模式；玩之前把存档目录（Steam 用户数据对应 appid 文件夹）完整复制一份到别处。选 Cadet 难度从标题画面进入，连续清完 12 波即可，中途找人协助也行。万一存档出问题，用备份恢复。"
+    },
+    {
+      "id": "collectibles",
+      "severity": "info",
+      "name": "收集品 · 本体 + Overwatch + DLC 合并计数",
+      "warning": "三类收集成就分别是石鹰 30 个、全部狙击手报告、以及遗书/家书·来信/家书·去信，总数把本体、两关 Overwatch 合作任务和 DLC 里的收集品都算进去。尸体上能搜到报告，石鹰是场景里的老鹰石雕，信件有的在敌人身上有的散落场景。已知 Bug：第 6 关收集追踪器显示 9 个石鹰其实只有 3 个，第 7 关显示 1 份狙击报告其实有 2 份且第二份常不刷新——都不影响跳杯，缺的攒够总数就行。PowerPyx 明确说缺的可以在 Target Führer DLC 里拿同类收集品补足。收集品死后不会丢，捡到即存。",
+      "beforeAchievements": [
+        "SE_REWARD_SHOOT_ALL_FASCIST_EAGLES",
+        "SE_REWARD_FIND_ALL_SNIPER_REPORTS",
+        "SE_REWARD_COLLECT_ALL_LETTERS"
+      ],
+      "action": "首周目用学员难度推进，每关照收集视频逐个清，把两关 Overwatch（Compound、Railyard）也顺手做了——这两关需要联网合作且没有本地分屏。别被任务里的收集计数器误导，按总数算。实在差几个就去 Target Führer DLC 里补同类收集品。"
+    },
+    {
+      "id": "secondary-objectives",
+      "severity": "info",
+      "name": "24 个次要目标 · 一次做完四个成就",
+      "warning": "主线战役共 24 个次要目标，完成 50% 和 100% 各有一个成就，Mother Hen（意大利游击队）与 OSS（战略情报局）系列目标也各自有成就——后两个不需要单独区分，把全部次要目标做完就一起跳。目标在营地找 NPC 对话领取，地图上以问号标记，第一关除外。通关后可用任务选择补做，不算错过。",
+      "beforeAchievements": [
+        "SE_REWARD_COMPLETE_50_PERT_SECONDARY_OBJECTIVES",
+        "SE_REWARD_COMPLETE_100_PERT_SECONDARY_OBJECTIVES",
+        "SE_REWARD_COMPLETE_ALL_MOTHER_HEN_MISSIONS",
+        "SE_REWARD_COMPLETE_ALL_OSS_MISSIONS"
+      ],
+      "action": "每关开局先在营地转一圈把问号接满，任务选择界面能查哪些已完成。建议学员难度做，高难度会显著增加找目标的麻烦。有报告说做完第 24 个不跳杯，重进任务再补做一次其中一个即可。"
+    },
+    {
+      "id": "grind-stats",
+      "severity": "info",
+      "name": "刷数四件套 · 100 公里、500 步枪、50 级等",
+      "warning": "100 公里总击杀距离、步枪 500 杀、辅助武器 250 杀、手枪 100 杀、陷阱 100 杀、消声弹 100 杀、望远镜完全标记 100 次、角色 50 级这些全是累计型，靠自然游玩也能推进，但离满数还差不少。好消息是重启检查点会保留累计数据，所以都能定点刷，不存在错过。50 级尤其快：在给 2000 XP 的目标完成前存档，完成后等顶部 XP 提示出现再重启检查点，反复几次约 30 分钟满级——注意 XP 提示没出现就重启不计数。",
+      "beforeAchievements": [
+        "SE_REWARD_TOTAL_KILL_DISTANCE",
+        "SE_REWARD_RIFLE_KILLS",
+        "SE_REWARD_SECONDARY_WEAPON_KILLS",
+        "SE_REWARD_PISTOL_KILLS",
+        "SE_REWARD_TRAP_KILL",
+        "SE_REWARD_SUBSONIC_AMMO_KILLS",
+        "SE_REWARD_TARGET_FOCUS",
+        "SE_REWARD_REACH_RANK_LEVEL_50"
+      ],
+      "action": "100 公里去学员难度第 3 关 Regilino Viaduct，开局就能看到 500 米外大桥上的敌人，用望远镜标记后逐个狙杀，每次重启能累积 5000 米以上；消声弹在装备界面花 4 美元买。刷等级挑给 XP 多的主线目标，等屏幕顶部 XP 数字弹出再重启检查点。"
+    },
+    {
+      "id": "weapon-mastery",
+      "severity": "info",
+      "name": "武器精通与全武器击杀 · 用初始枪最省事",
+      "warning": "一招鲜专家要求精通一把武器，武器大师要求精通一把步枪、一把辅助武器和一把手枪：每把枪有 4 个挑战，第 4 个要先完成前 3 个才解锁，最后拿到金色涂装才算精通。多样性是死亡的调味剂则要求用清单里每把武器各杀一人，包括敌人掉落的 Panzerfaust 和 FG42。40 级左右钱就够买齐。",
+      "beforeAchievements": [
+        "SE_REWARD_MASTER_A_WEAPON",
+        "SE_REWARD_FULLY_MASTER_A_RIFLE_SECONDARY_WEAPON_PISTOL",
+        "SE_REWARD_UNLOCK_ALL_WEAPONS_OF_ONE_CATEGORY"
+      ],
+      "action": "直接用开局送的 M1903、Thompson（或 MKB42）、AP38 做精通，挑战任务相对简单。在装备界面按对应键切到升级页能看 4 项挑战，例如 50 次 20 米内击杀、50 次爆眼；第 4 关船厂开头坐着不动的敌人适合反复读检查点刷爆头。买齐枪后一次带上三把开新任务补全武器击杀。"
+    },
+    {
+      "id": "challenges-shortcut",
+      "severity": "info",
+      "name": "任务挑战 · Target Führer 有跳杯捷径",
+      "warning": "接受挑战要求完成单个任务里的全部挑战；而全面战争（KH_COMPLETE_ALL_CHALLENGES）描述是完成所有挑战，正常做法要把 8 关挑战全清，非常耗时。中文指南记录了一个 Bug：进入 Target Führer DLC 任务完成其中 5 项挑战，就会直接跳全面战争，不必打完本体全部关卡挑战。属于省时技巧，不依赖它也能正常完成。",
+      "beforeAchievements": [
+        "SE_REWARD_COMPLETE_ALL_CHALLENGES_IN_ONE_MISSION",
+        "SE_REWARD_KH_COMPLETE_ALL_CHALLENGES"
+      ],
+      "action": "先在任务选择界面挑挑战最少的本体关卡做掉接受挑战；全面战争则直接去 Target Führer DLC 里完成 5 项挑战试试捷径。挑战在主线通关后才全解锁，进关卡后按 ESC 在界面里查看具体要求。"
+    },
+    {
+      "id": "online-coop",
+      "severity": "info",
+      "name": "合作与多人 · Control 模式没人玩，找人互刷",
+      "warning": "喜上添喜和训练、预备、比赛分别要求完成 Overwatch 1（Compound）和 Overwatch 2（Railyard），从主菜单 COOPERATIVE 进入，无本地分屏、必须联网，这两关还带收集品，建议和收集成就一起做。竞争天性要求每种多人模式至少打完一场（胜负无所谓，但必须打到结束），频道转换器要求 Control 模式在只剩几秒时夺取敌方电台——Control 几乎没人玩，正常排位很难碰上，社区一致建议找人 1v1 互相刷。全部属于配置与组队规划，不涉及错过。",
+      "beforeAchievements": [
+        "SE_REWARD_COMPLETE_OW1",
+        "SE_REWARD_COMPLETE_OW2",
+        "SE_REWARD_COMPLETE_ONE_MATCH_IN_EACH_GAME_MODE",
+        "SE_REWARD_LAST_SECOND_SAVE"
+      ],
+      "action": "先和朋友连打两关 Overwatch 并把里面收集品一并扫掉。多人成就找一位伙伴开 1v1：每种模式各打完一场；Control 里让对方先占电台，等彩色圆圈快满时你站过去抢回来，剩几秒完成即跳。部分冷门模式若匹配不到人，只能靠好友房开。"
+    },
+    {
+      "id": "dlc-packs",
+      "severity": "info",
+      "name": "四章 DLC 共 33 项 · 需另购季票",
+      "warning": "本地 85 条成就里有 33 条属于 DLC：Target Führer 12 条、死亡风暴三部各 7 条。这些不计入本体白金要求（PowerPyx 明确说白金不需 DLC），但要凑满 Steam 的 85/85 就得拥有季票或逐章购买。各章都有完成关卡、完成全部挑战、以及若干特殊击杀条件；其中死亡风暴 2 的简报捷讯（打吊灯多杀军官）若先惊动了礼堂里的士官会让他们散开导致失败，重开任务全程潜行再来；九拳出击召唤瓦尔基里小队时偶尔出 Bug，召唤前务必手动存档。",
+      "beforeAchievements": [
+        "SE_REWARD_KH_COMPLETE_MISSION",
+        "SE_REWARD_DS_COMPLETE_MISSION",
+        "SE_REWARD_DS_2_COMPLETE_MISSION",
+        "SE_REWARD_DS_3_COMPLETE_MISSION"
+      ],
+      "action": "先确认季票/四章 DLC 都在库里。每章照顺序：先普通通关拿完成类成就，再重打做全部挑战与特殊条件；DLC 里的收集品算进全收集总数，可和 collectibles 一起规划。做 Faust of Fury 前手动存档，做 Debriefed 时全程匿踪别惊动礼堂士官，出 Bug 就读档或重开任务。"
+    },
+    {
+      "id": "story-flow",
+      "severity": "info",
+      "name": "8 关主线与战斗成就 · 随剧情推进自然完成",
+      "warning": "8 个主线完成成就按关卡剧情自动跳，难度不影响。其余战斗类成就也大多在战斗过程中自然积累：每种步兵各杀一人（共 6 类，第 4 关船场种类最全）、三种环境坠物击杀（第 1 关教学就会砸死两人）、器官研磨者（脑/眼/心/肺/肝/肾/肠/胃，蛋蛋不算在内，注意胡桃夹子另有蛋蛋成就）、一次炮击杀 5 人（第 6 关找 Spotter 搜信号枪，卫星天线附近 5-7 人扎堆处召唤炮击，去之前保持潜行否则敌人会散）。拦截狙击手在第 2 关海滩右侧旧塔刷，蹲伏慢走靠近，看到瞄准镜反光就先存档再杀。",
+      "beforeAchievements": [
+        "SE_REWARD_COMPLETE_M01",
+        "SE_REWARD_COMPLETE_M08",
+        "SE_REWARD_KILL_ALL_INFANTARY_TYPE",
+        "SE_REWARD_ENVIRONMENTAL_DROP_KILL",
+        "SE_REWARD_EVERY_ORGAN_KILL",
+        "SE_REWARD_ARTILLERY_STRIKE_KILL",
+        "SE_REWARD_SNIPER_KILLED_BEFORE_ACQUIRED"
+      ],
+      "action": "按关卡顺序推主线，顺手做战斗成就。想快速刷器官击杀可去第 4 关 Lorino Dockyard 第一个坐着不动的敌人，按慢动作键放大瞄准逐个器官打；坠物击杀在第 1 关开头反复重开关卡做满 3 种。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "首周目 · 学员难度主线与全收集刷数",
+      "goal": "用学员难度推完 8 关熟悉地图，同时把二类目标 24 项、石鹰 30 个、狙击报告、三类信件与两关 Overwatch 的合作收集一并做完；100 公里击杀距离、步枪/辅助/手枪/陷阱/消声弹击杀、完全标记 100 次和 50 级定点刷满；通关前在第 8 关用栓式步枪击落飞机拿最大阻力之路。所有刷数都靠重启检查点保留累计数完成。"
+    },
+    {
+      "id": 2,
+      "name": " Authentic Plus 单程通关 · 一次收齐 7 个难度成就",
+      "goal": "开 Authentic Plus（人枪合一进阶）难度从第一关打到第八关，全程不用手动存档也不读手动存档，只用检查点与自动存档；通关后学员/狙击兵/狙击精英/枪人合一及其各自不手动存档版本共 7 个成就会一起跳。第 8 关炸飞机有系统自动存档可反复重试，扛不住可双人合作让队友清场。这一步是所有成就里难度最高、最需要提前规划的一环。"
+    },
+    {
+      "id": 3,
+      "name": "DLC、多人、挑战与生存收尾",
+      "goal": "补齐 Target Führer 与死亡风暴三部共 33 项 DLC 成就；多人模式找人 1v1 互刷竞争天性与频道转换器，补做单关全部挑战；最后在所有其他成就完成后再进生存模式撑满 12 波，并在动手前备份存档（该模式有清空存档的报告）。85/85 收工。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "SE_REWARD_COMPLETE_M01",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": "story-flow",
+      "note": "完成任务 1「序幕的终结」，剧情自动解锁，难度不影响。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_COMPLETE_M02",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": "story-flow",
+      "note": "完成任务 2「我们将抢滩登陆」。这关开头海滩右侧旧塔上有狙击手，可顺手刷 Sniper Interrupted。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_COMPLETE_M03",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": "grind-stats",
+      "note": "完成任务 3「绝不妥协」。这关 Regilino Viaduct 开头能远眺 500 米外大桥，是刷 100 公里击杀距离的最佳点。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_COMPLETE_M04",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": "story-flow",
+      "note": "完成任务 4「火烧欧洲！」。Lorino Dockyard 第一个坐着的敌人不动，适合刷器官击杀与武器精通挑战。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_COMPLETE_M05",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": "story-flow",
+      "note": "完成任务 5「我们既不会失败，也不会动摇」，剧情自动解锁。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_COMPLETE_M06",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": "story-flow",
+      "note": "完成任务 6「绝不、绝不、绝不放弃」。Magazzeno Facility 可从 Spotter 身上搜信号枪，在卫星天线附近一次炸死 5 人拿 Fire and Brimstone。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_COMPLETE_M07",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": "story-flow",
+      "note": "完成任务 7「计划为虚；规划为实」，剧情自动解锁。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_COMPLETE_M08",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": "plane-bolt-action",
+      "note": "完成任务 8「并非最终成功」。结尾击落 Dorfmann 飞机那一段要用栓式步枪才能同时拿最大阻力之路，过了只能靠任务选择重打。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_COMPLETE_OW1",
+      "phase": 1,
+      "category": "online",
+      "checkpoint": "online-coop",
+      "note": "完成 Overwatch 1「喜上添喜」：主菜单 Cooperative → Overwatch，打通地图 Compound。需联网合作、无本地分屏，关内收集品计入全收集总数。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_COMPLETE_OW2",
+      "phase": 1,
+      "category": "online",
+      "checkpoint": "online-coop",
+      "note": "完成 Overwatch 2「训练、预备、比赛」：同样从 Cooperative → Overwatch 进入，打通地图 Railyard，顺手扫掉收集品。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_MASTER_A_WEAPON",
+      "phase": 1,
+      "category": "grind",
+      "checkpoint": "weapon-mastery",
+      "note": "掌握任意一把武器，即完成它全部 4 项挑战（第 4 项需先完成前 3 项）。建议直接用初始 M1903 或 Thompson 做。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_PISTOL_KILLS",
+      "phase": 1,
+      "category": "grind",
+      "checkpoint": "grind-stats",
+      "note": "用手枪累计击杀 100 人。装备界面带上手枪，学员难度下读检查点反复刷即可。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_SECONDARY_WEAPON_KILLS",
+      "phase": 1,
+      "category": "grind",
+      "checkpoint": "grind-stats",
+      "note": "用辅助武器（突击步枪、冲锋枪、霰弹枪）累计击杀 250 人，同样可在学员难度定点刷。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_RIFLE_KILLS",
+      "phase": 1,
+      "category": "grind",
+      "checkpoint": "grind-stats",
+      "note": "用狙击步枪累计击杀 500 人。配合 100 公里击杀距离一起刷，一枪两得。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_TARGET_FOCUS",
+      "phase": 1,
+      "category": "grind",
+      "checkpoint": "grind-stats",
+      "note": "望远镜完全标记敌人 100 次：按 R3 开镜、方向键上下缩放、R2 标记，然后击杀被标记的敌人，重复 100 次。第 3 关大桥边刷距离时可顺带做。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_COMPLETE_50_PERT_SECONDARY_OBJECTIVES",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "secondary-objectives",
+      "note": "完成主战役 50% 的次要目标（总共 24 项，即完成 12 项即可跳杯；继续做完 24 项会拿到 Following Orders）。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_COMPLETE_100_PERT_SECONDARY_OBJECTIVES",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "secondary-objectives",
+      "note": "完成主战役全部 24 项次要目标。做完第 24 项偶尔不跳杯，重进任务补做其中一项即可。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_TOTAL_KILL_DISTANCE",
+      "phase": 1,
+      "category": "grind",
+      "checkpoint": "grind-stats",
+      "note": "累计击杀距离达 100 公里，可在 SERVICE RECORD 里查进度。学员难度第 3 关桥边 500 米外狙杀，一次能刷 5000 米以上。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_TRAP_KILL",
+      "phase": 1,
+      "category": "grind",
+      "checkpoint": "grind-stats",
+      "note": "用陷阱累计击杀 100 人，绊线雷、S 雷、地雷都算。敌人快踩中前存档，杀完读档重来反复刷。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_COMPLETE_THE_CAMPAIGN_ON_AUTHENTIC_DIFFICULTY",
+      "phase": 2,
+      "category": "normal",
+      "checkpoint": "authentic-plus-no-save",
+      "note": "以枪人合一（Authentic）难度通关全部 8 关。难度成就叠加——最高难度 Authentic Plus 通关会自动解锁它，不必单独再打一遍。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_COMPLETE_THE_CAMPAIGN_ON_SNIPER_ELITE_DIFFICULTY",
+      "phase": 2,
+      "category": "normal",
+      "checkpoint": "authentic-plus-no-save",
+      "note": "以狙击精英（Sniper Elite）难度通关主战役，会被 Authentic 或 Authentic Plus 通关一并解锁。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_COMPLETE_THE_CAMPAIGN_ON_MARKSMAN_DIFFICULTY",
+      "phase": 2,
+      "category": "normal",
+      "checkpoint": "authentic-plus-no-save",
+      "note": "以狙击兵（Marksman）难度通关主战役，同样由高难度通关叠加解锁。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_COMPLETE_THE_CAMPAIGN_ON_CADET_DIFFICULTY",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "authentic-plus-no-save",
+      "note": "以学员（Cadet）难度通关主战役——首周目做收集刷数时自然拿到，也会被后续高难度通关叠加。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_INCAPACITATED_TESTICLE_SHOT",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "story-flow",
+      "note": "胡桃夹子——甜！：先让敌人瘫痪倒地，再射其睾丸。用 Welrod 等弱枪射腿让敌人倒地，跑到身边用狙击枪射两腿之间；第 8 关敌人血厚更容易成功。动作要快，否则敌人失血过多会先死，射错可读档重来。注意这与器官研磨者是两回事。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_EVERY_ORGAN_KILL",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "story-flow",
+      "note": "器官研磨者：脑、眼、心、肺、肝、肾、肠、胃各完成一次击杀特写（中文指南说蛋蛋不算在这个成就里，它另属胡桃夹子）。第 4 关 Lorino Dockyard 第一个坐着不动的敌人最适合逐个器官刷，按住慢动作键放大更好瞄。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_BOOBY_TRAP_KILL",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "story-flow",
+      "note": "肮脏手段：在尸体上安装诡雷，把其他敌人引过来看尸体时炸死他。对尸体按互动键装 S 雷等爆炸物（粘性手雷除外），搬尸体到敌人看得见处或扔石头引敌过来。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_SATCHEL_CHARGE_EXPLOSION",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "grind-stats",
+      "note": "爆破爱好者：用炸药包摧毁 25 个有人操作的载具、碉堡或豹式炮塔，静止无人不计。第 8 关桥两侧各有一个机枪碉堡，学员难度跑过去放炸药包、读档反复刷最快；坦克要先炸履带才能安放。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_ARTILLERY_STRIKE_KILL",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "story-flow",
+      "note": "火与硫磺：一次炮击炸死 5 人。从 Spotter 身上搜到信号枪，第 6 关卫星天线附近有 5-7 人扎堆，潜行靠近用 Targeted 模式呼叫炮击；被发现敌人会散开，先存档再试。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_SNIPER_KILLED_BEFORE_ACQUIRED",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "story-flow",
+      "note": "拦截狙击手：在狙击手发现你之前击杀 5 次。第 2 关开头从海滩右侧潜行，旧塔上的狙击手瞄准镜会反光，蹲伏慢走贴墙靠近，杀掉后读档重复。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_DESTROY_PLANE_USING_BOLT_ACTION_RIFLE",
+      "phase": 1,
+      "category": "missable",
+      "checkpoint": "plane-bolt-action",
+      "note": "最大阻力之路：用栓式步枪击落第 8 关 Dorfmann 的飞机。中文指南把它标为唯一可能错过的一项——当时没用栓式枪就跳不了，只能任务选择重打第 8 关。别打引擎，等飞机起飞射机翼下挂的导弹引爆，或打油罐车引燃机翼后扫射。",
+      "warning": true
+    },
+    {
+      "id": "SE_REWARD_COMPLETE_ALL_MOTHER_HEN_MISSIONS",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "secondary-objectives",
+      "note": "知子莫若母：完成主游戏里 Mother Hen（以 Sofia 为首的意大利游击队）的全部次要目标，做完 24 项全部次要目标时自动解锁，无需单独区分。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_COMPLETE_ALL_OSS_MISSIONS",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "secondary-objectives",
+      "note": "韦弗的战士：完成主战役里 OSS（Weaver 代表的战略情报局）的全部次要目标，同样随 24 项全次要目标一起完成。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_COMPLETE_ALL_CHALLENGES_IN_ONE_MISSION",
+      "phase": 3,
+      "category": "normal",
+      "checkpoint": "challenges-shortcut",
+      "note": "接受挑战：完成单个任务里的全部挑战。任务选择界面悬停某关可看它的挑战列表，第 3 关偏潜行、第 1 关偏杀戮，挑自己擅长的做。挑战在主线通关后才全解锁。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_UNLOCK_ALL_WEAPONS_OF_ONE_CATEGORY",
+      "phase": 3,
+      "category": "grind",
+      "checkpoint": "weapon-mastery",
+      "note": "多样性是死亡的调味剂：用清单里的每把武器各击杀至少一人，包括步枪、辅助武器、手枪和敌人掉落的 Panzerfaust、FG42。40 级左右钱够买齐，一次带三把枪开任务补。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_SUBSONIC_AMMO_KILLS",
+      "phase": 1,
+      "category": "grind",
+      "checkpoint": "grind-stats",
+      "note": "无声却致命：用消声/亚音速弹药击杀 100 人。在装备界面花 4 美元买消声弹，武器轮盘悬停狙击枪后切换到消声弹，学员难度读检查点刷。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_COMPLETE_MISSION_WITHOUT_USING_HEALING_ITEMS",
+      "phase": 3,
+      "category": "normal",
+      "checkpoint": null,
+      "note": "没有时间流血：不使用医疗包或绷带完成一场单人任务。最简单是开 Cadet 难度的 Target Führer DLC，一路直奔击杀希特勒；也可和第 8 关的步枪限定挑战一起做。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_ENVIRONMENTAL_DROP_KILL",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "story-flow",
+      "note": "落你头上：用三种不同的环境坠物砸死敌人。第 1 关开头教学就会用吊挂货物砸死两人，重开任务再换另外两种悬挂物各做一次即可。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_COMPLETE_MISSION_WITH_ONLY_RIFLE_KILLS",
+      "phase": 3,
+      "category": "normal",
+      "checkpoint": null,
+      "note": "我的步枪是我最好的朋友：只用狙击步枪击杀完成一个主战役任务。选短的第 2 关，或开 Target Führer DLC 一路跑酷只射元首；可和上面不用医疗包一起完成。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_COLLECT_ALL_LETTERS",
+      "phase": 1,
+      "category": "collectible",
+      "checkpoint": "collectibles",
+      "note": "收集家：收齐遗书、家书·来信、家书·去信三类信件。有的从敌人身上搜到，有的散落场景，总数含 DLC 与 Overwatch 关卡里的信件；死后已捡的不会丢。缺几个可用 Target Führer DLC 里的同类收集品补总数。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_FULLY_MASTER_A_RIFLE_SECONDARY_WEAPON_PISTOL",
+      "phase": 1,
+      "category": "grind",
+      "checkpoint": "weapon-mastery",
+      "note": "武器大师：完全掌握一把步枪、一把辅助武器和一把手枪（各完成 4 项挑战拿到金色涂装）。建议用开局送的 M1903、Thompson/MKB42、AP38；挑战多为 50 次爆眼一类的重复任务，读检查点刷。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_SHOOT_ALL_FASCIST_EAGLES",
+      "phase": 1,
+      "category": "collectible",
+      "checkpoint": "collectibles",
+      "note": "一鸟在手…：射掉全部 30 个石鹰（Deadeye Targets）。第 6 关收集追踪器写 9 个其实只有 3 个，不影响跳杯；按总数算，可在 Target Führer DLC 里补同类目标。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_FIND_ALL_SNIPER_REPORTS",
+      "phase": 1,
+      "category": "collectible",
+      "checkpoint": "collectibles",
+      "note": "最伟大的命中：找到全部狙击手报告，多数能从狙击手尸体上搜到。第 7 关页面写 1 份其实有 2 份且第二份常不刷新，不影响跳杯，按总数算即可。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_REACH_RANK_LEVEL_5",
+      "phase": 1,
+      "category": "grind",
+      "checkpoint": "grind-stats",
+      "note": "小兵：角色达到 5 级，主线前期自然达成，是离线故事等级，不需要玩多人。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_REACH_RANK_LEVEL_25",
+      "phase": 1,
+      "category": "grind",
+      "checkpoint": "grind-stats",
+      "note": "锅盖头：角色达到 25 级，正常通关一路约 30 级，会自然拿到。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_REACH_RANK_LEVEL_50",
+      "phase": 1,
+      "category": "grind",
+      "checkpoint": "grind-stats",
+      "note": "老兵：角色达到 50 级，通关通常只有 30 级左右，剩余要刷。挑给 2000 XP 的主线目标，完成后等顶部 XP 提示出现再重启检查点，XP 会保留，约 30 分钟满级；提示没出就重启不计数。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_KILL_ALL_INFANTARY_TYPE",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "story-flow",
+      "note": "必须干掉全部：每种步兵各杀一人，共 6 类（普通步兵、狙击手、Jäger、支援 Jäger、无线电兵、Faust 火箭兵）。第 4 关 Lorino Dockyard 种类齐全，正常推几关往往就跳了。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_SURVIVE_ALL_WAVES",
+      "phase": 3,
+      "category": "normal",
+      "checkpoint": "survival-last",
+      "note": "最适者生存：在一场生存模式里连续撑过 12 波。可用最低的 Cadet 难度，也能拉人帮忙。务必放到最后再打，并提前备份存档——该模式有大量清空/损坏存档的报告，会连故事进度和成就一起毁掉。",
+      "warning": true
+    },
+    {
+      "id": "SE_REWARD_COMPLETE_ONE_MATCH_IN_EACH_GAME_MODE",
+      "phase": 3,
+      "category": "online",
+      "checkpoint": "online-coop",
+      "note": "竞争天性：在每一种多人模式里至少完成一场比赛，必须打到结束、胜负不论。Control 等模式几乎没人玩，建议找人 1v1 互相刷。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_LAST_SECOND_SAVE",
+      "phase": 3,
+      "category": "online",
+      "checkpoint": "online-coop",
+      "note": "频道转换器：在多人 Control 模式里，于倒计时只剩几秒时夺取敌方电台。一般匹配很难碰到合适时机，找朋友 1v1 配合：一人先占电台，等圆圈快满时另一人站到电台旁按互动键抢回来。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_COMPLETE_THE_CAMPAIGN_ON_AUTHENTIC_DIFFICULTY_WITH_NO_MANUAL_SAVES",
+      "phase": 2,
+      "category": "normal",
+      "checkpoint": "authentic-plus-no-save",
+      "note": "精英中的翘楚中的王者：以枪人合一难度通关且不使用手动存档。重开检查点和读自动存档都允许。用 Authentic Plus 不手动存档通关会直接叠加解锁它。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_KH_TESTICLE_SHOT",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "阿尔伯特厅（Target Führer DLC）：射中希特勒的睾丸并击杀他。可先射大腿让他瘫痪再补蛋蛋，或找好角度直接打，开枪前存档多试几次。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_KH_CASSEROLE_RIG",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "火锅（Target Führer DLC）：用砂锅砸死希特勒。开局最快速度从通风管进基地，二楼餐厅找到盛食物的砂锅，按其互动键在锅下装炸弹，等希特勒巡视到餐厅时触发击杀动画；这一步同时解锁 0 平静之日。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_KH_SEAMINE_KILL",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "扫雷舰（Target Führer DLC）：用水雷把快艇上的希特勒炸上天。开局先把挂在空中的水雷铁钩打断让它落进海里，再潜入基地开枪触发警报，跑到正门口等希特勒上船逃走，快艇靠近水雷时开枪引爆。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_KH_TORPEDO_RACK",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "攻击！！（Target Führer DLC）：用鱼雷架压死希特勒。希特勒巡视会经过鱼雷支架并自动播 CG，用望远镜发现支架底部弱点，一枪打中让鱼雷滑落爆炸。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_KH_EAGLE_CRUSH",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "雄鹰已着陆（Target Führer DLC）：用庆典上的战鹰石雕砸死希特勒。希特勒上台时射击固定老鹰的铁钩，石雕坠落砸死他。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_KH_COMPLETE_ALL_CHALLENGES",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "challenges-shortcut",
+      "note": "全面战争：完成 Target Führer DLC 里的全部挑战。中文指南记录有捷径——进该 DLC 完成 5 项挑战就会跳杯，不必把本体 8 关挑战全做完。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_KH_SUBMARINE_CRUSH",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "降下潜望镜（Target Führer DLC）：用潜艇砸死希特勒。希特勒巡视经过潜艇下方会自动播 CG，这时射击固定潜艇的铰链让它坠落砸死他。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_KH_EXPLOSIVE_KILL",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "0 平静之日（Target Führer DLC）：用任意爆炸物或机关击杀希特勒。远距离打他身边的爆炸物，或近距离用地雷、诡雷、手雷都行；火锅成就的炸弹击杀也会一起解锁它。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_KH_BEAT_MISSION_WITHOUT_DETECTION",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "灭命无声（Target Führer DLC）：击杀希特勒并全程不被发现。最简单是走通风管道潜入基地，保持不被任何敌人识破。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_KH_COMPLETE_OPTIONALS_AND_DESTROY_BASE",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "基地之望（Target Führer DLC）：完成全部可选目标并摧毁海军基地。完成次要目标 Sub-Pen Saboteur 会启动基地自毁系统，到基地外引爆可直接炸死希特勒；但这样不会触发 Final Reckoning，两个成就要分开跑。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_KH_COMPLETE_MISSION",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "算总账：完成 Target Führer DLC 任务本身，任意方式击杀希特勒即可，剧情自动解锁。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_KH_BASIC",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "击杀手段，似曾相识：Target Führer DLC 里以任意方式击杀希特勒（Deja View to a Kill），完成关卡自然拿到。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_DS_COMPLETE_MISSION",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "海滩撤离：完成死亡风暴第一部 Inception 的关卡，剧情自动解锁。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_DS_COMPLETE_ALL_CHALLENGES",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "一包到底：完成死亡风暴第一部 Inception 关卡里的全部挑战，通关后重新开启该任务逐项做。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_DS_LAUNCH_TORPEDO_WITHOUT_BEING_SPOTTED",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "神射手卡尔：不暴露行踪登上驱逐舰并发射鱼雷。不被发现的情况下完成主要任务 Destroy Net 即可。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_DS_UNLOCK_TRAIN_DOOR",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "保住钥匙来开门：用从军官身上找到的钥匙打开火车车门。目标在火车车厢里的纳粹保密公文箱，地图上有两名军官带钥匙，拿钥匙开门而不要用炸药炸开。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_DS_MELEE_TAKEDOWN_SNIPERS",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "白刃斗枪客：近战方式撂倒 Inception 关全部 4 名狙击手。建议先处理地图中央大炮旁碉堡里的那个，剩下几个就容易接近了。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_DS_DESTROY_TANK_WITH_CRANE",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "当心：用吊车坠物摧毁坦克。地图中央有很多高空悬挂物，找准坦克经过的时机射落吊物砸毁它。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_DS_DUMP_BODY_IN_WATER",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "世界之王：把 Volker Grün 少校的尸体从船尾丢进海里，互动搬起尸体走到船尾扔下去即可。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_DS_2_COMPLETE_MISSION",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "密码精英：完成死亡风暴第二部 Infiltration 的关卡，剧情自动解锁。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_DS_2_COMPLETE_ALL_CHALLENGES",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "全部完成：完成 Infiltration 关卡里的全部挑战，通关后重开任务逐项做。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_DS_2_KILL_VALKYRIE_SQUAD_WITH_NEUNFAUST",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "九拳出击：只用 Neunfaust 击杀 Valkyrie 小队援军。先在地图指定位置拿到这把 DLC2 专属武器，做次要任务 Valkyrie Squad 呼叫支援，再用它杀光小队士兵和军官。召唤前务必手动存档——这个小队偶尔出 Bug 导致跳不了杯。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_DS_2_MULTIKILL_OFFICERS_AT_THE_BRIEFING",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "简报捷讯：在战术简报期间于礼堂多杀军官。射击天花板吊灯造成多杀即可；若之前惊动了礼堂里的士官导致他们分散，就重开任务全程匿踪再来。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_DS_2_KILL_ALL_ENEMIES_ON_THE_ISLAND_WITH_EXPLOSIVES",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "一炸完爆：用炸药消灭 Infiltration 关卡小岛上的全部敌人。地图右上角有座独立小岛堆满油桶，射击油桶引爆整座小岛即可解锁。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_DS_2_EYE_SHOT_THE_BOOK_BURNING_OFFICER",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "看看这本书！：对次要任务 Ready - Aim - Fire! 里焚书的军官完成一次爆眼击杀。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_DS_2_COMPLETE_MISSION_WITHOUT_GETTING_SHOT_BY_A_SNIPER",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "完美躲避：完成 Infiltration 关卡且全程不被狙击手击中。本关共 9 名狙击手，都在城堡周围的塔楼上，优先解决他们即可。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_DS_3_COMPLETE_MISSION",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "风暴追逐者：完成死亡风暴第三部 Obliteration 的关卡，剧情自动解锁。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_DS_3_COMPLETE_ALL_CHALLENGES",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "原子：完成 Obliteration 关卡里的全部挑战，通关后重开任务逐项做。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_DS_3_KILL_EVERYONE",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "幽灵镇：杀死 Obliteration 关卡里的所有人。有人杀了却没跳，是因为漏了开局左侧湖坝远处篝火附近的 3 人——这几个也关系到 400 米外击杀的头像解锁。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_DS_3_I_LOVE_SCIENCE",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "我爱科学：在一次流程中同时撤离 Wernicke、Hänel 和 Kehrer 三名科学家。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_DS_3_SAVING_PRIVATE_REINER",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "营救赖纳列兵：不要击杀赖纳一家的任何成员。这 4 人分散在关卡各处，用望远镜确认名字，不是目标就除掉；进堡垒后他们会集中到教堂右边马路上的卡车旁，避开他们完成任务即可。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_DS_3_FINGERS_OFF_TRIGGERS",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "别碰扳机：从地堡转移到撤离点的途中一枪不开，全程潜行绕过敌人。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_DS_3_OVERKILL",
+      "phase": 3,
+      "category": "dlc",
+      "checkpoint": "dlc-packs",
+      "note": "大材小用：用炸药击杀 Obliteration 关卡里所有敌方狙击手。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_COMPLETE_THE_CAMPAIGN_ON_AUTHENTIC_PLUS_DIFFICULTY",
+      "phase": 2,
+      "category": "normal",
+      "checkpoint": "authentic-plus-no-save",
+      "note": "你就是个十足的疯子：以人枪合一进阶（Authentic Plus）难度通关整个主战役。这是 2017 年免费更新加入的最高难度，敌人警觉性大幅提高、没有快被发现的声音提示、中枪倒地更快。通关它会把学员到枪人合一 4 个低难度成就一并解锁。",
+      "warning": false
+    },
+    {
+      "id": "SE_REWARD_COMPLETE_THE_CAMPAIGN_ON_AUTHENTIC_PLUS_DIFFICULTY_WITH_NO_MANUAL_SAVES",
+      "phase": 2,
+      "category": "normal",
+      "checkpoint": "authentic-plus-no-save",
+      "note": "没有最强，只有更强：以 Authentic Plus 难度通关且全程不使用手动存档/读档，重开检查点与自动存档允许。这一步会同时解锁枪人合一不手动存档版等 4 个对应成就，是 7 个难度成就里最值得直接冲的那一个；注意通关进度有时会延迟更新，每关打完大退重进一次更保险。",
+      "warning": false
+    }
+  ]
+}

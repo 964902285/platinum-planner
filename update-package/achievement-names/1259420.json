@@ -1,0 +1,337 @@
+[
+  {
+    "id": "DG1_ACH_60",
+    "name": "One Percenter",
+    "desc": "Go above and BEYOND, unlocking every trophy in Days Gone"
+  },
+  {
+    "id": "DG1_ACH_0",
+    "name": "Just a Flesh Wound",
+    "desc": "Get out of Crazy Willie's"
+  },
+  {
+    "id": "DG1_ACH_1",
+    "name": "Special Delivery",
+    "desc": "Make a delivery to Tucker or Copeland"
+  },
+  {
+    "id": "DG1_ACH_2",
+    "name": "The Ends and the Means",
+    "desc": "Discover what happened to NERO"
+  },
+  {
+    "id": "DG1_ACH_3",
+    "name": "Lost and Found",
+    "desc": "Drive south with Boozer"
+  },
+  {
+    "id": "DG1_ACH_4",
+    "name": "Brothers in Arm",
+    "desc": "Check up on Boozer"
+  },
+  {
+    "id": "DG1_ACH_5",
+    "name": "Take Back Your Name",
+    "desc": "Return the favor"
+  },
+  {
+    "id": "DG1_ACH_6",
+    "name": "Riding NOMAD",
+    "desc": "Take to the road alone"
+  },
+  {
+    "id": "DG1_ACH_7",
+    "name": "Hold on Tight",
+    "desc": "See a familiar face"
+  },
+  {
+    "id": "DG1_ACH_8",
+    "name": "It's Getting Cold Outside",
+    "desc": "Reconnect with what you lost"
+  },
+  {
+    "id": "DG1_ACH_9",
+    "name": "Morior Invictus",
+    "desc": "Ride out to take back what's yours"
+  },
+  {
+    "id": "DG1_ACH_10",
+    "name": "I've Been Waiting for This",
+    "desc": "Take revenge, once and for all"
+  },
+  {
+    "id": "DG1_ACH_11",
+    "name": "Days Done",
+    "desc": "Complete the story of Days Gone"
+  },
+  {
+    "id": "DG1_ACH_12",
+    "name": "Ambush Camp Hunter",
+    "desc": "Complete the Ambush Camp Hunter storyline"
+  },
+  {
+    "id": "DG1_ACH_13",
+    "name": "Infestation Exterminator",
+    "desc": "Complete the Infestation Exterminator storyline"
+  },
+  {
+    "id": "DG1_ACH_14",
+    "name": "Marauder Camp Hunter",
+    "desc": "Complete the Marauder Camp Hunter storyline"
+  },
+  {
+    "id": "DG1_ACH_15",
+    "name": "World's End",
+    "desc": "Complete the World's End storyline"
+  },
+  {
+    "id": "DG1_ACH_16",
+    "name": "One Down",
+    "desc": "Defeat your first Horde"
+  },
+  {
+    "id": "DG1_ACH_17",
+    "name": "Farewell Drift",
+    "desc": "Accumulate 10 minutes of drifting while on your bike"
+  },
+  {
+    "id": "DG1_ACH_18",
+    "name": "This is a Knife",
+    "desc": "Kill a Breaker, Reacher, or Rager with a knife"
+  },
+  {
+    "id": "DG1_ACH_19",
+    "name": "Ghost of Farewell",
+    "desc": "Get 100 stealth kills"
+  },
+  {
+    "id": "DG1_ACH_20",
+    "name": "Old Reliable",
+    "desc": "Kill 200 Enemies with a Crafted Weapon"
+  },
+  {
+    "id": "DG1_ACH_21",
+    "name": "Variety is the Spice of Life",
+    "desc": "Kill an enemy with every type of crossbow bolt"
+  },
+  {
+    "id": "DG1_ACH_22",
+    "name": "Farewell Original",
+    "desc": "Purchase an upgrade under the Performance, Visual, and Paint Categories for your bike"
+  },
+  {
+    "id": "DG1_ACH_23",
+    "name": "First Time Buyer",
+    "desc": "Upgrade your bike for the first time"
+  },
+  {
+    "id": "DG1_ACH_24",
+    "name": "Burnout Apocalypse",
+    "desc": "Use nitro and drift at the same time on your bike for at least 5 seconds"
+  },
+  {
+    "id": "DG1_ACH_25",
+    "name": "The Art of Bike Repair",
+    "desc": "Apply 100 scrap to your bike"
+  },
+  {
+    "id": "DG1_ACH_26",
+    "name": "You've Got Red on You",
+    "desc": "Collect 541 Items from corpses"
+  },
+  {
+    "id": "DG1_ACH_27",
+    "name": "Lend Me Your Ears",
+    "desc": "Collect 989 Freaker Ears"
+  },
+  {
+    "id": "DG1_ACH_28",
+    "name": "Finders Keepers",
+    "desc": "Unlock your first collectible"
+  },
+  {
+    "id": "DG1_ACH_29",
+    "name": "Wannabe Fortune Hunter",
+    "desc": "Unlock over 50% of the collectibles"
+  },
+  {
+    "id": "DG1_ACH_30",
+    "name": "The Broken Roadshow",
+    "desc": "Unlock over 75% of collectibles"
+  },
+  {
+    "id": "DG1_ACH_31",
+    "name": "Surviving isn't Living",
+    "desc": "Rescue 10 survivors"
+  },
+  {
+    "id": "DG1_ACH_32",
+    "name": "Better Living through Chemistry",
+    "desc": "Upgrade either your Health, Stamina, or Focus for the first time"
+  },
+  {
+    "id": "DG1_ACH_33",
+    "name": "Performance Enhanced",
+    "desc": "Max out either your Health, Stamina, or Focus"
+  },
+  {
+    "id": "DG1_ACH_34",
+    "name": "Best Friends Forever",
+    "desc": "Receive the Allied Trust status with an Encampment"
+  },
+  {
+    "id": "DG1_ACH_35",
+    "name": "Best Friends Forever (For Life)",
+    "desc": "Gain the Allied Trust status with three different Encampments"
+  },
+  {
+    "id": "DG1_ACH_36",
+    "name": "Make it Rain",
+    "desc": "Spend 20,000 credits at one Encampment"
+  },
+  {
+    "id": "DG1_ACH_37",
+    "name": "Welcome to the Party, Pal",
+    "desc": "Clear all Ambush Camps, Infestations, and NERO Checkpoints in a single region"
+  },
+  {
+    "id": "DG1_ACH_38",
+    "name": "Kitchen Courier",
+    "desc": "Sell Animal Meat or Plants to any Encampment"
+  },
+  {
+    "id": "DG1_ACH_39",
+    "name": "Don't Stop Me Now",
+    "desc": "Unlock your first skill"
+  },
+  {
+    "id": "DG1_ACH_40",
+    "name": "I'm Out of Control",
+    "desc": "Unlock 15 skills"
+  },
+  {
+    "id": "DG1_ACH_41",
+    "name": "There's No Stopping Me",
+    "desc": "Unlock 30 skills"
+  },
+  {
+    "id": "DG1_ACH_42",
+    "name": "Mr. Fahrenheit",
+    "desc": "Unlock 45 skills"
+  },
+  {
+    "id": "DG1_ACH_43",
+    "name": "Go Kick Rocks",
+    "desc": "Knock down 12 Anarchist Cairns"
+  },
+  {
+    "id": "DG1_ACH_44",
+    "name": "D.I.Y. Oregonian",
+    "desc": "Craft 50 items"
+  },
+  {
+    "id": "DG1_ACH_45",
+    "name": "Surviving is Living",
+    "desc": "Complete the story of Days Gone in Survival Mode"
+  },
+  {
+    "id": "DG1_ACH_46",
+    "name": "Days Gone in 60 Seconds",
+    "desc": "Defeat a Horde in under 1 minute in Survival Mode"
+  },
+  {
+    "id": "DG1_ACH_47",
+    "name": "Participation Award",
+    "desc": "Earn your first Bronze Medal in a Challenge"
+  },
+  {
+    "id": "DG1_ACH_48",
+    "name": "Second (the) Best",
+    "desc": "Earn your first Silver Medal in a Challenge"
+  },
+  {
+    "id": "DG1_ACH_49",
+    "name": "Golden Boy",
+    "desc": "Earn your first Gold Medal in a Challenge"
+  },
+  {
+    "id": "DG1_ACH_50",
+    "name": "I Make This Look Good",
+    "desc": "Earn a Gold Medal in a Challenge with a Character Skin and Custom Accent equipped"
+  },
+  {
+    "id": "DG1_ACH_51",
+    "name": "Worthy",
+    "desc": "Fully upgrade any Ring"
+  },
+  {
+    "id": "DG1_ACH_52",
+    "name": "Gold Team Rules",
+    "desc": "Earn a Gold Medal in all Challenges"
+  },
+  {
+    "id": "DG1_ACH_53",
+    "name": "You Done Good, Kid",
+    "desc": "Earn a Medal in all Sub-Challenges"
+  },
+  {
+    "id": "DG1_ACH_54",
+    "name": "Dolla Dolla Bills, Y'all",
+    "desc": "Spend 3000 credits on your Loadout"
+  },
+  {
+    "id": "DG1_ACH_55",
+    "name": "Lost & Damned",
+    "desc": "Reach the Founder Rank"
+  },
+  {
+    "id": "DG1_ACH_56",
+    "name": "Gotta Patch 'Em All",
+    "desc": "Unlock all Patches"
+  },
+  {
+    "id": "DG1_ACH_57",
+    "name": "One More Ride",
+    "desc": "Complete the story of Days Gone in New Game+"
+  },
+  {
+    "id": "DG1_ACH_58",
+    "name": "2 Days 2 Done",
+    "desc": "Complete the story of Days Gone on Hard II or Survival II in New Game+"
+  },
+  {
+    "id": "DG1_ACH_59",
+    "name": "Logan's Shadow",
+    "desc": "Kill an enemy with every type of ammo from a mysterious weapon earned in New Game+"
+  },
+  {
+    "id": "DG1_ACH_61",
+    "name": "More Freakers, More Problems",
+    "desc": "Defeat an increased size horde in Horde Assault"
+  },
+  {
+    "id": "DG1_ACH_62",
+    "name": "I'm On Top of the World",
+    "desc": "Beat the target score for all levels in Horde Assault"
+  },
+  {
+    "id": "DG1_ACH_63",
+    "name": "Freakshow",
+    "desc": "Survive Horde Assault for 15 minutes"
+  },
+  {
+    "id": "DG1_ACH_64",
+    "name": "Survivor",
+    "desc": "Achieve max level in Horde Assault"
+  },
+  {
+    "id": "DG1_ACH_65",
+    "name": "Dead Don’t Ride",
+    "desc": "Complete the story of Days Gone in Permadeath Mode on any difficulty"
+  },
+  {
+    "id": "DG1_ACH_66",
+    "name": "Sarah's Gift",
+    "desc": "Find something important to Deacon that was thought lost"
+  }
+]

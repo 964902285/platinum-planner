@@ -1,0 +1,92 @@
+{
+  "appid": "412020",
+  "name": "地铁：离乡",
+  "curated": false,
+  "phases": [],
+  "achievements": [
+    {
+      "id": "exodus",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "aurora",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "martian",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "regatta",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "gunsmith",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "railwayman",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "constructor",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "long_distance_passenger",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "lower_the_b",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "spoiled_dinner",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "driver",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "all_road_map",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    }
+  ]
+}

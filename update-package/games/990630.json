@@ -1,0 +1,92 @@
+{
+  "appid": "990630",
+  "name": "The Last Campfire",
+  "curated": false,
+  "phases": [],
+  "achievements": [
+    {
+      "id": "01_WakeUpRoomComplete",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "10_HopesCollected01",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "02_ForestCampfireLit",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "15_FishermanAwakened",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "17_FrogFed",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "11_HopesCollected05",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "16_FishermanFixedNet",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "03_ForestCampfireComplete",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "19_PigSatiated",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "18_CookAwakened",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "12_HopesCollected10",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "04_MarshCampfireLit",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    }
+  ]
+}

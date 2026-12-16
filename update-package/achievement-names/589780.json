@@ -1,0 +1,97 @@
+[
+  {
+    "id": "TRSC_ACH_POTTERY_ALL",
+    "name": "Creative Sentience",
+    "desc": "Craft all the implants with Akara."
+  },
+  {
+    "id": "TRSC_ACH_ALL_OBJECTIVES",
+    "name": "Information Broker",
+    "desc": "Complete all the objectives of Donovan's notebook."
+  },
+  {
+    "id": "TRSC_ACH_DIANA_PERFECT_SCORE",
+    "name": "Consultant Engineer",
+    "desc": "Got a perfect score on Akara's quiz about Diana Meyes."
+  },
+  {
+    "id": "TRSC_ACH_NAIMA_PERFECT_SCORE",
+    "name": "Corporate Lawyer",
+    "desc": "Got a perfect score on Akara's quiz about Naima Cosse."
+  },
+  {
+    "id": "TRSC_ACH_LARISSA_PERFECT_SCORE",
+    "name": "Marketing Director",
+    "desc": "Got a perfect score on Akara's quiz about Larissa Robillard."
+  },
+  {
+    "id": "TRSC_ACH_IRVING_GUESSED",
+    "name": "Underage Drinking",
+    "desc": "Guessed Irving's age."
+  },
+  {
+    "id": "TRSC_ACH_RUSSIAN_WON",
+    "name": "Brought a cocktail to a gun fight",
+    "desc": "Win the game of Russian Roulette."
+  },
+  {
+    "id": "TRSC_ACH_CHILL_PULSE",
+    "name": "Brainwashing",
+    "desc": "Made Johanna chill with anti-depressant scripts."
+  },
+  {
+    "id": "TRSC_ACH_ARIADNE_KNOWLEDGE",
+    "name": "Digital Heir",
+    "desc": "Share your knowledge on PROXYMA implants with Johanna."
+  },
+  {
+    "id": "TRSC_ACH_PLAYER_MACHINA",
+    "name": "Player Ex Machina",
+    "desc": "Contact Dr. Edgar Coldstream through three different people."
+  },
+  {
+    "id": "TRSC_ACH_SPILLAGE",
+    "name": "Numen",
+    "desc": "Serve a cocktail without spilling a single drop."
+  },
+  {
+    "id": "TRSC_ACH_HONEY_POT",
+    "name": "Honey pot",
+    "desc": "Triggered Edgar's self-destruction mechanism."
+  },
+  {
+    "id": "TRSC_ACH_SKIP_PROFILING",
+    "name": "Did my homework",
+    "desc": "Complete Radhika's profiling instantly because of Donovan's intel."
+  },
+  {
+    "id": "TRSC_ACH_ARIADNE_DETERMINATION",
+    "name": "I'll never walk alone",
+    "desc": "Recovered your composure thanks to Ariadne."
+  },
+  {
+    "id": "TRSC_ACH_ALL_VOICES",
+    "name": "Digital Ventriloquist",
+    "desc": "Get 7 voices for the VOMOD."
+  },
+  {
+    "id": "TRSC_ACH_GAME_COMPLETE",
+    "name": "The Red Strings Club",
+    "desc": "Complete the game."
+  },
+  {
+    "id": "TRSC_ACH_THE_SECRET",
+    "name": "Basic Input/Output System",
+    "desc": "Access the secret Web of Chaos."
+  },
+  {
+    "id": "TRSC_ACH_PINK_TEQUILA",
+    "name": "Pink Tequila",
+    "desc": "Triggered Edgar's secret mood."
+  },
+  {
+    "id": "TRSC_ACH_THE_PHOTO",
+    "name": "That doesn't sound unprofessional to me.",
+    "desc": "Discover the photo."
+  }
+]

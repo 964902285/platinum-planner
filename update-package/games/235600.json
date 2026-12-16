@@ -1,0 +1,346 @@
+{
+  "appid": "235600",
+  "name": "细胞分裂：黑名单",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "25-30（1-2 遍；第二遍主要是用任务选择重打 Perfectionist / 零击杀）",
+    "difficulty": 7,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3691392764",
+    "updatedAt": "2026-12-14",
+    "summary": "28 个成就、1-2 遍、25-30 小时，Steam 版只覆盖本体、不需要 DLC。最大优点是**没有任何永久错过点**：任务选择随时可用，通关后重玩还能保留买到的装备，漏了就回飞机上重打那一关。真正的大头有三块：①Perfectionist 难度完成全部单人任务（最难的一项，被发现几秒内就会死），建议第一遍正常难度赚钱买潜行装备，再用任务选择逐关重打；②No Kill 全程零击杀，和 Perfectionist、Ghost 风格可以合并跑，审讯一律选「饶过」而不是「杀死」，每关完成后按 RB 看 Non-Lethal 是否打勾；③三种战术风格各要在 7 个任务拿到精通，可用「高难度刷分 → 降到 Rookie 重开检查点结算」的技巧省时间。另外三名联络官的 4E 支线各自要单独清，Charlie Cole 的任务每关 20 波其实打完前 5 波撤离就算完成。11 个剧情成就自动到手，不用特意规划。"
+  },
+  "checkpoints": [
+    {
+      "id": "mission-select",
+      "severity": "info",
+      "name": "任务选择随时可用 · 没有永久错过点",
+      "warning": "本作所有单人任务都能在通关前后任意重玩，而且重玩时会保留期间买到的装备和升级——这是全成就规划的核心机制。已确认无 missable、无 glitched 成就，剧情成就跟着流程自动解锁。网上有些攻略把任务名写错（如把 Private Estate 写成 Special Missions HQ），请以 Steam 成就描述和游戏内任务列表为准。",
+      "beforeAchievements": [
+        "SCBL_Ach_1",
+        "SCBL_Ach_2",
+        "SCBL_Ach_11"
+      ],
+      "action": "第一遍按自己的节奏推，不用为了成就纠结每一关；漏掉的成就随时从飞机上的任务选择回那一关补，已买的潜行装备和升级会保留，补起来比第一遍容易得多。"
+    },
+    {
+      "id": "perfectionist-no-kill",
+      "severity": "caution",
+      "name": "高难度与零击杀 · 全作最大规划点",
+      "warning": "4th Echelon Officer 要求 Perfectionist 难度完成全部单人任务，是全作最难成就——只要被发现几秒内就会死。No Kill 要求 Sam Fisher 全程零击杀，审讯时必须选「饶过」；注意由 Briggs 或 Grim 操作的剧情段落里造成的致命制服不算破功。这两项加上 Ghost 风格可以用同一套潜行流程合并，若第一遍有击杀，逐关重玩让 Non-Lethal 打勾即可补救，但要重打很多关，成本不低。Realistic 的 Commendation 据指南称可直接打 Perfectionist 一次拿到两项，但以游戏实际判定为准。",
+      "beforeAchievements": [
+        "SCBL_Ach_13",
+        "SCBL_Ach_12",
+        "SCBL_Ach_23",
+        "SCBL_Ach_19"
+      ],
+      "action": "第一遍用普通难度熟悉关卡、攒钱买潜行服装、消音武器和催眠气体；然后在任务选择里逐关切 Perfectionist 重打，全程不被发现、只做非致命制服、审讯选 Spare。每关完成后按 A 再按 RB 打开完成清单，确认 Non-Lethal 已打勾；某关破了功就单独重打那一关，不必重开整个战役。"
+    },
+    {
+      "id": "mission-footprint",
+      "severity": "caution",
+      "name": "一关全程不被发现 · 可用检查点救回",
+      "warning": "Mission Footprint Zero 只要求完成任意一个单人任务且全程不被发现，选第一关 Safehouse 在 Rookie 难度下做最简单。判定看敌人的「注意力半圆」：变红就是被发现，全白也算安全；一旦变红，趁自动存档前立刻暂停并重载检查点即可。PowerPyx 另指出，即使敌人开枪或拉警报，只要重载检查点也来得及。",
+      "beforeAchievements": [
+        "SCBL_Ach_29"
+      ],
+      "action": "在 Rookie 难度选 Safehouse：敌人视线半圆变红就马上暂停重载检查点，别让它存进去。快速击倒敌人、避免被看到尸体，一关结束就跳杯；和 Perfectionist / No Kill 流程一起做可以省一次重打。"
+    },
+    {
+      "id": "tactical-mastery",
+      "severity": "info",
+      "name": "三种战术风格 · 各 7 关精通",
+      "warning": "Ghost（避开敌人或只用非致命击倒）、Panther（无声致命制服）、Assault（正面大声交火）三种风格，各需在 7 个任务达到精通，主线或 4E 支线都算。每关的分数门槛不同，在 SMI 菜单的任务信息页可以看到。有个省时技巧：先在 Perfectionist 下攒大量风格分数（该难度下三种行为给分显著更高），再把难度降到 Rookie、重开检查点完成任务——Rookie 的精通门槛低很多，很容易一次拿到。",
+      "beforeAchievements": [
+        "SCBL_Ach_19",
+        "SCBL_Ach_20",
+        "SCBL_Ach_21"
+      ],
+      "action": "把三种风格安排到不同关卡轮换刷：Ghost 跟 Perfectionist + 零击杀那遍一起做， Panther 与 Assault 用「高难度刷分 → 降 Rookie 重开检查点结算」各凑 7 关。每关先在 SMI 看门槛，差得远就换关，不必死磕。"
+    },
+    {
+      "id": "4e-operators",
+      "severity": "info",
+      "name": "三名联络官的 4E 支线 · 各自单独清",
+      "warning": "Hunter / Infiltration / Extraction Operator 分别要求完成 Andriy Kobin、Anna Grimsdottir、Charlie Cole 的全部 4E 任务，三人的进度互相独立，需要分别处理。Kobin 的任务通关后可在 Holding Cells 或 SMI 接，共 3 个；Charlie Cole 每个任务有 20 波敌人，但实际只需打完前 5 波就撤离即可算完成；Grim 的任务偏潜行，建议先升级潜行服装并带 EMP 干扰弹 + 睡眠气体弩箭。部分 4E 任务不允许中途改难度，接之前想好。",
+      "beforeAchievements": [
+        "SCBL_Ach_31",
+        "SCBL_Ach_32",
+        "SCBL_Ach_33"
+      ],
+      "action": "通关后先把 Kobin 的 3 个任务清掉，再把 Charlie Cole 四个任务各打到第 5 波就撤离；Grim 的任务换上潜行套装和弩箭慢慢做。三条线互不冲突，可以穿插在刷战术风格的关卡里一起推进。"
+    },
+    {
+      "id": "early-mission-tricks",
+      "severity": "info",
+      "name": "前几关可顺手拿的杂项成就",
+      "warning": "Evidence Concealed 要在 Safehouse 第一关把 5 具尸体放进蓝色容器——必须先抱起尸体再按放入键，直接扔进去不算；该场景有 6 个敌人和 5 个容器，正好够用，不够就重开检查点。Enhanced Lethality 要在 14 秒内用 Mark & Execute 连倒 6 人，Insurgent Stronghold 木桥下有现成检查点和扎堆的守卫，先在 Rookie 难度把处决槽存满，分批标记处决。Distraction Tactician 在 Private Estate 开头吹口哨引守卫过来再暗杀；Tri-Rotor 要在飞机上花 $72,000 买无人机，Special Missions HQ 开头对着摄像头打一发黏性电击即可；Hostile Shield 在 Special Missions HQ 末尾射碎持盾兵的盾再从背后近身制服并捡起盾牌。这些都是技巧型，随时可重玩补。",
+      "beforeAchievements": [
+        "SCBL_Ach_22",
+        "SCBL_Ach_26",
+        "SCBL_Ach_24",
+        "SCBL_Ach_25",
+        "SCBL_Ach_27"
+      ],
+      "action": "第一关 Safehouse 顺手做藏尸体和零发现；Insurgent Stronghold 木桥处刷 Mark & Execute；Private Estate 开头吹口哨引敌人；买下 Tri-Rotor 后在 Special Missions HQ 一关里同时解决无人机和持盾兵。这几关都能反复重开检查点，做不出来就再来一次。"
+    },
+    {
+      "id": "story-flow",
+      "severity": "info",
+      "name": "11 个剧情成就 · 跟着流程自动到手",
+      "warning": "Safehouse、Insurgent Stronghold、American Consumption、Private Estate、Abandoned Mill、Special Missions HQ、Transit Yards、Detention Facility、Paladin 遇袭、LNG Terminal 以及完成战役，共 11 个成就只要正常推主线就会自动解锁，无难度要求、不会错过。唯一要动手的是 Transit Yards 的人质：火车尽头两名敌人会拿人质当肉盾，靠近或乱开枪会导致人质死亡，朝人群投掷催眠气体把人质一起晕倒最稳妥，也可以标记后直接处决挟持者。先升级总部 Paladin 还能在地图上标出收集品位置，并解锁 Kobin 的黑市武器。",
+      "beforeAchievements": [
+        "SCBL_Ach_28",
+        "SCBL_Ach_9",
+        "SCBL_Ach_8",
+        "SCBL_Ach_11"
+      ],
+      "action": "正常推主线即可，剧情成就不用刻意刷。Transit Yards 结尾别冲上去开枪，先朝人质群扔催眠气体；另外记得早点和 SMI 旁的 Grim 对话升级总部，既拿 C&C Optimized，又能让后续查找任务目标轻松很多。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "第一遍 · 主线与早期杂项",
+      "goal": "正常难度推主线拿 11 个剧情成就，顺手在 Safehouse 做藏尸体和零发现、在 Insurgent Stronghold 刷 Mark & Execute、在 Private Estate 吹口哨、在 Special Missions HQ 做无人机与持盾兵。攒钱升级总部 Paladin 并买齐潜行服装、消音武器和催眠道具，为第二遍做准备。"
+    },
+    {
+      "id": 2,
+      "name": "任务选择 · Perfectionist + 零击杀 + Ghost",
+      "goal": "逐关用 Perfectionist 重打全部单人任务，全程不被发现、只用非致命制服、审讯选 Spare，把 4th Echelon Officer、No Kill、Ghost 风格、Mission Footprint Zero 一起做掉；每关用 Non-Lethal 打勾核对。Realistic 的 Commendation 可尝试同遍顺带拿到。"
+    },
+    {
+      "id": 3,
+      "name": "收尾 · 战术风格与 4E 支线",
+      "goal": "用「高难度刷分 → Rookie 结算」把 Panther 和 Assault 各凑满 7 关精通；通关后清 Kobin 的 3 个 4E 任务、Charlie Cole 四个任务各打前 5 波撤离、Grim 的潜行 4E 任务。28/28 收工，不需要第三个周目。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "SCBL_Ach_1",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": "story-flow",
+      "note": "任意难度完成第一关 Safehouse，剧情白送。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_2",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": "story-flow",
+      "note": "任意难度完成 Insurgent Stronghold，剧情白送。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_3",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": "story-flow",
+      "note": "任意难度完成 American Consumption，剧情白送。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_4",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": "story-flow",
+      "note": "任意难度完成 Private Estate，剧情白送。开场还适合做吹口哨引敌人过来暗杀的 Distraction Tactician。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_5",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": "story-flow",
+      "note": "任意难度完成 Abandoned Mill，剧情白送。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_6",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": "story-flow",
+      "note": "任意难度完成 Special Missions HQ，剧情白送。开场可用 Tri-Rotor 禁用摄像头，关底做持盾兵近战夺盾。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_7",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": "story-flow",
+      "note": "任意难度完成 Transit Yards，剧情白送。关底救下的两名被当肉盾的人质另有 Hostages Secured 成就。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_8",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": "story-flow",
+      "note": "任意难度完成 Detention Facility，剧情白送。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_9",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": "story-flow",
+      "note": "在剧情中撑过对 Paladin 号的袭击，跟着流程自动到手。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_10",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": "story-flow",
+      "note": "任意难度完成 LNG Terminal，剧情白送。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_11",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": "story-flow",
+      "note": "完成单人战役、阻止黑名单计划，剧情白送。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_12",
+      "phase": 2,
+      "category": "normal",
+      "checkpoint": "perfectionist-no-kill",
+      "note": "用 Realistic 难度完成全部单人任务。攻略称直接以 Perfectionist 通关会同时跳这个杯，但以游戏实际判定为准；不放心就用任务选择单独补一遍 Realistic。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_13",
+      "phase": 2,
+      "category": "normal",
+      "checkpoint": "perfectionist-no-kill",
+      "note": "用 Perfectionist 难度完成全部单人任务，全作最难成就——一旦被发现几秒内就会死。建议第一遍赚钱买潜行装备，再逐关重打，可与零击杀、Ghost 风格合并。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_18",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "story-flow",
+      "note": "完全升级总部 Paladin：在飞机上找 SMI 旁的 Grim 对话逐级购买。升级后在地图上能看到 HVT、笔记本和 Dead Drop 的位置， Kobin 区域升级还能解锁黑市武器。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_19",
+      "phase": 2,
+      "category": "grind",
+      "checkpoint": "tactical-mastery",
+      "note": "在 7 个任务达成 Ghost 精通：完全避开敌人或只用非致命击倒。可与 Perfectionist + 零击杀那遍合并；分数门槛在 SMI 的任务信息页查看，也可高难度刷分后降 Rookie 结算。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_20",
+      "phase": 3,
+      "category": "grind",
+      "checkpoint": "tactical-mastery",
+      "note": "在 7 个任务达成 Panther 精通：保持不被发现、用无声的致命制服。主线或 4E 支线都算；无声击杀在 Perfectionist 下给分更高，攒够后降 Rookie 重开检查点结算更省力。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_21",
+      "phase": 3,
+      "category": "grind",
+      "checkpoint": "tactical-mastery",
+      "note": "在 7 个任务达成 Assault 精通：正面、大声的交火击杀。主线或支线都算；高难度下大声击杀给分更高，降 Rookie 重开检查点结算可降低精通门槛。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_22",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "early-mission-tricks",
+      "note": "把 5 具尸体藏进容器。Safehouse 第一关击倒最初的敌人后，巷子加建筑里正好有 6 个敌人和 5 个蓝色容器；要先抱起尸体再按放入键，直接扔进去不算，不够就重开检查点。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_23",
+      "phase": 2,
+      "category": "normal",
+      "checkpoint": "perfectionist-no-kill",
+      "note": "Sam Fisher 全程零击杀完成战役；由 Briggs 或 Grim 操作的剧情段落里造成的致命制服不算破功。审讯一律选 Spare；用非致命制服、电击枪、催眠气体。每关按 A → RB 看完成清单里的 Non-Lethal 是否打勾，破了就重打那一关。可和 Perfectionist、Ghost 一起做。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_24",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "early-mission-tricks",
+      "note": "吹口哨把守卫引过来，在他靠近调查时不被发现地制服。Private Estate 开场就有一名守卫，躲在掩体后发声音，等他走近再按制服键。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_25",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "early-mission-tricks",
+      "note": "用 Tri-Rotor 无人机禁用一个安全设备。先在飞机上花 $72,000 买无人机（不必升级），Special Missions HQ 开场对着摄像头发射黏性电击镖即可。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_26",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "early-mission-tricks",
+      "note": "14 秒内用 Mark & Execute 连倒 6 名敌人。Insurgent Stronghold 木桥下有检查点，先开枪引守卫扎堆，存满处决槽后一次标记处决 3 人，再近战击倒一人补满槽、处决剩下 3 人。建议 Rookie 难度 + 最强护甲 + 声呐视觉。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_27",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "early-mission-tricks",
+      "note": "近身制服持盾步兵并拿走他的盾牌。Special Missions HQ 关底必遇：清掉其他人，射击他的盾牌直到踉跄，绕到背后近身制服，再按拾取键拿盾。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_28",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": "story-flow",
+      "note": "在 Transit Yards 结尾救下人质：火车尽头两名敌人会拿人质当肉盾，别靠近也别乱开枪，朝人群投掷催眠气体把人质一起弄晕也没关系，或标记后直接处决挟持者。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_29",
+      "phase": 2,
+      "category": "normal",
+      "checkpoint": "mission-footprint",
+      "note": "完成一个单人任务且全程不被发现。选 Rookie 难度的 Safehouse 最简单：敌人注意力半圆变红就是被发现，全白算安全；变红就趁自动存档前暂停重载检查点。通关后重玩会保留装备，更容易达成。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_31",
+      "phase": 3,
+      "category": "normal",
+      "checkpoint": "4e-operators",
+      "note": "完成 Andriy Kobin 的全部 4E 任务。通关后到 Holding Cells 找他，或直接在 SMI 菜单接取，共 3 个任务。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_32",
+      "phase": 3,
+      "category": "normal",
+      "checkpoint": "4e-operators",
+      "note": "完成 Anna Grimsdottir 的全部 4E 任务，偏潜行。建议先升级潜行服装，装备带 EMP 干扰弹和催眠气体镖的十字弓。",
+      "warning": false
+    },
+    {
+      "id": "SCBL_Ach_33",
+      "phase": 3,
+      "category": "normal",
+      "checkpoint": "4e-operators",
+      "note": "完成 Charlie Cole 的全部 4E 任务，共 4 个。每个任务虽有 20 波敌人，但只需打完前 5 波就撤离即可算完成，不用硬撑到最后。",
+      "warning": false
+    }
+  ]
+}

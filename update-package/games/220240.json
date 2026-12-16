@@ -1,0 +1,483 @@
+{
+  "appid": "220240",
+  "name": "Far Cry 3",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "20-30（主线 10-15 + 全收集与刷成就 10-15；PowerPyx 估 20-25）",
+    "difficulty": 3,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3601146322",
+    "updatedAt": "2026-12-14",
+    "summary": "44 个成就、1 周目、20-30 小时、无难度要求，通关后仍可自由探索，绝大多数收集与支线都能事后补。真正要提前规划的只有三件事：①Unheard 要在至少一座哨站不触发警报地解放，34 座全用警报打完会漏——但现行补丁已支持在设置菜单重置哨站，不必开新游戏，PowerPyx 2012 年写的「要重开」已过时；②Never Saw it Coming 最稳是在主线第 6 关 The Medusa's Call 的滑索上跳下暗杀，通关后开放世界滑索附近基本没敌人，只能改用降落伞在哨站上空跳下或重置哨站；③喷火器 50 杀、石头分散 25 人、相机标记 25 人、70 米外弓杀这类击杀成就要在清完 34 座哨站前刷，否则敌人不再刷新。全岛 120 个遗物只需收 60 个，另有 20 封失落信件、20 张存储卡、50 条幸存者指南可慢慢补。注意 Steam 版 Poker Night 的描述写「赢扑克赛」有误导，实际是主线结尾与霍伊特的 QTE 决战，剧情必得。老游戏在 DX11 下容易闪退，建议改 DX9 或限帧。"
+  },
+  "checkpoints": [
+    {
+      "id": "outpost-alarm",
+      "severity": "caution",
+      "name": "哨站警报 · Unheard 别留到最后",
+      "warning": "全岛共 34 座哨站。「不触发警报解放一座」的成就，只要先摸掉警报开关再清人即可——敌人发现你没关系，警报没响就算数；响了就自杀回哨站附近重来。若 34 座全用警报打完才想起这个成就，老攻略说必须开新游戏，但现行补丁已能在设置菜单重置哨站，所以不必重开。另外「不被发现解放 2 座哨站」是 Fully Inked 里某个技能的解锁条件，建议和这座一起顺手做掉。",
+      "beforeAchievements": [
+        "FarCry3_Ach_20",
+        "FarCry3_Ach_19",
+        "FarCry3_Ach_15"
+      ],
+      "action": "开局前几座哨站就先拿：举相机标记全部守卫，摸到警报开关按互动键破坏，再清人。同一批哨站里挑 2 座全程不被发现地解放，顺带满足技能条件。万一全打完才发现漏了，去设置菜单重置哨站重做，不用开新档。"
+    },
+    {
+      "id": "combat-before-outposts",
+      "severity": "caution",
+      "name": "击杀刷数成就 · 清哨站前先做完",
+      "warning": "喷火器 50 杀、石头完全分散 25 人、相机标记 25 人、70 米外弓杀、一次爆炸炸死 4 人、修理工具击杀这些成就都依赖敌人刷新。34 座哨站全解放后地图上敌人大幅减少，得专门去固定地点找或重置哨站，很折腾。这不是永久错过，但补救成本明显更高。",
+      "beforeAchievements": [
+        "FarCry3_Ach_37",
+        "FarCry3_Ach_39",
+        "FarCry3_Ach_43",
+        "FarCry3_Ach_42",
+        "FarCry3_Ach_38",
+        "FarCry3_Ach_41"
+      ],
+      "action": "推进主线的同时，每座哨站都先按 Z 举相机扫一圈标记敌人；火焰喷射器在剧情中期解锁后立刻去武器库「特殊武器」栏买，边清据点边烧人。石头分散要等敌人走到石头处确认完再往回走才计一次，找个落单守卫反复扔。喷火器、弓箭、修理工具、RPG 都能在无线电塔激活后免费拿或从商店购买。"
+    },
+    {
+      "id": "zipline-takedown",
+      "severity": "caution",
+      "name": "从天而降击杀 · 主线第 6 关最稳",
+      "warning": "需要先在苍鹰技能树买下 Death from Above，才能从高处跳下暗杀。最可靠的时机是主线第 6 关 The Medusa's Call 里的滑索：扔石头把守卫引到滑索正下方，滑过去时脱离，会自动完成击杀。通关后开放世界的滑索附近基本没有敌人，只能改用降落伞在哨站上空按 S 减速飞过敌人头顶跳下，成功率低得多；PowerPyx 直接建议通关后开新游戏回第 6 关。",
+      "beforeAchievements": [
+        "FarCry3_Ach_40"
+      ],
+      "action": "先点出 Death from Above，主线打到第 6 关时别急着推过去：找一段下方有守卫的滑索，扔石头把他们引到位，滑行中脱离完成暗杀。如果已经通关，就用降落伞/滑翔机在还有敌人的哨站上空尝试，或重置哨站重来。"
+    },
+    {
+      "id": "skills-conditions",
+      "severity": "caution",
+      "name": "54 个技能全解锁 · 条件技能早点做",
+      "warning": "Fully Inked 要求学满苍鹰/鲨鱼/蜘蛛三系共 54 个技能，经验靠主线、支线、收集和击杀自然就够，不用刻意刷级。麻烦的是若干技能带前置条件： Death from Above 跳击、Death from Below 从可攀爬边缘上方刺杀、2 座不被发现解放的哨站、杀死牛鲨、3 个通缉海报、3 辆医疗车限时送达、10 次手枪击杀、10 次重机枪击杀、5 个遗物、5 次手雷击杀、购买 3 件防弹衣、制作 10 支针剂。最容易漏的是 Death from Below，剧情里机会很多，哨站全清后还可以去坐标 X370.7 Y698.4 的固定点补。",
+      "beforeAchievements": [
+        "FarCry3_Ach_15",
+        "FarCry3_Ach_14",
+        "FarCry3_Ach_17"
+      ],
+      "action": "技能页随时看还差哪几个条件，遇到边缘刺杀、通缉海报、医疗车护送就顺手做。跳击和从天而降击杀一起在第 6 关解决；2 座潜行哨站和 outpost-alarm 里的安排合并完成。全清哨站后才发现漏了 Death from Below，去 X370.7 Y698.4 找挂在边缘的守卫。"
+    },
+    {
+      "id": "collectibles",
+      "severity": "info",
+      "name": "收集品数字 · 遗物 120 取 60",
+      "warning": "遗物全岛 120 个但只需 60 个即可跳杯，不用强迫症全收；失落的信件共 20 封、存储卡共 20 张、幸存者指南 50 条。多数收集品藏在洞穴、藤蔓后的入口、水里或哨站的武器仓库房间。这些内容通关后都能在自由探索里补，不涉及错过。",
+      "beforeAchievements": [
+        "FarCry3_Ach_22",
+        "FarCry3_Ach_23",
+        "FarCry3_Ach_24",
+        "FarCry3_Ach_25"
+      ],
+      "action": "先启动 9 座无线电塔解锁地图，再去商店买齐各类收集品地图，在图例里勾选要找的类别。后期学完「马拉松好手」技能、拿到冲刺针剂和翼装后再集中跑图会轻松很多。每清一座哨站都进武器仓库房间看一眼，存储卡大多在那里。藤蔓用刀划开，挡路的墙用手雷炸。"
+    },
+    {
+      "id": "poker-money",
+      "severity": "info",
+      "name": "扑克 $1500 · 输的不计入",
+      "warning": "Poker Bully 要求玩扑克累计赢满 $1500，输掉的钱不算数。中后期地图上出现扑克图标就能玩，选 $250 的局、跳过动画直接全下，赢了退出再来，几局就够；输了可以读档重来。另一个剧情成就 Poker Night 完全不是一回事——Steam 描述写「赢扑克赛」有误导，实际是主线结尾与霍伊特的 QTE 决战，跟着剧情必得。",
+      "beforeAchievements": [
+        "FarCry3_Ach_30",
+        "FarCry3_Ach_11"
+      ],
+      "action": "中期看到扑克图标就去玩 $250 局全下，累计赢到 $1500 即可，别把钱输在别的局上。主线结尾打霍伊特时按键序列不固定，直接乱按 AXBY 蒙过去就行，失败从头重来。"
+    },
+    {
+      "id": "story-flow",
+      "severity": "info",
+      "name": "12 个剧情成就 · 无难度要求",
+      "warning": "12 个剧情成就全部自动获得，难度选简单也不影响。几个容易误解的：Have I Told You 是第 24 关 Warrior Rescue Service，第二次被 Vaas 抓住、被塞进水泥坑后逃出来才跳，第一次被抓不算；Deep Cover 是第 33 关 All In 替霍伊特审讯弟弟瑞利，做完 QTE 即跳；Taken for Granted 是守住营地并杀死 Vaas；What a Trip 是通关后的最终仪式，记得等字幕结束。",
+      "beforeAchievements": [
+        "FarCry3_Ach_7",
+        "FarCry3_Ach_10",
+        "FarCry3_Ach_8",
+        "FarCry3_Ach_12",
+        "FarCry3_Ach_11"
+      ],
+      "action": "一路推主线即可，不用为成就调难度或读档。打霍伊特的 QTE 乱按就能过；通关后等制作人员名单跑完再确认 What a Trip 到手。"
+    },
+    {
+      "id": "tech-setup",
+      "severity": "info",
+      "name": "老游戏兼容性 · DX9 与限帧",
+      "warning": "这是一款 2012 年的游戏，DX11 模式下容易闪退，尤其是读取存档时。 Steam 社区指南给的方案是改用 DX9 并重启，或用 Large Address Aware 给 farcry3_d3d11.exe 打大地址补丁、关抗锯齿、降低画质；也可以把游戏限制到 4 核、帧率上限 60 或 90。属于配置建议，不影响成就本身。",
+      "beforeAchievements": [],
+      "action": "如果频繁闪退，先在设置里改成 DIRECTX 9 并重启；仍有问题再考虑 LAA 补丁或限帧。改文件前记得备份原文件，验证游戏完整性可恢复。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "一周目 · 主线前期与哨站规划",
+      "goal": "开局尽早启动无线电塔解锁地图并在商店买收集品地图；前几座哨站里挑 1 座破坏警报拿 Unheard、另 2 座全程不被发现地解放满足技能条件；相机标记、石头分散、喷火器击杀、70 米弓杀等刷数成就随哨站顺手做；顺路找失踪好莱坞明星、潜水与高空坠落的地点成就。"
+    },
+    {
+      "id": 2,
+      "name": "一周目 · 主线后期与技能收尾",
+      "goal": "第 6 关 The Medusa's Call 用滑索完成从天而降击杀；第 24 关 Have I Told You、第 33 关 Deep Cover、结局 Poker Night 与 What a Trip 随剧情必得；清完 34 座哨站、完成支线任务，把 54 个技能连同全部前置条件一次性点亮。"
+    },
+    {
+      "id": 3,
+      "name": "自由探索 · 收集与刷数收尾",
+      "goal": "通关后自由探索补 60/120 遗物、20 封失落信件、20 张存储卡、50 条幸存者指南；玩扑克累计赢 $1500；漏掉的击杀数可重置哨站重刷。44/44 收工，不需要二周目。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "FarCry3_Ach_1",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": null,
+      "note": "开局逃离海盗追杀、穿过丛林到达安全地带，剧情白送。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_2",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": null,
+      "note": "早期医生任务：进洞穴采到蘑菇再带回去，剧情白送。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_3",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": null,
+      "note": "从着火的旅馆里救出丽莎，剧情白送。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_4",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": null,
+      "note": "完成莱奇亚入会仪式，剧情白送。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_5",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": null,
+      "note": "从海盗手里救出即将被卖为奴隶的奥利弗，剧情白送。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_6",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": null,
+      "note": "从巴克手中救下被折磨的凯斯，剧情白送。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_7",
+      "phase": 2,
+      "category": "story",
+      "checkpoint": null,
+      "note": "第 24 关 Warrior Rescue Service：第二次被 Vaas 抓住，听他讲完「疯狂的定义」，被塞进水泥坑推下天坑后逃出并找回装备即跳杯；第一次被 Vaas 抓不会跳。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_8",
+      "phase": 2,
+      "category": "story",
+      "checkpoint": null,
+      "note": "在营地抵挡 Vaas 的进攻并杀死他，剧情白送。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_9",
+      "phase": 2,
+      "category": "story",
+      "checkpoint": null,
+      "note": "拿到翼装后飞越海峡，活着抵达南岛，剧情白送。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_10",
+      "phase": 2,
+      "category": "story",
+      "checkpoint": null,
+      "note": "第 33 关 All In：替霍伊特审讯囚犯，发现是弟弟瑞利，为了不暴露身份必须把逼供演得像；做完 QTE 再和霍伊特谈完话即跳杯。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_11",
+      "phase": 2,
+      "category": "story",
+      "checkpoint": null,
+      "note": "Steam 描述写「赢扑克赛」有误导，实际是主线结尾与霍伊特的 QTE 决战（PS 版描述为 Kill Hoyt），剧情必得。按键序列每次不同，直接乱按 AXBY 蒙过去即可，失败从头重来。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_12",
+      "phase": 2,
+      "category": "story",
+      "checkpoint": null,
+      "note": "通关后参加最终仪式；等制作人员名单跑完再确认到手。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_13",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": null,
+      "note": "从 100 米以上自由落体并存活。主线飞往南岛时直接扎进海里最省事；也可去 X442.4 Y651.1 爬上山顶取黄色翼装，飞到海面上空再脱离，空中别转向。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_14",
+      "phase": 1,
+      "category": "grind",
+      "checkpoint": null,
+      "note": "累计学到 5 个技能获得 5 个纹身（每解锁一个技能就多一处刺青）。主线加清哨站的经验足够，不用刻意刷。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_15",
+      "phase": 2,
+      "category": "grind",
+      "checkpoint": "skills-conditions",
+      "note": "学满苍鹰/鲨鱼/蜘蛛三系共 54 个技能拿全纹身。若干技能有前置条件：跳击、从边缘上方刺杀（Death from Below）、2 座不被发现解放的哨站、杀牛鲨、3 个通缉海报、3 辆医疗车限时送达、10 次手枪击杀、10 次重机枪击杀、5 个遗物、5 次手雷击杀、买 3 件防弹衣、做 10 支针剂。漏了边缘刺杀可去 X370.7 Y698.4 的固定点补。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_16",
+      "phase": 3,
+      "category": "grind",
+      "checkpoint": null,
+      "note": "在商店累计花费 $5000。买武器、配件和收集品地图时自然达成。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_17",
+      "phase": 3,
+      "category": "grind",
+      "checkpoint": "skills-conditions",
+      "note": "给同一把武器买齐所有配件和涂装。部分配件要技能等级够了才出售，先把技能升满再做最省事。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_18",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": null,
+      "note": "解放 3 座哨站，主线早期顺手就能拿到。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_19",
+      "phase": 2,
+      "category": "normal",
+      "checkpoint": "outpost-alarm",
+      "note": "解放全部 34 座哨站。注意至少留一座先不触发警报地打，否则会漏掉 Unheard（虽然重置哨站还能补救）。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_20",
+      "phase": 1,
+      "category": "missable",
+      "checkpoint": "outpost-alarm",
+      "note": "不触发警报解放 1 座哨站：先摸掉警报开关再清人，敌人发现你没关系，警报没响就算。全 34 座都用警报打完会漏，但现行补丁可在设置菜单重置哨站重做，不必开新游戏（2012 年 PowerPyx 攻略说的「要重开」已过时）。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_21",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": null,
+      "note": "启动 9 座无线电塔。塔会揭开地图迷雾、解锁快速旅行并免费提供部分武器，越早做越好。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_22",
+      "phase": 3,
+      "category": "collectible",
+      "checkpoint": "collectibles",
+      "note": "收集 60 个遗物。全岛共 120 个，只需 60 个即可跳杯；在商店买遗物地图后于图例勾选类别，照图定点找。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_23",
+      "phase": 3,
+      "category": "collectible",
+      "checkpoint": "collectibles",
+      "note": "收齐 20 封「失落的信件」，按收集地图逐个找即可，通关后可自由探索补。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_24",
+      "phase": 2,
+      "category": "collectible",
+      "checkpoint": "collectibles",
+      "note": "收齐 20 张存储卡，多数放在已解放哨站的卖武器仓库房间里，每清一座哨站就进去看一眼。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_25",
+      "phase": 2,
+      "category": "collectible",
+      "checkpoint": "collectibles",
+      "note": "幸存者指南解锁 50 条：人物、武器、动物、植物都计入，正常推主线顺路基本就能攒够。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_26",
+      "phase": 2,
+      "category": "normal",
+      "checkpoint": null,
+      "note": "完成一个「猎人之道」任务，公告板接取。带红色 Rare 印章的版本会刷稀有动物，可顺带拿 Poacher。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_27",
+      "phase": 2,
+      "category": "normal",
+      "checkpoint": null,
+      "note": "完成一个「投放补给」任务：限时把车开到指定地点。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_28",
+      "phase": 2,
+      "category": "normal",
+      "checkpoint": null,
+      "note": "完成一个「通缉猎杀」任务，公告板接取。完成 3 个还是 Fully Inked 里一个技能的前置条件。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_29",
+      "phase": 2,
+      "category": "normal",
+      "checkpoint": null,
+      "note": "在莱奇亚试炼点（地图上的红色星星）达成任意一项基础分数即可，不用刷高分；试炼一般到后期才开放，也可当快速移动点用。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_30",
+      "phase": 3,
+      "category": "grind",
+      "checkpoint": "poker-money",
+      "note": "玩扑克累计赢 $1500，输掉的钱不计入。中后期地图扑克图标处选 $250 局、跳过动画直接全下，赢了退出再来；输了可读档。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_31",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "combat-before-outposts",
+      "note": "用诱饵引诱并杀死一只掠食者：鳄鱼、鲨鱼、老虎、豹、科莫多龙都算。被鲨鱼咬后上岸开枪打死它也跳杯。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_32",
+      "phase": 2,
+      "category": "normal",
+      "checkpoint": "combat-before-outposts",
+      "note": "猎杀并剥皮一只稀有动物。只在带红色 Rare 印章的「猎人之道」任务里刷；升级背包需要稀有皮时也会刷出来。示例接取点 X428.9 Y694.3。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_33",
+      "phase": 3,
+      "category": "grind",
+      "checkpoint": null,
+      "note": "制作 5 件装备升级，沿途捡蓝叶等制作材料即可。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_34",
+      "phase": 3,
+      "category": "grind",
+      "checkpoint": null,
+      "note": "累计制作 25 支针剂。跑图时蓝叶多捡一些，后期可以批量做。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_35",
+      "phase": 2,
+      "category": "grind",
+      "checkpoint": null,
+      "note": "制作特殊针剂「无可匹敌」：先累计找到 30 个遗物解锁配方，再准备 2 白叶 + 5 蓝叶 + 5 绿叶。这些叶子有固定刷新点，白叶 X449.1 Y738.9、蓝叶 X504.4 Y727.1、绿叶 X430.2 Y748.9。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_36",
+      "phase": 1,
+      "category": "collectible",
+      "checkpoint": null,
+      "note": "找到失踪的好莱坞明星：北岛海滩 X619.7 Y559.4，岸边树上挂着两具尸体，沙子里埋着一个人只露出头，走过去互动即跳杯；开局不久就能去。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_37",
+      "phase": 1,
+      "category": "grind",
+      "checkpoint": "combat-before-outposts",
+      "note": "用火焰喷射器杀死 50 名敌人。剧情中期解锁后在武器库「特殊武器」栏购买，边清哨站边烧；哨站全解放后敌人不刷新，会很难补。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_38",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "combat-before-outposts",
+      "note": "一次爆炸同时炸死 4 名敌人。推荐 RPG-7 去 X437.9 Y795.0 的 Welshore Wrecker's House 哨站，弄响警报等援军吉普，第二辆无炮塔的车里通常坐 4 人，趁他们下车前炸；记得留至少一个哨站守卫，失败就自杀重刷。也可埋 C4 聚怪。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_39",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "combat-before-outposts",
+      "note": "用石头完全分散 25 名敌人的注意力。找落单守卫反复扔石头，注意敌人走到石头处确认完、再往回走才算一次。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_40",
+      "phase": 2,
+      "category": "missable",
+      "checkpoint": "zipline-takedown",
+      "note": "从滑翔机、滑索或降落伞上方跳下暗杀一名敌人。先在苍鹰技能树买 Death from Above；最稳是主线第 6 关 The Medusa's Call 的滑索——扔石头把守卫引到滑索下方，滑行中脱离即自动完成。通关后开放世界滑索附近基本没人，只能用降落伞在哨站上空按 S 减速飞过敌人头顶跳下，或重置哨站/开新档回第 6 关。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_41",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "combat-before-outposts",
+      "note": "用修理工具杀死一名敌人。武器库「特殊武器」栏购买并装备（占一格武器栏），贴近敌人持续焊 2-3 秒即可。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_42",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "combat-before-outposts",
+      "note": "在 70 米外用弓击杀目标。买反曲弓并装神射手倍镜，标记敌人后拉开到 70 米以上等他站定再射；实在困难可用爆炸箭。X437.9 Y795.0 哨站附近是早期好用的地点。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_43",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": "combat-before-outposts",
+      "note": "用相机标记 25 名敌人。每次到哨站先按 Z 举相机扫一圈，几次下来就够了；清哨站前做更轻松。",
+      "warning": false
+    },
+    {
+      "id": "FarCry3_Ach_44",
+      "phase": 3,
+      "category": "normal",
+      "checkpoint": null,
+      "note": "潜水深过 60 米：去地图深蓝色海域（如 X709.1 Y835.6）一直潜到底，按左摇杆可加速。找深水区遗物时经常会自动跳杯。",
+      "warning": false
+    }
+  ]
+}

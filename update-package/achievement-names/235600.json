@@ -1,0 +1,142 @@
+[
+  {
+    "id": "SCBL_Ach_1",
+    "name": "Asset Retrieval",
+    "desc": "Complete Safehouse on any difficulty"
+  },
+  {
+    "id": "SCBL_Ach_2",
+    "name": "Ambush Escaped",
+    "desc": "Complete Insurgent Stronghold on any difficulty"
+  },
+  {
+    "id": "SCBL_Ach_3",
+    "name": "American Consumption Prevented",
+    "desc": "Complete American Consumption on any difficulty"
+  },
+  {
+    "id": "SCBL_Ach_4",
+    "name": "Terrorist Factor Turned",
+    "desc": "Complete Private Estate on any difficulty"
+  },
+  {
+    "id": "SCBL_Ach_5",
+    "name": "Tracker Placed",
+    "desc": "Complete Abandoned Mill on any difficulty"
+  },
+  {
+    "id": "SCBL_Ach_6",
+    "name": "Iranian Intel Retrieved",
+    "desc": "Complete Special Missions HQ on any difficulty"
+  },
+  {
+    "id": "SCBL_Ach_7",
+    "name": "American Freedom Averted",
+    "desc": "Complete Transit Yards on any difficulty"
+  },
+  {
+    "id": "SCBL_Ach_8",
+    "name": "Infiltration/Interrogation",
+    "desc": "Complete Detention Facility on any difficulty"
+  },
+  {
+    "id": "SCBL_Ach_9",
+    "name": "Paladin Restored",
+    "desc": "Survive the attack on Paladin"
+  },
+  {
+    "id": "SCBL_Ach_10",
+    "name": "American Fuel Engaged",
+    "desc": "Complete LNG Terminal on any difficulty"
+  },
+  {
+    "id": "SCBL_Ach_11",
+    "name": "4th Echelon Status Confirmed",
+    "desc": "Complete the single player campaign"
+  },
+  {
+    "id": "SCBL_Ach_12",
+    "name": "4th Echelon Commendation",
+    "desc": "Complete every single player mission on Realistic difficulty"
+  },
+  {
+    "id": "SCBL_Ach_13",
+    "name": "4th Echelon Officer",
+    "desc": "Complete every single player mission on Perfectionist difficulty"
+  },
+  {
+    "id": "SCBL_Ach_18",
+    "name": "C&C Optimized",
+    "desc": "Fully upgrade your headquarters"
+  },
+  {
+    "id": "SCBL_Ach_19",
+    "name": "Tactical Style: Ghost",
+    "desc": "Master Ghost playstyle on 7 missions"
+  },
+  {
+    "id": "SCBL_Ach_20",
+    "name": "Tactical Style: Panther",
+    "desc": "Master Panther playstyle on 7 missions"
+  },
+  {
+    "id": "SCBL_Ach_21",
+    "name": "Tactical Style: Assault",
+    "desc": "Master Assault playstyle on 7 missions"
+  },
+  {
+    "id": "SCBL_Ach_22",
+    "name": "Evidence Concealed",
+    "desc": "Hide 5 bodies in containers"
+  },
+  {
+    "id": "SCBL_Ach_23",
+    "name": "No Kill Option Engaged",
+    "desc": "Complete the single player campaign without killing anyone as Sam Fisher"
+  },
+  {
+    "id": "SCBL_Ach_24",
+    "name": "Distraction Tactician",
+    "desc": "Call an enemy over, then take them down undetected when they investigate"
+  },
+  {
+    "id": "SCBL_Ach_25",
+    "name": "Tri-Rotor Functionality",
+    "desc": "Disable a security device using the Tri-Rotor"
+  },
+  {
+    "id": "SCBL_Ach_26",
+    "name": "Enhanced Lethality Demonstrated",
+    "desc": "Using Mark & Execute, take down 6 enemies in under 14 seconds"
+  },
+  {
+    "id": "SCBL_Ach_27",
+    "name": "Hostile Shield Secured",
+    "desc": "Take down a Shielded Infantryman hand to hand and take his shield"
+  },
+  {
+    "id": "SCBL_Ach_28",
+    "name": "Hostages Secured",
+    "desc": "Save the hostages in the Transit Yards"
+  },
+  {
+    "id": "SCBL_Ach_29",
+    "name": "Mission Footprint Zero",
+    "desc": "Complete a single player mission without being detected during gameplay"
+  },
+  {
+    "id": "SCBL_Ach_31",
+    "name": "Hunter Operator",
+    "desc": "Complete all 4th Echelon Missions from Andriy Kobin"
+  },
+  {
+    "id": "SCBL_Ach_32",
+    "name": "Infiltration Operator",
+    "desc": "Complete all 4th Echelon Missions from Anna Grímsdóttir"
+  },
+  {
+    "id": "SCBL_Ach_33",
+    "name": "Extraction Operator",
+    "desc": "Complete all 4th Echelon Missions from Charlie Cole"
+  }
+]

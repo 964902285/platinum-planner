@@ -1,0 +1,427 @@
+[
+  {
+    "id": "SE_REWARD_COMPLETE_M01",
+    "name": "序幕的终结",
+    "desc": "完成任务 1"
+  },
+  {
+    "id": "SE_REWARD_COMPLETE_M02",
+    "name": "我们将抢滩登陆",
+    "desc": "完成任务 2"
+  },
+  {
+    "id": "SE_REWARD_COMPLETE_M03",
+    "name": "绝不妥协",
+    "desc": "完成任务 3"
+  },
+  {
+    "id": "SE_REWARD_COMPLETE_M04",
+    "name": "火烧欧洲！",
+    "desc": "完成任务 4"
+  },
+  {
+    "id": "SE_REWARD_COMPLETE_M05",
+    "name": "我们既不会失败，也不会动摇",
+    "desc": "完成任务 5"
+  },
+  {
+    "id": "SE_REWARD_COMPLETE_M06",
+    "name": "绝不、绝不、绝不放弃",
+    "desc": "完成任务 6"
+  },
+  {
+    "id": "SE_REWARD_COMPLETE_M07",
+    "name": "计划为虚；规划为实",
+    "desc": "完成任务 7"
+  },
+  {
+    "id": "SE_REWARD_COMPLETE_M08",
+    "name": "并非最终成功",
+    "desc": "完成任务 8"
+  },
+  {
+    "id": "SE_REWARD_COMPLETE_OW1",
+    "name": "喜上添喜",
+    "desc": "完成掩护 1"
+  },
+  {
+    "id": "SE_REWARD_COMPLETE_OW2",
+    "name": "训练、预备、比赛",
+    "desc": "完成掩护 2"
+  },
+  {
+    "id": "SE_REWARD_MASTER_A_WEAPON",
+    "name": "一招鲜专家",
+    "desc": "掌握一种武器"
+  },
+  {
+    "id": "SE_REWARD_PISTOL_KILLS",
+    "name": "手枪职业玩家",
+    "desc": "用手枪实现 100 次击杀"
+  },
+  {
+    "id": "SE_REWARD_SECONDARY_WEAPON_KILLS",
+    "name": "辅助武器专家",
+    "desc": "用辅助武器实现 250 次击杀"
+  },
+  {
+    "id": "SE_REWARD_RIFLE_KILLS",
+    "name": "摇滚步枪",
+    "desc": "用步枪实现 500 次击杀"
+  },
+  {
+    "id": "SE_REWARD_TARGET_FOCUS",
+    "name": "我看见你了！",
+    "desc": "完全目标锁定 100 次"
+  },
+  {
+    "id": "SE_REWARD_COMPLETE_50_PERT_SECONDARY_OBJECTIVES",
+    "name": "万事一分为二",
+    "desc": "在主战役中完成 50% 的次要目标"
+  },
+  {
+    "id": "SE_REWARD_COMPLETE_100_PERT_SECONDARY_OBJECTIVES",
+    "name": "服从命令",
+    "desc": "在主战役中完成所有次要目标"
+  },
+  {
+    "id": "SE_REWARD_TOTAL_KILL_DISTANCE",
+    "name": "保持距离",
+    "desc": "总击杀距离达 100 公里"
+  },
+  {
+    "id": "SE_REWARD_TRAP_KILL",
+    "name": "埋伏之王",
+    "desc": "用机关杀死 100 个敌人"
+  },
+  {
+    "id": "SE_REWARD_COMPLETE_THE_CAMPAIGN_ON_AUTHENTIC_DIFFICULTY",
+    "name": "你疯了吗？",
+    "desc": "以枪人合一难度完成整个主战役"
+  },
+  {
+    "id": "SE_REWARD_COMPLETE_THE_CAMPAIGN_ON_SNIPER_ELITE_DIFFICULTY",
+    "name": "货真价实",
+    "desc": "以狙击精英难度完成整个主战役"
+  },
+  {
+    "id": "SE_REWARD_COMPLETE_THE_CAMPAIGN_ON_MARKSMAN_DIFFICULTY",
+    "name": "大师级狙击兵",
+    "desc": "以狙击兵难度完成整个主战役"
+  },
+  {
+    "id": "SE_REWARD_COMPLETE_THE_CAMPAIGN_ON_CADET_DIFFICULTY",
+    "name": "有可能完成的任务",
+    "desc": "以学员难度完成整个主战役"
+  },
+  {
+    "id": "SE_REWARD_INCAPACITATED_TESTICLE_SHOT",
+    "name": "胡桃夹子——甜！",
+    "desc": "瘫痪敌人，然后射爆他们的睾丸"
+  },
+  {
+    "id": "SE_REWARD_EVERY_ORGAN_KILL",
+    "name": "器官研磨者",
+    "desc": "射中每个器官至少一次"
+  },
+  {
+    "id": "SE_REWARD_BOOBY_TRAP_KILL",
+    "name": "肮脏手段",
+    "desc": "用饵雷机关杀死一个敌人"
+  },
+  {
+    "id": "SE_REWARD_SATCHEL_CHARGE_EXPLOSION",
+    "name": "爆破爱好者",
+    "desc": "用炸药包炸毁 25 个载人运载工具/碉堡/豹式炮塔"
+  },
+  {
+    "id": "SE_REWARD_ARTILLERY_STRIKE_KILL",
+    "name": "火与硫磺",
+    "desc": "用单次炮击杀死 5 个敌人"
+  },
+  {
+    "id": "SE_REWARD_SNIPER_KILLED_BEFORE_ACQUIRED",
+    "name": "拦截狙击手",
+    "desc": "在狙击手看到之前，抢先杀死 5 个狙击手"
+  },
+  {
+    "id": "SE_REWARD_DESTROY_PLANE_USING_BOLT_ACTION_RIFLE",
+    "name": "最大阻力之路",
+    "desc": "使用栓式步枪摧毁飞机"
+  },
+  {
+    "id": "SE_REWARD_COMPLETE_ALL_MOTHER_HEN_MISSIONS",
+    "name": "知子莫若母 ",
+    "desc": "完成主游戏中所有管家婆任务"
+  },
+  {
+    "id": "SE_REWARD_COMPLETE_ALL_OSS_MISSIONS",
+    "name": "韦弗的战士",
+    "desc": "在主战役中完成所有战略情报局次要目标"
+  },
+  {
+    "id": "SE_REWARD_COMPLETE_ALL_CHALLENGES_IN_ONE_MISSION",
+    "name": "接受挑战",
+    "desc": "完成单个任务中的所有挑战"
+  },
+  {
+    "id": "SE_REWARD_UNLOCK_ALL_WEAPONS_OF_ONE_CATEGORY",
+    "name": "多样性是死亡的调味剂",
+    "desc": "用每种武器杀一人"
+  },
+  {
+    "id": "SE_REWARD_SUBSONIC_AMMO_KILLS",
+    "name": "无声却致命",
+    "desc": "用消音弹药杀死 100 个敌人"
+  },
+  {
+    "id": "SE_REWARD_COMPLETE_MISSION_WITHOUT_USING_HEALING_ITEMS",
+    "name": "没有时间流血",
+    "desc": "不使用医疗包或绷带完成一个单玩家任务"
+  },
+  {
+    "id": "SE_REWARD_ENVIRONMENTAL_DROP_KILL",
+    "name": "落你头上",
+    "desc": "用 3 种不同的环境坠落杀招杀死敌人"
+  },
+  {
+    "id": "SE_REWARD_COMPLETE_MISSION_WITH_ONLY_RIFLE_KILLS",
+    "name": "我的步枪是我最好的朋友",
+    "desc": "只用步枪击杀完成一个主战役任务"
+  },
+  {
+    "id": "SE_REWARD_COLLECT_ALL_LETTERS",
+    "name": "收集家",
+    "desc": "在主游戏中搜集所有遗书、家书·来信和家书·去信"
+  },
+  {
+    "id": "SE_REWARD_FULLY_MASTER_A_RIFLE_SECONDARY_WEAPON_PISTOL",
+    "name": "武器大师",
+    "desc": "充分掌握步枪、辅助武器和手枪"
+  },
+  {
+    "id": "SE_REWARD_SHOOT_ALL_FASCIST_EAGLES",
+    "name": "一鸟在手...",
+    "desc": "射击所有石鹰"
+  },
+  {
+    "id": "SE_REWARD_FIND_ALL_SNIPER_REPORTS",
+    "name": "最伟大的命中",
+    "desc": "找到所有狙击手报告"
+  },
+  {
+    "id": "SE_REWARD_REACH_RANK_LEVEL_5",
+    "name": "小兵",
+    "desc": "人物达到 5 级"
+  },
+  {
+    "id": "SE_REWARD_REACH_RANK_LEVEL_25",
+    "name": "锅盖头",
+    "desc": "人物达到 25 级"
+  },
+  {
+    "id": "SE_REWARD_REACH_RANK_LEVEL_50",
+    "name": "老兵",
+    "desc": "人物达到 50 级"
+  },
+  {
+    "id": "SE_REWARD_KILL_ALL_INFANTARY_TYPE",
+    "name": "必须干掉全部",
+    "desc": "每种步兵各杀一人"
+  },
+  {
+    "id": "SE_REWARD_SURVIVE_ALL_WAVES",
+    "name": "最适者生存",
+    "desc": "完成生存任务中的所有波次"
+  },
+  {
+    "id": "SE_REWARD_COMPLETE_ONE_MATCH_IN_EACH_GAME_MODE",
+    "name": "竞争天性",
+    "desc": "在每种模式中至少完成一场比赛"
+  },
+  {
+    "id": "SE_REWARD_LAST_SECOND_SAVE",
+    "name": "频道转换器",
+    "desc": "在时间就剩数秒的危急时刻，取得对敌人所有电报机的控制"
+  },
+  {
+    "id": "SE_REWARD_COMPLETE_THE_CAMPAIGN_ON_AUTHENTIC_DIFFICULTY_WITH_NO_MANUAL_SAVES",
+    "name": "精英中的翘楚中的王者",
+    "desc": "以枪人合一难度完成整个主战役且不手动保存"
+  },
+  {
+    "id": "SE_REWARD_KH_TESTICLE_SHOT",
+    "name": "阿尔伯特厅",
+    "desc": "刺杀元首——用爆蛋方式杀死希特勒"
+  },
+  {
+    "id": "SE_REWARD_KH_CASSEROLE_RIG",
+    "name": "火锅",
+    "desc": "刺杀元首——用砂锅砸死希特勒"
+  },
+  {
+    "id": "SE_REWARD_KH_SEAMINE_KILL",
+    "name": "扫雷舰",
+    "desc": "刺杀元首——用水雷把贵宾艇上的希特勒炸上天"
+  },
+  {
+    "id": "SE_REWARD_KH_TORPEDO_RACK",
+    "name": "攻击！！",
+    "desc": "刺杀元首——用鱼雷架压死希特勒"
+  },
+  {
+    "id": "SE_REWARD_KH_EAGLE_CRUSH",
+    "name": "雄鹰已着陆",
+    "desc": "刺杀元首——在庆典上，用战鹰撞死希特勒"
+  },
+  {
+    "id": "SE_REWARD_KH_COMPLETE_ALL_CHALLENGES",
+    "name": "全面战争",
+    "desc": "刺杀元首——完成所有挑战"
+  },
+  {
+    "id": "SE_REWARD_KH_SUBMARINE_CRUSH",
+    "name": "降下潜望镜",
+    "desc": "刺杀元首——用潜艇击杀希特勒"
+  },
+  {
+    "id": "SE_REWARD_KH_EXPLOSIVE_KILL",
+    "name": "0 平静之日",
+    "desc": "刺杀元首——随便用什么爆炸物 / 机关，干掉希特勒"
+  },
+  {
+    "id": "SE_REWARD_KH_BEAT_MISSION_WITHOUT_DETECTION",
+    "name": "灭命无声",
+    "desc": "刺杀元首——击杀希特勒，并偷偷溜走，不被发现"
+  },
+  {
+    "id": "SE_REWARD_KH_COMPLETE_OPTIONALS_AND_DESTROY_BASE",
+    "name": "基地之望",
+    "desc": "刺杀元首——完成全部可选目标，并摧毁基地"
+  },
+  {
+    "id": "SE_REWARD_KH_COMPLETE_MISSION",
+    "name": "算总账",
+    "desc": "刺杀元首——完成该任务"
+  },
+  {
+    "id": "SE_REWARD_KH_BASIC",
+    "name": "击杀手段，似曾相识",
+    "desc": "刺杀元首——击杀希特勒"
+  },
+  {
+    "id": "SE_REWARD_DS_COMPLETE_MISSION",
+    "name": "海滩撤离",
+    "desc": "起始——完成该任务"
+  },
+  {
+    "id": "SE_REWARD_DS_COMPLETE_ALL_CHALLENGES",
+    "name": "一包到底",
+    "desc": "起始——完成全部挑战"
+  },
+  {
+    "id": "SE_REWARD_DS_LAUNCH_TORPEDO_WITHOUT_BEING_SPOTTED",
+    "name": "神射手卡尔",
+    "desc": "起始——到驱逐舰上，发射鱼雷而不被观测到"
+  },
+  {
+    "id": "SE_REWARD_DS_UNLOCK_TRAIN_DOOR",
+    "name": "保住钥匙来开门",
+    "desc": "起始——使用从该军官身上得到的钥匙，打开火车车门"
+  },
+  {
+    "id": "SE_REWARD_DS_MELEE_TAKEDOWN_SNIPERS",
+    "name": "白刃斗枪客",
+    "desc": "起始——以近战方式撂倒所有狙击手"
+  },
+  {
+    "id": "SE_REWARD_DS_DESTROY_TANK_WITH_CRANE",
+    "name": "当心",
+    "desc": "起始——用吊车坠物摧毁这辆坦克"
+  },
+  {
+    "id": "SE_REWARD_DS_DUMP_BODY_IN_WATER",
+    "name": "世界之王",
+    "desc": "起始——由船尾，把福尔克尔·格林少校的尸体，扔到海里"
+  },
+  {
+    "id": "SE_REWARD_DS_2_COMPLETE_MISSION",
+    "name": "密码精英",
+    "desc": "潜入——完成该任务"
+  },
+  {
+    "id": "SE_REWARD_DS_2_COMPLETE_ALL_CHALLENGES",
+    "name": "全部完成",
+    "desc": "潜入——完成全部挑战"
+  },
+  {
+    "id": "SE_REWARD_DS_2_KILL_VALKYRIE_SQUAD_WITH_NEUNFAUST",
+    "name": "九拳出击",
+    "desc": "潜入——仅用九拳火箭筒击杀瓦尔基里小队援军"
+  },
+  {
+    "id": "SE_REWARD_DS_2_MULTIKILL_OFFICERS_AT_THE_BRIEFING",
+    "name": "简报捷讯",
+    "desc": "潜入——在战术简报期间多杀会堂里的军官"
+  },
+  {
+    "id": "SE_REWARD_DS_2_KILL_ALL_ENEMIES_ON_THE_ISLAND_WITH_EXPLOSIVES",
+    "name": "一炸完爆",
+    "desc": "潜入——用炸药消灭岛上所有敌人"
+  },
+  {
+    "id": "SE_REWARD_DS_2_EYE_SHOT_THE_BOOK_BURNING_OFFICER",
+    "name": "看看这本书！",
+    "desc": "潜入——爆眼击杀焚书的军官"
+  },
+  {
+    "id": "SE_REWARD_DS_2_COMPLETE_MISSION_WITHOUT_GETTING_SHOT_BY_A_SNIPER",
+    "name": "完美躲避",
+    "desc": "潜入——完成任务且不被狙击手击中"
+  },
+  {
+    "id": "SE_REWARD_DS_3_COMPLETE_MISSION",
+    "name": "风暴追逐者",
+    "desc": "清除——完成该任务。"
+  },
+  {
+    "id": "SE_REWARD_DS_3_COMPLETE_ALL_CHALLENGES",
+    "name": "原子",
+    "desc": "清除——完成全部挑战。"
+  },
+  {
+    "id": "SE_REWARD_DS_3_KILL_EVERYONE",
+    "name": "幽灵镇",
+    "desc": "清除——杀死所有人。"
+  },
+  {
+    "id": "SE_REWARD_DS_3_I_LOVE_SCIENCE",
+    "name": "我爱科学",
+    "desc": "清除——一次性撤离韦尼克、哈内尔和克赫尔。"
+  },
+  {
+    "id": "SE_REWARD_DS_3_SAVING_PRIVATE_REINER",
+    "name": "营救赖纳列兵",
+    "desc": "清除——不要击杀赖纳一家的任何成员。"
+  },
+  {
+    "id": "SE_REWARD_DS_3_FINGERS_OFF_TRIGGERS",
+    "name": "别碰扳机",
+    "desc": "清除——从地堡转移到撤离点，途中不开一枪。"
+  },
+  {
+    "id": "SE_REWARD_DS_3_OVERKILL",
+    "name": "大材小用",
+    "desc": "清除——用炸药击杀所有敌方狙击手。"
+  },
+  {
+    "id": "SE_REWARD_COMPLETE_THE_CAMPAIGN_ON_AUTHENTIC_PLUS_DIFFICULTY",
+    "name": "你就是个十足的疯子，知道吗？",
+    "desc": "以人枪合一进阶难度完成整个战役。"
+  },
+  {
+    "id": "SE_REWARD_COMPLETE_THE_CAMPAIGN_ON_AUTHENTIC_PLUS_DIFFICULTY_WITH_NO_MANUAL_SAVES",
+    "name": "没有最强，只有更强",
+    "desc": "以人枪合一进阶难度完成整个战役且不手动保存。"
+  }
+]

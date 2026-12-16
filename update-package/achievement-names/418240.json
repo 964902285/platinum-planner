@@ -1,0 +1,310 @@
+[
+  {
+    "id": "WarriorBarrel",
+    "name": "为时尚早",
+    "desc": "携带爆炸桶时中弹。",
+    "nameEn": "Too Early",
+    "descEn": "Get shot while carrying an explosive barrel."
+  },
+  {
+    "id": "OldMan",
+    "name": "老者",
+    "desc": "拜访大阪城塔楼中的琢磨。",
+    "nameEn": "Old Man",
+    "descEn": "Visit Takuma in his tower in Ōsaka Castle."
+  },
+  {
+    "id": "NoGimmicks",
+    "name": "不耍花招",
+    "desc": "使用隼人的石块营救大阪城的无限。",
+    "nameEn": "No Gimmicks",
+    "descEn": "Use Hayato's stone to rescue Mugen in Ōsaka Castle."
+  },
+  {
+    "id": "HappyPlanning",
+    "name": "规划之乐",
+    "desc": "使用橹山上悬挂的模板杀死三个守卫。",
+    "nameEn": "Happy Planning",
+    "descEn": "Kill 3 guards with the planks hanging from the Yagura Mon."
+  },
+  {
+    "id": "TheCave",
+    "name": "洞穴",
+    "desc": "找到中山道的一个小洞穴里的微笑生物。",
+    "nameEn": "The Cave",
+    "descEn": "Find the smiling creature in a little cave on the Nakasendō."
+  },
+  {
+    "id": "HappyLittleAccidents",
+    "name": "意外收获",
+    "desc": "在中山道上引起3起事故。",
+    "nameEn": "Happy little accidents",
+    "descEn": "Cause 3 accidents on the Nakasendō road."
+  },
+  {
+    "id": "StonedOx",
+    "name": "石牛",
+    "desc": "使用牛杀死守卫。",
+    "nameEn": "Stoned Ox",
+    "descEn": "Kill a guard with an ox."
+  },
+  {
+    "id": "AThiefsBeginning",
+    "name": "小偷伊始",
+    "desc": "让友希扒窃某人。",
+    "nameEn": "A thief's beginning",
+    "descEn": "Pickpocket someone with Yuki."
+  },
+  {
+    "id": "Rollin",
+    "name": "潜入",
+    "desc": "藏在今井镇的红色马车里。",
+    "nameEn": "Rollin'",
+    "descEn": "Hide in the wagon in Imai town."
+  },
+  {
+    "id": "IceIceYuki",
+    "name": "冰雪聪明",
+    "desc": "利用落下的冰锥杀死一名武士。",
+    "nameEn": "Ice Ice Yuki",
+    "descEn": "Kill a samurai with an icicle."
+  },
+  {
+    "id": "RescueTakuma",
+    "name": "营救琢磨",
+    "desc": "帮助琢磨逃离都留山。",
+    "nameEn": "Rescue Takuma",
+    "descEn": "Help Takuma escape from Mount Tsuru."
+  },
+  {
+    "id": "FlyingRocks",
+    "name": "飞石",
+    "desc": "让无限扔石头砸死一个守卫。",
+    "nameEn": "Flying Rocks",
+    "descEn": "Kill a guard by throwing a rock with Mugen."
+  },
+  {
+    "id": "Disguised",
+    "name": "伪装",
+    "desc": "穿上爱子的伪装。",
+    "nameEn": "Disguised",
+    "descEn": "Put on Aiko's disguise."
+  },
+  {
+    "id": "Yabu",
+    "name": "雅布",
+    "desc": "在领主雅布的庄园内杀死他。",
+    "nameEn": "Yabu",
+    "descEn": "Kill Lord Yabu in his estate."
+  },
+  {
+    "id": "TimeParadox",
+    "name": "时空旅者",
+    "desc": "在飞驒村里提前杀死乙事将军。",
+    "nameEn": "Time Paradox",
+    "descEn": "Kill General Okkoto prematurely in Hida village."
+  },
+  {
+    "id": "MugenUnchained",
+    "name": "释放无限",
+    "desc": "在菅沼村释放无限。",
+    "nameEn": "Mugen Unchained",
+    "descEn": "Free Mugen in Suganuma village."
+  },
+  {
+    "id": "TheOldWay",
+    "name": "老派作风",
+    "desc": "用炸药桶杀死乙事将军。",
+    "nameEn": "The Old Way",
+    "descEn": "Kill General Okkoto with an explosive barrel."
+  },
+  {
+    "id": "Prisoners",
+    "name": "囚犯",
+    "desc": "在金泽城释放囚犯。",
+    "nameEn": "Prisoners",
+    "descEn": "Free the prisoners in Kanazawa Castle."
+  },
+  {
+    "id": "Okkoto",
+    "name": "乙事",
+    "desc": "结束乙事将军的叛乱。",
+    "nameEn": "Okkoto",
+    "descEn": "End General Okkoto's rebellion."
+  },
+  {
+    "id": "TheEnd",
+    "name": "结局",
+    "desc": "在影大人的藏身之处使用琢磨射击他。",
+    "nameEn": "The End",
+    "descEn": "Shoot Kage-sama with Takuma in Kage-sama's hideout."
+  },
+  {
+    "id": "GearUp",
+    "name": "增速",
+    "desc": "在第二次访问都留山时收回所有设备。",
+    "nameEn": "Gear up",
+    "descEn": "Reclaim all your equipment on your second visit to Mount Tsuru."
+  },
+  {
+    "id": "Stoned",
+    "name": "石迷心窍",
+    "desc": "投掷石块将一名敌人引诱到隼人的囚笼中。",
+    "nameEn": "Stoned",
+    "descEn": "Lure a guard into Hayato's cell using his stone."
+  },
+  {
+    "id": "StillRollin",
+    "name": "仍是潜入",
+    "desc": "在去妙义关口的时候，躲在货车内。",
+    "nameEn": "Still Rollin'",
+    "descEn": "Hide in the wagon on your way up the Myōgi Pass."
+  },
+  {
+    "id": "HighFiveTheMoon",
+    "name": "对月击掌",
+    "desc": "爬上妙义关口上小寺庙里的宝塔。",
+    "nameEn": "High Five the Moon",
+    "descEn": "Climb the pagoda of the small temple at the Myōgi Pass."
+  },
+  {
+    "id": "PraiseTheShogun",
+    "name": "赞美将军",
+    "desc": "在妙义关口点燃篝火。",
+    "nameEn": "Praise the Shogun",
+    "descEn": "Light the bonfire at the Myōgi Pass."
+  },
+  {
+    "id": "Noboru",
+    "name": "奴博鲁",
+    "desc": "向奴博鲁领主复仇。",
+    "nameEn": "Noboru",
+    "descEn": "Take your revenge on Lord Noboru."
+  },
+  {
+    "id": "UndeservedHonor",
+    "name": "不应得的荣誉",
+    "desc": "让奴博鲁领主切腹自杀。",
+    "nameEn": "Undeserved Honor",
+    "descEn": "Let Lord Noboru commit Seppuku."
+  },
+  {
+    "id": "AtheistOx",
+    "name": "无神论者公牛",
+    "desc": "让牛在骏府城踢毁雕像。",
+    "nameEn": "Atheist Ox",
+    "descEn": "Make the ox kick the statue at Sunpu Castle."
+  },
+  {
+    "id": "Warzone",
+    "name": "战地",
+    "desc": "在战地或射击场内射击敌人。",
+    "nameEn": "Warzone",
+    "descEn": "Shoot an enemy inside a warzone or a shooting range."
+  },
+  {
+    "id": "WinnerWinner",
+    "name": "大吉大利",
+    "desc": "杀死一只鸡。",
+    "nameEn": "Winner Winner",
+    "descEn": "Kill a chicken."
+  },
+  {
+    "id": "ChickenDinner",
+    "name": "鸡肉晚餐",
+    "desc": "在一个等级中杀死 X 只鸡。",
+    "nameEn": "Chicken Dinner",
+    "descEn": "Kill 11 chickens in one level."
+  },
+  {
+    "id": "TanukiTime",
+    "name": "狸猫时光",
+    "desc": "和熊一起跑 500 米。",
+    "nameEn": "Tanuki Time",
+    "descEn": "Run 500 meters with Kuma."
+  },
+  {
+    "id": "Mimimi",
+    "name": "Mimimi",
+    "desc": "杀死所有的开发人员。",
+    "nameEn": "Mimimi",
+    "descEn": "Kill all developers."
+  },
+  {
+    "id": "FiveShadows",
+    "name": "五个影子",
+    "desc": "执行一个计划，对五个角色展开行动。",
+    "nameEn": "Five Shadows",
+    "descEn": "Execute a plan with actions for all 5 characters."
+  },
+  {
+    "id": "Mercyful",
+    "name": "慈悲",
+    "desc": "击倒250个守卫或武士。",
+    "nameEn": "Merciful",
+    "descEn": "Knock out 250 guards or samurai."
+  },
+  {
+    "id": "Genin",
+    "name": "下忍",
+    "desc": "杀死500个守卫。",
+    "nameEn": "Genin",
+    "descEn": "Kill 500 guards."
+  },
+  {
+    "id": "Chunin",
+    "name": "中忍",
+    "desc": "杀死1000个守卫。",
+    "nameEn": "Chunin",
+    "descEn": "Kill 1000 guards."
+  },
+  {
+    "id": "Jonin",
+    "name": "上忍",
+    "desc": "杀死50个武士。",
+    "nameEn": "Jonin",
+    "descEn": "Kill 50 samurai."
+  },
+  {
+    "id": "Thorough",
+    "name": "不留痕迹",
+    "desc": "隐藏250具尸体。",
+    "nameEn": "Thorough",
+    "descEn": "Hide 250 bodies."
+  },
+  {
+    "id": "Meticulous",
+    "name": "一丝不苟",
+    "desc": "隐藏750具尸体。",
+    "nameEn": "Meticulous",
+    "descEn": "Hide 750 bodies."
+  },
+  {
+    "id": "ItsRainingMen",
+    "name": "砸人了",
+    "desc": "通过投掷一个守卫击倒另一个守卫。",
+    "nameEn": "It's raining men",
+    "descEn": "Knock out a guard by throwing another guard at them."
+  },
+  {
+    "id": "CompleteMastery",
+    "name": "多面大师",
+    "desc": "收集所有的徽章",
+    "nameEn": "Complete Mastery",
+    "descEn": "Collect all badges."
+  },
+  {
+    "id": "WhenCutAcrossTheNeck",
+    "name": "割喉者",
+    "desc": "你的技术已经炉火纯青。",
+    "nameEn": "When Cut Across the Neck",
+    "descEn": "Your technique is magnificent."
+  },
+  {
+    "id": "ReleaseTheKraken",
+    "name": "释放海怪",
+    "desc": "唤醒都留山的秘密幽灵。",
+    "nameEn": "Release the Kraken",
+    "descEn": "Raise the secret idol of Mount Tsuru."
+  }
+]

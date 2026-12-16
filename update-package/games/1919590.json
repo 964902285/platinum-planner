@@ -1,0 +1,127 @@
+{
+  "appid": "1919590",
+  "name": "明末：渊虚之羽",
+  "curated": false,
+  "phases": [],
+  "achievements": [
+    {
+      "id": "GAME_MORE_REBOUND_BLOCK_ASSIST",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "PLAYNOW_WIN_NBA_QUICKGAME",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "GAME_QUARTER_10_MORE_POINTS",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_POP_A_SHOT_PLAY_1_GAME",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_OPEN_DAILY_CHEST",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_1_GREEN_RELEASE_SHOT",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_10_POINTS",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_3_ASSISTS",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_HALFTIME_20_POINTS_LEAD",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_30_POINTS",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_3_STEALS",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_5_THREE_POINTS",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_DOUBLE_DOUBLE",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_10_GREEN_RELEASE_SHOTS",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_COMPLETE_FULL_PRACTICE",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_5_DEF_REBOUND",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_10_LESS_TURNOVERS",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    }
+  ]
+}

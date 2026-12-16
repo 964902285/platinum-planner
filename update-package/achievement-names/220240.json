@@ -1,0 +1,222 @@
+[
+  {
+    "id": "FarCry3_Ach_1",
+    "name": "First Blood",
+    "desc": "Escape the pirates and survive in the wilderness."
+  },
+  {
+    "id": "FarCry3_Ach_2",
+    "name": "Magic Mushroom",
+    "desc": "Return to the doctor with the cave mushrooms."
+  },
+  {
+    "id": "FarCry3_Ach_3",
+    "name": "Worst Date Ever",
+    "desc": "Escape the burning hotel."
+  },
+  {
+    "id": "FarCry3_Ach_4",
+    "name": "One of Us",
+    "desc": "Complete the Rakyat initiation."
+  },
+  {
+    "id": "FarCry3_Ach_5",
+    "name": "Hands Off My Stoner",
+    "desc": "Rescue your friend before he is sold as a slave."
+  },
+  {
+    "id": "FarCry3_Ach_6",
+    "name": "Retake Wall Street",
+    "desc": "Rescue your friend from torture."
+  },
+  {
+    "id": "FarCry3_Ach_7",
+    "name": "Have I Told You?",
+    "desc": "Discover the definition of insanity."
+  },
+  {
+    "id": "FarCry3_Ach_8",
+    "name": "Taken for Granted",
+    "desc": "Survive Vaas’s attack in the compound."
+  },
+  {
+    "id": "FarCry3_Ach_9",
+    "name": "Higher Than a Kite",
+    "desc": "Reach the South Island alive. "
+  },
+  {
+    "id": "FarCry3_Ach_10",
+    "name": "Deep Cover",
+    "desc": "Don’t blow cover during the interrogation."
+  },
+  {
+    "id": "FarCry3_Ach_11",
+    "name": "Poker Night",
+    "desc": "Win the poker game."
+  },
+  {
+    "id": "FarCry3_Ach_12",
+    "name": "What a Trip",
+    "desc": "Attend the final ceremony."
+  },
+  {
+    "id": "FarCry3_Ach_13",
+    "name": "Free Fall",
+    "desc": "Freefall more than 100m and live (Single Player only)."
+  },
+  {
+    "id": "FarCry3_Ach_14",
+    "name": "Inked Up",
+    "desc": "Earn 5 skill tattoos."
+  },
+  {
+    "id": "FarCry3_Ach_15",
+    "name": "Fully Inked",
+    "desc": "Earn every tattoo by learning all the skills."
+  },
+  {
+    "id": "FarCry3_Ach_16",
+    "name": "Money to Burn",
+    "desc": "Spend $5000 at the shop."
+  },
+  {
+    "id": "FarCry3_Ach_17",
+    "name": "Aftermarket Junkie",
+    "desc": "Buy all attachments and paint jobs for one weapon."
+  },
+  {
+    "id": "FarCry3_Ach_18",
+    "name": "Rebel With a Cause",
+    "desc": "Liberate 3 outposts."
+  },
+  {
+    "id": "FarCry3_Ach_19",
+    "name": "Island Liberator",
+    "desc": "Liberate all outposts."
+  },
+  {
+    "id": "FarCry3_Ach_20",
+    "name": "Unheard",
+    "desc": "Liberate an outpost without triggering an alarm."
+  },
+  {
+    "id": "FarCry3_Ach_21",
+    "name": "Full Bars",
+    "desc": "Activate 9 radio towers."
+  },
+  {
+    "id": "FarCry3_Ach_22",
+    "name": "Archeology 101",
+    "desc": "Gather a total of 60 relics."
+  },
+  {
+    "id": "FarCry3_Ach_23",
+    "name": "Dead Letters",
+    "desc": "Gather all \"Letters of the Lost\"."
+  },
+  {
+    "id": "FarCry3_Ach_24",
+    "name": "Memory to Spare",
+    "desc": "Gather all the memory cards."
+  },
+  {
+    "id": "FarCry3_Ach_25",
+    "name": "Jungle Journal",
+    "desc": "Unlock 50 entries in the Survival Guide."
+  },
+  {
+    "id": "FarCry3_Ach_26",
+    "name": "Bagged and Tagged",
+    "desc": "Complete a Path of the Hunter quest."
+  },
+  {
+    "id": "FarCry3_Ach_27",
+    "name": "Road Trip",
+    "desc": "Complete a Supply Drop quest."
+  },
+  {
+    "id": "FarCry3_Ach_28",
+    "name": "In Cold Blood",
+    "desc": "Complete a WANTED Dead quest."
+  },
+  {
+    "id": "FarCry3_Ach_29",
+    "name": "Let the Trials Begin",
+    "desc": "Beat any Trials of the Rakyat score."
+  },
+  {
+    "id": "FarCry3_Ach_30",
+    "name": "Poker Bully",
+    "desc": "Win $1500 playing poker."
+  },
+  {
+    "id": "FarCry3_Ach_31",
+    "name": "Hunter Hunted",
+    "desc": "Lure and kill a predator."
+  },
+  {
+    "id": "FarCry3_Ach_32",
+    "name": "Poacher",
+    "desc": "Hunt and skin a rare animal."
+  },
+  {
+    "id": "FarCry3_Ach_33",
+    "name": "Artsy Craftsy",
+    "desc": "Craft 5 upgrades for your equipment."
+  },
+  {
+    "id": "FarCry3_Ach_34",
+    "name": "Needle Exchange",
+    "desc": "Craft 25 syringes."
+  },
+  {
+    "id": "FarCry3_Ach_35",
+    "name": "The Good Stuff",
+    "desc": "Craft a Special syringe."
+  },
+  {
+    "id": "FarCry3_Ach_36",
+    "name": "Say Hi to the Internet",
+    "desc": "Find the lost Hollywood star."
+  },
+  {
+    "id": "FarCry3_Ach_37",
+    "name": "Heartless Pyro",
+    "desc": "Kill 50 enemies with the flamethrower (Single Player only)."
+  },
+  {
+    "id": "FarCry3_Ach_38",
+    "name": "Love the Boom",
+    "desc": "Kill 4 enemies simultaneously with one explosion (Single Player only)."
+  },
+  {
+    "id": "FarCry3_Ach_39",
+    "name": "Rock Always Wins",
+    "desc": "Fully distract 25 enemies with rocks (Single Player only)."
+  },
+  {
+    "id": "FarCry3_Ach_40",
+    "name": "Never Saw it Coming",
+    "desc": "Kill an enemy with a takedown from above from a glider, zipline or parachute (Single Player only)."
+  },
+  {
+    "id": "FarCry3_Ach_41",
+    "name": "Improper Use",
+    "desc": "Kill an enemy with the Repair Tool (Single Player only)."
+  },
+  {
+    "id": "FarCry3_Ach_42",
+    "name": "Toxophilite",
+    "desc": "Kill a target from 70m or more with the bow (Single Player only)."
+  },
+  {
+    "id": "FarCry3_Ach_43",
+    "name": "Island Paparazzi",
+    "desc": "Tag 25 enemies using the camera (Single Player only)."
+  },
+  {
+    "id": "FarCry3_Ach_44",
+    "name": "Fearless or Stupid",
+    "desc": "Dive more than 60m (Single Player only)."
+  }
+]

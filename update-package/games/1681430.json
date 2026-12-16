@@ -1,0 +1,146 @@
+{
+  "appid": "1681430",
+  "name": "机械战警：暴戾都市",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "15-20（单遍剧情约 15h，成就基本随流程解锁；靶场/技能门槛另需时间）",
+    "difficulty": 3,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3069238989",
+    "updatedAt": "2026-12-15",
+    "summary": "27 个成就、一周目可全拿、没有任何难度相关成就——直接选最低难度即可，官方指南明确写「任意难度完成游戏」。更关键的是：本作可以随时重载之前的自动存档回到任务里补漏，所以没有真正永久错过的成就，本作零致命决策点。9 个主线任务成就和「芯芯相印」纯剧情自动跳，不用管。真正要提前规划的是三件事：①技能点——优先把「推理」升满（多 30% XP，滚雪球），并留工程点数：好眼力啊墨菲需工程 3 点或扫描《火车操作手册》，作为呈堂证供需工程 6 级才能骇炮塔；②任务内隐藏区域——街机厅秘密房间、炼钢厂 Auto-9 PCB 都藏得深，错过要重载该任务存档回头；③靶场三连（150/200/250 分）在第 2 个任务就能做，250 分是手枪限时靶、最难，建议当场刷完别拖。月度杰出警官（任一评估拿 A）在第 3 个任务把主次目标全清即可顺手解。救猫、10 分钟旧工厂、骇炮塔都是单点技巧，照 note 做即可。"
+  },
+  "checkpoints": [
+    {
+      "id": "skill-investment",
+      "severity": "caution",
+      "name": "技能点规划 · 推理优先 / 工程 3 点与 6 级",
+      "warning": "技能点分配会实质影响几条成就能否顺利拿到，且这些成就绑在具体任务里，等打到那里才发现点数不够就得读档重来。「推理」建议最先升满——它给 30% 额外 XP，越早满级后面技能点越多，滚雪球。「好眼力啊墨菲」要在任务「街头秃鹫的地盘」里移动火车，需工程技能树至少 3 点；不想点工程也行，可在同一区域「不受欢迎的好人」支线入口外壁橱里扫描《火车操作手册》代替。「作为呈堂证供」要骇入敌方炮塔，需工程升到 6 级，第一次遇到炮塔在任务「网络线索」下水道。技能点靠任务评估排名获得，评估越高给越多，补 XP 可去捡钱包、机密文件等犯罪证据。",
+      "beforeAchievements": [
+        "SkillBranchMax",
+        "SecretAuto9Board",
+        "HackTurret"
+      ],
+      "action": "开局先把技能点全投「推理」升满，尽早享受 30% XP 加成。进「街头秃鹫的地盘」前确认工程已投 3 点，或记住壁橱里的《火车操作手册》可替代；进「网络线索」前把工程堆到 6 级以骇炮塔。点数不够就做支线、捡犯罪证据补经验，任务评估尽量打 A。"
+    },
+    {
+      "id": "mission-secret-areas",
+      "severity": "caution",
+      "name": "任务内隐藏区域 · 街机厅 / 炼钢厂",
+      "warning": "两条收集成就藏在特定任务的一次性场景里，当场没进就得重载该任务的自动存档回头。「掘地三尺」在任务「寻找苏特」：去街机厅地下室找老板，秘密区域就在老板房间前栏杆后（有个大 Nuke 标志），与老板交涉后扫描桌子、按按钮即可开通。「好眼力啊墨菲」在任务「街头秃鹫的地盘」后半：调查仓库办公室后，启动火车沿轨道开到尽头，爬梯开箱拿 Auto-9 的 PCB。「千金难买爷高兴」的 OCP 技能软盘很多，最简单的就是顺手拿街机厅隐藏房间那片。",
+      "beforeAchievements": [
+        "SecretArcadeRoom",
+        "SecretAuto9Board",
+        "FindSkillBook"
+      ],
+      "action": "进这两个任务时先各存一个档。「寻找苏特」一定下街机厅地下室，按上面步骤开隐藏房间，顺手拿里面的技能软盘；「街头秃鹫的地盘」后半别急着推进，按技能规划拿工程点数或扫描手册后启动火车开到尽头开箱。万一漏了，重载该任务开始前的自动存档回来补即可，不算永久错过。"
+    },
+    {
+      "id": "shooting-range-250",
+      "severity": "caution",
+      "name": "靶场三连 · 250 分手枪限时靶",
+      "warning": "精准（150 分）、这人真的很强（200 分）、超级警察（250 分）三条成就都在第 2 个任务「孤立事件」的靶场一次性解锁，用同一把手枪打到 250 分会同时跳全三条。难度递增：目标到线尾只剩 1 秒射击时间，每回合提速，爆头分更高。250 分是最难的一档，手滑或熟练度不够很容易当场卡住，之后虽能读档回来，但要专门重刷。",
+      "beforeAchievements": [
+        "ShootingRangeBronze",
+        "ShootingRangeSilver",
+        "ShootingRangeGold"
+      ],
+      "action": "在「孤立事件」靶场当场把三条一次刷完：一律用手枪、优先爆头、目标快到线尾就提前瞄准，稳过 250 分。过了别急着走，确认三条都跳了再推进。"
+    },
+    {
+      "id": "timed-and-single-shots",
+      "severity": "caution",
+      "name": "单点技巧 · 10 分钟旧工厂 / 骑火难下 / 核武大战 / 三振 / 拉好裤链",
+      "warning": "几条技巧型成就分散在特定任务，错过靠读档补救但要点明确：「只能有一个」在任务「黑幕会议」，过场后计时开始、UED 机器人涌来，要 10 分钟内清光所有敌对目标——低难度更易（机器人血比人厚），关键是开局用瓦斯罐成群炸，秒杀。「骑火难下」在「街头秃鹫的地盘」，伏击时摩托车会绕圈射击，打油箱引爆。「核武大战」用 1 枚爆炸物（如汽油罐）炸死 3 名以上敌人，任务 1 和任务 4 都有机会。「三振出局」捡任意可投掷物（甚至另一个敌人）砸死敌人，任意任务可做。「拉好裤链」射中敌人敏感部位即可，不必打死。",
+      "beforeAchievements": [
+        "L15Efficiency",
+        "KillBikerWithHisBike",
+        "Kill3WithExplosion",
+        "KillEnemyWithThrowable",
+        "ShootInTheBalls"
+      ],
+      "action": "「黑幕会议」选低难度，开局攒瓦斯罐对着成群 UED 机器人扔，10 分钟内清场；伏击摩托车时瞄准油箱；看到 3 个以上敌人扎堆就扔汽油罐；平时多用投掷物杀人、朝敌人下三路打一枪，这几条顺手就解了，漏了重载任务存档补。"
+    },
+    {
+      "id": "evaluation-and-sidequests",
+      "severity": "info",
+      "name": "A 级评估与可选支线",
+      "warning": "月度杰出警官只要在任意一次任务评估中拿到 A 级即可，完成该任务的主目标和全部次目标就能到 A，调查与警务工作额外加 XP。所有支线任务都是可选的——你只需做够一个任务的 A 级要求，不必清全部支线。冷硬派（帮库尔茨与奥尼尔破谋杀案）在完成主线后在地图左上角找到，目标罗盘上也有标记。",
+      "beforeAchievements": [
+        "HighRatedEvaluation",
+        "FinishCSI",
+        "GiveTicket"
+      ],
+      "action": "挑一个早期任务把主次目标全清拿 A，顺手解掉月度杰出警官，后面就不用再惦记支线。维护法律（开罚单）在任务「孤立事件」首次能在城里自由走动时就有机会。冷硬派等主线推进后在地图左上角找谋杀案标记。"
+    },
+    {
+      "id": "story-auto",
+      "severity": "info",
+      "name": "剧情自动解锁成就",
+      "warning": "本作 31 个主线任务，9 个任务成就加最终通关成就随剧情自动解锁、不会错过，另有芯芯相印（给 Auto-9 的 PCB 装芯片）也是剧情必然到手。真正的英雄（从燃烧酒店救猫）在任务「网络线索」：逃生途中走到死胡同左转听猫叫、开门放猫走；也可等逃生段结束后回到入口对面楼梯的右手边那扇门补救，不必卡着找特定死胡同。熟能生巧（任一技能升满）随技能成长自然到手。",
+      "beforeAchievements": [
+        "Ql01station",
+        "Ql04soot",
+        "Ql06ED",
+        "Ql09bank",
+        "Ql12mall",
+        "Ql17prisonbreak",
+        "Ql21ocphq",
+        "Ql25wendel",
+        "Ql27ENDGAME",
+        "ModifyAuto9",
+        "SaveCat",
+        "SkillBranchMax"
+      ],
+      "action": "这些不用专门规划，正常推剧情就会跳。救猫那条到了任务「网络线索」记得做，逃生段结束后还能回头补。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "开局准备 · 技能与靶场",
+      "goal": "推理优先升满，靶场 250 分一次刷完，尽早拿下 A 级评估"
+    },
+    {
+      "id": 2,
+      "name": "随剧情推进 · 隐藏区域与单点技巧",
+      "goal": "按顺序做街机厅/炼钢厂隐藏区域、工程门槛成就与各任务技巧成就"
+    },
+    {
+      "id": 3,
+      "name": "收尾核对 · 读档补漏",
+      "goal": "对照清单查漏，用自动存档回溯补少数几条，Check 100%"
+    }
+  ],
+  "achievements": [
+    { "id": "Ql01station", "phase": 2, "category": "story", "note": "主线任务「突发新闻」完成即跳，剧情自动、不会错过。", "warning": true, "checkpoint": "story-auto" },
+    { "id": "Ql04soot", "phase": 2, "category": "story", "note": "主线任务「苏特的绝唱 / 苏特的最后谢幕」完成即跳，剧情自动。", "warning": true, "checkpoint": "story-auto" },
+    { "id": "Ql06ED", "phase": 2, "category": "story", "note": "主线任务「街鹫帮的地盘 / 街头秃鹫的地盘」完成即跳，剧情自动。", "warning": true, "checkpoint": "story-auto" },
+    { "id": "Ql09bank", "phase": 2, "category": "story", "note": "主线任务「银行劫案」完成即跳，剧情自动。", "warning": true, "checkpoint": "story-auto" },
+    { "id": "Ql12mall", "phase": 2, "category": "story", "note": "主线任务「昔日幽影」完成即跳，剧情自动。", "warning": true, "checkpoint": "story-auto" },
+    { "id": "Ql17prisonbreak", "phase": 2, "category": "story", "note": "主线任务「温德尔的忏悔」完成即跳，剧情自动。", "warning": true, "checkpoint": "story-auto" },
+    { "id": "Ql21ocphq", "phase": 2, "category": "story", "note": "主线任务「那位老人」完成即跳，剧情自动。", "warning": true, "checkpoint": "story-auto" },
+    { "id": "Ql25wendel", "phase": 2, "category": "story", "note": "主线任务「无路可逃」完成即跳，剧情自动。", "warning": true, "checkpoint": "story-auto" },
+    { "id": "Ql27ENDGAME", "phase": 3, "category": "story", "note": "以任意难度完成游戏即跳，剧情自动。无难度成就，直接最低难度通关即可。", "warning": true, "checkpoint": "story-auto" },
+    { "id": "ModifyAuto9", "phase": 2, "category": "story", "note": "给 Auto-9 的 PCB 装任意芯片，随剧情必然到手，不会错过。", "warning": true, "checkpoint": "story-auto" },
+    { "id": "SkillBranchMax", "phase": 1, "category": "normal", "note": "将任意技能升至满级。开局优先把「推理」升满（还附带 30% XP 加成），这条顺手就解。评估排名越高技能点越多，捡钱包/机密文件可补经验。", "warning": true, "checkpoint": "skill-investment" },
+    { "id": "SaveCat", "phase": 2, "category": "missable", "note": "任务「网络线索」从燃烧酒店救猫：逃生途中走到死胡同左转听猫叫、开门放猫走。也可等逃生段结束后回到入口对面楼梯的右手边那扇门补救，不必卡着找特定死胡同。", "warning": true, "checkpoint": "story-auto" },
+    { "id": "SecretArcadeRoom", "phase": 2, "category": "collectible", "note": "任务「寻找苏特」去街机厅地下室找老板，秘密区域在老板房间前栏杆后（大 Nuke 标志处）；交涉后扫描桌子按按钮开通。漏了重载该任务存档回头。", "warning": true, "checkpoint": "mission-secret-areas" },
+    { "id": "SecretAuto9Board", "phase": 2, "category": "collectible", "note": "任务「街头秃鹫的地盘」后半，调查仓库办公室后启动火车开到轨道尽头，爬梯开箱拿 Auto-9 的 PCB。需工程 3 点，或在「不受欢迎的好人」支线入口外壁橱扫描《火车操作手册》代替。", "warning": true, "checkpoint": "mission-secret-areas" },
+    { "id": "FindSkillBook", "phase": 2, "category": "collectible", "note": "找到一片 OCP 技能软盘。全作很多，最简单就是拿街机厅隐藏房间那片（配合掘地三尺顺手解）。", "warning": true, "checkpoint": "mission-secret-areas" },
+    { "id": "HackTurret", "phase": 2, "category": "normal", "note": "骇入敌方炮塔，需工程技能升到 6 级。任务「网络线索」下水道首次遇到炮塔，第二个炮塔电脑就在附近掩体后最好骇。", "warning": true, "checkpoint": "skill-investment" },
+    { "id": "L15Efficiency", "phase": 2, "category": "missable", "note": "任务「黑幕会议」过场后 10 分钟内清光旧工厂所有敌对目标。低难度更容易，关键是开局用瓦斯罐成群炸 UED 机器人秒杀。", "warning": true, "checkpoint": "timed-and-single-shots" },
+    { "id": "KillBikerWithHisBike", "phase": 2, "category": "normal", "note": "任务「街头秃鹫的地盘」伏击时摩托车绕圈射击，打油箱引爆即可。", "warning": true, "checkpoint": "timed-and-single-shots" },
+    { "id": "Kill3WithExplosion", "phase": 2, "category": "normal", "note": "用 1 枚爆炸物炸死 3 名以上敌人。捡汽油罐扔进 3 人以上的敌群，任务 1 和任务 4 都有机会。", "warning": true, "checkpoint": "timed-and-single-shots" },
+    { "id": "KillEnemyWithThrowable", "phase": 1, "category": "normal", "note": "用可投掷物消灭敌人，捡任意可投掷物（甚至另一个敌人）砸向敌人即可，任意任务可做。", "warning": true, "checkpoint": "timed-and-single-shots" },
+    { "id": "ShootInTheBalls", "phase": 1, "category": "normal", "note": "射中敌人敏感部位（下三路）即可，敌人不必因此死亡。任意任务顺手做。", "warning": true, "checkpoint": "timed-and-single-shots" },
+    { "id": "ShootingRangeBronze", "phase": 1, "category": "normal", "note": "靶场 150 分。任务「孤立事件」的靶场一次用手枪打到 250 分可连同 200/250 三条一起跳。", "warning": true, "checkpoint": "shooting-range-250" },
+    { "id": "ShootingRangeSilver", "phase": 1, "category": "normal", "note": "靶场 200 分。目标到线尾只剩 1 秒射击，每回合提速，爆头分更高。", "warning": true, "checkpoint": "shooting-range-250" },
+    { "id": "ShootingRangeGold", "phase": 1, "category": "grind", "note": "靶场 250 分，三条里最难。任务「孤立事件」当场用手枪优先爆头刷到 250，三条一次全跳；漏了读档回来专刷。", "warning": true, "checkpoint": "shooting-range-250" },
+    { "id": "GiveTicket", "phase": 1, "category": "normal", "note": "开罚单。任务「孤立事件」首次能在城里自由走动时就有机会，之后各任务也有多次机会。", "warning": true, "checkpoint": "evaluation-and-sidequests" },
+    { "id": "HighRatedEvaluation", "phase": 1, "category": "normal", "note": "任意评估拿 A 级：完成某任务的主目标+全部次目标即可，调查/警务工作额外加 XP。建议早期任务顺手解掉，支线全可选、不必全清。", "warning": true, "checkpoint": "evaluation-and-sidequests" },
+    { "id": "FinishCSI", "phase": 3, "category": "normal", "note": "帮库尔茨与奥尼尔警官破谋杀案。完成主线后在地图左上角找该案件，目标罗盘上也有标记，做完即跳。", "warning": true, "checkpoint": "evaluation-and-sidequests" }
+  ]
+}

@@ -1,0 +1,597 @@
+{
+  "appid": "1030830",
+  "name": "四海兄弟II 最终版",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "50-75（本体 25-30 + 乔胖 6-8 + 吉米复仇记 20-35，主要看 1000 英里用不用挂机）",
+    "difficulty": 5,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": false,
+    "source": "https://www.xboxachievements.com/game/mafia-2-definitive-edition/guide/",
+    "updatedAt": "2026-12-09",
+    "summary": "一周目可白金，但需开局就选困难难度（「江湖铁汉」），中途改不了。收集品分两类：50 本花花公子杂志绑定具体章节、漏了要重打对应章节；189 张通缉海报散布全城、任意章节都能收，捡到即永久保存，重玩章节不影响。两大杀手锏：①第十四章筹钱时绝对不能抢商店，否则章节 BUG 卡死要重打；②第五章末是 40 年代车辆绝版分水岭，要开够 6-8 种车。DLC「吉米复仇记」是纯刷大关（1000英里/1000杀/100万分/100辆车），其中 1000 英里挂机约 10-20 小时，是白金最大时间黑洞。"
+  },
+  "checkpoints": [
+    {
+      "id": "difficulty-hard",
+      "severity": "critical",
+      "name": "开局决策 · 一周目必须选困难",
+      "warning": "「江湖铁汉」要求在困难难度通关主线，「家族成员」要求中等以上——困难通关可一次拿两个。难度只在开新游戏时可选，中途改不了。想一周目白金，开局就必须选困难。",
+      "beforeAchievements": [
+        "MDL_TOUGH_NUT",
+        "MDL_MADE_MAN"
+      ],
+      "action": "新游戏直接选困难难度。困难下部分战斗较硬，但本作整体难度 4/10，可控。"
+    },
+    {
+      "id": "ch2-gentleman",
+      "severity": "caution",
+      "name": "第二章 · 绅士风度（帮女士修车）",
+      "warning": "「绅士风度」是第二章《阖家团圆》中的可选互动——帮女士修车。剧情不会强制触发，一旦过了这段就再也遇不到，只能重打本章。",
+      "beforeAchievements": [
+        "MDL_A_REAL_GENTLEMAN"
+      ],
+      "action": "第二章遇到需要修车的女士时主动上前帮忙，拿到成就再继续推主线。"
+    },
+    {
+      "id": "ch3-oil",
+      "severity": "caution",
+      "name": "第三章 · 汽油券双成就窗口",
+      "warning": "第三章的「侠盗神偷」（不触发警报拿汽油券）和「风火轮速递」（时限内卖完汽油券）都是章节限定，错过必须重打本章。两个成就在同一段剧情里，需要规划一条干净路线。",
+      "beforeAchievements": [
+        "MDL_THE_PROFESSIONAL",
+        "MDL_MAIL_MAN"
+      ],
+      "action": "进第三章前先看视频路线：潜行拿券别惊动任何人，拿到后立刻按最短路径卖完，别在途中惹事触发警报或浪费时间。"
+    },
+    {
+      "id": "ch5-manners",
+      "severity": "caution",
+      "name": "第五章 · 礼数教育（女士互动）",
+      "warning": "「礼数教育」是第五章中的可选互动，剧情不会强制触发，错过要重打本章。",
+      "beforeAchievements": [
+        "MDL_A_LESSON_IN_MANNERS"
+      ],
+      "action": "第五章遇到相关女士互动时主动完成，确认成就解锁后再推进主线。"
+    },
+    {
+      "id": "ch11-leo",
+      "severity": "caution",
+      "name": "第十一章 · 逃出生天（本章唯一限定）",
+      "warning": "第十一章真正限定的只有「逃出生天」——帮莱奥脱险且全程不被发现（在厕所的篮子里拿一条床单即可），失手要重打本章。四个车辆成就（「爆改入坑」「爆改即是信仰」「风驰电掣」「不飞车，无痛快」）是通用成就，任意章节的自由活动时段都能做，不必卡在送莱奥去火车站之前，更不会因此重打本章。",
+      "beforeAchievements": [
+        "MDL_WAKE_UP_CALL"
+      ],
+      "action": "第十一章只管潜行救莱奥：先到厕所篮子拿床单，再在不被发现的前提下送他脱险。车辆成就留到任意章节的空档，和收通缉海报一起顺手做。"
+    },
+    {
+      "id": "ch5-vehicles",
+      "severity": "critical",
+      "name": "第五章末 · 40 年代车辆绝版分水岭",
+      "warning": "第五章结束等于 40 年代剧情结束，该年代的限定车辆之后再也开不到。「汽车迷」要求驾驶 30 种不同车，如果不在第5章前开够 6-8 种，后面就得重打前期章节找车。",
+      "beforeAchievements": [
+        "MDL_PETROL_HEAD",
+        "MDL_GOOD_SPIRITS"
+      ],
+      "action": "在第五章结束前，见到没开过的车就上（全城共 36 种），优先把 40 年代独占车型开一遍。"
+    },
+    {
+      "id": "ch14-bug",
+      "severity": "critical",
+      "name": "第十四章 · 致命 BUG：千万别抢商店",
+      "warning": "第十四章筹钱环节，游戏会提示可以抢商店或送车到压碎机——⚠️此时绝对不要抢任何商店（整章都别抢）。一旦抢了，章节末尾与布鲁诺见面的过场动画不会触发，任务卡死，只能退出到主菜单从第十四章开头重打。这是本作最坑的 BUG，而第十四章又是最难的章节。",
+      "beforeAchievements": [
+        "MDL_MEN_AT_WORK"
+      ],
+      "action": "第十四章全程只靠送车到压碎机赚钱，碰都别碰商店。若已中招，退到主菜单重开第十四章。"
+    },
+    {
+      "id": "collectibles",
+      "severity": "caution",
+      "name": "收集品 · 杂志章节限定，海报全章节通用",
+      "warning": "两类收集品机制不同，别搞混：①50 本花花公子杂志绑定具体章节（多在室内），只能在对应章节拿到，漏了要用章节选择重打该章；②189 张通缉海报散布在大地图的墙面、电线杆、围栏上，任意章节都能收，捡到立即永久保存，重玩或重载章节都不影响——完全不必等第15章，也不用为海报重打章节。对应「左手扶墙」（杂志）和「寻物妙手」（海报）。",
+      "beforeAchievements": [
+        "MDL_LADIES_MAN",
+        "MDL_CARD_SHARP",
+        "MDL_COLLECTORS_ITEM"
+      ],
+      "action": "杂志边推主线边对照视频攻略收，避免后期重打章节；海报随时可收，开车绕城时顺路扫，或通关后专门跑一圈。每章结束前只需确认该章杂志是否拿全。"
+    },
+    {
+      "id": "hard-to-kill",
+      "severity": "info",
+      "name": "狡兔三窟 · 4 星通缉连续存活 10 分钟",
+      "warning": "「狡兔三窟」不累计，必须是单次连续 10 分钟处于 4 星通缉且存活。裸奔躲警察几乎不可能，硬做非常折磨。",
+      "beforeAchievements": [
+        "MDL_HARD_TO_KILL"
+      ],
+      "action": "找一辆 Shubert 装甲车（完全防弹），开进废车场把车尾顶在压碎机入口，警察打不到你，挂机 10 分钟即可。"
+    },
+    {
+      "id": "rtr-weapons",
+      "severity": "info",
+      "name": "吉米复仇记 · 军火之王的武器采购",
+      "warning": "「军火之王」要求用游戏里每种武器各杀一名敌人，含手雷和燃烧瓶。武器分散在 Harrys、Giuseppe 和普通枪店；唯一例外的 Thompson 冲锋枪商店不卖，只能由 4 星通缉时持枪警察掉落，不是任务限定，随时可再触发通缉去刷。",
+      "beforeAchievements": [
+        "MDL_DLC_RTR_ARMAMENT_KING"
+      ],
+      "action": "先做两次偷车任务攒启动资金（ISW 508 卖德里克一辆 4500 美元），再去三家店买齐所有武器 + 弹药。Thompson 靠 4 星通缉引警察掉落，捡到后用来杀一人。手雷和燃烧瓶可能一发不死，注意补刀。可与 1000 杀一起做。"
+    },
+    {
+      "id": "rtr-grind",
+      "severity": "info",
+      "name": "吉米复仇记 · 刷子大关（1000 英里是最大头）",
+      "warning": "四个刷子项：1000 英里驾驶、1000 杀敌、100 辆车摧毁、100 万分。其中「走遍千里」1000 英里是白金最耗时项——正常通关整个 DLC 也只开出约 100 英里，靠掉落 BUG 挂机仍要 10-20 小时以上。没有所谓的官方工时估算，玩家实测差异极大。",
+      "beforeAchievements": [
+        "MDL_DLC_RTR_EXPLORER",
+        "MDL_DLC_RTR_MILLIONAIRE",
+        "MDL_DLC_RTR_MASSACRE",
+        "MDL_DLC_RTR_FASTER_THAN_LIGHT"
+      ],
+      "action": "1000 英里：用商店掉落 BUG 挂机（车飞进商店虚空后速度 0-80 循环计里程），先存档、每 5-8 小时切一次字幕触发自动存档，社区实测一晚 9 小时约 600 英里。100 万分：城市分数或故事分数任一达 100 万即可——城市分数走刷分 BUG 但必须一次性达成、返回检查点会清空；高难度把任务打好，故事分数也能过百万。1000 杀：在「末路大佬」等人多密集的任务刷，或选死亡也不清击杀数的任务，顺带做爆头 100 和军火之王。10 倍分数：倒数第二个任务「末路大佬」就能解锁。100 辆车：服装店门口用小左轮打路过车油箱，躲进店里补弹。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑准备",
+      "goal": "新游戏直接选困难难度；备好花花公子杂志收集视频攻略；牢记第十四章绝不抢商店。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 主线一周目（困难难度）",
+      "goal": "困难难度通关 14 章，边推边做章节限定成就和收集品。第五章前开够 6-8 种车，第十四章只送车不抢店。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 主线收尾与杂项",
+      "goal": "通缉海报任意章节可收，边推边扫或通关后跑齐 189 张；杂志按对应章节补齐；任意章节空档做车辆改装/125 迈/20 米飞车，并用防弹车挂机拿「狡兔三窟」。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · DLC 乔胖历险记",
+      "goal": "约 6-8 小时。5 个剧情任务白送，4 个特技分成就（飞驰2000/跳跃200/漂移200/十种得分方式）可重开任务刷。"
+    },
+    {
+      "id": 5,
+      "name": "阶段五 · DLC 吉米复仇记",
+      "goal": "剧情通关约 6 小时，刷子项另算。先买齐全部武器，再集中处理 1000 英里（挂机约 10-20 小时）、100 万分、1000 杀、100 辆车；10 倍分数在「末路大佬」任务顺手拿。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "MDL_VIVA_LA_RESISTANCE",
+      "phase": 2,
+      "category": "story",
+      "note": "完成第一章，剧情白送。"
+    },
+    {
+      "id": "MDL_HOME_SWEET_HOME",
+      "phase": 2,
+      "category": "story",
+      "note": "完成第二章。本章有「绅士风度」要顺手做。"
+    },
+    {
+      "id": "MDL_BACK_IN_BUSSINESS",
+      "phase": 2,
+      "category": "story",
+      "note": "麦克·布鲁斯基首个任务，剧情白送。"
+    },
+    {
+      "id": "MDL_BIG_BROTHER",
+      "phase": 2,
+      "category": "story",
+      "note": "保护弗朗西斯卡，剧情白送。"
+    },
+    {
+      "id": "MDL_A_REAL_GENTLEMAN",
+      "phase": 2,
+      "category": "missable",
+      "note": "第二章《阖家团圆》中帮女士修车。剧情中的可选互动，错过要重打本章。",
+      "warning": true,
+      "checkpoint": "ch2-gentleman"
+    },
+    {
+      "id": "MDL_THE_PRICE_OF_OIL",
+      "phase": 2,
+      "category": "story",
+      "note": "完成第三章。本章有「侠盗神偷」「风火轮速递」两个章节限定成就。"
+    },
+    {
+      "id": "MDL_THE_PROFESSIONAL",
+      "phase": 2,
+      "category": "missable",
+      "note": "第三章：不触发警报拿到汽油券。失败可重打本章，建议先看视频路线。",
+      "warning": true,
+      "checkpoint": "ch3-oil"
+    },
+    {
+      "id": "MDL_MAIL_MAN",
+      "phase": 2,
+      "category": "missable",
+      "note": "第三章：时限结束前卖掉所有汽油券。与「侠盗神偷」同章，规划好路线一次做掉。",
+      "warning": true,
+      "checkpoint": "ch3-oil"
+    },
+    {
+      "id": "MDL_NIGHT_SHIFT",
+      "phase": 2,
+      "category": "story",
+      "note": "完成第四章，剧情白送。"
+    },
+    {
+      "id": "MDL_GOOD_SPIRITS",
+      "phase": 2,
+      "category": "story",
+      "note": "完成第五章。本章末是「40年代限定车辆」分水岭——之前要开够 6-8 种不同车。",
+      "checkpoint": "ch5-vehicles"
+    },
+    {
+      "id": "MDL_TIME_WELL_SPENT",
+      "phase": 2,
+      "category": "story",
+      "note": "完成第六章，剧情白送。"
+    },
+    {
+      "id": "MDL_LAST_RESPECTS",
+      "phase": 2,
+      "category": "story",
+      "note": "完成第七章，剧情白送。"
+    },
+    {
+      "id": "MDL_THE_WILD_ONES",
+      "phase": 2,
+      "category": "story",
+      "note": "完成第八章。本章起「出口大鳄」（卖车给德里克）开放。"
+    },
+    {
+      "id": "MDL_MAN_OF_HONOR",
+      "phase": 2,
+      "category": "story",
+      "note": "完成第九章。本章首次可买华贵西服（「西装革履」）。"
+    },
+    {
+      "id": "MDL_CHECKING_OUT",
+      "phase": 2,
+      "category": "story",
+      "note": "完成第十章，剧情白送。"
+    },
+    {
+      "id": "MDL_OUR_GOOD_FRIEND",
+      "phase": 2,
+      "category": "story",
+      "note": "完成第十一章。本章唯一限定项是「逃出生天」，别错过（见顶部警告卡片）；车辆成就不限章节，无需卡在本章。"
+    },
+    {
+      "id": "MDL_WAKE_UP_CALL",
+      "phase": 2,
+      "category": "missable",
+      "note": "第十一章：帮莱奥脱险且不被发现。剧情限定，失败重打本章。",
+      "warning": true,
+      "checkpoint": "ch11-leo"
+    },
+    {
+      "id": "MDL_CHASING_THE_DRAGON",
+      "phase": 2,
+      "category": "story",
+      "note": "完成第十二章，剧情白送。"
+    },
+    {
+      "id": "MDL_CHOP_CHOP!",
+      "phase": 2,
+      "category": "story",
+      "note": "完成第十三章，剧情白送。"
+    },
+    {
+      "id": "MDL_MEN_AT_WORK",
+      "phase": 2,
+      "category": "story",
+      "note": "完成第十四章——⚠️本章有重大 BUG，详见顶部警告卡片，千万别抢商店。",
+      "warning": true,
+      "checkpoint": "ch14-bug"
+    },
+    {
+      "id": "MDL_FINISH_HIM",
+      "phase": 2,
+      "category": "story",
+      "note": "搞定自己惹下的麻烦，剧情白送。"
+    },
+    {
+      "id": "MDL_MADE_MAN",
+      "phase": 2,
+      "category": "story",
+      "note": "中等或以上难度通关主线。困难通关会同时解锁本条，无需单独二周目。"
+    },
+    {
+      "id": "MDL_TOUGH_NUT",
+      "phase": 2,
+      "category": "story",
+      "note": "困难难度通关主线。必须一周目就选困难——这是唯一影响成就的难度设定。",
+      "warning": true,
+      "checkpoint": "difficulty-hard"
+    },
+    {
+      "id": "MDL_OUT_FOR_JUSTICE",
+      "phase": 2,
+      "category": "story",
+      "note": "了解自己姓氏承载的意义，剧情白送（通关后段）。"
+    },
+    {
+      "id": "MDL_AUTO_PILOT",
+      "phase": 3,
+      "category": "normal",
+      "note": "四轮离地飞行 20 米后落地。找落差大的坡道（地图上方隧道入口）高速冲过去，任意章节都能做。"
+    },
+    {
+      "id": "MDL_PEDAL_TO_THE_METAL",
+      "phase": 3,
+      "category": "normal",
+      "note": "时速达到 125 迈。车库中 Roller GL300 改装后最容易达标，在高速路一端不减速开到弯道附近即可，任意章节可做。"
+    },
+    {
+      "id": "MDL_ONE_CAREFUL_OWNER",
+      "phase": 3,
+      "category": "normal",
+      "note": "同一辆车累计行驶 50 英里。全程尽量固定开一辆车，别频繁换。"
+    },
+    {
+      "id": "MDL_PROPER_SCRAPPER",
+      "phase": 3,
+      "category": "normal",
+      "note": "卖给麦克·布鲁斯基 5 辆车（废车场），第2章起开放。"
+    },
+    {
+      "id": "MDL_EXPORTER",
+      "phase": 3,
+      "category": "normal",
+      "note": "卖给德里克 5 辆车（码头），第8章起开放。"
+    },
+    {
+      "id": "MDL_CRUISE_CONTROL",
+      "phase": 3,
+      "category": "grind",
+      "note": "任意车保持 30 迈以上连续 5 分钟。找长直路或高速，挂机即可。"
+    },
+    {
+      "id": "MDL_HAIRDRESSER",
+      "phase": 3,
+      "category": "normal",
+      "note": "迅雷不及掩耳爆头 5 名敌人。第1章开局就能试，失败可重打。"
+    },
+    {
+      "id": "MDL_KNUCKLEHEAD",
+      "phase": 3,
+      "category": "grind",
+      "note": "搏斗击杀 30 名敌人。累计成就，多打近战自然解锁。"
+    },
+    {
+      "id": "MDL_STUCK_UP",
+      "phase": 3,
+      "category": "normal",
+      "note": "5 分钟内抢 5 家商店。避开枪店（店员有枪），服装店和加油站最安全。"
+    },
+    {
+      "id": "MDL_THE_ENFORCER",
+      "phase": 3,
+      "category": "grind",
+      "note": "杀死 50 名敌人。主线过程中自然达成（已修复，原本曾无法获得）。"
+    },
+    {
+      "id": "MDL_SHARP_SUITER",
+      "phase": 3,
+      "category": "normal",
+      "note": "首次购买华贵西服，第9章后有服装店，110 美元。"
+    },
+    {
+      "id": "MDL_TUNED_RIDE",
+      "phase": 3,
+      "category": "normal",
+      "note": "把一辆车改装提升一级。任意章节有车库的空档都能做，不限第11章。"
+    },
+    {
+      "id": "MDL_DREAM_HANDLING",
+      "phase": 3,
+      "category": "normal",
+      "note": "把一辆车改装到最高等级。与上一条一起做，改满即可。"
+    },
+    {
+      "id": "MDL_HARD_TO_KILL",
+      "phase": 3,
+      "category": "grind",
+      "note": "4 星通缉下存活 10 分钟（不累计，必须连续）。推荐找装甲车开进废车场压碎机，车无敌后挂机 10 分钟。",
+      "warning": true,
+      "checkpoint": "hard-to-kill"
+    },
+    {
+      "id": "MDL_COLLECTORS_ITEM",
+      "phase": 3,
+      "category": "collectible",
+      "note": "找到任意一件收藏品——拿到第一本花花公子杂志即解锁。"
+    },
+    {
+      "id": "MDL_PETROL_HEAD",
+      "phase": 3,
+      "category": "collectible",
+      "note": "驾驶至少 30 种不同车辆（全城共 36 种）。⚠️第五章末是分水岭：40年代限定车辆之后开不到，务必在第5章结束前开够 6-8 种不同车。",
+      "warning": true,
+      "checkpoint": "ch5-vehicles"
+    },
+    {
+      "id": "MDL_LADIES_MAN",
+      "phase": 3,
+      "category": "collectible",
+      "note": "集齐 50 本花花公子杂志。绑定具体章节（多在室内），只能在对应章节拿到，漏了要重打该章；捡到即永久保存。建议边推边对照视频攻略。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "MDL_CARD_SHARP",
+      "phase": 3,
+      "category": "collectible",
+      "note": "集齐 189 张通缉海报（最终版在原版 159 张基础上新增 30 张）。散布全城、任意章节都能收，捡到即永久保存，重玩章节不影响——不必等第15章，也无需为海报重打章节。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "MDL_HE_WHO_PAYS_THE_BARBER",
+      "phase": 3,
+      "category": "story",
+      "note": "码头工人理发，剧情白送（找德里克后收月钱、打倒比尔）。"
+    },
+    {
+      "id": "MDL_A_LESSON_IN_MANNERS",
+      "phase": 3,
+      "category": "missable",
+      "note": "第5章：展现应如何对待女士。剧情中的可选互动，错过要重打本章。",
+      "warning": true,
+      "checkpoint": "ch5-manners"
+    },
+    {
+      "id": "MDL_HEY_JOE",
+      "phase": 3,
+      "category": "story",
+      "note": "清理乔留下的烂摊子，剧情白送。"
+    },
+    {
+      "id": "MDL_END_OF_THE_RAINBOW",
+      "phase": 3,
+      "category": "story",
+      "note": "第11章：彻底了结和爱尔兰帮的恩怨，与「逃出生天」同章。"
+    },
+    {
+      "id": "MDL_THE_MAFIA_NEVER_FORGETS",
+      "phase": 3,
+      "category": "story",
+      "note": "探访一位老友，剧情白送。"
+    },
+    {
+      "id": "MDL_DLC_JA_WHAT_WITNESS",
+      "phase": 4,
+      "category": "dlc",
+      "note": "完成《乔胖历险记》\"重要人证\"任务，剧情白送。"
+    },
+    {
+      "id": "MDL_DLC_JA_ARCTIC_GRAVE",
+      "phase": 4,
+      "category": "dlc",
+      "note": "在《乔胖历险记》把主要证人推入冰湖。任务中的特定动作，注意别错过时机。"
+    },
+    {
+      "id": "MDL_DLC_JA_DOCKYARD_DISCORD",
+      "phase": 4,
+      "category": "dlc",
+      "note": "完成\"上下通吃\"（码头）任务，剧情白送。"
+    },
+    {
+      "id": "MDL_DLC_JA_FIVE_FINGER_DISCOUNT",
+      "phase": 4,
+      "category": "dlc",
+      "note": "完成\"超市风云\"任务，剧情白送。"
+    },
+    {
+      "id": "MDL_DLC_JA_MIND_THE_GOODS",
+      "phase": 4,
+      "category": "dlc",
+      "note": "完成\"浴血欢场\"（妓院）任务，剧情白送。"
+    },
+    {
+      "id": "MDL_DLC_JA_SAME_SHIRT_DIFFERENT_DAY",
+      "phase": 4,
+      "category": "dlc",
+      "note": "任意难度通关《乔胖历险记》，随剧情解锁。"
+    },
+    {
+      "id": "MDL_DLC_JA_HYPERSONIC",
+      "phase": 4,
+      "category": "dlc",
+      "note": "一次飞驰拿到 2000 分。找长 straight 路段冲刺，可重开任务刷。"
+    },
+    {
+      "id": "MDL_DLC_JA_JACKED_JUMPER",
+      "phase": 4,
+      "category": "dlc",
+      "note": "一次飞跃拿到 200 分。找跳台/坡道加速起跳。"
+    },
+    {
+      "id": "MDL_DLC_JA_DRIFTIN_DADDY_O",
+      "phase": 4,
+      "category": "dlc",
+      "note": "一次漂移拿到 200 分。手刹漂移保持住，可重开任务刷。"
+    },
+    {
+      "id": "MDL_DLC_JA_JACK_OF_ALL_TRADES",
+      "phase": 4,
+      "category": "dlc",
+      "note": "同一个任务里用 10 种不同方式得分。刻意换着花样做动作（撞击、漂移、爆头等）。"
+    },
+    {
+      "id": "MDL_DLC_RTR_FIRST_STEP",
+      "phase": 5,
+      "category": "dlc",
+      "note": "完成首个任务，剧情白送。"
+    },
+    {
+      "id": "MDL_DLC_RTR_FASTER_THAN_LIGHT",
+      "phase": 5,
+      "category": "dlc",
+      "note": "达成 10 倍分数奖励。倒数第二个任务「末路大佬」里很容易达成，不必专门刷车。"
+    },
+    {
+      "id": "MDL_DLC_RTR_EXPLORER",
+      "phase": 5,
+      "category": "dlc",
+      "note": "累计驾驶 1000 英里（约 1609 公里）。全 DLC 最耗时项，正常通关仅约 100 英里；用商店掉落 BUG 挂机仍需 10-20 小时以上，挂机中每 5-8 小时切一次字幕触发存档。返回检查点后里程保留。",
+      "warning": true,
+      "checkpoint": "rtr-grind"
+    },
+    {
+      "id": "MDL_DLC_RTR_ARMAMENT_KING",
+      "phase": 5,
+      "category": "dlc",
+      "note": "用游戏里每种武器各杀一名敌人（含手雷、燃烧瓶）。先去 Harrys / Giuseppe / 普通枪店买齐；唯一例外的 Thompson 冲锋枪靠 4 星通缉时警察掉落，不是任务限定。可与 1000 杀一起做。",
+      "warning": true,
+      "checkpoint": "rtr-weapons"
+    },
+    {
+      "id": "MDL_DLC_RTR_FIREWORKER",
+      "phase": 5,
+      "category": "dlc",
+      "note": "摧毁 100 辆汽车（不是 100 万辆）。在服装店门口用小左轮打路过车的油箱，警察来了躲进店里补弹，出来继续。"
+    },
+    {
+      "id": "MDL_DLC_RTR_SHARP_SHOOTER",
+      "phase": 5,
+      "category": "dlc",
+      "note": "爆头击杀 100 名敌人。刷「冷血杀手」1000 杀的过程中自然解锁。"
+    },
+    {
+      "id": "MDL_DLC_RTR_CARNAPPER",
+      "phase": 5,
+      "category": "dlc",
+      "note": "完成所有车商任务，剧情推进自然解锁。"
+    },
+    {
+      "id": "MDL_DLC_RTR_REVENGED",
+      "phase": 5,
+      "category": "dlc",
+      "note": "任意难度通关《吉米复仇记》，随剧情解锁。"
+    },
+    {
+      "id": "MDL_DLC_RTR_MILLIONAIRE",
+      "phase": 5,
+      "category": "dlc",
+      "note": "城市分数或故事分数任一达到 100 万即可。故事分数走高难度任务技巧（有玩家 100% 通关拿到约 290 万）；城市分数可挂机刷，但必须一次达成、返回检查点会清空，与 1000 英里的挂机存档不通用。",
+      "warning": true,
+      "checkpoint": "rtr-grind"
+    },
+    {
+      "id": "MDL_DLC_RTR_MASSACRE",
+      "phase": 5,
+      "category": "dlc",
+      "note": "杀死 1000 名敌人。纯刷，与「爆头100」「军火之王」一起规划，避免重复劳动。",
+      "warning": true,
+      "checkpoint": "rtr-grind"
+    }
+  ]
+}

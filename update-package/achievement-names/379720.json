@@ -1,0 +1,272 @@
+[
+  {
+    "id": "ach_1",
+    "name": "Shoot it Until it Dies",
+    "desc": "Defeat the Cyberdemon"
+  },
+  {
+    "id": "ach_2",
+    "name": "Outnumbered? No Problem",
+    "desc": "Defeat the Hell Guards"
+  },
+  {
+    "id": "ach_3",
+    "name": "Who's Next?",
+    "desc": "Defeat the Spider Mastermind"
+  },
+  {
+    "id": "ach_4",
+    "name": "E1M1",
+    "desc": "Complete the first mission of the campaign"
+  },
+  {
+    "id": "ach_5",
+    "name": "Into the Unknown",
+    "desc": "Warp to Hell"
+  },
+  {
+    "id": "ach_6",
+    "name": "Knee-Deep in the Dead",
+    "desc": "Complete the campaign on 'I'm Too Young to Die', 'Hurt Me Plenty', 'Ultra Violence', or 'Nightmare'."
+  },
+  {
+    "id": "ach_7",
+    "name": "A Toe into Madness",
+    "desc": "Complete The UAC on Ultra-Nightmare"
+  },
+  {
+    "id": "ach_8",
+    "name": "Up Close and Personal",
+    "desc": "Kill 50 enemies using the Chainsaw"
+  },
+  {
+    "id": "ach_9",
+    "name": "Specialist",
+    "desc": "Earn the Mastery for a weapon mod"
+  },
+  {
+    "id": "ach_10",
+    "name": "IDKFA",
+    "desc": "Earn the Masteries for all weapon mods"
+  },
+  {
+    "id": "ach_11",
+    "name": "Hot Swapper",
+    "desc": "Acquire all weapon mods"
+  },
+  {
+    "id": "ach_12",
+    "name": "Historian",
+    "desc": "Find all Data Logs"
+  },
+  {
+    "id": "ach_13",
+    "name": "Timing is Everything",
+    "desc": "Use explosive barrels to kill 100 enemies"
+  },
+  {
+    "id": "ach_14",
+    "name": "Every Nook and Cranny",
+    "desc": "Find all Collectibles"
+  },
+  {
+    "id": "ach_15",
+    "name": "Argent Overload",
+    "desc": "Fully upgrade Health, Armor, or Ammo capacity"
+  },
+  {
+    "id": "ach_16",
+    "name": "Argent Fiend",
+    "desc": "Fully upgrade Health, Armor, and Ammo capacity on a single campaign run."
+  },
+  {
+    "id": "ach_17",
+    "name": "A Gift from Beyond",
+    "desc": "Earn a Rune"
+  },
+  {
+    "id": "ach_18",
+    "name": "The Circle is Complete",
+    "desc": "Earn all Runes"
+  },
+  {
+    "id": "ach_19",
+    "name": "Tinkering",
+    "desc": "Fully upgrade a Praetor Suit category."
+  },
+  {
+    "id": "ach_20",
+    "name": "Overclocked",
+    "desc": "Fully upgrade all Praetor Suit categories on a single campaign run."
+  },
+  {
+    "id": "ach_21",
+    "name": "Thorough Shopper",
+    "desc": "Complete all Challenges for a single mission."
+  },
+  {
+    "id": "ach_22",
+    "name": "Butcher",
+    "desc": "Perform 200 Glory Kills"
+  },
+  {
+    "id": "ach_23",
+    "name": "Rip and Tear",
+    "desc": "Glory Kill all common enemy types in the campaign."
+  },
+  {
+    "id": "ach_24",
+    "name": "Juicin' it up",
+    "desc": "Kill 150 enemies while using Power Ups"
+  },
+  {
+    "id": "ach_25",
+    "name": "Momentum Shift",
+    "desc": "Upgrade a Rune"
+  },
+  {
+    "id": "ach_26",
+    "name": "IDDQD",
+    "desc": "Upgrade all Runes"
+  },
+  {
+    "id": "ach_27",
+    "name": "What Else Ya Got?",
+    "desc": "Complete all Mission Challenges"
+  },
+  {
+    "id": "ach_28",
+    "name": "IPXSETUP.EXE",
+    "desc": "Win a Multiplayer match"
+  },
+  {
+    "id": "ach_29",
+    "name": "Combat tested, Doomguy approved",
+    "desc": "Reach Level 5 in Multiplayer"
+  },
+  {
+    "id": "ach_30",
+    "name": "An Old Friend",
+    "desc": "Acquire the BFG"
+  },
+  {
+    "id": "ach_31",
+    "name": "Shareware",
+    "desc": "Create and publish a SnapMap"
+  },
+  {
+    "id": "ach_32",
+    "name": "No Rest for the Living",
+    "desc": "Play 5 published SnapMaps"
+  },
+  {
+    "id": "ach_33",
+    "name": "Entryway",
+    "desc": "Complete the SnapMap Basic and Advanced Tutorials"
+  },
+  {
+    "id": "ach_34",
+    "name": "Tenderizing the Crops",
+    "desc": "Kill 10 enemies with the Harvester demon in Multiplayer"
+  },
+  {
+    "id": "ach_35",
+    "name": "Marked for Death",
+    "desc": "Kill 10 enemies with the EMG Mark V Pistol in Multiplayer"
+  },
+  {
+    "id": "ach_36",
+    "name": "Motion in the Explosion",
+    "desc": "Kill 5 enemies with the Kinetic Mine in Multiplayer"
+  },
+  {
+    "id": "ach_37",
+    "name": "Sitting Duck",
+    "desc": "Use a taunt from Expansion 1 during a Multiplayer Match"
+  },
+  {
+    "id": "ach_38",
+    "name": "Computing with Style",
+    "desc": "Play a Multiplayer Match with a piece of Robotic Armor equipped"
+  },
+  {
+    "id": "ach_39",
+    "name": "Threat Assessment",
+    "desc": "Detect 20 enemies using the Threat Pulse in Multiplayer"
+  },
+  {
+    "id": "ach_40",
+    "name": "Eat Your Vitamins",
+    "desc": "Kill 10 enemies with the Cacodemon in Multiplayer"
+  },
+  {
+    "id": "ach_41",
+    "name": "Reaping all the Benefits",
+    "desc": "Kill 10 enemies with the Reaper in Multiplayer"
+  },
+  {
+    "id": "ach_42",
+    "name": "Beauty is Pain",
+    "desc": "Play a Multiplayer Match with a piece of Cyber-Demonic armor equipped"
+  },
+  {
+    "id": "ach_43",
+    "name": "Like Nobody is Watching",
+    "desc": "Use a taunt from Expansion 2 during a Multiplayer Match"
+  },
+  {
+    "id": "ach_44",
+    "name": "Filling the Trophy Case",
+    "desc": "Earn every medal type in Arcade Mode in one run"
+  },
+  {
+    "id": "ach_45",
+    "name": "Go for the Gold",
+    "desc": "Earn a gold rating in Arcade Mode"
+  },
+  {
+    "id": "ach_46",
+    "name": "Arcade Stockpile",
+    "desc": "Collect 20 bonus lives or relics in Arcade Mode"
+  },
+  {
+    "id": "ach_47",
+    "name": "Bowling for Gibs",
+    "desc": "Perform a MultiKill with the Spectre demon in Multiplayer"
+  },
+  {
+    "id": "ach_48",
+    "name": "Head First",
+    "desc": "Kill 10 enemies with the Spectre demon in Multiplayer"
+  },
+  {
+    "id": "ach_49",
+    "name": "Successful Launch",
+    "desc": "Kill 10 enemies with the Grenade Launcher in Multiplayer"
+  },
+  {
+    "id": "ach_50",
+    "name": "Fashion Fanatic",
+    "desc": "Play a Multiplayer Match with a piece of Evil Cultist armor equipped"
+  },
+  {
+    "id": "ach_51",
+    "name": "Insult to Injury",
+    "desc": "Use a taunt from Expansion 3 during a Multiplayer Match"
+  },
+  {
+    "id": "ach_52",
+    "name": "On Track",
+    "desc": "Complete a tracked challenge in a Multiplayer Match"
+  },
+  {
+    "id": "ach_53",
+    "name": "A Memorable Performance",
+    "desc": "Earn a Gold Rating in a Multiplayer Match"
+  },
+  {
+    "id": "ach_54",
+    "name": "Slotted for Success",
+    "desc": "Unlock all Multiplayer Runes"
+  }
+]

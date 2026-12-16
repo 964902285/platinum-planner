@@ -1,0 +1,92 @@
+{
+  "appid": "673750",
+  "name": "超级兔子人",
+  "curated": false,
+  "phases": [],
+  "achievements": [
+    {
+      "id": "ACH_CLEAR_WORLD_1",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "ACH_GET_10_CARROTS",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "ACH_CLEAR_WORLD_2",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "ACH_UNLOCK_ALL_COINS_WORLD_1",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "ACH_GET_25_CARROTS",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "ACH_CLEAR_WORLD_3",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "ACH_UNLOCK_ALL_COINS_WORLD_2",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "ACH_CLEAR_WORLD_4",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "ACH_UNLOCK_ALL_COINS_WORLD_5",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "ACH_UNLOCK_ALL_COINS_WORLD_4",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "ACH_UNLOCK_ALL_COINS_WORLD_3",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "ACH_GET_50_CARROTS",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    }
+  ]
+}

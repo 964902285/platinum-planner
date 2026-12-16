@@ -1,0 +1,142 @@
+[
+  {
+    "id": "VHTGW_Ach_1",
+    "name": "勇往直前",
+    "desc": "基础训练结束时升旗",
+    "nameEn": "Forward, March",
+    "descEn": "Raise the flag at the end of the basic training"
+  },
+  {
+    "id": "VHTGW_Ach_2",
+    "name": "新的友谊",
+    "desc": "在拖拉机压到埃米尔之前开枪",
+    "nameEn": "A new friendship is born",
+    "descEn": "Shoot the tractor before it crushes Emile"
+  },
+  {
+    "id": "VHTGW_Ach_3",
+    "name": "此刻烈焰与死亡",
+    "desc": "见证齐柏林飞艇坠毁",
+    "nameEn": "It's all fire and death now...",
+    "descEn": "Witness the zeppelin crash"
+  },
+  {
+    "id": "VHTGW_Ach_4",
+    "name": "一线希望",
+    "desc": "从齐柏林飞艇残骸下救出卡尔",
+    "nameEn": "A glimmer of hope",
+    "descEn": "Rescue Karl from underneath the zeppelin"
+  },
+  {
+    "id": "VHTGW_Ach_5",
+    "name": "停火？",
+    "desc": "完成杜奥蒙堡任务",
+    "nameEn": "Cease-fire?",
+    "descEn": "Finish the Douaumont Fort mission"
+  },
+  {
+    "id": "VHTGW_Ach_6",
+    "name": "复仇从不是幸福",
+    "desc": "击败冯·多夫男爵",
+    "nameEn": "Revenge never meant happiness",
+    "descEn": "Defeat the Baron Von Dorf"
+  },
+  {
+    "id": "VHTGW_Ach_7",
+    "name": "咫尺天涯",
+    "desc": "与安娜和卡尔一起逃离法国军队",
+    "nameEn": "So close yet so far!",
+    "descEn": "Escape the French army with Anna and Karl"
+  },
+  {
+    "id": "VHTGW_Ach_8",
+    "name": "有人会活下来",
+    "desc": "救下卡尔",
+    "nameEn": "Some will survive...",
+    "descEn": "Save Karl"
+  },
+  {
+    "id": "VHTGW_Ach_9",
+    "name": "……有人不会",
+    "desc": "通关游戏",
+    "nameEn": "... Some will not",
+    "descEn": "Finish the game"
+  },
+  {
+    "id": "VHTGW_Ach_10",
+    "name": "伊珀尔的晨钟",
+    "desc": "在伊珀尔敲钟三次",
+    "nameEn": "Ypres' wake-up call",
+    "descEn": "Ring the bell 3 times in Ypres"
+  },
+  {
+    "id": "VHTGW_Ach_11",
+    "name": "洗衣好帮手",
+    "desc": "推下所有洗衣袋",
+    "nameEn": "Helpful Laundryman",
+    "descEn": "Push all the laundry bags"
+  },
+  {
+    "id": "VHTGW_Ach_12",
+    "name": "手足情深",
+    "desc": "在索姆河战役中拯救整个排",
+    "nameEn": "Brothers' Keeper",
+    "descEn": "Save your entire platoon during the battle of Somme"
+  },
+  {
+    "id": "VHTGW_Ach_13",
+    "name": "145 高地之王",
+    "desc": "在维米岭用大炮射中德军军旗",
+    "nameEn": "King of the hill 145",
+    "descEn": "Shoot the German flag with the cannon at Vimy's ridge"
+  },
+  {
+    "id": "VHTGW_Ach_14",
+    "name": "疗伤英雄",
+    "desc": "第三次救卡尔时没有犯任何错误",
+    "nameEn": "Healing Hero",
+    "descEn": "Save Karl for the third time without making any mistakes"
+  },
+  {
+    "id": "VHTGW_Ach_15",
+    "name": "好狗狗",
+    "desc": "抚摸小狗",
+    "nameEn": "Good doggy",
+    "descEn": "Pet the dog"
+  },
+  {
+    "id": "VHTGW_Ach_16",
+    "name": "出租车赛车手",
+    "desc": "无伤完成一个出租车任务",
+    "nameEn": "Taxi Racer",
+    "descEn": "Complete 1 taxi mission without damaging the car"
+  },
+  {
+    "id": "VHTGW_Ach_17",
+    "name": "永不遗忘",
+    "desc": "找到 5 件历史文物",
+    "nameEn": "Never forget",
+    "descEn": "Find 5 historical items"
+  },
+  {
+    "id": "VHTGW_Ach_18",
+    "name": "致逝者",
+    "desc": "找到 50 件历史文物",
+    "nameEn": "To those who fell",
+    "descEn": "Find 50 historical items"
+  },
+  {
+    "id": "VHTGW_Ach_19",
+    "name": "他们都会被铭记",
+    "desc": "找到全部历史文物",
+    "nameEn": "They'll all be remembered",
+    "descEn": "Find every single historical item"
+  },
+  {
+    "id": "VHTGW_Ach_20",
+    "name": "知识就是力量",
+    "desc": "阅读 30 条历史事实",
+    "nameEn": "Knowledge is power",
+    "descEn": "Read 30 historical facts"
+  }
+]

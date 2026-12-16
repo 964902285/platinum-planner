@@ -1,0 +1,120 @@
+{
+  "appid": "577800",
+  "name": "NBA 2K18",
+  "curated": false,
+  "phases": [],
+  "achievements": [
+    {
+      "id": "PLAYNOW_THE_FIRST_OF_MANY",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "GAME_DRIBBLE_BUTTON_SPIN",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "MYTEAM_PURCHASE_PACK",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "GAME_LONG_SKIP_PASS",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "MISC_COACHING_ADJUSTMENT",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_BARBER_SHOP_HAIRCUT",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_EARN_BADGE",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_BECOME_STARTER",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_COMPLETE_TEAM_PRACTICE",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_BACK_TO_BACK_BREAKOUT_GAMES",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "TKWORLD_MINICOURT_GAME",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "I_SPY_SPALDING",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_THE_JUICE_IS_LOOSE",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "MYTEAM_GOAL_COMPLETE_ONE",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "FRANCHISE_RENOUNCE_RIGHTS",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "CAREER_RAT_A_TAT_TAT",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    }
+  ]
+}

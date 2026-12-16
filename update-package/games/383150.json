@@ -1,0 +1,134 @@
+{
+  "appid": "383150",
+  "name": "Dead Island Definitive Edition",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "80-120（含 28 天等待期与竞技场刷波）",
+    "difficulty": 6,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.exophase.com/game/dead-island-definitive-edition-steam/achievements/",
+    "updatedAt": "2026-12-09",
+    "summary": "本作没有剧情分支或永久错过点，真正拖时间的是三件事：①「How many days exactly?」要求首次启动后满 28 天，必须开坑第一天就启动游戏并挂着，这是唯一无法靠肝补的硬门槛；②大量联机成就（10 个不同伙伴、4 人队伍、3 人组队、竞技场联机）需要提前约人；③竞技场 8 个成就 + 50 级属于纯刷。主线一周目即可通关，通关后自由探索补收集与刷子成就。"
+  },
+  "checkpoints": [
+    {
+      "id": "day-one",
+      "severity": "critical",
+      "name": "开坑第一天 · 立即启动 28 天计时",
+      "warning": "「How many days exactly?」从你第一次启动游戏开始计满 28 个自然日，与游戏时长无关。这是全成就里唯一无法用时间堆出来的成就——如果拖到最后才想起来，就要干等 28 天。",
+      "beforeAchievements": ["ACH_30"],
+      "action": "开坑当天先启动一次游戏（哪怕只进主菜单），之后每几天上线一次保持记录。建议把其余成就放在这段等待期里慢慢做，28 天到期自动跳杯。"
+    },
+    {
+      "id": "coop-planning",
+      "severity": "info",
+      "name": "联机成就 · 提前组队窗口",
+      "warning": "「People Person」需要和 10 个不同伙伴各玩满 15 分钟，「Originality」要 4 个不同角色组队，「Ménage à trois」要带 3 个伙伴完成 5 个任务，「Morituri te salutant」要带至少 1 名队友撑过 30 波。这些无法单人完成，是白金最大的社交门槛。",
+      "beforeAchievements": ["ACH_44", "ACH_46", "ACH_45", "ACH_47", "ACH_48", "ACH_41", "ACH_49", "ACH_57"],
+      "action": "开坑前就在社区/好友里约 10 个人（或找互刷群）。把「加入别人的游戏」「同一队伍 5 任务」「25 任务带队友」在联机时顺手做掉；竞技场成就统一安排一次联机专场。"
+    },
+    {
+      "id": "arena-setup",
+      "severity": "info",
+      "name": "竞技场成就 · 解锁与配置",
+      "warning": "竞技场 8 个成就需要进入竞技场模式，其中「Looking for trouble」要打完 4 个竞技场各 5 波、「Stick it to the enemy」要用模拟战斗控制撑 15 波、「Death Incarnate」要撑到第 30 波。这些是最费时的部分，且与主线完全独立。",
+      "beforeAchievements": ["ACH_49", "ACH_50", "ACH_51", "ACH_52", "ACH_53", "ACH_54", "ACH_55", "ACH_56", "ACH_57", "ACH_58"],
+      "action": "确认终极版已包含竞技场 DLC。把设置里的战斗控制切成模拟（analog）模式再打「Stick it to the enemy」。50 级可在竞技场顺带刷出来，不必单独练级。"
+    },
+    {
+      "id": "four-characters",
+      "severity": "info",
+      "name": "四角色 · 第一章重复通关",
+      "warning": "「Right 4 Life」要求用 4 个不同角色各通关一次第一章；「Gladiator school」要求 4 个角色各在竞技场撑 15 波。这两项是重复劳动大户，越早规划越省时间。",
+      "beforeAchievements": ["ACH_28", "ACH_55"],
+      "action": "第一章流程不长，创建 4 个角色轮流打（可联机时让队友开不同角色）。竞技场 15 波也按 4 角色各来一次，和 50 级一起刷。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑准备（第 1 天）",
+      "goal": "启动游戏启动 28 天计时；确认竞技场 DLC 可用；约好联机伙伴；把战斗控制切成模拟模式（为竞技场成就做准备）。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 主线一周目（随 28 天等待期推进）",
+      "goal": "正常推 4 章剧情拿流程成就，路上顺手做武器改装、10 种近战武器、锤/刀/枪各 250 杀、拳杀、断肢、撞车等计数类成就。收集品边走边捡，别刻意回头。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 联机专场",
+      "goal": "约人完成 10 伙伴、4 角色队伍、3 人组队、同一队伍 5 任务、25 任务带队友等全部联机成就，顺带打一次竞技场联机。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 竞技场刷波 + 收尾",
+      "goal": "集中刷 4 个竞技场各 5 波、模拟控制 15 波、4 角色各 15 波、自定义武器 10 波、30 波（含 1 名队友）、纯拳脚 5 波。50 级一并刷出。最后补 120 收集品、75 任务、100 次治疗、探索全岛。"
+    }
+  ],
+  "achievements": [
+    { "id": "ACH_30", "phase": 1, "category": "missable", "checkpoint": "day-one", "note": "开坑第一天必须启动游戏，计满 28 个自然日。这是唯一无法靠肝补的成就，务必最先启动。", "warning": true },
+
+    { "id": "ACH_44", "phase": 3, "category": "online", "checkpoint": "coop-planning", "note": "和 10 个不同伙伴各玩满 15 分钟。最烦的联机成就，提前约人或在社区找互刷群。", "warning": true },
+    { "id": "ACH_46", "phase": 3, "category": "online", "checkpoint": "coop-planning", "note": "4 个不同角色组成联机队伍，需 4 人各用不同角色。", "warning": true },
+    { "id": "ACH_45", "phase": 3, "category": "online", "checkpoint": "coop-planning", "note": "带 3 个伙伴完成 5 个任务，需 4 人队伍。", "warning": true },
+    { "id": "ACH_47", "phase": 3, "category": "online", "checkpoint": "coop-planning", "note": "同一局联机里和固定伙伴完成 5 个任务。", "warning": false },
+    { "id": "ACH_48", "phase": 3, "category": "online", "checkpoint": "coop-planning", "note": "带至少 1 名队友完成 25 个任务，联机时顺带累计。", "warning": false },
+    { "id": "ACH_41", "phase": 3, "category": "online", "checkpoint": "coop-planning", "note": "加入另一个玩家的游戏，一行即可。", "warning": false },
+    { "id": "ACH_49", "phase": 3, "category": "online", "checkpoint": "coop-planning", "note": "联机状态下打任意一场竞技场。", "warning": false },
+    { "id": "ACH_57", "phase": 4, "category": "online", "checkpoint": "arena-setup", "note": "带至少 1 名队友撑过连续 30 波，要求和联机伙伴一起打。", "warning": true },
+
+    { "id": "ACH_50", "phase": 4, "category": "dlc", "checkpoint": "arena-setup", "note": "点燃 5 个敌人后用爆炸物击杀。注意顺序：先烧再炸。", "warning": false },
+    { "id": "ACH_51", "phase": 4, "category": "dlc", "checkpoint": "arena-setup", "note": "只用拳脚撑过 5 波，别带武器。", "warning": false },
+    { "id": "ACH_52", "phase": 4, "category": "dlc", "checkpoint": "arena-setup", "note": "单局内依次击杀普通感染体、自爆者、冲锋者、屠夫、漂浮者、行走者 6 类敌人。", "warning": false },
+    { "id": "ACH_53", "phase": 4, "category": "dlc", "checkpoint": "arena-setup", "note": "4 个竞技场各撑过 5 波，共 20 波。", "warning": false },
+    { "id": "ACH_54", "phase": 4, "category": "dlc", "checkpoint": "arena-setup", "note": "用模拟战斗控制模式撑 15 波，开打前先把设置切到 analog。", "warning": true },
+    { "id": "ACH_55", "phase": 4, "category": "dlc", "checkpoint": "four-characters", "note": "4 个角色各在竞技场撑 15 波，共 60 波，重复劳动大户。", "warning": true },
+    { "id": "ACH_56", "phase": 4, "category": "dlc", "checkpoint": "arena-setup", "note": "只用自定义武器撑过 10 波。", "warning": false },
+    { "id": "ACH_58", "phase": 4, "category": "dlc", "checkpoint": "arena-setup", "note": "撑过第 30 波，竞技场终点成就。", "warning": true },
+
+    { "id": "ACH_28", "phase": 3, "category": "grind", "checkpoint": "four-characters", "note": "4 个不同角色各通关第一章。第一章短，联机时轮流开角色最快。", "warning": true },
+    { "id": "ACH_34", "phase": 4, "category": "grind", "checkpoint": "arena-setup", "note": "升到 50 级。竞技场刷波时顺带升级，不必单独练。", "warning": false },
+    { "id": "ACH_31", "phase": 4, "category": "grind", "note": "累计完成 75 个任务。主线+支线大体够，联机重复任务也算。", "warning": false },
+    { "id": "ACH_21", "phase": 4, "category": "grind", "note": "用医疗包治疗自己 100 次。买便宜医疗包，掉一点血就补，别舍不得。", "warning": false },
+    { "id": "ACH_23", "phase": 4, "category": "grind", "note": "用大医疗包治疗 5% 或更低的伤。先把血打到只剩个位数再补，小心中途死掉。", "warning": false },
+    { "id": "ACH_37", "phase": 4, "category": "collectible", "note": "找到 60 个收集品（含蓝图）。主线路上顺手捡，联机/多角色共享计数。", "warning": false },
+    { "id": "ACH_38", "phase": 4, "category": "collectible", "note": "找到 120 个收集品。收集品与蓝图都算，联机路人局也算数，无需担心。", "warning": false },
+    { "id": "ACH_18", "phase": 4, "category": "collectible", "note": "探索整座岛屿（地图全开）。通关后自由探索阶段补。", "warning": false },
+    { "id": "ACH_16", "phase": 2, "category": "collectible", "note": "拾取 5 件卓越武器。主线宝箱与支线奖励里留意。", "warning": false },
+
+    { "id": "ACH_11", "phase": 2, "category": "grind", "note": "改装 25 把武器。改装后拆解也算次数，边玩边改即可。", "warning": false },
+    { "id": "ACH_42", "phase": 2, "category": "normal", "note": "改造一把自定义武器，主线第一次改装自动解锁。", "warning": false },
+    { "id": "ACH_39", "phase": 2, "category": "normal", "note": "造出火焰或闪电武器，改装台造一个即可。", "warning": false },
+    { "id": "ACH_6", "phase": 2, "category": "grind", "note": "用 10 种不同近战武器各杀一只丧尸。刻意换武器打。", "warning": false },
+    { "id": "ACH_7", "phase": 2, "category": "grind", "note": "用钝器杀 250 只丧尸。", "warning": false },
+    { "id": "ACH_8", "phase": 2, "category": "grind", "note": "用利刃杀 250 只丧尸。", "warning": false },
+    { "id": "ACH_9", "phase": 2, "category": "grind", "note": "用枪械杀 250 只丧尸。子弹紧张，放后期用霰弹枪刷。", "warning": false },
+    { "id": "ACH_29", "phase": 2, "category": "grind", "note": "用改装武器杀 250 只丧尸，改装后武器全程用即可。", "warning": false },
+    { "id": "ACH_10", "phase": 2, "category": "grind", "note": "用拳头杀 25 只丧尸。", "warning": false },
+    { "id": "ACH_1", "phase": 2, "category": "normal", "note": "一击杀 5 只感染体，找一个群体用燃烧瓶或爆炸武器。", "warning": false },
+    { "id": "ACH_2", "phase": 2, "category": "grind", "note": "用锤类武器不受伤连杀 15 只丧尸，找偏僻角落慢慢打。", "warning": false },
+    { "id": "ACH_3", "phase": 2, "category": "grind", "note": "杀 50 个人类敌人，主线后期人类据点够。", "warning": false },
+    { "id": "ACH_4", "phase": 2, "category": "normal", "note": "同时点燃 10 只丧尸。用燃烧瓶砸人群。", "warning": false },
+    { "id": "ACH_5", "phase": 2, "category": "normal", "note": "连续 10 次爆头击杀，中途不能打身体。", "warning": false },
+    { "id": "ACH_12", "phase": 2, "category": "grind", "note": "开车撞死 50 只丧尸。", "warning": false },
+    { "id": "ACH_13", "phase": 2, "category": "normal", "note": "用手雷炸死一只感染体。", "warning": false },
+    { "id": "ACH_14", "phase": 2, "category": "grind", "note": "累计开车 10 公里。", "warning": false },
+    { "id": "ACH_15", "phase": 2, "category": "grind", "note": "累计步行 20 公里，正常游玩就能达成。", "warning": false },
+    { "id": "ACH_17", "phase": 2, "category": "grind", "note": "切断 100 条肢体，用利刃武器砍手脚。", "warning": false },
+    { "id": "ACH_35", "phase": 2, "category": "normal", "note": "用手雷击杀自爆者（Suicider），看到它鼓气时扔。", "warning": false },
+    { "id": "ACH_43", "phase": 2, "category": "grind", "note": "用狂暴（Fury）攻击杀 100 个敌人，狂暴槽满了就用。", "warning": false },
+    { "id": "ACH_20", "phase": 2, "category": "normal", "note": "用冲撞技能撞死冲锋者（Ram）。先砍残血再撞。", "warning": false },
+    { "id": "ACH_19", "phase": 2, "category": "normal", "note": "用斧头击杀屠夫（Butcher）。", "warning": false },
+    { "id": "ACH_36", "phase": 2, "category": "normal", "note": "一脚踹开上锁的门。整个游戏第一脚就能拿到。", "warning": false },
+    { "id": "ACH_40", "phase": 2, "category": "normal", "note": "从丧尸包围中救下 5 个人，主线救援任务顺带完成。", "warning": false },
+    { "id": "ACH_32", "phase": 2, "category": "story", "note": "升到 10 级，主线自动达成。", "warning": false },
+    { "id": "ACH_33", "phase": 2, "category": "grind", "note": "升到 25 级，主线+支线可达。", "warning": false },
+    { "id": "ACH_24", "phase": 2, "category": "story", "note": "完成第一章。", "warning": false },
+    { "id": "ACH_25", "phase": 2, "category": "story", "note": "完成第二章。", "warning": false },
+    { "id": "ACH_26", "phase": 2, "category": "story", "note": "完成第三章。", "warning": false },
+    { "id": "ACH_27", "phase": 2, "category": "story", "note": "完成第四章，主线通关。", "warning": false }
+  ]
+}

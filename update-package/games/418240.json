@@ -1,0 +1,407 @@
+{
+  "appid": "418240",
+  "name": "Shadow Tactics: Blades of the Shogun",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "35-50（每关至少打两遍拿徽章，速通徽章另需熟悉地图；主机版普遍报 50h）",
+    "difficulty": 6,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=818387583",
+    "updatedAt": "2026-12-14",
+    "summary": "44 个成就、有关卡选择、没有永久错过点——漏了随时能重打那一关，所以本作真正的门槛不是「错过」而是「重复劳动」：Complete Mastery 要收齐全作 117 枚徽章（每关 9 枚），互斥徽章和不杀/杀光之类的相反条件逼你每关至少打两遍，速通徽章还带限时。最少 2 周目只是理论下限，实际是「每关 2-3 遍」。三个最该提前知道的点：①徽章在初学者难度拿不到，最高难度徽章每关独立结算；②速通计时在读档后不会正确重置，失败要先退回主菜单再读档（也有存档骗计时的偏方）；③16 个开发者散在各关，鼠标悬停显示名字而非「守卫/武士」的就是，杀掉后即永久记录，读档不丢。数字类（1000 杀、750 藏尸、500 米跑）跨关累计，靠重玩定点刷。中文成就名是机翻，「增速」其实是取回装备、「潜入」其实是藏马车，别被误导。"
+  },
+  "checkpoints": [
+    {
+      "id": "badges-117",
+      "severity": "caution",
+      "name": "117 枚徽章 · 互斥条件与速通计时",
+      "warning": "Complete Mastery 要求收齐全作 117 枚徽章，13 关每关 9 枚。徽章之间大量互斥（不杀任何人 vs 杀光敌人、走北门 vs 走南门、下毒杀 Yabu vs 狙杀 vs 手雷），一遍绝对拿不全，每关至少两遍。速通徽章每关都有时限（最终关 30 分钟），失败读档时计时器不清零：打了 3 分钟存档、再走 30 秒失误，直接读档会带着 3 分 30 秒继续；必须先退回主菜单再载入，计时才会回到存档时的 3 分钟。另外初学者难度完全不结算徽章，只有最高难度徽章需要在困难/最高难度打，其余普通难度即可。",
+      "beforeAchievements": [
+        "CompleteMastery"
+      ],
+      "action": "每关第一遍照攻略尽量多拿徽章，同时把互斥的留到第二遍；徽章一旦解锁永久保留，读档不丢，所以互斥项可以存档→做完→读档→做另一边。速通失误先退回主菜单再读档，别在游戏内直接读。关卡日志（默认 B 键）里徽章变红说明本遍已失败，读灰色时的存档或重开该关。想省事可用广为流传的存档骗计时法：开局存一份 1-2 秒的档，打到时限前再存一份，重开关卡→读第一份→读第二份，计时会回到 1-2 秒。"
+    },
+    {
+      "id": "mimimi-16",
+      "severity": "caution",
+      "name": "16 位开发者 · 跨关逐个击杀",
+      "warning": "Mimimi 成就要杀光藏在地图里的 16 位开发者。每关至少一位，第 4、11、13 关各两位。识别方法：鼠标悬停在人物身上，显示的是名字而不是「守卫/斗笠/武士」，就是开发者。好消息是杀掉即永久记录，之后死亡或读档都不会丢，所以不用一遍把 16 个全杀完。",
+      "beforeAchievements": [
+        "Mimimi"
+      ],
+      "action": "每次进关先把已知的开发者位置对照攻略清掉，尤其是第 4、11、13 关别漏掉第二位。第 13 关的两位分别是岩石旁的一人和射击场练枪的狙击手之一（后者同时也是「割喉者」彩蛋里可致盲的枪手）。"
+    },
+    {
+      "id": "level-only",
+      "severity": "caution",
+      "name": "关卡唯一机会 ·  chickens / 五影 / 主公结局",
+      "warning": "有几条成就只在特定关卡能拿，过后必须选关重打：Chicken Dinner 要在一关内杀 11 只鸡，只有第 6 关养鸡数量够；Five Shadows 要在影子模式里让 5 名角色同时执行动作，只有全员到齐的第 9 关可以；Time Paradox 要在第 6 关提前杀死乙事将军，任务会因此失败但成就照给。最终关的 Noboru（复仇杀死主公）与 Undeserved Honor（等他切腹）是互斥的两种结局，一遍只能拿一个。",
+      "beforeAchievements": [
+        "ChickenDinner",
+        "FiveShadows",
+        "TimeParadox",
+        "Noboru",
+        "UndeservedHonor"
+      ],
+      "action": "第 6 关用友希陷阱杀满 11 只鸡；第 9 关影子模式给 5 人同时下移动指令即可，不必真杀人；第 6 关想拿 Time Paradox 就先存个档，提前做掉将军让任务失败，读完成就再读档正常推进。最终关先存档，一遍在过场后立刻杀死 Noboru 拿 Noboru，读档后另一遍什么也不做等 10 秒让他自杀拿 Undeserved Honor（把他扔水里也能解锁后者，并同时拿一枚徽章）。"
+    },
+    {
+      "id": "gear-conflict",
+      "severity": "caution",
+      "name": "第 10 关 · 取回 9 件装备的互斥徽章",
+      "warning": "Gear up 中文机翻成「增速」，实际是第 10 关第二次拜访鹤山时取回全部 9 件装备，其中几件要到关卡最后一段才能拿到。同一关还有一枚完全相反的徽章：一件装备都不拿。两者互斥，必须靠读档或重打分两遍完成。同关的 Stoned 是开局用隼人躲在草丛里扔石头，把守卫引进牢房；这关越狱还有另一条 Takuma 配友希的路线，别走错。",
+      "beforeAchievements": [
+        "GearUp",
+        "Stoned"
+      ],
+      "action": "第 10 关开局先存档：第一遍用隼人石头引守卫进牢房拿 Stoned；取装备时留意最后一段还有几件，集齐 9 件跳 Gear up。想补「一件不拿」徽章就回到进关存档，全程不碰装备再打一遍。"
+    },
+    {
+      "id": "counters",
+      "severity": "caution",
+      "name": "累计数字 · 1000 杀 / 750 藏尸 / 500 米",
+      "warning": "Genin 杀 500 守卫、Chunin 杀 1000 守卫、Jonin 杀 50 武士、Thorough 藏 250 具尸体、Meticulous 藏 750 具尸体、Mercyful 打晕 250 人、TanukiTime 带熊跑 500 米，全部跨关累计。一遍通关通常拿不满 750 藏尸和 1000 杀，但都可以选关重打刷。武士数在武士多的关卡刷得快（第 8 关最多），有无限在场的关卡他可以直接处理武士，不过第 1、10 关没有无限。中文描述把打晕写成「慈悲」，别误以为是别的操作。",
+      "beforeAchievements": [
+        "Genin",
+        "Chunin",
+        "Jonin",
+        "Thorough",
+        "Meticulous",
+        "Mercyful",
+        "TanukiTime"
+      ],
+      "action": "别为了数字在第一遍清图，会拖慢徽章进度。通关后选关定点刷：杀人数挑守卫密集的关反复重开，藏尸优先丢进井和木桶（既不占地方又不算杀），武士去第 8 关或任何有无限的关。所有这些数字都是账号累计，读档不会倒扣。"
+    },
+    {
+      "id": "hidden-triggers",
+      "severity": "info",
+      "name": "无提示交互点与彩蛋时机",
+      "warning": "有三条成就的触发点不亮图标、不看攻略几乎找不到：Release the Kraken 是第 4 关（不是第 10 关）让无限把三块石头搬到指定位置升起秘密神像，建议先清空区域再动手；Praise the Shogun 是第 12 关在某处即使没有高亮也能用刀，砍出篝火后按 Ctrl 点燃；When Cut Across the Neck 是最终关彩蛋，要上到房顶等主公巡视射击场，在武士喊「Fire」之前用爱子的致盲粉撒中一名枪手，让他打偏射死主公，他临死会念出 1980 年电影《Shogun Assassin》的台词。",
+      "beforeAchievements": [
+        "ReleaseTheKraken",
+        "PraiseTheShogun",
+        "WhenCutAcrossTheNeck"
+      ],
+      "action": "这三关进关前先把图文攻略的位置截图备好。第 4 关搬石头前先清场，免得被守卫打断；第 12 关在没有热点的地方也大胆试刀；最终关彩蛋要卡喊话前的瞬间撒粉，失败就读档重来，不影响其他成就。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "首周目 · 主线与顺手操作",
+      "goal": "推完 13 关剧情，顺手做掉沿途的一次性操作成就；不必为徽章反复读档，先看懂关卡再说。"
+    },
+    {
+      "id": 2,
+      "name": "二周目 · 徽章与互斥路线",
+      "goal": "每关重打补齐互斥徽章与关卡唯一成就，向 117 枚徽章和 16 位开发者推进。"
+    },
+    {
+      "id": 3,
+      "name": "收尾 · 累计数字与隐藏彩蛋",
+      "goal": "选关定点刷满跨关计数，处理三个无提示交互点和最终关彩蛋。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "AThiefsBeginning",
+      "phase": 1,
+      "category": "story",
+      "note": "第 3 关主线偷文件，让友希扒窃任意一人即可自动解锁。"
+    },
+    {
+      "id": "RescueTakuma",
+      "phase": 1,
+      "category": "story",
+      "note": "第 4 关主线，帮琢磨逃离鹤山。"
+    },
+    {
+      "id": "Yabu",
+      "phase": 1,
+      "category": "story",
+      "note": "第 5 关主线，在雅布宅邸杀死雅布。本关至少三种杀法（茶里下毒 / 琢磨狙击 / 手雷），对应不同徽章。"
+    },
+    {
+      "id": "MugenUnchained",
+      "phase": 1,
+      "category": "story",
+      "note": "第 7 关主线，在菅沼村救出无限。"
+    },
+    {
+      "id": "Okkoto",
+      "phase": 1,
+      "category": "story",
+      "note": "第 8 关主线，终结乙事将军的叛乱。想同时拿「老派作风」就在剧情前先摆好炸药桶。"
+    },
+    {
+      "id": "Noboru",
+      "phase": 2,
+      "category": "missable",
+      "note": "最终第 13 关，过场后要在主公切腹前亲手杀死他才算「复仇」。这和「不应得的荣誉」（等他自杀）互斥，必须存档分两遍做。",
+      "warning": true,
+      "checkpoint": "level-only"
+    },
+    {
+      "id": "WarriorBarrel",
+      "phase": 1,
+      "category": "normal",
+      "note": "第 1 关就能拿：抱着炸药桶时故意中弹。先存档，抱桶跑到敌人跟前送死即可。"
+    },
+    {
+      "id": "OldMan",
+      "phase": 1,
+      "category": "normal",
+      "note": "第 1 关大阪城，用隼人的抓钩爬上琢磨所在的塔楼拜访他。"
+    },
+    {
+      "id": "NoGimmicks",
+      "phase": 1,
+      "category": "normal",
+      "note": "第 1 关救无限时，用隼人的石头引开 3 名守卫，不要用木板。"
+    },
+    {
+      "id": "HappyPlanning",
+      "phase": 1,
+      "category": "normal",
+      "note": "第 1 关，等第 3 名守卫去汇报后放下橹山悬挂的木板，一次砸死 3 人。"
+    },
+    {
+      "id": "TheCave",
+      "phase": 1,
+      "category": "normal",
+      "note": "第 2 关遇到友希后往左走，山洞里有个微笑生物，靠近互动。"
+    },
+    {
+      "id": "HappyLittleAccidents",
+      "phase": 1,
+      "category": "normal",
+      "note": "第 2 关中山道制造 3 起事故：牛撞死军官、石头砸死守卫、马车压死左上角两人。"
+    },
+    {
+      "id": "StonedOx",
+      "phase": 1,
+      "category": "normal",
+      "note": "第 2 关，有个守卫正好站在牛后面，用隼人扔石头惊牛把他撞死。"
+    },
+    {
+      "id": "Rollin",
+      "phase": 1,
+      "category": "normal",
+      "note": "第 3 关藏进今井镇的马车里。中文机翻成「潜入」，实际是躲马车。"
+    },
+    {
+      "id": "IceIceYuki",
+      "phase": 1,
+      "category": "normal",
+      "note": "第 3 关有处冰柱，武士会在下面停几秒，从房顶按 Ctrl 让友希推冰柱砸死他。"
+    },
+    {
+      "id": "Disguised",
+      "phase": 1,
+      "category": "story",
+      "note": "让爱子穿上伪装即可，正常流程几乎自动解锁。"
+    },
+    {
+      "id": "FlyingRocks",
+      "phase": 1,
+      "category": "normal",
+      "note": "第 4 关石头很多，用无限抓石头砸死一名守卫。"
+    },
+    {
+      "id": "ReleaseTheKraken",
+      "phase": 3,
+      "category": "normal",
+      "note": "第 4 关（不是第 10 关）的隐藏神像：切无限，把三块石头依次搬到指定位置，秘密神像升起。全程无高亮提示，建议先清场再搬，免得被打断。",
+      "warning": true,
+      "checkpoint": "hidden-triggers"
+    },
+    {
+      "id": "TimeParadox",
+      "phase": 2,
+      "category": "missable",
+      "note": "第 6 关在飞驒村提前杀死乙事将军。任务会因此失败，但成就照常解锁；先存档，拿完读档正常推进。",
+      "warning": true,
+      "checkpoint": "level-only"
+    },
+    {
+      "id": "WinnerWinner",
+      "phase": 3,
+      "category": "collectible",
+      "note": "杀死一只鸡。第 6、9 关都有鸡，用友希的陷阱杀即可。中文机翻成「大吉大利」。"
+    },
+    {
+      "id": "ChickenDinner",
+      "phase": 2,
+      "category": "collectible",
+      "note": "一关内杀死 11 只鸡。只有第 6 关养鸡数量够，用友希陷阱逐只处理。"
+    },
+    {
+      "id": "Warzone",
+      "phase": 1,
+      "category": "normal",
+      "note": "在有战区或射击场的关卡内开枪击中敌人即可，用琢磨的手枪最方便；最终关的射击场就是一处。"
+    },
+    {
+      "id": "TheOldWay",
+      "phase": 1,
+      "category": "normal",
+      "note": "第 8 关用炸药桶杀死乙事将军。剧情触发前先摆好桶，过场后立刻用琢磨射击引爆，还能同时拿到 10 秒内杀死将军的徽章。"
+    },
+    {
+      "id": "Prisoners",
+      "phase": 1,
+      "category": "normal",
+      "note": "第 8 关金泽城，释放地图右上角的囚犯。"
+    },
+    {
+      "id": "TheEnd",
+      "phase": 1,
+      "category": "normal",
+      "note": "第 9 关影大人巢穴，用琢磨射中影大人。开局调整站位就能打到，但剧情仍要进帐篷触发。"
+    },
+    {
+      "id": "FiveShadows",
+      "phase": 2,
+      "category": "missable",
+      "note": "让 5 名角色在同一个计划中各执行一个动作。只有全员到齐的第 9 关能拿；影子模式下给 5 人同时下一个移动指令就算，不必真杀人。",
+      "warning": true,
+      "checkpoint": "level-only"
+    },
+    {
+      "id": "GearUp",
+      "phase": 2,
+      "category": "collectible",
+      "note": "第 10 关第二次拜访鹤山时取回全部 9 件装备，有几件到关卡最后一段才出现。中文机翻成「增速」，实际是取回装备；同关还有「一件都不拿」的互斥徽章，需读档分两遍。",
+      "warning": true,
+      "checkpoint": "gear-conflict"
+    },
+    {
+      "id": "Stoned",
+      "phase": 2,
+      "category": "normal",
+      "note": "第 10 关开局，用隼人躲在草丛里朝牢房外守卫扔石头，他会进来查看。这关另一条越狱路线是琢磨配友希，别走错。",
+      "warning": true,
+      "checkpoint": "gear-conflict"
+    },
+    {
+      "id": "StillRollin",
+      "phase": 1,
+      "category": "normal",
+      "note": "第 12 关上路妙义山口时藏进左边的马车。中途记得下车，否则会被武士发现。"
+    },
+    {
+      "id": "HighFiveTheMoon",
+      "phase": 1,
+      "category": "normal",
+      "note": "第 12 关，用隼人/友希/无限任一能爬墙的角色登上小庙宝塔顶，那里也是全图最高点，同时能拿一枚徽章。"
+    },
+    {
+      "id": "PraiseTheShogun",
+      "phase": 3,
+      "category": "normal",
+      "note": "第 12 关到指定位置后，即使没有高亮热点也能用刀，砍出篝火再按 Ctrl 点燃。位置不看攻略基本找不到。",
+      "warning": true,
+      "checkpoint": "hidden-triggers"
+    },
+    {
+      "id": "UndeservedHonor",
+      "phase": 2,
+      "category": "missable",
+      "note": "最终关让主公 Noboru 自己切腹：过场后什么也不做等 10 秒即可。把他扔水里也能解锁，并同时拿到一枚徽章。与「Noboru 复仇」互斥，需存档分两遍。",
+      "warning": true,
+      "checkpoint": "level-only"
+    },
+    {
+      "id": "AtheistOx",
+      "phase": 1,
+      "category": "normal",
+      "note": "骏府城那关，对牛扔石头让它踢中雕像即可。位置需要先对照攻略确认。"
+    },
+    {
+      "id": "WhenCutAcrossTheNeck",
+      "phase": 3,
+      "category": "normal",
+      "note": "最终关彩蛋：上房顶等主公巡视射击场，武士喊命令后、喊「Fire」之前，用爱子的致盲粉撒中一名枪手，让他打偏射死主公，他会念出电影《Shogun Assassin》的台词。",
+      "warning": true,
+      "checkpoint": "hidden-triggers"
+    },
+    {
+      "id": "ItsRainingMen",
+      "phase": 1,
+      "category": "normal",
+      "note": "用无限把一个打晕的守卫扔向另一个守卫。任何有无限的关卡都能做，站在高处往下丢最顺手。"
+    },
+    {
+      "id": "Mimimi",
+      "phase": 2,
+      "category": "collectible",
+      "note": "杀死藏在 13 关地图里的 16 位开发者。每关至少一位，第 4、11、13 关各两位；鼠标悬停显示名字而非兵种的就是。杀掉即永久记录，死亡或读档都不丢。",
+      "warning": true,
+      "checkpoint": "mimimi-16"
+    },
+    {
+      "id": "CompleteMastery",
+      "phase": 2,
+      "category": "collectible",
+      "note": "收齐全作 117 枚徽章（13 关 × 9 枚）。徽章大量互斥，每关至少两遍；速通徽章有时限且读档不清计时，失败要先退回主菜单。初学者难度不结算徽章。这是全作最耗时的一项。",
+      "warning": true,
+      "checkpoint": "badges-117"
+    },
+    {
+      "id": "Genin",
+      "phase": 3,
+      "category": "grind",
+      "note": "累计杀死 500 名守卫，跨关统计。喜欢清图的话首周目就能接近，不够就选关定点刷。",
+      "warning": true,
+      "checkpoint": "counters"
+    },
+    {
+      "id": "Chunin",
+      "phase": 3,
+      "category": "grind",
+      "note": "累计杀死 1000 名守卫。拿 Genin 时通常会顺带推进，差得多就挑守卫密集的关卡反复重开刷。",
+      "warning": true,
+      "checkpoint": "counters"
+    },
+    {
+      "id": "Jonin",
+      "phase": 3,
+      "category": "grind",
+      "note": "累计杀死 50 名武士。武士多的关卡更快，第 8 关最多；有无限在场时他可以直接处理武士，第 1、10 关没有无限。",
+      "warning": true,
+      "checkpoint": "counters"
+    },
+    {
+      "id": "Thorough",
+      "phase": 3,
+      "category": "grind",
+      "note": "累计藏匿 250 具尸体。藏进井或木桶最省地方，且不破坏不杀徽章。",
+      "warning": true,
+      "checkpoint": "counters"
+    },
+    {
+      "id": "Meticulous",
+      "phase": 3,
+      "category": "grind",
+      "note": "累计藏匿 750 具尸体，一遍通关通常不够。选关重打时优先用井和木桶批量处理，读档不会倒扣计数。",
+      "warning": true,
+      "checkpoint": "counters"
+    },
+    {
+      "id": "Mercyful",
+      "phase": 3,
+      "category": "grind",
+      "note": "累计打晕 250 名守卫或武士，玩非致命风格很容易到手。中文机翻成「慈悲」，实际就是打晕人数。",
+      "warning": true,
+      "checkpoint": "counters"
+    },
+    {
+      "id": "TanukiTime",
+      "phase": 3,
+      "category": "grind",
+      "note": "带着熊跑满 500 米，跨关累计。常用熊的话首周目基本自动解锁。"
+    }
+  ]
+}

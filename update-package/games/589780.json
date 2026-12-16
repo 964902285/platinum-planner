@@ -1,0 +1,277 @@
+{
+  "appid": "589780",
+  "name": "红弦俱乐部",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "5-7（单遍约 3h，共 2 遍）",
+    "difficulty": 3,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": false,
+    "source": "https://cowlevel.net/article/1943219",
+    "updatedAt": "2026-12-11",
+    "summary": "线性赛博朋克叙事冒险，**无章节选择、无通关后自由探索**——任何遗漏都只能整局重开，且几乎全部 19 个成就都属于「错过即重开」的类型，必须严格照攻略走。全白金**最少 2 周目**，根源是 Ariadne 葬礼上的互斥选择：继承「知识」拿 Digital Heir（并顺带拿 Brainwashing），继承「决心」拿 I'll never walk alone，两者不可兼得。周目 1 走知识线，按攻略拿齐其余所有成就；周目 2 重开选决心线直奔终点补最后一个。最容易翻车的四个点：① Numen——从第一杯到最后一杯调酒全程不能洒出一滴，手抖一下整局作废；② 陶艺工坊要把全部 10 种植入体都做出来再离开，出去就回不来；③ Edgar 登场前必须攒齐 Donovan 记事本全部 7 个目标，并通过 Naima / Larissa / Brandeis 三个渠道都联系到 Edgar，结算后再补就得重开；④ Office 56 开头先拨两个隐藏电话（987-654-321 触发自毁 / 555-292-257 看真相）再开始收集 7 个声音。关键节点（陶艺结束、各调酒段前、葬礼选择前、Office 56 前）建议手动备份存档，洒了或选错可立刻读档，避免白跑。"
+  },
+  "checkpoints": [
+    {
+      "id": "no-spill",
+      "severity": "critical",
+      "name": "Numen · 全程调酒零洒漏（从第一杯到最后一杯）",
+      "warning": "「Numen」要求从序章第一杯酒开始，到游戏结束，倒酒和调酒全程不洒出一滴。这是贯穿整局的硬约束——任何一杯手抖洒漏，本局就永久拿不到该成就，只能整局重开。",
+      "beforeAchievements": [
+        "TRSC_ACH_SPILLAGE"
+      ],
+      "action": "倒酒时按住酒瓶缓慢、平稳地左右移动鼠标；调酒（blender）上下晃动时幅度别太大。每做完一杯确认没洒再继续。在陶艺结束、各调酒客人到来前都手动备份一次存档，洒了立刻读档，不要抱侥幸。"
+    },
+    {
+      "id": "ariadne-choice",
+      "severity": "critical",
+      "name": "Ariadne 葬礼 · 继承「知识」还是「决心」（互斥，锁死整局）",
+      "warning": "葬礼上只能二选一：继承 Ariadne 的「知识」或「决心」。这个选择直接决定本局能拿到的成就——知识线解锁 Digital Heir，决心线解锁 I'll never walk alone，两者不可在同一周目兼得。选错想补另一路线，必须从头重开整局。",
+      "beforeAchievements": [
+        "TRSC_ACH_ARIADNE_KNOWLEDGE",
+        "TRSC_ACH_ARIADNE_DETERMINATION",
+        "TRSC_ACH_CHILL_PULSE"
+      ],
+      "action": "周目 1 选「知识」：桥上可用知识向 Johanna 解释植入体（Digital Heir），她跳桥时选 Chill Pulse（Brainwashing），两条一起拿。周目 2 重开选「决心」：直奔终局，上传病毒后电话响起，不挂、选「使用 Ariadne 的决心」拿 I'll never walk alone。"
+    },
+    {
+      "id": "pottery-all",
+      "severity": "critical",
+      "name": "陶艺工坊 · 做满全部 10 种植入体再离开",
+      "warning": "「Creative Sentience」要求在 Akara-184 陶艺段把全部 10 种植入体都加工出来（剧情解锁的前 7 种 + Ariadne 苏醒后解锁的后 3 种）。陶艺段是一次性的，离开手术室后再也回不来——少做一种就只能整局重开。",
+      "beforeAchievements": [
+        "TRSC_ACH_POTTERY_ALL"
+      ],
+      "action": "前 3 个客人装完所需模块后，用蓝电脑 + 车床把剩余 4 种也各做一遍；Ariadne 苏醒、新解锁 3 种后，也各做一遍再推进。离开手术室前确认 10 种都做过。"
+    },
+    {
+      "id": "intel-chain",
+      "severity": "caution",
+      "name": "情报收集链 · 记事本全目标 + 三渠道联系 Edgar（Edgar 登场时结算）",
+      "warning": "「Information Broker」（记事本 7 个目标全完成）和「Player Ex Machina」（通过 Naima / Larissa / Brandeis 三个渠道都联系到 Edgar）都在调酒阶段累积、Edgar 登场时一次性结算。只要漏一个对话选项，结算后再想补就得整局重开。",
+      "beforeAchievements": [
+        "TRSC_ACH_ALL_OBJECTIVES",
+        "TRSC_ACH_PLAYER_MACHINA"
+      ],
+      "action": "严格照攻略走：Diana 给 Sympathy 酒问 SPW、给 Fear 酒问 CEO/Edgar；Naima 给 Ambition 问合法性、给 Stress（+ 失忆药）问 Edgar 并请求见面、套出 Johanna 下落；Larissa 给 Lust 问 Akara 营销点子（触发联系 Edgar）、给 Euphoria 问执行时间；并让 Brandeis 去找 MNA 主管。Edgar 到场时若记事本 7 项全勾、三渠道齐了即跳两个成就。"
+    },
+    {
+      "id": "irving-unlock",
+      "severity": "caution",
+      "name": "Irving 段 · Larissa 问答全对才解锁，猜龄 19 + 赢转盘",
+      "warning": "「Marketing Director」（Larissa 问答全对）不只是成就本身——答对 ≥7 题才会触发 Irving 登场，从而能拿「Underage Drinking」（猜年龄）和「Brought a cocktail to a gun fight」（赢俄罗斯转盘）。问答错了或 Irving 段选错，本局这三个成就一起漏。",
+      "beforeAchievements": [
+        "TRSC_ACH_LARISSA_PERFECT_SCORE",
+        "TRSC_ACH_IRVING_GUESSED",
+        "TRSC_ACH_RUSSIAN_WON"
+      ],
+      "action": "Larissa 问答答案：Marketing / No / Yes / She doesn't give a fuck / Herself / Lust / Tequila / Yes / Yes, only because the marketing campaign would be ruined / 任意。Irving 进来后问「喝酒合法吗」选 19 岁；俄罗斯转盘一直选让他开枪（最后一个选项）直到他射自己。"
+    },
+    {
+      "id": "office-phones",
+      "severity": "caution",
+      "name": "Office 56 开头 · 先拨两个隐藏电话再收集声音",
+      "warning": "「Honey pot」（Edgar 自毁，拨 987-654-321）和「Basic Input/Output System」（世界真相，拨 555-292-257）都在 Office 56 刚进入、开始收集声音之前。一忙起来很容易直接推进剧情忘掉拨号，漏了就要重打到这里。",
+      "beforeAchievements": [
+        "TRSC_ACH_HONEY_POT",
+        "TRSC_ACH_THE_SECRET"
+      ],
+      "action": "进入 Office 56 后、干任何正事之前：先拨 987-654-321（用 Brandeis 的声音回应）触发 Honey pot；再拨 555-292-257，一路走到最右看真跳 Basic Input/Output System。两个拿到后再开始收集声音。"
+    },
+    {
+      "id": "voices-homework",
+      "severity": "caution",
+      "name": "Office 56 · 收集 7 个声音 + 让 Donovan 直接给 Radhika 资料",
+      "warning": "「Digital Ventriloquist」（7 个声音）是一长串电话链，漏一个就凑不齐；「Did my homework」有前置——必须在 Edgar 段就问到 CEO 信息（完成记事本「CEO 是谁」目标），Office 56 里 Donovan 才会直接给 Radhika 资料、跳过手工 profiling。前置没做的话这条本局作废。",
+      "beforeAchievements": [
+        "TRSC_ACH_ALL_VOICES",
+        "TRSC_ACH_SKIP_PROFILING"
+      ],
+      "action": "Edgar 段务必先问出 CEO（见 intel-chain）。Office 56 按电话链逐个获取声音：HR→Adrian→Francis→Diana→Naima→Edgar，共 7 个（HR 和 CTO 不用收集），建议先拿到 Edgar 的声音方便办事；需要 Radhika 资料时点 Donovan 头像让他伪造，跳 Did my homework。"
+    },
+    {
+      "id": "two-playthroughs",
+      "severity": "info",
+      "name": "开坑规划 · 最少 2 周目，别指望一遍白金",
+      "warning": "Ariadne 葬礼的「知识 / 决心」二选一互斥，导致 Digital Heir 和 I'll never walk alone 不可能同一周目拿到，所以最少 2 周目。盲跑一遍想全收几乎必然漏，且无法回头补。",
+      "beforeAchievements": [
+        "TRSC_ACH_ARIADNE_KNOWLEDGE",
+        "TRSC_ACH_ARIADNE_DETERMINATION"
+      ],
+      "action": "周目 1 选「知识」线，照攻略拿齐除 I'll never walk alone 外的全部 18 个成就；周目 2 重开选「决心」线，快速推到终局补最后 1 个。"
+    },
+    {
+      "id": "no-chapter-select",
+      "severity": "info",
+      "name": "无章节选择 · 关键节点手动备份存档",
+      "warning": "本作没有章节选择、通关后也不能回头自由探索，任何在某段漏掉的成就都只能整局重开。虽然有手动存档，但记事本目标计数有已知 bug（覆盖存档后计数不刷新），别指望靠读档反复横跳。",
+      "beforeAchievements": [
+        "TRSC_ACH_SPILLAGE",
+        "TRSC_ACH_POTTERY_ALL"
+      ],
+      "action": "在陶艺段结束前、每位调酒客人到来前、Ariadne 葬礼选择前、进入 Office 56 前各备份一次存档。洒了酒、选错对话、漏拨号就立刻读对应节点的档，比整局重打省得多。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 序章与陶艺工坊",
+      "goal": "序章翻开记事本照片；Akara-184 陶艺段把全部 10 种植入体都做出来（前 7 + 后 3），离开手术室前确认。全程调酒注意零洒漏。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 红弦酒吧情报战（周目 1 走知识线）",
+      "goal": "按攻略给 Diana / Naima / Larissa 调酒套话，三套问答全对，触发 Irving（猜 19、赢转盘）和 Edgar 登场；攒齐记事本 7 目标 + 三渠道联系 Edgar，调酒全程不洒。Ariadne 葬礼选「知识」。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 桥 / Office 56 / 终局（+ 周目 2 决心线补完）",
+      "goal": "桥上用知识解释植入体并选 Chill Pulse；进入 Office 56 先拨两个隐藏电话，再收集 7 声音、让 Donovan 给 Radhika 资料，上传病毒通关。周目 2 重开选「决心」，终局电话响起时用决心恢复神志，补最后一个成就。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "TRSC_ACH_THE_PHOTO",
+      "phase": 1,
+      "category": "missable",
+      "note": "序章 Donovan 第一次调酒时，翻开记事本底部露出来的照片点一下。一进酒吧先做这个。"
+    },
+    {
+      "id": "TRSC_ACH_POTTERY_ALL",
+      "phase": 1,
+      "category": "missable",
+      "note": "Akara-184 陶艺段：把全部 10 种植入体都加工一遍（剧情解锁的前 7 种 + Ariadne 苏醒后解锁的后 3 种），再离开手术室。出去就回不来。",
+      "warning": true,
+      "checkpoint": "pottery-all"
+    },
+    {
+      "id": "TRSC_ACH_SPILLAGE",
+      "phase": 2,
+      "category": "missable",
+      "note": "从序章第一杯到最后一杯，倒酒 / 调酒全程不洒出一滴。鼠标稳住，每杯确认没洒再继续；洒了立刻读档。",
+      "warning": true,
+      "checkpoint": "no-spill"
+    },
+    {
+      "id": "TRSC_ACH_DIANA_PERFECT_SCORE",
+      "phase": 2,
+      "category": "missable",
+      "note": "Diana 段后 Akara 问答 10 题全对。需先从 Diana 处问到 Edgar，第 6 题选项才会出现。答案：Yes / No / Yes / No / No / Dr. Edgar Coldstream / Bourbon / I don't think so / Supercontinent Ltd. / 任意。"
+    },
+    {
+      "id": "TRSC_ACH_NAIMA_PERFECT_SCORE",
+      "phase": 2,
+      "category": "missable",
+      "note": "Naima 段后 Akara 问答全对。答案：No / To find Johanna Sephtis / Yes / No / Yes / No / Yes / No / No / 任意。答对 ≥7 题给失忆药（可重复问同一客人）。"
+    },
+    {
+      "id": "TRSC_ACH_LARISSA_PERFECT_SCORE",
+      "phase": 2,
+      "category": "missable",
+      "note": "Larissa 段后 Akara 问答全对；答对 ≥7 才解锁 Irving 段。答案：Marketing / No / Yes / She doesn't give a fuck / Herself / Lust / Tequila / Yes / Yes, only because the marketing campaign would be ruined / 任意。",
+      "warning": true,
+      "checkpoint": "irving-unlock"
+    },
+    {
+      "id": "TRSC_ACH_IRVING_GUESSED",
+      "phase": 2,
+      "category": "missable",
+      "note": "Irving 段：问他「喝酒合法吗」，选年龄 19。需先答对 ≥7 道 Larissa 问答才会触发 Irving 登场。",
+      "warning": true,
+      "checkpoint": "irving-unlock"
+    },
+    {
+      "id": "TRSC_ACH_RUSSIAN_WON",
+      "phase": 2,
+      "category": "missable",
+      "note": "俄罗斯转盘：一直选让 Irving 开枪的那个选项（最后一个），直到他射自己获胜。",
+      "warning": true,
+      "checkpoint": "irving-unlock"
+    },
+    {
+      "id": "TRSC_ACH_PLAYER_MACHINA",
+      "phase": 2,
+      "category": "missable",
+      "note": "通过 Naima、Larissa、Brandeis 三个渠道都联系到 Edgar：Diana 处先问到 Edgar 解锁选项；给 Larissa Lust 酒问 Akara 营销点子；让 Brandeis 去找 MNA 主管。Edgar 登场时结算。",
+      "warning": true,
+      "checkpoint": "intel-chain"
+    },
+    {
+      "id": "TRSC_ACH_PINK_TEQUILA",
+      "phase": 2,
+      "category": "missable",
+      "note": "Edgar 段：先从 Naima（Stress 酒）处问到 Pink Tequila；Edgar 到场后混合 Red Secret + Blue Whisper + 绿 Absinthe，把情绪圈右移触发隐藏情绪。调酒颜色偏玄学，多试几次。"
+    },
+    {
+      "id": "TRSC_ACH_ALL_OBJECTIVES",
+      "phase": 2,
+      "category": "missable",
+      "note": "完成 Donovan 记事本全部 7 个目标（SPW 是什么 / MNA / 何时执行 / Akara 角色 / 超陆为何这么做 / 是否合法 / CEO 是谁），在各调酒段命中对应对话，Edgar 段结算。详见 intel-chain 检查点。",
+      "warning": true,
+      "checkpoint": "intel-chain"
+    },
+    {
+      "id": "TRSC_ACH_ARIADNE_KNOWLEDGE",
+      "phase": 3,
+      "category": "missable",
+      "note": "【周目 1 知识线专属】桥上选「用 Ariadne 的知识向 Johanna 解释植入体」。需在葬礼继承知识。",
+      "warning": true,
+      "checkpoint": "ariadne-choice"
+    },
+    {
+      "id": "TRSC_ACH_CHILL_PULSE",
+      "phase": 3,
+      "category": "missable",
+      "note": "桥上给 Johanna 装非 Punk 的零件，她要跳桥时选「Chill Pulse (100% loaded)」。知识线或决心线都可拿，周目 1 顺便做。",
+      "warning": true,
+      "checkpoint": "ariadne-choice"
+    },
+    {
+      "id": "TRSC_ACH_ARIADNE_DETERMINATION",
+      "phase": 3,
+      "category": "missable",
+      "note": "【周目 2 决心线专属】终局 Office 56 上传病毒后电话响起，别挂，选「使用 Ariadne 的决心」恢复神志。需在葬礼继承决心。",
+      "warning": true,
+      "checkpoint": "ariadne-choice"
+    },
+    {
+      "id": "TRSC_ACH_SKIP_PROFILING",
+      "phase": 3,
+      "category": "missable",
+      "note": "需在 Edgar 段先问到 CEO 信息（完成记事本「CEO 是谁」），Office 56 需要 Radhika 资料时打电话给 Donovan，他直接提供，跳过手工 profiling。",
+      "warning": true,
+      "checkpoint": "voices-homework"
+    },
+    {
+      "id": "TRSC_ACH_ALL_VOICES",
+      "phase": 3,
+      "category": "missable",
+      "note": "Office 56 收集 7 个声音（HR 和 CTO 不用收集）：电话链依次拿 Adrian / Francis / Diana / Naima / Edgar 等，建议先拿到 Edgar 的声音方便办事。",
+      "warning": true,
+      "checkpoint": "voices-homework"
+    },
+    {
+      "id": "TRSC_ACH_THE_SECRET",
+      "phase": 3,
+      "category": "missable",
+      "note": "Office 56 一进去先拨 555-292-257，一路走到最右侧看世界真相。别等推进剧情后才想起来。",
+      "warning": true,
+      "checkpoint": "office-phones"
+    },
+    {
+      "id": "TRSC_ACH_HONEY_POT",
+      "phase": 3,
+      "category": "missable",
+      "note": "Office 56 一进去先拨 987-654-321，用 Brandeis 的声音回应，触发 Edgar 自毁机制。",
+      "warning": true,
+      "checkpoint": "office-phones"
+    },
+    {
+      "id": "TRSC_ACH_GAME_COMPLETE",
+      "phase": 3,
+      "category": "story",
+      "note": "上传病毒、走完最终对话通关，剧情白送。"
+    }
+  ]
+}

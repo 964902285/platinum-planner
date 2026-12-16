@@ -1,0 +1,441 @@
+{
+  "appid": "939960",
+  "name": "Far Cry® New Dawn",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "40-50（含全收集 + 远征 7×3 + 哨站阶级 III 全解放）",
+    "difficulty": 4,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.powerpyx.com/far-cry-new-dawn-trophy-guide/",
+    "updatedAt": "2026-12-11",
+    "summary": "开放世界 FPS，无难度相关奖杯、无 NG+，通关后可继续自由探索补一切，所以绝大多数成就都不担心错过。本作全成就有两个关键点：① 唯一半错过点是「荣誉侦察兵」（Ach_11），必须在制图中心买全地图 / 自行探明全部地点之前，和 10 名维豆百科侦察兵对话——买完地图侦察兵就不再刷新；真错过了也能开新档在序章后快速刷 10 次对话补上。② 大量单人成就标注「仅限主办人」：合作模式下只有发起邀请的主机（主办人）能解锁奖杯，加入的嘉宾一个都拿不到，想拿杯必须单人游玩或确保自己当主机。另有 1 个在线合作成就「带着兄弟去旅行」（Ach_36）需与伙伴合作完成 3 次远征。战斗类成就依赖第二幕才解锁的伊甸特长（愤怒、信仰之跃等），建议先推主线。收集品共 7 类：动物 25 种剥皮、鱼 6 种、亲爱的照片 9 张、MP3 播放器 10 个、植物 15 株、保险箱 5 个、雇佣兵 8 名——制图中心可买地图标记位置，通关后慢慢补即可。远征共 7 个，每个需通关 3 次（第 5 个「政府飞机残骸」藏山姆·费雪服装）；哨站需在阶级 III 难度全部解放，其中 1 个要不被发现潜行解放。"
+  },
+  "checkpoints": [
+    {
+      "id": "host-only",
+      "severity": "info",
+      "name": "仅限主办人 · 合作嘉宾一个奖杯都拿不到",
+      "warning": "本作大量单人成就标注「仅限主办人」。在合作模式中，只有发起邀请、作为主机的玩家能解锁这些奖杯，加入的嘉宾（被邀请方）无法解锁任何单人奖杯。如果打算合作通关，务必自己当主机，或干脆单人游玩。",
+      "beforeAchievements": [
+        "FCNewDawn_Ach_1",
+        "FCNewDawn_Ach_2",
+        "FCNewDawn_Ach_3",
+        "FCNewDawn_Ach_4",
+        "FCNewDawn_Ach_5",
+        "FCNewDawn_Ach_6",
+        "FCNewDawn_Ach_7",
+        "FCNewDawn_Ach_8",
+        "FCNewDawn_Ach_9",
+        "FCNewDawn_Ach_11",
+        "FCNewDawn_Ach_14",
+        "FCNewDawn_Ach_15",
+        "FCNewDawn_Ach_18",
+        "FCNewDawn_Ach_20",
+        "FCNewDawn_Ach_24",
+        "FCNewDawn_Ach_25",
+        "FCNewDawn_Ach_26",
+        "FCNewDawn_Ach_33"
+      ],
+      "action": "想拿全杯：要么全程单人，要么合作时由你发起邀请当主机。不要作为嘉宾加入别人的世界推进主线，否则那些进度不计入你的奖杯。"
+    },
+    {
+      "id": "honorary-scout",
+      "severity": "caution",
+      "name": "荣誉侦察兵 · 买地图前先找 10 个侦察兵（唯一半错过点）",
+      "warning": "「荣誉侦察兵」（Ach_11）要求和 10 名维豆百科侦察兵对话取得情报。侦察兵只在还有未探明地点时才刷新——一旦你在制图中心买完全部地图、或自行探明了所有地点，侦察兵就不再出现，此成就当场无法继续。这是本作唯一会卡住的点。",
+      "beforeAchievements": [
+        "FCNewDawn_Ach_11"
+      ],
+      "action": "完成阿豆（维豆百科）的任务后，先别在制图中心买地图。繁荣镇主大门左侧会固定刷一个侦察兵：和他对话 → 快速旅行离开再回来 → 他头顶会重新出现标记，反复 10 次即可早期刷满。真错过了也能开新档，序章后用同样方法快速补。⚠️ 仅限主办人。"
+    },
+    {
+      "id": "combat-perks",
+      "severity": "info",
+      "name": "战斗成就 · 依赖第二幕伊甸特长，先推主线",
+      "warning": "多个战斗成就需要第二幕（Act 2）才解锁的「伊甸特长」：愤怒（Ach_45）、信仰之跃（Ach_46、Ach_50）等。第一幕没有这些能力，硬做会很别扭甚至做不了。",
+      "beforeAchievements": [
+        "FCNewDawn_Ach_45",
+        "FCNewDawn_Ach_46",
+        "FCNewDawn_Ach_50"
+      ],
+      "action": "先推主线到第二幕解锁伊甸特长，再回头做这些战斗成就。其余战斗类成就（击倒、护盾、锯子发射器等）也建议在装备和特长成型后收尾，效率更高。"
+    },
+    {
+      "id": "expeditions",
+      "severity": "caution",
+      "name": "远征 · 7 个各打 3 次，第 5 个藏山姆服装",
+      "warning": "「出发」（Ach_28）要求完成 7 次阶级 III 难度的独特远征，即 7 个远征每个都要在阶级 III 通关一次。远征内没有检查点，死亡或直升机被毁就得从头重来。「帕拉丁的秘密」（Ach_23）的山姆·费雪服装藏在第 5 个远征「政府飞机残骸」里。",
+      "beforeAchievements": [
+        "FCNewDawn_Ach_28",
+        "FCNewDawn_Ach_23",
+        "FCNewDawn_Ach_36"
+      ],
+      "action": "在繁荣镇远征中心（直升机处）接取。先打阶级 I/II 熟悉路线，再升阶级 III 刷。建议带消音武器潜行拿包裹，被发现会无限刷敌；撤离阶段务必守住直升机。第 5 个远征留意飞机残骸里的服装拾取。「带着兄弟去旅行」（Ach_36）需合作完成 3 次远征，可顺带做。"
+    },
+    {
+      "id": "outposts-tier3",
+      "severity": "caution",
+      "name": "哨站 · 阶级 III 全解放 + 1 个潜行不被发现",
+      "warning": "「都是你的基地」（Ach_30）要求在阶级 III 难度解放所有哨站至少一次；「纯正忍者」（Ach_29）要求不被发现地解放一个阶级 III 哨站。阶级 III 敌人更强、警觉更高，硬冲容易翻车。",
+      "beforeAchievements": [
+        "FCNewDawn_Ach_30",
+        "FCNewDawn_Ach_29"
+      ],
+      "action": "先在低阶级解放全部哨站熟悉布局，再把繁荣镇升级、用乙醇把哨站重置到阶级 III 逐个打。潜行解放用消音武器 + 弓箭，逐个标记敌人、从边缘清理，别触发警报；被发现就立刻重启检查点重来。"
+    },
+    {
+      "id": "collectibles",
+      "severity": "info",
+      "name": "收集品 · 买地图标记位置，通关后可补",
+      "warning": "7 类收集品都不涉及错过：通关后可继续自由探索，制图中心买到对应地图后会在地图上标出位置。但「剥皮一把手」（25 种动物）和「抓鱼好手」（6 种鱼）需要找齐种类，部分动物/鱼点较偏，建议沿途遇到动物就先剥皮，减少后期补搜。",
+      "beforeAchievements": [
+        "FCNewDawn_Ach_13",
+        "FCNewDawn_Ach_19",
+        "FCNewDawn_Ach_20",
+        "FCNewDawn_Ach_24",
+        "FCNewDawn_Ach_25",
+        "FCNewDawn_Ach_27",
+        "FCNewDawn_Ach_32"
+      ],
+      "action": "收集品数量：植物 15 株、保险箱 5 个、亲爱的照片 9 张、MP3 播放器 10 个、雇佣兵 8 名、动物 25 种（剥皮）、鱼 6 种。到繁荣镇制图中心买对应地图标记位置；照片/MP3/雇佣兵部分成就仅限主办人。动物皮和鱼建议推主线途中顺路收集，缺的种类通关后对着位置指南补。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑准备",
+      "goal": "确认全程单人或自己当主机（合作嘉宾不得杯）；完成阿豆任务后立刻用繁荣镇大门侦察兵刷满 10 次对话（荣誉侦察兵），在此之前不要买全地图；先推主线到第二幕解锁伊甸特长。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 主线 + 雇佣兵 + 基础收集",
+      "goal": "推完主线三幕（结局不可错过）；沿途招募 8 名雇佣兵、升级繁荣镇基建；顺手做能做的战斗/制作成就，遇到动物就剥皮。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 全收集 + 远征 + 哨站阶级 III + 收尾",
+      "goal": "买地图补完全部收集品；7 个远征各刷 3 次阶级 III（含山姆服装）；哨站重置阶级 III 全解放 + 1 个潜行；清掉剩余战斗/技巧成就；合作做 3 次远征完成在线成就。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "FCNewDawn_Ach_1",
+      "phase": 2,
+      "category": "story",
+      "note": "完成序章回到繁荣镇，主线白送。⚠️ 仅限主办人。"
+    },
+    {
+      "id": "FCNewDawn_Ach_2",
+      "phase": 2,
+      "category": "story",
+      "note": "第一幕任务「围城之战」完成后解锁。⚠️ 仅限主办人。"
+    },
+    {
+      "id": "FCNewDawn_Ach_3",
+      "phase": 2,
+      "category": "story",
+      "note": "第二幕任务「约瑟夫的秘密」完成后解锁，途中需点燃篝火。⚠️ 仅限主办人。"
+    },
+    {
+      "id": "FCNewDawn_Ach_4",
+      "phase": 2,
+      "category": "story",
+      "note": "第三幕 BOSS 战击败双胞胎（米奇 & 露）。建议带传奇 LMG，先打狙击手米奇再打喷火兵露；场地有弹药箱可无限补给。⚠️ 仅限主办人。"
+    },
+    {
+      "id": "FCNewDawn_Ach_5",
+      "phase": 2,
+      "category": "story",
+      "note": "主线结局，决定圣父命运，通关白送。⚠️ 仅限主办人。"
+    },
+    {
+      "id": "FCNewDawn_Ach_6",
+      "phase": 2,
+      "category": "story",
+      "note": "专家招募任务：帮葛蕾丝取回原型枪，第一幕地图标出，主线必经。⚠️ 仅限主办人。"
+    },
+    {
+      "id": "FCNewDawn_Ach_7",
+      "phase": 2,
+      "category": "story",
+      "note": "专家招募任务：帮塞勒涅取回珍宝，跳水后沿阀门箭头走迷宫。⚠️ 仅限主办人。"
+    },
+    {
+      "id": "FCNewDawn_Ach_8",
+      "phase": 2,
+      "category": "story",
+      "note": "专家招募任务：帮阿豆取回商业计划，早期就能做。⚠️ 仅限主办人。"
+    },
+    {
+      "id": "FCNewDawn_Ach_9",
+      "phase": 2,
+      "category": "story",
+      "note": "专家招募任务：让尼克·莱伊与卡米纳、纪团圆。⚠️ 仅限主办人。"
+    },
+    {
+      "id": "FCNewDawn_Ach_10",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成首次远征。先解放几个哨站攒乙醇，到繁荣镇远征中心（直升机处）开启第一个远征，拿到包裹并安全撤离即跳杯。"
+    },
+    {
+      "id": "FCNewDawn_Ach_11",
+      "phase": 1,
+      "category": "missable",
+      "note": "【唯一半错过点】和 10 名维豆百科侦察兵对话取得情报。⚠️ 买全地图前必须完成；推荐阿豆任务后在繁荣镇主大门左侧反复对话+快速旅行刷 10 次。错过可开新档补。⚠️ 仅限主办人。",
+      "warning": true,
+      "checkpoint": "honorary-scout"
+    },
+    {
+      "id": "FCNewDawn_Ach_12",
+      "phase": 2,
+      "category": "normal",
+      "note": "搜刮一次拦路强盗空投补给。屏幕会提示空投位置，赶过去杀掉守敌拾取；若被强盗先捡了，杀掉捡补给的强盗再搜尸体也可以。"
+    },
+    {
+      "id": "FCNewDawn_Ach_13",
+      "phase": 3,
+      "category": "collectible",
+      "note": "收集 15 株希望郡植物。制图中心买植物地图标记位置，通关后可补。"
+    },
+    {
+      "id": "FCNewDawn_Ach_14",
+      "phase": 2,
+      "category": "normal",
+      "note": "首次搜刮（搜索）一个已解放的哨站。解放哨站后互动搜刮即跳杯。⚠️ 仅限主办人。"
+    },
+    {
+      "id": "FCNewDawn_Ach_15",
+      "phase": 2,
+      "category": "normal",
+      "note": "首次升级繁荣镇的基础建设，主线推进自然解锁。⚠️ 仅限主办人。"
+    },
+    {
+      "id": "FCNewDawn_Ach_16",
+      "phase": 3,
+      "category": "normal",
+      "note": "让犬类伙伴汀博陪同驾驶累计 5 分钟。先在繁荣镇招募汀博，带它上车开一段路即可，累计计时。"
+    },
+    {
+      "id": "FCNewDawn_Ach_17",
+      "phase": 2,
+      "category": "normal",
+      "note": "夺取一辆乙醇运送车并开回任意哨站。公路上会遇到乙醇运输队，劫持后开到自己哨站交付。"
+    },
+    {
+      "id": "FCNewDawn_Ach_18",
+      "phase": 3,
+      "category": "normal",
+      "note": "完成 3 个寻宝游戏任务（全游戏共 10 个）。买寻宝地图标记位置，做任意 3 个即跳杯。⚠️ 仅限主办人。"
+    },
+    {
+      "id": "FCNewDawn_Ach_19",
+      "phase": 3,
+      "category": "collectible",
+      "note": "撬开 5 个保险箱。多在寻宝任务/据点里，用焊炬或特定方式开启，通关后可补。"
+    },
+    {
+      "id": "FCNewDawn_Ach_20",
+      "phase": 2,
+      "category": "collectible",
+      "note": "招募全部 8 名雇佣兵（Guns for Hire）。含专家与普通伙伴，通关后仍可招募；买地图可标记。⚠️ 仅限主办人。"
+    },
+    {
+      "id": "FCNewDawn_Ach_21",
+      "phase": 3,
+      "category": "normal",
+      "note": "制作 10 个医疗包。在繁荣镇医疗站用植物制作，缺植物先采。"
+    },
+    {
+      "id": "FCNewDawn_Ach_22",
+      "phase": 2,
+      "category": "normal",
+      "note": "杀死一只残暴（精英）动物。探索时遇到精英动物（带标记）击杀剥皮即跳杯。"
+    },
+    {
+      "id": "FCNewDawn_Ach_23",
+      "phase": 3,
+      "category": "normal",
+      "note": "在第 5 个远征「政府飞机残骸」里找到山姆·费雪服装（位于飞机残骸内），拾取即跳杯。",
+      "warning": true,
+      "checkpoint": "expeditions"
+    },
+    {
+      "id": "FCNewDawn_Ach_24",
+      "phase": 3,
+      "category": "collectible",
+      "note": "找全 9 张「亲爱的照片」位置（支线「千言万语」）。买照片地图标记，通关后可补。⚠️ 仅限主办人。"
+    },
+    {
+      "id": "FCNewDawn_Ach_25",
+      "phase": 3,
+      "category": "collectible",
+      "note": "找全 10 个隐藏 MP3 播放器。买 MP3 地图标记位置，每找到一个给生存广播加一首歌。⚠️ 仅限主办人。"
+    },
+    {
+      "id": "FCNewDawn_Ach_26",
+      "phase": 3,
+      "category": "normal",
+      "note": "把繁荣镇所有基础建设升级满。需大量乙醇，靠解放哨站/抢乙醇车积累，偏后期。⚠️ 仅限主办人。"
+    },
+    {
+      "id": "FCNewDawn_Ach_27",
+      "phase": 3,
+      "category": "collectible",
+      "note": "从希望郡每种动物身上至少取一次皮（共 25 种）。沿途遇到动物就杀了剥皮，缺的种类对照动物位置指南通关后补搜。"
+    },
+    {
+      "id": "FCNewDawn_Ach_28",
+      "phase": 3,
+      "category": "grind",
+      "note": "完成 7 次阶级 III 难度的独特远征——7 个远征每个都要在阶级 III 通关一次。远征内无检查点，失败重来。",
+      "warning": true,
+      "checkpoint": "expeditions"
+    },
+    {
+      "id": "FCNewDawn_Ach_29",
+      "phase": 3,
+      "category": "normal",
+      "note": "在不被发现的情况下解放一个阶级 III 哨站。用消音武器潜行逐个清理，触发警报就重启检查点。",
+      "warning": true,
+      "checkpoint": "outposts-tier3"
+    },
+    {
+      "id": "FCNewDawn_Ach_30",
+      "phase": 3,
+      "category": "grind",
+      "note": "在阶级 III 难度解放所有哨站至少一次。先用低阶级全解放熟悉布局，再重置到阶级 III 逐个打。",
+      "warning": true,
+      "checkpoint": "outposts-tier3"
+    },
+    {
+      "id": "FCNewDawn_Ach_31",
+      "phase": 3,
+      "category": "normal",
+      "note": "制作 3 把武器。在繁荣镇武器站用材料制作任意 3 把。"
+    },
+    {
+      "id": "FCNewDawn_Ach_32",
+      "phase": 3,
+      "category": "collectible",
+      "note": "成功捕捉希望郡的每一种鱼（共 6 种）。不同鱼点分布在不同水域，对照鱼位置指南钓齐。"
+    },
+    {
+      "id": "FCNewDawn_Ach_33",
+      "phase": 2,
+      "category": "normal",
+      "note": "招募猪伙伴赫瑞修（雇佣兵之一）。完成它的招募任务即可。⚠️ 仅限主办人。"
+    },
+    {
+      "id": "FCNewDawn_Ach_34",
+      "phase": 3,
+      "category": "normal",
+      "note": "使用 3 个烟雾弹。制作或拾取烟雾弹后投掷 3 次，累计计数。"
+    },
+    {
+      "id": "FCNewDawn_Ach_35",
+      "phase": 3,
+      "category": "normal",
+      "note": "用穿甲弹爆头一名执法者（拦路强盗精英）。给武器装穿甲弹，瞄准执法者头部一击。"
+    },
+    {
+      "id": "FCNewDawn_Ach_36",
+      "phase": 3,
+      "category": "online",
+      "note": "【在线合作】与一名伙伴在多人合作中完成 3 次远征。主机发起合作邀请，两人一起完成 3 次远征即跳杯（主机得，嘉宾不得）。"
+    },
+    {
+      "id": "FCNewDawn_Ach_37",
+      "phase": 3,
+      "category": "normal",
+      "note": "用击倒（近战暗杀）杀死 25 名敌人。累计计数，潜行解放哨站时顺手做。"
+    },
+    {
+      "id": "FCNewDawn_Ach_38",
+      "phase": 2,
+      "category": "story",
+      "note": "杀死第一个执法者，主线推进自然遇到并击杀。"
+    },
+    {
+      "id": "FCNewDawn_Ach_39",
+      "phase": 3,
+      "category": "normal",
+      "note": "瞄准敌人丢护盾杀死 5 名敌人。⚠️ 有已知异常：部分玩家计数不跨地点累计，若杀满 5 个不跳杯，需在同一个地点（如一个哨站）连续完成 5 次护盾击杀。",
+      "warning": true
+    },
+    {
+      "id": "FCNewDawn_Ach_40",
+      "phase": 3,
+      "category": "normal",
+      "note": "购买一个可堆栈特长的第 5 层级。需积累大量特长点（挑战/收集获得），把某项可堆栈特长点到 5 级。"
+    },
+    {
+      "id": "FCNewDawn_Ach_41",
+      "phase": 3,
+      "category": "normal",
+      "note": "驾驶一架没有机翼的飞机短暂飞行。找一架损毁/无机翼的飞机开起来离地即跳杯，趣味成就。"
+    },
+    {
+      "id": "FCNewDawn_Ach_42",
+      "phase": 3,
+      "category": "normal",
+      "note": "用锯子发射器杀死 10 名斗殴者（近战冲锋型敌人）。在敌群里用锯子发射器扫射，累计 10 杀。"
+    },
+    {
+      "id": "FCNewDawn_Ach_43",
+      "phase": 3,
+      "category": "normal",
+      "note": "制作第一件传奇武器或载具。武器/载具站升满级后解锁传奇制作，做一件即跳杯。"
+    },
+    {
+      "id": "FCNewDawn_Ach_44",
+      "phase": 3,
+      "category": "normal",
+      "note": "用强力近战（滑铲/踢击）敲落敌人的头盔。对带头盔的敌人用近战重击击落头盔即跳杯。"
+    },
+    {
+      "id": "FCNewDawn_Ach_45",
+      "phase": 3,
+      "category": "normal",
+      "note": "在激发一次「愤怒」（伊甸特长，第二幕解锁）的过程中杀死 10 名敌人。先点出愤怒特长，开愤怒后连杀 10 人。",
+      "warning": true,
+      "checkpoint": "combat-perks"
+    },
+    {
+      "id": "FCNewDawn_Ach_46",
+      "phase": 3,
+      "category": "normal",
+      "note": "使用「信仰之跃」（伊甸特长）后紧接着施展空中击倒。第二幕解锁信仰之跃，从高处跃下接近敌人时按倒键。",
+      "warning": true,
+      "checkpoint": "combat-perks"
+    },
+    {
+      "id": "FCNewDawn_Ach_47",
+      "phase": 3,
+      "category": "normal",
+      "note": "解开所有特长的初级（第一层）。积累特长点把每个特长的第一级都点出来。"
+    },
+    {
+      "id": "FCNewDawn_Ach_48",
+      "phase": 3,
+      "category": "normal",
+      "note": "用基础弓箭从 100 米外杀死一名敌人。找远距离静止目标，用普通弓蓄力爆头，注意距离判定。"
+    },
+    {
+      "id": "FCNewDawn_Ach_49",
+      "phase": 3,
+      "category": "normal",
+      "note": "用刺刀解决一名执法者。给武器装刺刀，近战刺杀一名执法者（精英敌人）。"
+    },
+    {
+      "id": "FCNewDawn_Ach_50",
+      "phase": 3,
+      "category": "normal",
+      "note": "在 30 米高坠落时仅用「信仰之跃」消除冲击存活。第二幕解锁信仰之跃，从高处跳下时触发信仰之跃安全落地。",
+      "warning": true,
+      "checkpoint": "combat-perks"
+    }
+  ]
+}

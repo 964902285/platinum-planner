@@ -1,0 +1,143 @@
+{
+  "appid": "379720",
+  "name": "DOOM",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "15-25（主线+全收集 12-15h，SnapMap/街机约 2h，Ultra-Nightmare 第一关反复重试 1-3h，多人 20 条约 3-10h；XboxAchievements 带攻略估 15-20h）",
+    "difficulty": 6,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.xboxachievements.com/game/doom-xbox-one/guide/",
+    "updatedAt": "2026-12-15",
+    "summary": "54 个成就，战役本体一周目可全拿（有章节选择、无传统 missable），但真正的 100% 门槛几乎全在战役之外。战役选最低难度「I'm Too Young to Die」一路推，边打边把每关 3 个任务挑战、常见敌人处决、电锯/爆炸桶/增益击杀做完；收集品共 226 项（79 秘密、49 数据日志、36 精英卫兵、26 玩偶、12 符文试炼等），随时可用章节选择回头补。唯一要注意的两处同存档限制：Argent Fiend 与 Overclocked 必须在同一战役流程里升满，通关后可用章节选择补齐，但千万别开新战役覆盖进度；What Else Ya Got? 有计数 bug，第一次经过关卡时尽量把该关挑战做完。A Toe into Madness 只要第一关 Ultra-Nightmare 通关（无检查点、死一次从头来），放熟练后单独刷。SnapMap 三条以离线可做为先（12 个教程 / 玩 5 张默认地图 / 用模板建图），但 Shareware 的「发布」偶发 services offline，需重试。街机三条纯技巧随时刷。最大风险是约 20 条多人成就：服务器 2025-2026 仍有人但人口稀少、且依赖 Bethesda 在线服务，一旦关服即永久无法获得——务必趁能连时尽早做；三资料片嘲讽与机器人/邪教徒装甲一转内可解，最肝的 Beauty is Pain 需 8-10 转，恶魔/金牌类建议找人开私人房轮流刷。多人是本作唯一可能让 100% 落空的不受控窗口。"
+  },
+  "checkpoints": [
+    {
+      "id": "same-run-upgrades",
+      "severity": "caution",
+      "name": "同存档升满 · Argent Fiend / Overclocked 别开新战役",
+      "warning": "Argent Fiend（一局内升满 Health/Armor/Ammo 三条容量）和 Overclocked（一局内升满所有 Praetor Suit 类别）要求在「同一战役流程」内完成，需要找齐全部 12 个 Argent Cell 与 36 个精英卫兵（Elite Guard）。好消息是通关后可用章节选择回头把漏掉的补上再解锁，不算永久错过；但一旦点「新游戏」开了新战役，进度会从新档重新累计，之前的收集作废、得重来。收集品拾取即时保存，死亡不必重捡；Praetor 升级「Full View」可在地图显示收集品位置（秘密除外）。",
+      "beforeAchievements": ["ach_16", "ach_20", "ach_15", "ach_19"],
+      "action": "一周目最低难度推进时顺路收 Argent Cell 与精英卫兵，通关后别开新游戏，直接用章节选择把缺的补齐，直到两条同 run 成就跳出。想稳妥就一周目照收集指南一次收全。"
+    },
+    {
+      "id": "mission-challenges",
+      "severity": "caution",
+      "name": "任务挑战 · What Else Ya Got? 计数 bug 需当场做",
+      "warning": "Thorough Shopper（单关完成全部挑战）与 What Else Ya Got?（完成所有任务挑战）覆盖每关 3 个挑战。多数可用章节选择补做，但 What Else Ya Got? 旧版本有重复计数/提前解锁/个别挑战不追踪的 bug，稳妥做法是第一次经过关卡就把该关 3 个挑战做完，别指望事后补。",
+      "beforeAchievements": ["ach_21", "ach_27"],
+      "action": "每关进场先看清 3 个挑战条件，第一遍经过时当场全做掉；通关后核对 What Else Ya Got? 是否解锁，若卡住再回章节选择重做对应关卡挑战。"
+    },
+    {
+      "id": "ultra-nightmare",
+      "severity": "caution",
+      "name": "Ultra-Nightmare · 只要第一关，死了从头来",
+      "warning": "A Toe into Madness 只要求第一关 The UAC 在 Ultra-Nightmare 难度通关，不是全战役。该难度无检查点、无补给，3-4 下就死，死一次要从第一关开头重来。可在章节选择反复重试，属技巧门槛而非永久错过，但别在首次游玩时直接硬刚。",
+      "beforeAchievements": ["ach_7"],
+      "action": "放最后单独刷：先熟悉第一关敌人位置、电锯燃料与弹药循环，再选 Ultra-Nightmare 重打 The UAC；死了就从头再来，章节选择可无限重试。"
+    },
+    {
+      "id": "snapmap",
+      "severity": "caution",
+      "name": "SnapMap 三条 · 教程有进度 bug / 发布偶发离线",
+      "warning": "Entryway 要完成 4 个基础 + 8 个高级共 12 个训练，旧版本常卡在 83%/91% 不跳，需重进教程、清缓存或走云存档法补救。Shareware 要「发布」一张自建地图，依赖在线服务，历史常见问题有 services offline、描述为空被判无效、未创建 Doom ID——用现成模板建图、把描述填满且不含屏蔽词可解。No Rest for the Living 玩 5 张已发布地图，可离线玩游戏默认地图完成，须把地图跑到结束（对抗地图不算）。",
+      "beforeAchievements": ["ach_31", "ach_32", "ach_33"],
+      "action": "先做 12 个教程拿 Entryway（卡进度就重做对应教程）；再用 Classic Deathmatch 模板建图、暂停选 Publish、填满描述避开敏感词拿 Shareware；最后挑 5 张短的单人地图各跑到通关，或离线刷默认地图拿 No Rest for the Living。"
+    },
+    {
+      "id": "multiplayer",
+      "severity": "caution",
+      "name": "多人 20 条 · 窗口型最大风险，趁服务在线尽早清",
+      "warning": "约 20 条成就必须进多人：基础胜利（IPXSETUP.EXE）、多人 5 级（Combat tested）、解锁全部多人符文（Slotted for Success），以及 Update 6.66 追加的武器/恶魔/装甲/嘲讽/金牌类。服务器 2025-2026 仍有人但匹配人口很少、需切特定模式多试；一旦 Bethesda 在线服务关停即永久无法获得，是本作唯一不受玩家补救控制的风险。三资料片嘲讽、机器人装甲（Computing with Style）、邪教徒装甲（Fashion Fanatic）一转前可解；最肝的是 Beauty is Pain（机械恶魔装甲），最早 8 转、常见 9-10 转；恶魔与金牌类靠随机匹配很慢，建议找人开私人房轮流刷。",
+      "beforeAchievements": ["ach_28", "ach_29", "ach_34", "ach_35", "ach_36", "ach_37", "ach_38", "ach_39", "ach_40", "ach_41", "ach_42", "ach_43", "ach_47", "ach_48", "ach_49", "ach_50", "ach_51", "ach_52", "ach_53", "ach_54"],
+      "action": "任何时候只要服务器能连就优先上多人：先拿胜利和 5 级，顺手装备三条装甲、用三个资料片嘲讽；武器/恶魔击杀是累计数，多打自然推进；Beauty is Pain 与金牌（A Memorable Performance）找好友开私人房轮流刷，别指望路人匹配。"
+    },
+    {
+      "id": "collectibles",
+      "severity": "info",
+      "name": "收集与战斗累计 · 章节选择随时补",
+      "warning": "13 条收集/升级成就覆盖全作 226 项收集品（秘密、数据日志、玩偶、精英卫兵、Argent Cell、场地无人机、符文试炼），全部可章节选择回头补，不算错过；数据日志在 Codex 菜单单独追踪、不在章节选择内显示。Butcher（200 处决）、Rip and Tear（处决所有常见敌人）、电锯 50、爆炸桶 100、增益击杀 150 都是累计型，正常游玩会自然推进；Juicin' it up 有少数不追踪的报告，建议主线阶段就留意完成。武器改装精通（Specialist/IDKFA）靠用对应改装击杀指定敌人解锁，收集齐改装后逐个刷即可。",
+      "beforeAchievements": ["ach_1", "ach_2", "ach_3", "ach_8", "ach_9", "ach_10", "ach_11", "ach_12", "ach_13", "ach_14", "ach_15", "ach_17", "ach_18", "ach_19", "ach_22", "ach_23", "ach_24", "ach_25", "ach_26", "ach_30"],
+      "action": "一周目照收集指南边打边收，配合 Praetor 升级 Full View 显示收集品；剧情 Boss 成就（Cyberdemon/Hell Guards/Spider Mastermind）随流程自动跳。战斗累计类正常打就会涨，漏的收尾用章节选择补齐。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "战役一周目 · 最低难度全收集全挑战",
+      "goal": "I'm Too Young to Die 难度推完 13 关，边打边收全收集品、做每关 3 个挑战，顺路完成电锯/桶/处决等累计成就，同存档升满 Argent 与 Praetor"
+    },
+    {
+      "id": 2,
+      "name": "多人 · 趁服务在线尽早清（窗口型最大风险）",
+      "goal": "只要能连就优先上多人，清 20 条武器/恶魔/装甲/嘲讽/金牌成就；可与其它阶段穿插，越早越好"
+    },
+    {
+      "id": 3,
+      "name": "SnapMap + 街机 · 离线可做的收尾",
+      "goal": "完成 12 个教程、发布一张地图、玩 5 张已发布地图，并刷完街机三条（奖牌/金牌/遗物）"
+    },
+    {
+      "id": 4,
+      "name": "Ultra-Nightmare · 第一关单独挑战",
+      "goal": "熟练后用章节选择重打第一关 The UAC，拿 A Toe into Madness"
+    }
+  ],
+  "achievements": [
+    { "id": "ach_4", "phase": 1, "category": "story", "note": "完成战役第一关即跳，剧情自动。" },
+    { "id": "ach_5", "phase": 1, "category": "story", "note": "剧情推进到传送地狱的过场自动跳。" },
+    { "id": "ach_30", "phase": 1, "category": "story", "note": "剧情推进到获得 BFG 自动跳（第 13 关前后）。" },
+    { "id": "ach_1", "phase": 1, "category": "story", "note": "第 9 关击败 Cyberdemon（剧情 Boss），正常推进自动跳。", "checkpoint": "collectibles", "warning": true },
+    { "id": "ach_2", "phase": 1, "category": "story", "note": "第 11 关击败 Hell Guards（剧情 Boss），正常推进自动跳。", "checkpoint": "collectibles", "warning": true },
+    { "id": "ach_3", "phase": 1, "category": "story", "note": "第 13 关击败 Spider Mastermind（最终 Boss）通关，正常推进自动跳。", "checkpoint": "collectibles", "warning": true },
+    { "id": "ach_6", "phase": 1, "category": "story", "note": "在 I'm Too Young to Die / Hurt Me Plenty / Ultra Violence / Nightmare 任一难度通关战役。用最低难度一周目即可。", "checkpoint": "collectibles", "warning": true },
+    { "id": "ach_8", "phase": 1, "category": "normal", "note": "用电锯击杀 50 个敌人，累计型；见到电锯燃料就用，主线自然推进。", "checkpoint": "collectibles", "warning": true },
+    { "id": "ach_13", "phase": 1, "category": "normal", "note": "用爆炸桶炸死 100 个敌人，累计型；敌人扎堆时优先打红色爆炸桶。", "checkpoint": "collectibles", "warning": true },
+    { "id": "ach_22", "phase": 1, "category": "normal", "note": "完成 200 次 Glory Kill（处决），累计型，正常游玩会自然达成。" },
+    { "id": "ach_23", "phase": 1, "category": "normal", "note": "对战役里每一种常见敌人都完成一次处决（Glory Kill），正常游玩覆盖到全部敌种即可。" },
+    { "id": "ach_24", "phase": 1, "category": "normal", "note": "在开启增益道具（Power Up）状态下击杀 150 个敌人，累计型；有少数不追踪报告，主线阶段就留意完成。", "checkpoint": "collectibles", "warning": true },
+    { "id": "ach_9", "phase": 1, "category": "collectible", "note": "拿到任一武器改装后，用它击杀指定数量敌人完成该改装的 Mastery 挑战。", "checkpoint": "collectibles", "warning": true },
+    { "id": "ach_10", "phase": 1, "category": "collectible", "note": "把所有武器改装（mod）的 Mastery 挑战全部做完。收集齐改装后逐个刷击杀数即可。" },
+    { "id": "ach_11", "phase": 1, "category": "collectible", "note": "获得全部武器改装。改装随流程与收集解锁，收集齐自然跳。" },
+    { "id": "ach_12", "phase": 1, "category": "collectible", "note": "找齐全部 49 个数据日志（Data Logs）。注意它们在暂停菜单 Codex 里单独追踪，不在章节选择计数内。", "checkpoint": "collectibles", "warning": true },
+    { "id": "ach_14", "phase": 1, "category": "collectible", "note": "找齐全部收藏玩偶（Collectibles/Dolls，26 个），章节选择可补。" },
+    { "id": "ach_15", "phase": 1, "category": "collectible", "note": "把 Health / Armor / Ammo 三条容量中任意一条升到满。靠 Argent Cell 与精英卫兵升级。", "checkpoint": "same-run-upgrades", "warning": true },
+    { "id": "ach_16", "phase": 1, "category": "collectible", "note": "在同一战役流程内把 Health、Armor、Ammo 三条容量全部升满。需找齐全部 Argent Cell 与精英卫兵；可通关后用章节选择补齐，但绝不开始新战役。", "checkpoint": "same-run-upgrades", "warning": true },
+    { "id": "ach_17", "phase": 1, "category": "collectible", "note": "完成一个符文试炼（Rune Trial）获得第一枚符文，剧情探索中自动达成。" },
+    { "id": "ach_18", "phase": 1, "category": "collectible", "note": "完成全部 12 个符文试炼，获得所有符文。章节选择可补。" },
+    { "id": "ach_19", "phase": 1, "category": "collectible", "note": "把 Praetor Suit 的任意一个类别升满。", "checkpoint": "same-run-upgrades", "warning": true },
+    { "id": "ach_20", "phase": 1, "category": "collectible", "note": "在同一战役流程内把 Praetor Suit 所有类别全部升满。需全部精英卫兵升级；可章节选择补齐，但别开新战役。", "checkpoint": "same-run-upgrades", "warning": true },
+    { "id": "ach_25", "phase": 1, "category": "collectible", "note": "通过使用符文积累经验，把任意一枚符文升到满级（Upgrade a Rune）。" },
+    { "id": "ach_26", "phase": 1, "category": "collectible", "note": "把所有符文都升到满级，配合全符文收集与使用自然推进。" },
+    { "id": "ach_21", "phase": 1, "category": "normal", "note": "在单个关卡内完成该关全部 3 个挑战。挑任务挑战集中的一关一次做完即可。", "checkpoint": "mission-challenges", "warning": true },
+    { "id": "ach_27", "phase": 1, "category": "normal", "note": "完成战役所有任务挑战。What Else Ya Got? 旧版有计数 bug，第一次经过关卡时就地做完该关 3 个挑战最稳妥。", "checkpoint": "mission-challenges", "warning": true },
+    { "id": "ach_28", "phase": 2, "category": "online", "note": "赢得一场多人对战。服务器人口少，需切对模式多试或找人开房。", "checkpoint": "multiplayer", "warning": true },
+    { "id": "ach_29", "phase": 2, "category": "online", "note": "多人模式达到 5 级，正常打几场即可。", "checkpoint": "multiplayer", "warning": true },
+    { "id": "ach_54", "phase": 2, "category": "online", "note": "解锁全部多人符文（Multiplayer Runes），随多人等级提升逐步解锁。", "checkpoint": "multiplayer", "warning": true },
+    { "id": "ach_37", "phase": 2, "category": "online", "note": "在一场多人对战里使用资料片 1 的嘲讽。装备嘲讽到快捷键（如 F1）后局内按一下即可。", "checkpoint": "multiplayer", "warning": true },
+    { "id": "ach_43", "phase": 2, "category": "online", "note": "在一场多人对战里使用资料片 2 的嘲讽，装备后局内按一下。", "checkpoint": "multiplayer", "warning": true },
+    { "id": "ach_51", "phase": 2, "category": "online", "note": "在一场多人对战里使用资料片 3 的嘲讽，装备后局内按一下。", "checkpoint": "multiplayer", "warning": true },
+    { "id": "ach_38", "phase": 2, "category": "online", "note": "装备一件机器人风格装甲（Robotic Armor）打一场多人对战，一转前可解锁。", "checkpoint": "multiplayer", "warning": true },
+    { "id": "ach_50", "phase": 2, "category": "online", "note": "装备一件邪教徒装甲（Evil Cultist Armor）打一场多人对战，一转前可解锁。", "checkpoint": "multiplayer", "warning": true },
+    { "id": "ach_42", "phase": 2, "category": "online", "note": "装备一件机械恶魔装甲（Cyber-Demonic Armor）打一场多人对战。全作最肝成就，最早 8 转、常见 9-10 转才通过挑战解锁。", "checkpoint": "multiplayer", "warning": true },
+    { "id": "ach_35", "phase": 2, "category": "online", "note": "在多人对战中用 EMG Mark V 手枪击杀 10 个敌人，累计型；武器一转前解锁。", "checkpoint": "multiplayer", "warning": true },
+    { "id": "ach_49", "phase": 2, "category": "online", "note": "在多人对战中用榴弹发射器击杀 10 个敌人，累计型。", "checkpoint": "multiplayer", "warning": true },
+    { "id": "ach_41", "phase": 2, "category": "online", "note": "在多人对战中用收割者（Reaper）击杀 10 个敌人，累计型。", "checkpoint": "multiplayer", "warning": true },
+    { "id": "ach_36", "phase": 2, "category": "online", "note": "在多人对战中用动能地雷（Kinetic Mine）击杀 5 个敌人，累计型。", "checkpoint": "multiplayer", "warning": true },
+    { "id": "ach_34", "phase": 2, "category": "online", "note": "在多人与战中用 Harvester 恶魔击杀 10 个敌人，累计型；恶魔随等级解锁，可找人开房轮流刷。", "checkpoint": "multiplayer", "warning": true },
+    { "id": "ach_40", "phase": 2, "category": "online", "note": "在多人对战中用 Cacodemon 恶魔击杀 10 个敌人，累计型。", "checkpoint": "multiplayer", "warning": true },
+    { "id": "ach_48", "phase": 2, "category": "online", "note": "在多人对战中用 Spectre 恶魔击杀 10 个敌人，累计型。", "checkpoint": "multiplayer", "warning": true },
+    { "id": "ach_47", "phase": 2, "category": "online", "note": "在多人对战中用 Spectre 恶魔完成一次多重击杀（MultiKill），累计型。", "checkpoint": "multiplayer", "warning": true },
+    { "id": "ach_39", "phase": 2, "category": "online", "note": "在多人对战中用威胁脉冲（Threat Pulse）侦测 20 个敌人，累计型。", "checkpoint": "multiplayer", "warning": true },
+    { "id": "ach_52", "phase": 2, "category": "online", "note": "在一场多人对战里完成一个追踪挑战（tracked challenge），一转后可解。", "checkpoint": "multiplayer", "warning": true },
+    { "id": "ach_53", "phase": 2, "category": "online", "note": "在一场多人对战里拿到金牌评价（Gold Rating），建议找人开私人房刷。", "checkpoint": "multiplayer", "warning": true },
+    { "id": "ach_33", "phase": 3, "category": "normal", "note": "完成 SnapMap 4 个基础 + 8 个高级共 12 个教程。进度卡 83%/91% 时重做对应教程或清缓存。", "checkpoint": "snapmap", "warning": true },
+    { "id": "ach_31", "phase": 3, "category": "online", "note": "创建并发布一张 SnapMap。用 Classic Deathmatch 模板建图，暂停选 Publish，描述填满且避开屏蔽词；发布需在线服务，偶发 services offline 需重试。", "checkpoint": "snapmap", "warning": true },
+    { "id": "ach_32", "phase": 3, "category": "online", "note": "玩通 5 张已发布的 SnapMap。可离线玩游戏默认地图完成，须把地图跑到结束；对抗地图不算。", "checkpoint": "snapmap", "warning": true },
+    { "id": "ach_44", "phase": 3, "category": "normal", "note": "在街机模式（Arcade Mode）一次游玩中拿齐所有奖牌类型。" },
+    { "id": "ach_45", "phase": 3, "category": "normal", "note": "在街机模式拿到金牌评价（Gold Rating）。" },
+    { "id": "ach_46", "phase": 3, "category": "normal", "note": "在街机模式累计收集 20 个额外生命或遗物（bonus lives / relics）。" },
+    { "id": "ach_7", "phase": 4, "category": "normal", "note": "在 Ultra-Nightmare 难度完成第一关 The UAC。无检查点、死一次从头重来；只需第一关，放熟练后用章节选择反复重试。", "checkpoint": "ultra-nightmare", "warning": true }
+  ]
+}

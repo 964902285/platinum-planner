@@ -1,0 +1,462 @@
+[
+  {
+    "id": "KILL_COUNT_0",
+    "name": "Tiny Grasshopper",
+    "desc": "Kill 100 enemies"
+  },
+  {
+    "id": "KILL_COUNT_1",
+    "name": "Crying Assassin",
+    "desc": "Kill 500 enemies"
+  },
+  {
+    "id": "KILL_COUNT_2",
+    "name": "Cold Blooded Killer",
+    "desc": "Kill 2500 enemies"
+  },
+  {
+    "id": "KILL_BY_ENV_COUNT_0",
+    "name": "Firestarter",
+    "desc": "Kill 20 enemies using environmental damage only"
+  },
+  {
+    "id": "KILL_BY_ENV_COUNT_1",
+    "name": "Agent Of Mayhem",
+    "desc": "Kill 150 enemies using environmental damage only"
+  },
+  {
+    "id": "KILL_BY_ENV_COUNT_2",
+    "name": "Demolition Man",
+    "desc": "Kill 1000 enemies using environmental damage only"
+  },
+  {
+    "id": "ALL_UPGRADES_BOUGHT_powers_0",
+    "name": "The Touch!",
+    "desc": "Obtain 5 power upgrades"
+  },
+  {
+    "id": "ALL_UPGRADES_BOUGHT_skills_0",
+    "name": "Senpai",
+    "desc": "Learn 10 skills"
+  },
+  {
+    "id": "ALL_UPGRADES_BOUGHT_weapons_0",
+    "name": "Armed And Dangerous",
+    "desc": "Buy 5 weapon upgrades"
+  },
+  {
+    "id": "ALL_UPGRADES_BOUGHT_powers_1",
+    "name": "The Power!",
+    "desc": "Obtain all power upgrades"
+  },
+  {
+    "id": "ALL_UPGRADES_BOUGHT_skills_1",
+    "name": "Sensei",
+    "desc": "Learn all skills"
+  },
+  {
+    "id": "ALL_UPGRADES_BOUGHT_weapons_1",
+    "name": "One Man Army",
+    "desc": "Buy all weapon upgrades"
+  },
+  {
+    "id": "DESTRO_COUNT_0",
+    "name": "Pot Breaker",
+    "desc": "Destroy 50 destructible items"
+  },
+  {
+    "id": "DESTRO_COUNT_1",
+    "name": "Party Crasher",
+    "desc": "Destroy 250 destructible items"
+  },
+  {
+    "id": "DESTRO_COUNT_2",
+    "name": "Hoodlum",
+    "desc": "Destroy 1000 destructible items"
+  },
+  {
+    "id": "SECRETS_0",
+    "name": "Digger",
+    "desc": "Find 5 secrets"
+  },
+  {
+    "id": "SECRETS_1",
+    "name": "Treasure Raider",
+    "desc": "Find 25 secrets"
+  },
+  {
+    "id": "SECRETS_2",
+    "name": "Mr. Jones",
+    "desc": "Find all the secrets in the game"
+  },
+  {
+    "id": "KILL_IN_TIME__5_10_tier0",
+    "name": "Enraged (Tier 1)",
+    "desc": "Kill 5 enemies within 10 seconds on difficulty Casual"
+  },
+  {
+    "id": "KILL_IN_TIME__3_0_tier0",
+    "name": "Bloodbath (Tier 1)",
+    "desc": "Kill 3 enemies with one shot on difficulty Casual"
+  },
+  {
+    "id": "KILL_IN_TIME_shaman_1_999999_tier0",
+    "name": "Spell Breaker (Tier 1)",
+    "desc": " Kill a Shaman on difficulty Casual"
+  },
+  {
+    "id": "KILL_IN_TIME__10_15_tier0",
+    "name": "Furious (Tier 1)",
+    "desc": "Kill 10 enemies within 15 seconds on difficulty Casual"
+  },
+  {
+    "id": "KILL_IN_TIME__6_0_tier0",
+    "name": "Slaughterhouse (Tier 1)",
+    "desc": "Kill 6 enemies with one shot on difficulty Casual"
+  },
+  {
+    "id": "KILL_IN_TIME_berserker_1_999999_tier0",
+    "name": "Nervine (Tier 1)",
+    "desc": "Kill a Berserker on difficulty Casual"
+  },
+  {
+    "id": "KILL_IN_TIME__15_20_tier0",
+    "name": "Berserk (Tier 1) ",
+    "desc": "Kill 15 enemies within 20 seconds on difficulty Casual"
+  },
+  {
+    "id": "KILL_IN_TIME__10_0_tier0",
+    "name": "Hell On Earth (Tier 1)",
+    "desc": "Kill 10 enemies with one shot on difficulty Casual"
+  },
+  {
+    "id": "VIOLENCE_detonated",
+    "name": "Detonator",
+    "desc": "Kill 75 enemies using sticky bombs"
+  },
+  {
+    "id": "VIOLENCE_cut",
+    "name": "Shredder",
+    "desc": "Dismember 500 enemies  "
+  },
+  {
+    "id": "VIOLENCE_heart_attack",
+    "name": "Heart Attack",
+    "desc": "Kill 50 enemies with a demon heart"
+  },
+  {
+    "id": "VIOLENCE_mother_kill",
+    "name": "Defused",
+    "desc": "Kill 100 Mother demons before they explode"
+  },
+  {
+    "id": "VIOLENCE_burning_died",
+    "name": "Toasted",
+    "desc": "Burn 100 enemies to death"
+  },
+  {
+    "id": "VIOLENCE_head_attack",
+    "name": "Headache",
+    "desc": "Kill 50 enemies using a demon head"
+  },
+  {
+    "id": "VIOLENCE_combo_kill",
+    "name": "Specialist",
+    "desc": "Kill 100 enemies using katana special attacks"
+  },
+  {
+    "id": "VIOLENCE_rage_kill",
+    "name": "Tranquillizer",
+    "desc": "Kill 50 enraged demons"
+  },
+  {
+    "id": "VIOLENCE_chained",
+    "name": "Massacre",
+    "desc": "Obtain 200 massacre bonuses"
+  },
+  {
+    "id": "VIOLENCE_crawling_kill",
+    "name": "Merciless",
+    "desc": "Kill 50 crawling demons"
+  },
+  {
+    "id": "VIOLENCE_bolt_pinned",
+    "name": "Nailed",
+    "desc": "Pin 50 enemies to walls with crossbow bolts"
+  },
+  {
+    "id": "VIOLENCE_levitated_kill",
+    "name": "Aviator",
+    "desc": "Kill 50 enemies ensnared in water trap"
+  },
+  {
+    "id": "VIOLENCE_shocked_kill",
+    "name": "Sleepyhead",
+    "desc": "Kill 50 stunned enemies"
+  },
+  {
+    "id": "VIOLENCE_explosion_kill",
+    "name": "Demolished",
+    "desc": "Kill 100 enemies with explosive environmental objects"
+  },
+  {
+    "id": "VIOLENCE_electricity_kill",
+    "name": "Raiden",
+    "desc": "Electrocute to death 100 enemies"
+  },
+  {
+    "id": "VIOLENCE_head",
+    "name": "Beheaded",
+    "desc": "Decapitate 50 enemies"
+  },
+  {
+    "id": "VIOLENCE_burning_kill",
+    "name": "Merciful",
+    "desc": "Kill 50 burning enemies"
+  },
+  {
+    "id": "VIOLENCE_head_shot",
+    "name": "Headshot",
+    "desc": "Kill 50 enemies with a headshot"
+  },
+  {
+    "id": "GAME_FINISHED_tier0",
+    "name": "Shadow Warrior (Tier 1)",
+    "desc": "Complete the game on difficulty Casual"
+  },
+  {
+    "id": "GAME_FINISHED_HEROIC",
+    "name": "No Ordinary Wang",
+    "desc": "Complete the game on difficulty Heroic"
+  },
+  {
+    "id": "BOSS_gozu_tier0",
+    "name": "Matador (Tier 1)",
+    "desc": "Defeat Gozu on difficulty Casual"
+  },
+  {
+    "id": "BOSS_mezu_tier0",
+    "name": "Horse Whisperer (Tier 1)",
+    "desc": "Defeat Mezu on difficulty Casual"
+  },
+  {
+    "id": "BOSS_xing_tier0",
+    "name": "Head Hunter (Tier 1)",
+    "desc": "Defeat Xing on difficulty Casual"
+  },
+  {
+    "id": "KILL_COUNT_TYPE_evil_rabbit",
+    "name": "Alice In Shadowland",
+    "desc": "Kill 10 evil rabbits"
+  },
+  {
+    "id": "ALL",
+    "name": "Achievement Whore",
+    "desc": "Unlock all achievements"
+  },
+  {
+    "id": "KILL_IN_TIME__5_10_tier1",
+    "name": "Enraged (Tier 2)",
+    "desc": "Kill 5 enemies within 10 seconds on difficulty Normal"
+  },
+  {
+    "id": "KILL_IN_TIME__5_10_tier2",
+    "name": "Enraged (Tier 3)",
+    "desc": "Kill 5 enemies within 10 seconds on difficulty Hard"
+  },
+  {
+    "id": "KILL_IN_TIME__5_10_tier3",
+    "name": "Enraged (Tier 4)",
+    "desc": "Kill 5 enemies within 10 seconds on difficulty Insane"
+  },
+  {
+    "id": "KILL_IN_TIME__3_0_tier1",
+    "name": "Bloodbath (Tier 2)",
+    "desc": "Kill 3 enemies with one shot on difficulty Normal"
+  },
+  {
+    "id": "KILL_IN_TIME__3_0_tier2",
+    "name": "Bloodbath (Tier 3)",
+    "desc": "Kill 3 enemies with one shot on difficulty Hard"
+  },
+  {
+    "id": "KILL_IN_TIME__3_0_tier3",
+    "name": "Bloodbath (Tier 4)",
+    "desc": "Kill 3 enemies with one shot on difficulty Insane"
+  },
+  {
+    "id": "KILL_IN_TIME_shaman_1_999999_tier1",
+    "name": "Spell Breaker (Tier 2)",
+    "desc": " Kill a Shaman on difficulty Normal"
+  },
+  {
+    "id": "KILL_IN_TIME_shaman_1_999999_tier2",
+    "name": "Spell Breaker (Tier 3)",
+    "desc": " Kill a Shaman on difficulty Hard"
+  },
+  {
+    "id": "KILL_IN_TIME_shaman_1_999999_tier3",
+    "name": "Spell Breaker (Tier 4)",
+    "desc": " Kill a Shaman on difficulty Insane"
+  },
+  {
+    "id": "GAME_FINISHED_tier1",
+    "name": "Shadow Warrior (Tier 2)",
+    "desc": "Complete the game on difficulty Normal"
+  },
+  {
+    "id": "GAME_FINISHED_tier2",
+    "name": "Shadow Warrior (Tier 3)",
+    "desc": "Complete the game on difficulty Hard"
+  },
+  {
+    "id": "GAME_FINISHED_tier3",
+    "name": "Shadow Warrior (Tier 4)",
+    "desc": "Complete the game on difficulty Insane"
+  },
+  {
+    "id": "KILL_IN_TIME__10_15_tier1",
+    "name": "Furious (Tier 2)",
+    "desc": "Kill 10 enemies within 15 seconds on difficulty Normal"
+  },
+  {
+    "id": "KILL_IN_TIME__10_15_tier2",
+    "name": "Furious (Tier 3)",
+    "desc": "Kill 10 enemies within 15 seconds on difficulty Hard"
+  },
+  {
+    "id": "KILL_IN_TIME__10_15_tier3",
+    "name": "Furious (Tier 4)",
+    "desc": "Kill 10 enemies within 15 seconds on difficulty Insane"
+  },
+  {
+    "id": "KILL_IN_TIME__6_0_tier1",
+    "name": "Slaughterhouse (Tier 2)",
+    "desc": "Kill 6 enemies with one shot on difficulty Normal"
+  },
+  {
+    "id": "KILL_IN_TIME__6_0_tier2",
+    "name": "Slaughterhouse (Tier 3)",
+    "desc": "Kill 6 enemies with one shot on difficulty Hard"
+  },
+  {
+    "id": "KILL_IN_TIME__6_0_tier3",
+    "name": "Slaughterhouse (Tier 4)",
+    "desc": "Kill 6 enemies with one shot on difficulty Insane"
+  },
+  {
+    "id": "KILL_IN_TIME_berserker_1_999999_tier1",
+    "name": "Nervine (Tier 2)",
+    "desc": "Kill a berserker on difficulty Normal"
+  },
+  {
+    "id": "KILL_IN_TIME_berserker_1_999999_tier2",
+    "name": "Nervine (Tier3)",
+    "desc": "Kill a berserker on difficulty Hard"
+  },
+  {
+    "id": "KILL_IN_TIME_berserker_1_999999_tier3",
+    "name": "Nervine (Tier 4)",
+    "desc": "Kill a berserker on difficulty Insane"
+  },
+  {
+    "id": "KILL_IN_TIME__15_20_tier1",
+    "name": "Berserk (Tier 2) ",
+    "desc": "Kill 15 enemies within 20 seconds on difficulty Normal"
+  },
+  {
+    "id": "KILL_IN_TIME__15_20_tier2",
+    "name": "Berserk (Tier 3) ",
+    "desc": "Kill 15 enemies within 20 seconds on difficulty Hard"
+  },
+  {
+    "id": "KILL_IN_TIME__15_20_tier3",
+    "name": "Berserk (Tier 4) ",
+    "desc": "Kill 15 enemies within 20 seconds on difficulty Insane"
+  },
+  {
+    "id": "KILL_IN_TIME__10_0_tier1",
+    "name": "Hell On Earth (Tier 2)",
+    "desc": "Kill 10 enemies with one shot on difficulty Normal"
+  },
+  {
+    "id": "KILL_IN_TIME__10_0_tier2",
+    "name": "Hell On Earth (Tier 3)",
+    "desc": "Kill 10 enemies with one shot on difficulty Hard"
+  },
+  {
+    "id": "KILL_IN_TIME__10_0_tier3",
+    "name": "Hell On Earth (Tier 4)",
+    "desc": "Kill 10 enemies with one shot on difficulty Insane"
+  },
+  {
+    "id": "BOSS_gozu_tier1",
+    "name": "Matador (Tier 2)",
+    "desc": "Defeat Gozu on difficulty Normal"
+  },
+  {
+    "id": "BOSS_gozu_tier2",
+    "name": "Matador (Tier 3)",
+    "desc": "Defeat Gozu on difficulty Hard"
+  },
+  {
+    "id": "BOSS_gozu_tier3",
+    "name": "Matador (Tier 4)",
+    "desc": "Defeat Gozu on difficulty Insane"
+  },
+  {
+    "id": "BOSS_mezu_tier1",
+    "name": "Horse Whisperer (Tier 2)",
+    "desc": "Defeat Mezu on difficulty Normal"
+  },
+  {
+    "id": "BOSS_mezu_tier2",
+    "name": "Horse Whisperer (Tier 3)",
+    "desc": "Defeat Mezu on difficulty Hard"
+  },
+  {
+    "id": "BOSS_mezu_tier3",
+    "name": "Horse Whisperer (Tier 4)",
+    "desc": "Defeat Mezu on difficulty Insane"
+  },
+  {
+    "id": "BOSS_xing_tier1",
+    "name": "Head Hunter (Tier 2)",
+    "desc": "Defeat Xing on difficulty Normal"
+  },
+  {
+    "id": "BOSS_xing_tier2",
+    "name": "Head Hunter (Tier 3)",
+    "desc": "Defeat Xing on difficulty Hard"
+  },
+  {
+    "id": "BOSS_xing_tier3",
+    "name": "Head Hunter (Tier 4)",
+    "desc": "Defeat Xing on difficulty Insane"
+  },
+  {
+    "id": "COOKIES",
+    "name": "Cookie Monster",
+    "desc": "Find all fortune cookies"
+  },
+  {
+    "id": "KILL_IN_TIME_warlord_1_999999_tier0",
+    "name": "Anarchist (Tier 1)",
+    "desc": "Kill a Warlord on difficulty Casual"
+  },
+  {
+    "id": "KILL_IN_TIME_warlord_1_999999_tier1",
+    "name": "Anarchist (Tier 2)",
+    "desc": "Kill a Warlord on difficulty Normal"
+  },
+  {
+    "id": "KILL_IN_TIME_warlord_1_999999_tier2",
+    "name": "Anarchist (Tier 3)",
+    "desc": "Kill a Warlord on difficulty Hard"
+  },
+  {
+    "id": "KILL_IN_TIME_warlord_1_999999_tier3",
+    "name": "Anarchist (Tier 4)",
+    "desc": "Kill a Warlord on difficulty Insane"
+  }
+]

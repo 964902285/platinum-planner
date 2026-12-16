@@ -1,0 +1,337 @@
+[
+  {
+    "id": "MDL_VIVA_LA_RESISTANCE",
+    "name": "抵抗万岁！",
+    "desc": "完成第一章"
+  },
+  {
+    "id": "MDL_HOME_SWEET_HOME",
+    "name": "阖家团圆",
+    "desc": "完成第二章"
+  },
+  {
+    "id": "MDL_BACK_IN_BUSSINESS",
+    "name": "重回江湖",
+    "desc": "进行麦克·布鲁斯基的首个任务"
+  },
+  {
+    "id": "MDL_BIG_BROTHER",
+    "name": "好男儿有担当",
+    "desc": "保护弗朗西斯卡"
+  },
+  {
+    "id": "MDL_A_REAL_GENTLEMAN",
+    "name": "绅士风度",
+    "desc": "在《阖家团圆》章节中帮女士修车"
+  },
+  {
+    "id": "MDL_THE_PRICE_OF_OIL",
+    "name": "汽油颇贵",
+    "desc": "完成第三章"
+  },
+  {
+    "id": "MDL_THE_PROFESSIONAL",
+    "name": "侠盗神偷",
+    "desc": "在未触发警报的前提下获得汽油券"
+  },
+  {
+    "id": "MDL_MAIL_MAN",
+    "name": "风火轮速递",
+    "desc": "在时限结束前售出所有汽油券"
+  },
+  {
+    "id": "MDL_NIGHT_SHIFT",
+    "name": "夜班工作",
+    "desc": "完成第四章"
+  },
+  {
+    "id": "MDL_GOOD_SPIRITS",
+    "name": "精神抖擞",
+    "desc": "完成第五章"
+  },
+  {
+    "id": "MDL_TIME_WELL_SPENT",
+    "name": "铁窗风云",
+    "desc": "完成第六章"
+  },
+  {
+    "id": "MDL_LAST_RESPECTS",
+    "name": "最后的尊重",
+    "desc": "完成第七章"
+  },
+  {
+    "id": "MDL_THE_WILD_ONES",
+    "name": "阿飞正传",
+    "desc": "完成第八章"
+  },
+  {
+    "id": "MDL_MAN_OF_HONOR",
+    "name": "江湖人士",
+    "desc": "完成第九章"
+  },
+  {
+    "id": "MDL_CHECKING_OUT",
+    "name": "退房走人",
+    "desc": "完成第十章"
+  },
+  {
+    "id": "MDL_OUR_GOOD_FRIEND",
+    "name": "老友万岁",
+    "desc": "完成第十一章"
+  },
+  {
+    "id": "MDL_WAKE_UP_CALL",
+    "name": "逃出生天",
+    "desc": "帮助莱奥避开杀手逃脱险境"
+  },
+  {
+    "id": "MDL_CHASING_THE_DRAGON",
+    "name": "追龙逐虎",
+    "desc": "完成第十二章"
+  },
+  {
+    "id": "MDL_CHOP_CHOP!",
+    "name": "大开杀戒",
+    "desc": "完成第十三章"
+  },
+  {
+    "id": "MDL_MEN_AT_WORK",
+    "name": "血腥江湖路",
+    "desc": "完成第十四章"
+  },
+  {
+    "id": "MDL_FINISH_HIM",
+    "name": "有始有终",
+    "desc": "搞定自己惹下的麻烦"
+  },
+  {
+    "id": "MDL_MADE_MAN",
+    "name": "家族成员",
+    "desc": "在中等或更高难度下通关主线剧情"
+  },
+  {
+    "id": "MDL_TOUGH_NUT",
+    "name": "江湖铁汉",
+    "desc": "在困难难度下通关主线剧情"
+  },
+  {
+    "id": "MDL_AUTO_PILOT",
+    "name": "不飞车，无痛快",
+    "desc": "让车辆所有轮子离地并在空中飞行至少20米后成功落地"
+  },
+  {
+    "id": "MDL_PEDAL_TO_THE_METAL",
+    "name": "风驰电掣",
+    "desc": "飙车时速达到125迈"
+  },
+  {
+    "id": "MDL_ONE_CAREFUL_OWNER",
+    "name": "唯一独爱",
+    "desc": "驾驶一辆车行驶50英里"
+  },
+  {
+    "id": "MDL_PROPER_SCRAPPER",
+    "name": "拾荒大咖",
+    "desc": "在废车场卖5辆车给麦克·布鲁斯基"
+  },
+  {
+    "id": "MDL_EXPORTER",
+    "name": "出口大鳄",
+    "desc": "在码头卖5辆车给德里克"
+  },
+  {
+    "id": "MDL_CRUISE_CONTROL",
+    "name": "定速巡航",
+    "desc": "驾驶任意车辆以30迈或以上的速度行驶至少5分钟"
+  },
+  {
+    "id": "MDL_HAIRDRESSER",
+    "name": "犀利剃头哥",
+    "desc": "以迅雷不及掩耳之势爆掉5名敌人的头"
+  },
+  {
+    "id": "MDL_KNUCKLEHEAD",
+    "name": "铁拳莽夫",
+    "desc": "搏斗击杀30名敌人"
+  },
+  {
+    "id": "MDL_STUCK_UP",
+    "name": "横行霸道",
+    "desc": "在5分钟内抢劫5家商店"
+  },
+  {
+    "id": "MDL_THE_ENFORCER",
+    "name": "催命判官",
+    "desc": "杀死50名敌人"
+  },
+  {
+    "id": "MDL_SHARP_SUITER",
+    "name": "西装革履",
+    "desc": "首次购买华贵西服"
+  },
+  {
+    "id": "MDL_TUNED_RIDE",
+    "name": "爆改入坑",
+    "desc": "改装自己的一辆车，将其提升一个等级"
+  },
+  {
+    "id": "MDL_DREAM_HANDLING",
+    "name": "爆改即是信仰",
+    "desc": "改装自己的一辆车，将其提升至最高等级"
+  },
+  {
+    "id": "MDL_HARD_TO_KILL",
+    "name": "狡兔三窟",
+    "desc": "条子将对你格杀勿论。存活10分钟"
+  },
+  {
+    "id": "MDL_COLLECTORS_ITEM",
+    "name": "收集癖",
+    "desc": "在游戏中找到至少一件收藏品"
+  },
+  {
+    "id": "MDL_PETROL_HEAD",
+    "name": "汽车迷",
+    "desc": "驾驶至少30种不同车辆"
+  },
+  {
+    "id": "MDL_LADIES_MAN",
+    "name": "左手扶墙",
+    "desc": "找到所有《花花公子》杂志"
+  },
+  {
+    "id": "MDL_CARD_SHARP",
+    "name": "寻物妙手",
+    "desc": "找到所有通缉海报"
+  },
+  {
+    "id": "MDL_HE_WHO_PAYS_THE_BARBER",
+    "name": "油光水滑",
+    "desc": "好好给码头工人理个发"
+  },
+  {
+    "id": "MDL_A_LESSON_IN_MANNERS",
+    "name": "礼数教育",
+    "desc": "展现应该如何对待女士"
+  },
+  {
+    "id": "MDL_HEY_JOE",
+    "name": "嘿，乔",
+    "desc": "清理乔留下的烂摊子"
+  },
+  {
+    "id": "MDL_END_OF_THE_RAINBOW",
+    "name": "彩虹之尾",
+    "desc": "彻底了结和爱尔兰帮的恩怨"
+  },
+  {
+    "id": "MDL_THE_MAFIA_NEVER_FORGETS",
+    "name": "江湖永不忘",
+    "desc": "探访一位老友"
+  },
+  {
+    "id": "MDL_OUT_FOR_JUSTICE",
+    "name": "伸张正义",
+    "desc": "了解自己姓氏所承载的意义"
+  },
+  {
+    "id": "MDL_DLC_JA_WHAT_WITNESS",
+    "name": "人证呢？",
+    "desc": "完成《乔胖历险记》中的“重要人证”任务"
+  },
+  {
+    "id": "MDL_DLC_JA_ARCTIC_GRAVE",
+    "name": "冰雪之墓",
+    "desc": "在《乔胖历险记》中将主要证人推入冰湖之中"
+  },
+  {
+    "id": "MDL_DLC_JA_DOCKYARD_DISCORD",
+    "name": "船坞风云",
+    "desc": "完成《乔胖历险记》中的“上下通吃”任务"
+  },
+  {
+    "id": "MDL_DLC_JA_FIVE_FINGER_DISCOUNT",
+    "name": "打个大折",
+    "desc": "完成《乔胖历险记》中的“超市风云”任务"
+  },
+  {
+    "id": "MDL_DLC_JA_MIND_THE_GOODS",
+    "name": "投鼠忌器",
+    "desc": "完成《乔胖历险记》中的“浴血欢场”任务"
+  },
+  {
+    "id": "MDL_DLC_JA_SAME_SHIRT_DIFFERENT_DAY",
+    "name": "平淡如常",
+    "desc": "以任意难度通关《乔胖历险记》"
+  },
+  {
+    "id": "MDL_DLC_JA_HYPERSONIC",
+    "name": "飙上云霄",
+    "desc": "在《乔胖历险记》中完成一次2000分的飞驰"
+  },
+  {
+    "id": "MDL_DLC_JA_JACKED_JUMPER",
+    "name": "特技车手",
+    "desc": "在《乔胖历险记》中完成一次200分的飞跃"
+  },
+  {
+    "id": "MDL_DLC_JA_DRIFTIN_DADDY_O",
+    "name": "排水渠过弯",
+    "desc": "在《乔胖历险记》中完成一次200分的漂移"
+  },
+  {
+    "id": "MDL_DLC_JA_JACK_OF_ALL_TRADES",
+    "name": "无所不能",
+    "desc": "在《乔胖历险记》的一个任务中用10种不同方式得分"
+  },
+  {
+    "id": "MDL_DLC_RTR_FIRST_STEP",
+    "name": "迈出第一步",
+    "desc": "完成《吉米复仇记》中的首个任务"
+  },
+  {
+    "id": "MDL_DLC_RTR_FASTER_THAN_LIGHT",
+    "name": "无敌手速",
+    "desc": "在《吉米复仇记》中达成10倍分数奖励"
+  },
+  {
+    "id": "MDL_DLC_RTR_EXPLORER",
+    "name": "走遍千里",
+    "desc": "在《吉米复仇记》中驾驶车辆行驶1000英里"
+  },
+  {
+    "id": "MDL_DLC_RTR_ARMAMENT_KING",
+    "name": "军火之王",
+    "desc": "在《吉米复仇记》中使用所有武器杀死敌人"
+  },
+  {
+    "id": "MDL_DLC_RTR_FIREWORKER",
+    "name": "今年烟花特别多",
+    "desc": "在《吉米复仇记》中摧毁100辆汽车"
+  },
+  {
+    "id": "MDL_DLC_RTR_SHARP_SHOOTER",
+    "name": "神枪吉米",
+    "desc": "在《吉米复仇记》中爆头杀死100名敌人"
+  },
+  {
+    "id": "MDL_DLC_RTR_CARNAPPER",
+    "name": "汽车大盗",
+    "desc": "完成《吉米复仇记》中的所有车商任务"
+  },
+  {
+    "id": "MDL_DLC_RTR_REVENGED",
+    "name": "大仇得报",
+    "desc": "以任意难度通关《吉米复仇记》"
+  },
+  {
+    "id": "MDL_DLC_RTR_MILLIONAIRE",
+    "name": "百万富翁",
+    "desc": "在《吉米复仇记》中获得100万分"
+  },
+  {
+    "id": "MDL_DLC_RTR_MASSACRE",
+    "name": "冷血杀手",
+    "desc": "在《吉米复仇记》中杀死1000名敌人"
+  }
+]

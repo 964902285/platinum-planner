@@ -1,0 +1,92 @@
+{
+  "appid": "35140",
+  "name": "Batman: Arkham Asylum Game of the Year Edition",
+  "curated": false,
+  "phases": [],
+  "achievements": [
+    {
+      "id": "NEW_ACHIEVEMENT_1_17",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_18",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_23",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_5",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_12",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_13",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_11",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_27",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_20",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_10",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_3",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_24",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "appid": "282070",
+  "name": "This War of Mine",
+  "curated": false,
+  "phases": [],
+  "achievements": [
+    {
+      "id": "STIMULANTS_FOR_ALL_DWELLERS",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "STIMULANTS_FOR_ALL_DWELLERS",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    }
+  ]
+}

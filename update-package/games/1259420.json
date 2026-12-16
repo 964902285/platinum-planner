@@ -1,0 +1,582 @@
+{
+  "appid": "1259420",
+  "name": "Days Gone",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 3,
+    "estimatedHours": "100-130（本体 60-80 + NG+/Permadeath + Challenge/Horde 模式）",
+    "difficulty": 4,
+    "hasNewGamePlus": true,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.powerpyx.com/days-gone-trophy-guide-roadmap/",
+    "updatedAt": "2026-12-11",
+    "summary": "开放世界丧尸生存，**0 个永久错过成就**——通关后可自由漫游回到所有区域补完任何东西（故事中途有两个临时锁区点会提示 no return，但只是暂时的，通关后全部恢复）。全 67 成就约 100-130 小时，需 **3 次故事通关 + 2 个独立模式**：① 首遍选 easy，推完故事并清光地图上所有伏击营/感染巢/NERO 检查点/潮，顺手拿完本体成就；② 开 New Game+ 时**必须选 Survival II（或 Hard II）难度**——这一遍同时拿下「生存模式通关」「NG+ 通关」「NG+ 高难度通关」3 个故事成就，外加在生存难度下 1 分钟内清掉一个潮；③ Permadeath 模式选 easy + per act 通关。此外 Challenge Mode 要所有挑战拿金牌、所有子挑战至少拿牌；Horde Assault 要所有关卡达标、满级 35、存活 15 分钟。最容易拖进度的点：「You've Got Red on You」要从人类尸体搜刮 541 件物品——人类敌人比丧尸少得多，**流程中见到人类尸体一定要捞**（背包满时先丢掉制作材料再捞，每具能出 2-3 件），通关后自由漫游几乎刷不出人类，会非常肝。收集品只需 75%（不用全收集），其中两类完全由剧情自动给。DLC 成就（ACH_45 起）需 Broken Road DLC。"
+  },
+  "checkpoints": [
+    {
+      "id": "plan-multi-mode",
+      "severity": "info",
+      "name": "开坑规划 · 3 次故事通关 + 2 个独立模式，别漏选难度",
+      "warning": "全 67 成就约 100-130 小时，结构是：首遍故事 + New Game+（必须 Survival II / Hard II）+ Permadeath，外加主菜单进入的 Challenge Mode 和 Horde Assault。NG+ 选错难度会白跑一遍拿不到「2 Days 2 Done」。",
+      "beforeAchievements": [
+        "DG1_ACH_57",
+        "DG1_ACH_58",
+        "DG1_ACH_65"
+      ],
+      "action": "顺序：首遍 easy 全清地图 → Challenge Mode 全金牌（解锁 patches 永久 buff，帮到后续模式）→ NG+ 选 Survival II 通关 → Permadeath 选 easy + per act 通关 → Horde Assault 收尾。"
+    },
+    {
+      "id": "loot-human-corpses",
+      "severity": "caution",
+      "name": "搜刮人类尸体 · You've Got Red on You（最容易拖成巨肝）",
+      "warning": "「You've Got Red on You」要从人类尸体（不是丧尸）收集 541 件物品。人类敌人在游戏里远少于丧尸，流程中不捞的话，通关后自由漫游几乎刷不出人类，会变成极其 tedious 的刷怪。而且背包满时搜刮不算数。",
+      "beforeAchievements": [
+        "DG1_ACH_26"
+      ],
+      "action": "流程中每具人类尸体都捞；背包快满时先把制作材料/消耗品用掉或丢掉，再搜刮——这样每具能出 2-3 件，不需要真杀 541 个人。通关前尽量凑够，别留到后面。"
+    },
+    {
+      "id": "temporary-lockout",
+      "severity": "info",
+      "name": "临时锁区 · 两个 no return 点不用慌（0 missable）",
+      "warning": "故事进行到第 3 区「Lost Lake」末尾和第 5 区「Crater Lake」末尾时，游戏会弹出 no return 警告，临时把你锁在前 3 个区域之外。这只是暂时的——通关后所有区域和营地都会重新开放，任何遗漏都能在自由漫游里补，没有任何成就是永久错过的。",
+      "beforeAchievements": [],
+      "action": "看到 no return 提示不用纠结有没有漏，直接推进剧情就行。想稳的话可以在提示前手动备份存档，但不是必须。"
+    },
+    {
+      "id": "ngplus-difficulty",
+      "severity": "caution",
+      "name": "New Game+ · 必须选 Survival II 或 Hard II（一趟拿 4 个成就）",
+      "warning": "「2 Days 2 Done」要求在 NG+ 里选 Hard II 或 Survival II 难度通关；选 easy/normal 的 NG+ 只能拿「One More Ride」，拿不到高难度那个，等于白跑。同时 NG+ Survival II 还顺带完成「Surviving is Living」（生存模式通关）和「Days Gone in 60 Seconds」（生存难度 1 分钟杀潮）。",
+      "beforeAchievements": [
+        "DG1_ACH_45",
+        "DG1_ACH_46",
+        "DG1_ACH_57",
+        "DG1_ACH_58",
+        "DG1_ACH_59"
+      ],
+      "action": "开 NG+ 时直接选 Survival II（死亡无惩罚，更容易）。继承首遍的装备和技能，找个小潮用范围武器 1 分钟内清掉拿 ACH_46；用 NG+ 解锁的神秘武器每种弹药各杀一个敌人拿 ACH_59。"
+    },
+    {
+      "id": "challenge-gold",
+      "severity": "caution",
+      "name": "Challenge Mode · 全部金牌 + 所有子挑战至少拿牌",
+      "warning": "「Gold Team Rules」要求每个 Challenge 拿金牌，「You Done Good, Kid」要求每个 Sub-Challenge 至少拿奖牌。这些是纯技巧挑战，不影响故事进度，但拿金牌需要练；好消息是挑战模式给的 patches 是永久 buff，对 NG+ 和 Permadeath 都有帮助，建议放在 NG+ 之前做。",
+      "beforeAchievements": [
+        "DG1_ACH_47",
+        "DG1_ACH_48",
+        "DG1_ACH_49",
+        "DG1_ACH_50",
+        "DG1_ACH_52",
+        "DG1_ACH_53",
+        "DG1_ACH_56"
+      ],
+      "action": "从主菜单进 Challenge Mode。先拿铜牌/银牌熟悉机制，再冲金牌；装一个角色皮肤 + 自定义口音拿金牌可顺便解锁「I Make This Look Good」。所有 patches 解锁后永久加成到其它模式。"
+    },
+    {
+      "id": "horde-assault",
+      "severity": "caution",
+      "name": "Horde Assault · 全关卡达标 + 满级 35 + 存活 15 分钟",
+      "warning": "Horde Assault 是独立的波次模式：要所有关卡达到目标分数（解锁下一关）、升到满级 35、单局存活 15 分钟。满级和分数会随自然游玩累积，但全关卡达标和 15 分钟存活需要主动冲。",
+      "beforeAchievements": [
+        "DG1_ACH_61",
+        "DG1_ACH_62",
+        "DG1_ACH_63",
+        "DG1_ACH_64"
+      ],
+      "action": "从主菜单进 Horde Assault。每关达标才解锁下一关；追分时用「exploding freakers」注射器刷高分很高效；存活 15 分钟和满级 35 多打几局自然达成。"
+    },
+    {
+      "id": "collectibles-75",
+      "severity": "info",
+      "name": "收集品 · 只需 75%，两类剧情自动给",
+      "warning": "收集品成就只要求 75%（「The Broken Roadshow」），不需要全收集。其中 Radio Free Oregon 和 Lab Notes 两类完全由剧情自动推进，不可能错过。剩下的照收集攻略在自由漫游里补到 75% 即可。",
+      "beforeAchievements": [
+        "DG1_ACH_28",
+        "DG1_ACH_29",
+        "DG1_ACH_30",
+        "DG1_ACH_43"
+      ],
+      "action": "首遍推剧情时会自动拿到大量收集品；清掉伏击营会在地图上标出部分收集品位置。通关后照收集攻略补到 75% 就行，强迫症想全收集也可以但不影响成就。"
+    },
+    {
+      "id": "permadeath",
+      "severity": "caution",
+      "name": "Permadeath · 选 easy + per act，别贪高难度",
+      "warning": "「Dead Don't Ride」要求在 Permadeath 模式通关——死亡即该回合结束、没有存档挽回。好消息是任意难度都行，且可以选 per act（每幕之间可以存档），大大降低容错压力。",
+      "beforeAchievements": [
+        "DG1_ACH_65"
+      ],
+      "action": "开 Permadeath 时难度选 easy、勾选 per act。靠 Challenge Mode 拿到的永久 buff 升级血量，专注推主线；最后几幕敌人会用感应地雷和手雷一击必杀，注意探查。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 首遍故事（easy）全清地图 + 本体 mop up",
+      "goal": "选 easy 难度推完 6 个区域的故事，沿途清光所有伏击营/感染巢/NERO 检查点/潮、做营地任务刷信任，搜刮每具人类尸体凑 541 件，拿完本体全部成就（ACH_0–44）。通关后自由漫游补收集品到 75%。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · Challenge Mode 全金牌（解锁永久 buff）",
+      "goal": "从主菜单进 Challenge Mode，所有挑战拿金牌、所有子挑战至少拿牌，解锁全部 patches（永久加成到 NG+/Permadeath）。顺便拿奖牌/皮肤/loadout 相关成就。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · New Game+（Survival II）通关",
+      "goal": "开 NG+ 选 Survival II 难度通关：一趟同时拿生存模式通关、NG+ 通关、NG+ 高难度通关，生存难度下 1 分钟清一个潮，用 NG+ 神秘武器每种弹药各杀一人。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · Permadeath 模式通关",
+      "goal": "选 easy + per act 通关 Permadeath，死亡不重来。靠永久 buff 撑血量，专注主线，最后几幕防雷一击必杀。"
+    },
+    {
+      "id": 5,
+      "name": "阶段五 · Horde Assault 模式 + 收尾",
+      "goal": "从主菜单进 Horde Assault，所有关卡达标、满级 35、单局存活 15 分钟；补找 Deacon 的戒指（Sarah's Gift），确认 67 个成就全齐。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "DG1_ACH_0",
+      "phase": 1,
+      "category": "story",
+      "note": "剧情自动：完成「He's My Brother」故事线的「You Got A Death Wish」任务，逃出 Crazy Willie's。"
+    },
+    {
+      "id": "DG1_ACH_1",
+      "phase": 1,
+      "category": "story",
+      "note": "剧情自动：完成「Chasing Leon」故事线，把包裹送给 Tucker 或 Copeland（选谁不影响）。"
+    },
+    {
+      "id": "DG1_ACH_2",
+      "phase": 1,
+      "category": "story",
+      "note": "剧情自动：完成「Finding Nero」故事线的「They're Not Sleeping」任务。"
+    },
+    {
+      "id": "DG1_ACH_3",
+      "phase": 1,
+      "category": "story",
+      "note": "剧情自动：完成「He's My Brother」故事线的「No One Saw It Coming」，和 Boozer 往南开。"
+    },
+    {
+      "id": "DG1_ACH_4",
+      "phase": 1,
+      "category": "story",
+      "note": "剧情自动：完成「He's My Brother」故事线的「I Could Use a Hand」。"
+    },
+    {
+      "id": "DG1_ACH_5",
+      "phase": 1,
+      "category": "story",
+      "note": "剧情自动：完成「Ripped Apart」故事线的「Should Have Seen It Coming」。"
+    },
+    {
+      "id": "DG1_ACH_6",
+      "phase": 1,
+      "category": "story",
+      "note": "剧情自动：完成「We've All Done Things」故事线的「Riding Nomad Again」。"
+    },
+    {
+      "id": "DG1_ACH_7",
+      "phase": 1,
+      "category": "story",
+      "note": "剧情自动：完成「I Remember」故事线的「A War We Can Win」。"
+    },
+    {
+      "id": "DG1_ACH_8",
+      "phase": 1,
+      "category": "story",
+      "note": "剧情自动：推进「I Remember」故事线，与失去的人重新联系。"
+    },
+    {
+      "id": "DG1_ACH_9",
+      "phase": 1,
+      "category": "story",
+      "note": "剧情自动：完成故事线，出发夺回属于你的东西。"
+    },
+    {
+      "id": "DG1_ACH_10",
+      "phase": 1,
+      "category": "story",
+      "note": "剧情自动：完成最终复仇相关故事线。"
+    },
+    {
+      "id": "DG1_ACH_11",
+      "phase": 1,
+      "category": "story",
+      "note": "剧情自动：完成 Days Gone 本体故事。"
+    },
+    {
+      "id": "DG1_ACH_12",
+      "phase": 1,
+      "category": "grind",
+      "note": "完成「Ambush Camp Hunter」故事线：清掉全地图所有伏击营（还会在地图上标出部分收集品、解锁制作配方）。"
+    },
+    {
+      "id": "DG1_ACH_13",
+      "phase": 1,
+      "category": "grind",
+      "note": "完成「Infestation Exterminator」故事线：烧掉全地图所有感染巢（解锁快速旅行路线）。"
+    },
+    {
+      "id": "DG1_ACH_14",
+      "phase": 1,
+      "category": "grind",
+      "note": "完成「Marauder Camp Hunter」故事线：完成所有营地任务（Marauder Camp），需要把营地信任刷上去才能接全。"
+    },
+    {
+      "id": "DG1_ACH_15",
+      "phase": 1,
+      "category": "grind",
+      "note": "完成「World's End」故事线：激活全地图所有 NERO 检查点（快速旅行点 + 血量/体力/专注升级）。"
+    },
+    {
+      "id": "DG1_ACH_16",
+      "phase": 1,
+      "category": "normal",
+      "note": "击败第一个潮（Horde）。剧情推进中自然会遇到，不难。"
+    },
+    {
+      "id": "DG1_ACH_17",
+      "phase": 1,
+      "category": "grind",
+      "note": "骑摩托累计漂移 10 分钟。找块开阔地按住漂移转圈累积即可。"
+    },
+    {
+      "id": "DG1_ACH_18",
+      "phase": 1,
+      "category": "normal",
+      "note": "用刀（近战武器）击杀一只 Breaker / Reacher / Rager。重武器砍到残血再切刀补刀。"
+    },
+    {
+      "id": "DG1_ACH_19",
+      "phase": 1,
+      "category": "grind",
+      "note": "累计 100 次潜行击杀。躲草丛潜行接近敌人暗杀累积。"
+    },
+    {
+      "id": "DG1_ACH_20",
+      "phase": 1,
+      "category": "grind",
+      "note": "用自制武器累计杀 200 敌人。能自制的只有近战武器和爆炸物，优先用带钉木棒（Spiky Taco）等近战刷。"
+    },
+    {
+      "id": "DG1_ACH_21",
+      "phase": 1,
+      "category": "normal",
+      "note": "用弩的每一种螺栓各杀一个敌人。弩箭种类随清伏击营解锁配方。"
+    },
+    {
+      "id": "DG1_ACH_22",
+      "phase": 1,
+      "category": "normal",
+      "note": "在营地给摩托分别买一个性能、外观、喷漆升级。在任意营地商店各买一件。"
+    },
+    {
+      "id": "DG1_ACH_23",
+      "phase": 1,
+      "category": "normal",
+      "note": "首次升级摩托。在营地商店买任意一个摩托升级。"
+    },
+    {
+      "id": "DG1_ACH_24",
+      "phase": 1,
+      "category": "normal",
+      "note": "骑摩托同时开硝基 + 漂移持续至少 5 秒。PowerPyx 评为本体最难奖杯：找长直路，先漂移再起 nitro，保持 5 秒。"
+    },
+    {
+      "id": "DG1_ACH_25",
+      "phase": 1,
+      "category": "grind",
+      "note": "累计给摩托修补/上 100 个 scrap。搜刮废品时自然累积，不够就在营地反复修。"
+    },
+    {
+      "id": "DG1_ACH_26",
+      "phase": 1,
+      "category": "grind",
+      "note": "从人类尸体（非丧尸）收集 541 件物品。⚠️ 流程中见人类尸体必捞，背包满先丢材料再捞（每具出 2-3 件）；通关后自由漫游几乎刷不出人类，会非常肝。",
+      "warning": true,
+      "checkpoint": "loot-human-corpses"
+    },
+    {
+      "id": "DG1_ACH_27",
+      "phase": 1,
+      "category": "grind",
+      "note": "收集 989 个变异者耳朵。杀丧尸搜耳朵，全清潮和感染巢时大量累积。"
+    },
+    {
+      "id": "DG1_ACH_28",
+      "phase": 1,
+      "category": "collectible",
+      "note": "解锁第一个收集品。剧情或开图自然拿到。"
+    },
+    {
+      "id": "DG1_ACH_29",
+      "phase": 1,
+      "category": "collectible",
+      "note": "解锁超过 50% 的收集品。剧情自动给一大批，剩余照收集攻略补。"
+    },
+    {
+      "id": "DG1_ACH_30",
+      "phase": 1,
+      "category": "collectible",
+      "note": "解锁超过 75% 的收集品。只需 75% 不用全收集；两类（Radio Free Oregon、Lab Notes）剧情自动给。",
+      "warning": true,
+      "checkpoint": "collectibles-75"
+    },
+    {
+      "id": "DG1_ACH_31",
+      "phase": 1,
+      "category": "grind",
+      "note": "营救 10 个幸存者。地图上随机出现的求救事件，靠近救人即可累积。"
+    },
+    {
+      "id": "DG1_ACH_32",
+      "phase": 1,
+      "category": "normal",
+      "note": "首次升级血量/体力/专注任一属性。激活 NERO 检查点后用 NERO 注射器升级。"
+    },
+    {
+      "id": "DG1_ACH_33",
+      "phase": 1,
+      "category": "grind",
+      "note": "把血量/体力/专注任一项升满。清 NERO 研究点拿注射器，最多的是专注。"
+    },
+    {
+      "id": "DG1_ACH_34",
+      "phase": 1,
+      "category": "normal",
+      "note": "与任意一个营地达到 Allied Trust（信任满级）。做营地任务 + 交耳朵刷信任。"
+    },
+    {
+      "id": "DG1_ACH_35",
+      "phase": 1,
+      "category": "grind",
+      "note": "与 3 个不同营地达到 Allied Trust。通关后杀光所有潮最快补信任（潮通关后自动标在地图上）。"
+    },
+    {
+      "id": "DG1_ACH_36",
+      "phase": 1,
+      "category": "grind",
+      "note": "在同一个营地累计花 20000 信用点。买武器、摩托升级、材料都会累计，自然达成。"
+    },
+    {
+      "id": "DG1_ACH_37",
+      "phase": 1,
+      "category": "grind",
+      "note": "在任意一个区域内清掉所有伏击营、感染巢、NERO 检查点。选一个区域全清即可。"
+    },
+    {
+      "id": "DG1_ACH_38",
+      "phase": 1,
+      "category": "normal",
+      "note": "向任意营地卖一次动物肉或植物。打猎/采植物后到营地厨房出售。"
+    },
+    {
+      "id": "DG1_ACH_39",
+      "phase": 1,
+      "category": "normal",
+      "note": "解锁第一个技能。升级获得技能点后点任意技能。"
+    },
+    {
+      "id": "DG1_ACH_40",
+      "phase": 1,
+      "category": "grind",
+      "note": "解锁 15 个技能。"
+    },
+    {
+      "id": "DG1_ACH_41",
+      "phase": 1,
+      "category": "grind",
+      "note": "解锁 30 个技能。"
+    },
+    {
+      "id": "DG1_ACH_42",
+      "phase": 1,
+      "category": "grind",
+      "note": "解锁 45 个技能。全清地图 + 杀光潮（每只潮给技能点）凑够。"
+    },
+    {
+      "id": "DG1_ACH_43",
+      "phase": 1,
+      "category": "collectible",
+      "note": "推倒 12 个无政府主义石冢（Anarchist Cairn）。照地图攻略找位置，靠近互动推倒。"
+    },
+    {
+      "id": "DG1_ACH_44",
+      "phase": 1,
+      "category": "grind",
+      "note": "制作 50 件物品。合成医疗包、弹药、爆炸物等，自然累积。"
+    },
+    {
+      "id": "DG1_ACH_45",
+      "phase": 3,
+      "category": "dlc",
+      "note": "【需 DLC】在 Survival 模式（难度）下通关故事。开 NG+ 时选 Survival II 可顺便完成，一趟拿多个成就。",
+      "warning": true,
+      "checkpoint": "ngplus-difficulty"
+    },
+    {
+      "id": "DG1_ACH_46",
+      "phase": 3,
+      "category": "dlc",
+      "note": "【需 DLC】在 Survival 模式下 1 分钟内击败一个潮。NG+ 继承好装备，找个小型潮用范围武器/炸弹快速清。",
+      "warning": true,
+      "checkpoint": "ngplus-difficulty"
+    },
+    {
+      "id": "DG1_ACH_47",
+      "phase": 2,
+      "category": "dlc",
+      "note": "【需 DLC】Challenge Mode：获得第一枚铜牌。主菜单进挑战模式完成任意挑战。",
+      "warning": true,
+      "checkpoint": "challenge-gold"
+    },
+    {
+      "id": "DG1_ACH_48",
+      "phase": 2,
+      "category": "dlc",
+      "note": "【需 DLC】Challenge Mode：获得第一枚银牌。",
+      "warning": true,
+      "checkpoint": "challenge-gold"
+    },
+    {
+      "id": "DG1_ACH_49",
+      "phase": 2,
+      "category": "dlc",
+      "note": "【需 DLC】Challenge Mode：获得第一枚金牌。",
+      "warning": true,
+      "checkpoint": "challenge-gold"
+    },
+    {
+      "id": "DG1_ACH_50",
+      "phase": 2,
+      "category": "dlc",
+      "note": "【需 DLC】Challenge Mode：装备角色皮肤 + 自定义口音后获得一枚金牌。",
+      "warning": true,
+      "checkpoint": "challenge-gold"
+    },
+    {
+      "id": "DG1_ACH_51",
+      "phase": 2,
+      "category": "dlc",
+      "note": "【需 DLC】把任意一枚 Ring 完全升满。Challenge 模式相关养成。"
+    },
+    {
+      "id": "DG1_ACH_52",
+      "phase": 2,
+      "category": "dlc",
+      "note": "【需 DLC】Challenge Mode：在所有挑战中获得金牌。最耗时的挑战类成就，需逐个练。",
+      "warning": true,
+      "checkpoint": "challenge-gold"
+    },
+    {
+      "id": "DG1_ACH_53",
+      "phase": 2,
+      "category": "dlc",
+      "note": "【需 DLC】Challenge Mode：在所有子挑战（Sub-Challenge）中至少获得一枚奖牌。",
+      "warning": true,
+      "checkpoint": "challenge-gold"
+    },
+    {
+      "id": "DG1_ACH_54",
+      "phase": 2,
+      "category": "dlc",
+      "note": "【需 DLC】在 Loadout 上花费 3000 信用点。Challenge 模式的配装消费。"
+    },
+    {
+      "id": "DG1_ACH_55",
+      "phase": 2,
+      "category": "dlc",
+      "note": "【需 DLC】达到 Founder Rank。Challenge / Horde 模式的等级进度，多玩自然累积。"
+    },
+    {
+      "id": "DG1_ACH_56",
+      "phase": 2,
+      "category": "dlc",
+      "note": "【需 DLC】解锁所有 Patches。Challenge 模式拿金牌逐步解锁，全金牌后集齐。",
+      "warning": true,
+      "checkpoint": "challenge-gold"
+    },
+    {
+      "id": "DG1_ACH_57",
+      "phase": 3,
+      "category": "dlc",
+      "note": "【需 DLC】在 New Game+ 中通关故事。通关本体后解锁 NG+。",
+      "warning": true,
+      "checkpoint": "ngplus-difficulty"
+    },
+    {
+      "id": "DG1_ACH_58",
+      "phase": 3,
+      "category": "dlc",
+      "note": "【需 DLC】在 NG+ 中以 Hard II 或 Survival II 难度通关故事。开 NG+ 直接选 Survival II，一趟同时拿本成就 + ACH_45 + ACH_57。",
+      "warning": true,
+      "checkpoint": "ngplus-difficulty"
+    },
+    {
+      "id": "DG1_ACH_59",
+      "phase": 3,
+      "category": "dlc",
+      "note": "【需 DLC】用 NG+ 解锁的神秘武器，每种弹药各击杀一个敌人。NG+ 通关流程中找机会切换弹药测试。",
+      "warning": true,
+      "checkpoint": "ngplus-difficulty"
+    },
+    {
+      "id": "DG1_ACH_60",
+      "phase": 1,
+      "category": "story",
+      "note": "解锁 Days Gone 其它所有成就后自动获得（白金/全成就）。"
+    },
+    {
+      "id": "DG1_ACH_61",
+      "phase": 5,
+      "category": "dlc",
+      "note": "【需 DLC】Horde Assault：击败一个规模增大的潮。主菜单进 Horde Assault 模式自然遇到。",
+      "warning": true,
+      "checkpoint": "horde-assault"
+    },
+    {
+      "id": "DG1_ACH_62",
+      "phase": 5,
+      "category": "dlc",
+      "note": "【需 DLC】Horde Assault：在所有关卡达到目标分数（达标才解锁下一关）。追分用 exploding freakers 注射器高效刷分。",
+      "warning": true,
+      "checkpoint": "horde-assault"
+    },
+    {
+      "id": "DG1_ACH_63",
+      "phase": 5,
+      "category": "dlc",
+      "note": "【需 DLC】Horde Assault：单局存活 15 分钟。多打练熟节奏即可。",
+      "warning": true,
+      "checkpoint": "horde-assault"
+    },
+    {
+      "id": "DG1_ACH_64",
+      "phase": 5,
+      "category": "dlc",
+      "note": "【需 DLC】Horde Assault：达到满级 35。随自然游玩累积。",
+      "warning": true,
+      "checkpoint": "horde-assault"
+    },
+    {
+      "id": "DG1_ACH_65",
+      "phase": 4,
+      "category": "dlc",
+      "note": "【需 DLC】在 Permadeath 模式以任意难度通关故事。建议选 easy + per act，靠永久 buff 撑血量，最后几幕防雷一击必杀。",
+      "warning": true,
+      "checkpoint": "permadeath"
+    },
+    {
+      "id": "DG1_ACH_66",
+      "phase": 5,
+      "category": "story",
+      "note": "【需 DLC】找到 Deacon 丢失的重要物品（结婚戒指）。通关后自由探索中在特定位置获取，参考收集攻略定位。"
+    }
+  ]
+}

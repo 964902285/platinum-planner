@@ -1,0 +1,253 @@
+{
+  "appid": "260230",
+  "name": "勇敢的心：世界大战",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "7-12（主线 6-8 + 选关补漏与全收集 1-4，主要看第一遍有没有把 119 件文物收齐）",
+    "difficulty": 4,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails?id=3476003242",
+    "updatedAt": "2026-12-09",
+    "summary": "20 个成就、1 周目、7-12 小时的轻量全成就，最大特点是没有任何永久错过点：选关随时可用，甚至不需要先通关，剧情成就、7 个关卡成就和 119 件历史文物都能事后补，最短路线就是「一周目 + 选关补漏」。真正要费心的是三件事：①119 件文物分四章 35/34/28/22，初见尽量边跑边按互动键收齐；②第三章第 5 关索姆河必须全排存活，否则该关前两件文物根本不会出现，还连带「手足情深」；③第四章第 5 关三次救治 QTE 是全作唯一难点，可分段保存、心肺复苏后有临时记录点。开坑前关掉「老兵模式」，否则文物不会高亮闪烁。Steam 版成就 2025 年 4 月才补加，2025 年前的老攻略不适用。"
+  },
+  "checkpoints": [
+    {
+      "id": "chapter-select",
+      "severity": "info",
+      "name": "选关随时可用 · 本作没有永久错过点",
+      "warning": "章节选择不需要先通关游戏，剧情成就、一次性关卡成就和历史文物都能事后用选关补做；收集进度在选关界面、以及游戏内按 Tab 打开的【历史事件/文物】界面可查。所以这游戏不存在「错过就要重开一周目」，最省时间的打法就是第一遍随心推主线，通关后按章查漏集中补。",
+      "beforeAchievements": [
+        "VHTGW_Ach_10",
+        "VHTGW_Ach_11",
+        "VHTGW_Ach_13",
+        "VHTGW_Ach_16"
+      ],
+      "action": "第一遍不必为成就反复读档；通关后打开选关界面逐章核对，把没跳的一次性成就和缺的文物补掉即可，不需要开新游戏或二周目。"
+    },
+    {
+      "id": "veteran-mode",
+      "severity": "info",
+      "name": "开坑设置 · 关掉老兵模式",
+      "warning": "文物靠近后通常会高亮闪烁，这是找 119 件收集品最重要的提示。如果开了「老兵模式」，闪烁会被关掉，收集难度陡增；关掉后仍不闪才可能是 BUG。另外即便你在设置里改了移动键，节奏 QTE 小游戏仍按默认方向键判定。",
+      "beforeAchievements": [
+        "VHTGW_Ach_19",
+        "VHTGW_Ach_20"
+      ],
+      "action": "进游戏第一件事：设置里关闭老兵模式；把移动改 WASD、互动改 E，边跑边按互动键顺手捡文物。改键只影响平时操作，QTE 仍按原方向键。"
+    },
+    {
+      "id": "somme-platoon",
+      "severity": "caution",
+      "name": "第三章第 5 关 · 索姆河全排存活",
+      "warning": "本作唯一带条件判定的关卡：两段坦克护送共 9 名队友（前段 5 人、后段 4 人）必须全员活到关卡结束，才能拿「手足情深」。更关键的是——该关最初两件历史文物只会在队伍全员存活到第一个停留点时出现，和存活的、头上带心跳对话气泡的队友交谈才会掉出来；死过人这两件就得选关重打。",
+      "beforeAchievements": [
+        "VHTGW_Ach_12",
+        "VHTGW_Ach_19"
+      ],
+      "action": "先完整跑 1-2 遍熟悉路线再冲成就：飞机扫射时立即停车，身位不好就倒一点车，把所有队友罩在坦克下面；红色轰炸机出现前提前把炮口抬到最高并往前开一点才够得着；第二段中途遇红机和堡垒不要停，边开边轰。到第一个停留点先和带心跳气泡的队友对话拿两件文物，再继续。"
+    },
+    {
+      "id": "healing-hero",
+      "severity": "caution",
+      "name": "第四章第 5 关 · 三次救治零失误",
+      "warning": "「疗伤英雄」的描述写「第三次救卡尔不犯错」，但 PSN 攻略与玩家实测都表明实际要求三段救治全部零失误，绷带重新渗血或有异常音效就是失误了。这是全作唯一有难度的成就，好在三段不必一次全对：任一段打出 0 失误后，把整关打完让系统自动存档记录，下次挑战就不用再管那一段。第三段心肺复苏之后系统会建临时记录点，正式段一旦失误就乱按让卡尔失血，会直接退回该段开头，不用退回主菜单。",
+      "beforeAchievements": [
+        "VHTGW_Ach_14"
+      ],
+      "action": "分段练习、逐段保存；第三段失误就主动让卡尔死亡回到临时记录点重来。据说在显卡面板把帧数限到 30 会更容易；注意 QTE 只认默认方向键，改键无效。"
+    },
+    {
+      "id": "collectibles-119",
+      "severity": "caution",
+      "name": "119 件历史文物 · 分章查漏",
+      "warning": "全作 119 件历史文物：第一章 35、第二章 34、第三章 28、第四章 22。有的埋在土里要军犬挖，有的藏在柜子，有的靠救人给，有的要投掷物打下来，还有些在很阴的角落。数量太多，事后逐章重找相当烦，但确实可以用选关补。历史事实是另一套：随流程自动获得，全流程共 56 条（24/15/9/8），只要按 Tab 阅读满 30 条即可。",
+      "beforeAchievements": [
+        "VHTGW_Ach_17",
+        "VHTGW_Ach_18",
+        "VHTGW_Ach_19"
+      ],
+      "action": "第一遍每关都贴着边走、边跑边按互动键，尽量一次收齐；通关后在选关界面按章查缺，再对照全收集图文攻略定点补。历史事实不用边推边读，通关后在选关界面按 Tab 一口气翻够 30 条即可。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "一周目 · 前两章（边推边收）",
+      "goal": "关掉老兵模式后从 1-1 推到 2-7：顺手摸狗、1-5 做无伤出租车、2-4 敲钟三次；前两章共 69 件文物（35+34）尽量一次收齐。"
+    },
+    {
+      "id": 2,
+      "name": "一周目 · 后两章（关卡成就集中段）",
+      "goal": "3-1 推下 3 个洗衣袋、3-5 索姆河全排存活、4-2 用炮打德军军旗、4-5 三次救治零失误；后两章 50 件文物（28+22）照收，通关后等字幕结束拿最后一个剧情成就。"
+    },
+    {
+      "id": 3,
+      "name": "选关补漏与收尾核对",
+      "goal": "用选关界面按章查漏补齐 119 件、Tab 读满 30 条历史事实，把没跳的一次性关卡成就重打到跳杯；20/20 收工，不需要二周目。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "VHTGW_Ach_1",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": null,
+      "note": "1-1 军营：基础训练结束时升旗，剧情白送。",
+      "warning": false
+    },
+    {
+      "id": "VHTGW_Ach_2",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": null,
+      "note": "1-3 新沙佩勒：在拖拉机压到埃米尔之前开枪，剧情白送。",
+      "warning": false
+    },
+    {
+      "id": "VHTGW_Ach_3",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": null,
+      "note": "1-7 兰斯：见证齐柏林飞艇坠毁，剧情白送。",
+      "warning": false
+    },
+    {
+      "id": "VHTGW_Ach_4",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": null,
+      "note": "2-5 坠机地点：从飞艇残骸下救出卡尔，剧情白送。",
+      "warning": false
+    },
+    {
+      "id": "VHTGW_Ach_5",
+      "phase": 1,
+      "category": "story",
+      "checkpoint": null,
+      "note": "2-7 杜奥蒙堡：完成该任务，剧情白送。",
+      "warning": false
+    },
+    {
+      "id": "VHTGW_Ach_6",
+      "phase": 2,
+      "category": "story",
+      "checkpoint": null,
+      "note": "3-5 索姆河末尾：QTE 击败冯·多夫男爵，剧情白送。",
+      "warning": false
+    },
+    {
+      "id": "VHTGW_Ach_7",
+      "phase": 2,
+      "category": "story",
+      "checkpoint": null,
+      "note": "3-7 野蜂飞舞：与安娜、卡尔一起逃离法国军队，剧情白送。",
+      "warning": false
+    },
+    {
+      "id": "VHTGW_Ach_8",
+      "phase": 2,
+      "category": "story",
+      "checkpoint": null,
+      "note": "4-5 圣米耶勒：成功救下卡尔，剧情白送。",
+      "warning": false
+    },
+    {
+      "id": "VHTGW_Ach_9",
+      "phase": 2,
+      "category": "story",
+      "checkpoint": null,
+      "note": "通关后等制作人员名单结束；按两次跳过字幕也仍会跳杯。",
+      "warning": false
+    },
+    {
+      "id": "VHTGW_Ach_10",
+      "phase": 1,
+      "category": "missable",
+      "checkpoint": "chapter-select",
+      "note": "2-4 伊珀尔：爬上钟楼用攻击键敲钟 3 次。齿轮敲两下就会掉落，别停手，补第三下才跳杯。漏了可随时选关重做。",
+      "warning": false
+    },
+    {
+      "id": "VHTGW_Ach_11",
+      "phase": 2,
+      "category": "missable",
+      "checkpoint": "chapter-select",
+      "note": "3-1 战俘营：修好淋浴供水拿到吊带 → 交给楼上士兵换急救包 → 把急救包交给洗衣房士兵，他会推下 3 个洗衣袋，全部收下即跳杯。",
+      "warning": false
+    },
+    {
+      "id": "VHTGW_Ach_12",
+      "phase": 2,
+      "category": "missable",
+      "checkpoint": "somme-platoon",
+      "note": "3-5 索姆河：两段坦克护送共 9 名队友（5+4）全员存活；扫射时停车/倒车把队友罩住，红色轰炸机提前抬高炮口，第二段中途不要停。全员存活还会让该关前两件文物出现。",
+      "warning": false
+    },
+    {
+      "id": "VHTGW_Ach_13",
+      "phase": 2,
+      "category": "missable",
+      "checkpoint": "chapter-select",
+      "note": "4-2 维米岭：两栋目标建筑之间挂着德军军旗，用路上第二门炮先打旗。中文攻略有「调到 30-40 刻度」和「不用调直接开火」两种说法，打不中就继续调刻度试，本关内可反复开炮。",
+      "warning": false
+    },
+    {
+      "id": "VHTGW_Ach_14",
+      "phase": 2,
+      "category": "missable",
+      "checkpoint": "healing-hero",
+      "note": "4-5 圣米耶勒：安娜三次救治卡尔的节奏 QTE，描述只说第三次，实际要求三段全部零失误（绷带重新渗血 = 失误）。可分段练、每段打完把整关完成让系统存档；第三段心肺复苏后有临时记录点，失误就乱按让卡尔失血快速重来。全作最难，限 30 帧据称更稳。",
+      "warning": false
+    },
+    {
+      "id": "VHTGW_Ach_15",
+      "phase": 1,
+      "category": "normal",
+      "checkpoint": null,
+      "note": "摸一次军犬沃尔特即可，最早 1-3 就能做，之后几乎每关都有狗，基本必得。",
+      "warning": false
+    },
+    {
+      "id": "VHTGW_Ach_16",
+      "phase": 1,
+      "category": "missable",
+      "checkpoint": "chapter-select",
+      "note": "1-5 / 2-2 / 3-7 三处出租车关卡任选一处全程无伤。1-5 最简单、3-7 几乎不可能无伤，建议第一遍就在 1-5 顺手拿掉；漏了选关补。",
+      "warning": false
+    },
+    {
+      "id": "VHTGW_Ach_17",
+      "phase": 1,
+      "category": "collectible",
+      "checkpoint": "collectibles-119",
+      "note": "累计找到 5 件历史文物。边跑边按互动键，前两章顺手就能凑够。",
+      "warning": false
+    },
+    {
+      "id": "VHTGW_Ach_18",
+      "phase": 2,
+      "category": "collectible",
+      "checkpoint": "collectibles-119",
+      "note": "累计找到 50 件历史文物。正常推主线并探索角落基本能自然达成。",
+      "warning": false
+    },
+    {
+      "id": "VHTGW_Ach_19",
+      "phase": 3,
+      "category": "collectible",
+      "checkpoint": "collectibles-119",
+      "note": "全部 119 件：第一章 35 / 第二章 34 / 第三章 28 / 第四章 22。有的要军犬挖、藏柜子里、靠救人给、或用投掷物打下来。选关界面与 Tab 可查漏，漏的都能选关补；注意第三章索姆河前两件要求全排存活。",
+      "warning": false
+    },
+    {
+      "id": "VHTGW_Ach_20",
+      "phase": 3,
+      "category": "normal",
+      "checkpoint": null,
+      "note": "阅读 30 条历史事实。事实随流程自动获得（全流程 56 条：24/15/9/8），只要在游戏中或选关界面按 Tab 打开【历史事件/文物】逐条翻看即可，通关后集中补也来得及。",
+      "warning": false
+    }
+  ]
+}

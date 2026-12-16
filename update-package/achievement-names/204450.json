@@ -1,0 +1,132 @@
+[
+  {
+    "id": "ACH_1",
+    "name": "This Time for Real",
+    "desc": "Give it to them straight about your meeting with Pat Garrett."
+  },
+  {
+    "id": "ACH_2",
+    "name": "Into the Sunset",
+    "desc": "Forgive your lifetime nemesis."
+  },
+  {
+    "id": "ACH_3",
+    "name": "Violence Begets Violence",
+    "desc": "Kill your lifetime nemesis honorably in a duel."
+  },
+  {
+    "id": "ACH_4",
+    "name": "Unvarnished Truth",
+    "desc": "Collect all Nuggets of Truth."
+  },
+  {
+    "id": "ACH_5",
+    "name": "The Tally",
+    "desc": "Complete all Arcade missions."
+  },
+  {
+    "id": "ACH_6",
+    "name": "Magnificent Three",
+    "desc": "Score the maximum of 3 stars in any Arcade mission."
+  },
+  {
+    "id": "ACH_7",
+    "name": "Legend Among Legends",
+    "desc": "Get all Arcade Mode stars."
+  },
+  {
+    "id": "ACH_8",
+    "name": "For a Few Skills More",
+    "desc": "Unlock all skills in Story Mode."
+  },
+  {
+    "id": "ACH_9",
+    "name": "Perseverance",
+    "desc": "Unlock both exclusive weapons in a single category of skills in Story Mode."
+  },
+  {
+    "id": "ACH_10",
+    "name": "Trick Shot",
+    "desc": "Kill a bird during a winning duel."
+  },
+  {
+    "id": "ACH_11",
+    "name": "Quality Time",
+    "desc": "Fight in Concentration for 15 minutes."
+  },
+  {
+    "id": "ACH_12",
+    "name": "Ungrateful",
+    "desc": "Shoot a flying stick of dynamite and the one who threw it on a single Concentration."
+  },
+  {
+    "id": "ACH_13",
+    "name": "For Massive Damage",
+    "desc": "Shoot through a hole to kill an enemy that hides behind a shield."
+  },
+  {
+    "id": "ACH_14",
+    "name": "Turkey Shoot",
+    "desc": "Reach combo level of 20."
+  },
+  {
+    "id": "ACH_15",
+    "name": "Grows In The Telling",
+    "desc": "Complete the Story on hard difficulty."
+  },
+  {
+    "id": "ACH_16",
+    "name": "True Story",
+    "desc": "Find all Nuggets of Truth in a single mission."
+  },
+  {
+    "id": "ACH_17",
+    "name": "Keep At It",
+    "desc": "Unlock a skill."
+  },
+  {
+    "id": "ACH_118",
+    "name": "There's More to It",
+    "desc": "Find and kill Johnny Ringo."
+  },
+  {
+    "id": "ACH_119",
+    "name": "Staying Afloat",
+    "desc": "Discover a shipwreck in the Missouri swamps."
+  },
+  {
+    "id": "ACH_120",
+    "name": "Righteous",
+    "desc": "Find and kill Jim Reed."
+  },
+  {
+    "id": "ACH_121",
+    "name": "That's How it Was",
+    "desc": "Complete the Story on any difficulty."
+  },
+  {
+    "id": "ACH_122",
+    "name": "Last Man Standing",
+    "desc": "Complete the Story on True West difficulty."
+  },
+  {
+    "id": "ACH_123",
+    "name": "Honor Intact",
+    "desc": "Complete the duel challenge, winning all duels honorably."
+  },
+  {
+    "id": "ACH_124",
+    "name": "Full Blast",
+    "desc": "Kill a shotgunner with a close-range shotgun blast."
+  },
+  {
+    "id": "ACH_125",
+    "name": "Swift Justice",
+    "desc": "Win a duel honorably in under 0.6s."
+  },
+  {
+    "id": "ACH_126",
+    "name": "Death From Above",
+    "desc": "Kill 5 enemies when falling down through the air."
+  }
+]

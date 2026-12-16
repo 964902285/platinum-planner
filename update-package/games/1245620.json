@@ -1,0 +1,102 @@
+{
+  "appid": "1245620",
+  "name": "艾尔登法环",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "50-70",
+    "difficulty": 5,
+    "hasNewGamePlus": true,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.18183.hl.cn/qa/2026aedfhbjjbyzmzmnsjjcdfycswplbbj",
+    "updatedAt": "2026-12-09",
+    "summary": "一周目可白金，核心是两处存档备份 + 烧树前清完王城收集。三个结局成就用「艾尔登之兽战前存档」回溯解决，不需要打三次最终 BOSS。"
+  },
+  "checkpoints": [
+    {
+      "id": "burn-tree",
+      "severity": "critical",
+      "name": "烧树前（灰城罗德尔）",
+      "warning": "火焰大锅烧树后，王城罗德尔变为灰城，部分区域永久封闭。古兰桑克斯的雷电等传说武器将无法再取得，柯林等 NPC 支线也会永久中断。",
+      "beforeAchievements": ["ACH14", "ACH17", "ACH15", "ACH16"],
+      "action": "烧树前完成：王城全部传说物品收集 + 火山官邸支线 + 柯林支线 + 菈妮支线推进到获取暗月大剑"
+    },
+    {
+      "id": "final-boss",
+      "severity": "caution",
+      "name": "艾尔登之兽战前 / 结局选择前",
+      "warning": "击败最终 BOSS 后选择结局会锁定部分路线。三个结局成就（艾尔登之王/星星时代/癫火之王）群星与癫火无法在同一周目同时达成。",
+      "beforeAchievements": ["ACH01", "ACH02", "ACH03"],
+      "action": "在此处备份存档：先选一个结局跳杯 → 读档换选项跳第二个 → 读档跳第三个。PC 端手动复制存档文件（关闭游戏后操作）。"
+    },
+    {
+      "id": "radagon",
+      "severity": "critical",
+      "name": "击败拉达冈（进入艾尔登之兽雾门）前",
+      "warning": "进入最终雾门后无法回头。若此时还有未做的 NPC 支线或未拿的传说物品，将永久错过（除非进二周目）。",
+      "beforeAchievements": [],
+      "action": "这是最后一道保险备份点。确认所有收集与支线完成后再进雾门。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "一周目 · 探索与收集",
+      "goal": "宁姆格福 → 利耶尼亚 → 火山 → 王城 → 雪原 → 天空城，每区先清支线和收集再推主线。烧树前完成王城全部易漏收集。"
+    },
+    {
+      "id": 2,
+      "name": "一周目 · 结局回溯",
+      "goal": "利用最终 BOSS 前备份存档，依次跳三个结局成就；如接受过癫火，用米凯拉的金针压制后恢复结局选择权。"
+    },
+    {
+      "id": 3,
+      "name": "二周目（补救用）",
+      "goal": "若一周目错过传说物品或 BOSS，二周目继承等级与武器快速补漏。多数情况不需要。"
+    }
+  ],
+  "achievements": [
+    { "id": "ACH00", "phase": 2, "category": "normal", "checkpoint": null, "note": "获得所有成就后自动解锁（白金）", "warning": false },
+    { "id": "ACH01", "phase": 2, "category": "ending", "checkpoint": "final-boss", "note": "艾尔登之王：修复法环的四种卢恩结局任意一种即可。存档回溯时优先做这个。", "warning": true },
+    { "id": "ACH02", "phase": 2, "category": "ending", "checkpoint": "final-boss", "note": "星星时代：需完成菈妮全支线拿到暗月大剑，最终战召唤菈妮。与癫火结局互斥，用存档回溯解决。", "warning": true },
+    { "id": "ACH03", "phase": 2, "category": "ending", "checkpoint": "final-boss", "note": "癫火之王：去深根底层三指小屋接受癫火印记。若已接受癫火想改其他结局，用米莉森支线的金针压制。", "warning": true },
+    { "id": "ACH04", "phase": 1, "category": "boss", "note": "主线必打", "warning": false },
+    { "id": "ACH05", "phase": 1, "category": "boss", "note": "主线必打", "warning": false },
+    { "id": "ACH06", "phase": 1, "category": "boss", "note": "主线必打", "warning": false },
+    { "id": "ACH07", "phase": 1, "category": "boss", "note": "主线必打；火山官邸支线需在击杀拉卡德前做完", "warning": false },
+    { "id": "ACH08", "phase": 1, "category": "boss", "note": "主线必打", "warning": false },
+    { "id": "ACH09", "phase": 1, "category": "boss", "note": "主线必打", "warning": false },
+    { "id": "ACH10", "phase": 1, "category": "boss", "note": "主线必打", "warning": false },
+    { "id": "ACH11", "phase": 1, "category": "boss", "note": "主线必打", "warning": false },
+    { "id": "ACH12", "phase": 1, "category": "boss", "note": "隐藏 BOSS，天空城", "warning": false },
+    { "id": "ACH13", "phase": 1, "category": "collectible", "note": "将任一武器强化至上限，前期攒锻造石强化常用武器即可", "warning": false },
+    { "id": "ACH14", "phase": 1, "category": "missable", "checkpoint": "burn-tree", "note": "传说武器全收集。易漏：古兰桑克斯的雷电（王城罗德尔黄金树大教堂附近，从巨大雷枪上捡取），烧树后永久无法取得。共 9 把传说武器。", "warning": true },
+    { "id": "ACH15", "phase": 1, "category": "collectible", "checkpoint": "burn-tree", "note": "传说骨灰全收集，含仿身泪滴、黑刀狄希。按支线与隐藏路径逐一收集。", "warning": false },
+    { "id": "ACH16", "phase": 1, "category": "collectible", "checkpoint": "burn-tree", "note": "传说法术与祷告全收集，含彗星亚兹勒、毁灭流星、艾尔登流星、腐败吐息。瑟濂支线要给到彗星亚兹勒与毁灭流星。", "warning": false },
+    { "id": "ACH17", "phase": 1, "category": "missable", "checkpoint": "burn-tree", "note": "传说护符全收集，含亚历山大碎片、金色粪金龟。部分在王城烧树后无法取得。", "warning": true },
+    { "id": "ACH18", "phase": 1, "category": "boss", "note": "主线必打", "warning": false },
+    { "id": "ACH19", "phase": 1, "category": "boss", "note": "死眠少女菲雅支线需推进至击败死龙", "warning": false },
+    { "id": "ACH20", "phase": 1, "category": "boss", "note": "可选 BOSS，别漏", "warning": false },
+    { "id": "ACH21", "phase": 1, "category": "boss", "note": "主线必打", "warning": false },
+    { "id": "ACH22", "phase": 1, "category": "boss", "note": "隐藏 BOSS，别漏", "warning": false },
+    { "id": "ACH23", "phase": 1, "category": "boss", "note": "可选 BOSS，别漏", "warning": false },
+    { "id": "ACH24", "phase": 1, "category": "boss", "note": "可选 BOSS，别漏", "warning": false },
+    { "id": "ACH25", "phase": 1, "category": "boss", "note": "主线 BOSS", "warning": false },
+    { "id": "ACH26", "phase": 1, "category": "boss", "note": "可选 BOSS，别漏", "warning": false },
+    { "id": "ACH27", "phase": 1, "category": "boss", "note": "可选 BOSS，别漏", "warning": false },
+    { "id": "ACH28", "phase": 1, "category": "boss", "note": "可选 BOSS，别漏", "warning": false },
+    { "id": "ACH29", "phase": 1, "category": "boss", "note": "可选 BOSS，别漏", "warning": false },
+    { "id": "ACH30", "phase": 1, "category": "boss", "note": "可选 BOSS，别漏", "warning": false },
+    { "id": "ACH31", "phase": 1, "category": "boss", "note": "可选 BOSS，别漏", "warning": false },
+    { "id": "ACH32", "phase": 1, "category": "boss", "note": "可选 BOSS，别漏", "warning": false },
+    { "id": "ACH33", "phase": 1, "category": "boss", "note": "菈妮支线关联，别漏", "warning": false },
+    { "id": "ACH34", "phase": 1, "category": "boss", "note": "可选 BOSS，别漏", "warning": false },
+    { "id": "ACH35", "phase": 1, "category": "boss", "note": "可选 BOSS，别漏", "warning": false },
+    { "id": "ACH36", "phase": 1, "category": "boss", "note": "可选 BOSS，别漏", "warning": false },
+    { "id": "ACH37", "phase": 1, "category": "boss", "note": "可选 BOSS，别漏", "warning": false },
+    { "id": "ACH38", "phase": 1, "category": "boss", "note": "可选 BOSS，别漏", "warning": false },
+    { "id": "ACH39", "phase": 1, "category": "story", "note": "主线自动解锁", "warning": false },
+    { "id": "ACH40", "phase": 1, "category": "story", "note": "主线自动解锁", "warning": false },
+    { "id": "ACH41", "phase": 1, "category": "story", "note": "主线自动解锁", "warning": false }
+  ]
+}

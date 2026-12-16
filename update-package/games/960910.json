@@ -1,0 +1,36 @@
+{
+  "appid": "960910",
+  "name": "暴雨",
+  "curated": false,
+  "phases": [],
+  "achievements": [
+    {
+      "id": "Trophy_2",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "Trophy_50",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "Trophy_51",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    },
+    {
+      "id": "Trophy_56",
+      "phase": 0,
+      "category": "normal",
+      "note": "",
+      "warning": false
+    }
+  ]
+}

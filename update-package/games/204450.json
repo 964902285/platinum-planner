@@ -1,0 +1,262 @@
+{
+  "appid": "204450",
+  "name": "Call of Juarez: Gunslinger",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "12-15（两周目主线 + 街机/决斗模式；XboxAchievements 估 12-15h，AOF 快通约 7h）",
+    "difficulty": 8,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": false,
+    "source": "https://www.xboxachievements.com/game/call-of-juarez-gunslinger/print-guide/",
+    "updatedAt": "2026-12-15",
+    "summary": "26 个成就、14 个主线任务（每关 10-20 分钟），有关卡选择、没有永久错过点——漏了随时能重打那一关。最省时的关键是难度叠加：通关任意难度后解锁 True West（真实西部），打完它一遍就会同时跳「任意难度 / 困难 / True West」三个通关成就，不用按难度各打一遍，所以最少 2 周目。两遍要各选一次结局：宽恕宿敌拿 Into the Sunset、光明正大决斗杀死拿 Violence Begets Violence，互斥但用关卡选择或第二遍就能补齐。真正要提前规划的是技能点：金砖 XP 只能在主线拿，通关后的回忆（Recollections）模式不给 XP，所以第一遍就要边打边收全 54 个真相金砖，否则全技能得回头重打关卡。剩下都是可随时重刷的模式挑战：街机 10 关（全 1 星 / 任意 3 星 / 全 3 星）与决斗 15 关（全光明正大胜 / 0.6 秒快枪 / 决斗中打鸟）。关卡限定的战斗成就集中在一、二、五、九、十关，第一遍顺手做掉最省事。"
+  },
+  "checkpoints": [
+    {
+      "id": "difficulty-stack",
+      "severity": "info",
+      "name": "难度叠加 · 只需打一遍 True West",
+      "warning": "三个通关成就会叠加：任意难度、困难、True West（真实西部）。第一遍在 Normal 或 Hard 下打完 14 关，即可解锁 True West 难度；再打一遍 True West，三个成就一起跳。不用为了「困难」单独再打一遍，也别在真理难度卡住自己——手柄操作偏硬派，Normal 下部分段落已经有压力。",
+      "beforeAchievements": ["ACH_121", "ACH_15", "ACH_122"],
+      "action": "第一遍 Normal/Hard 全收集通关 → 解锁 True West → 第二遍 True West 通关，一次收齐三个难度成就。两个结局正好分配到这两遍。"
+    },
+    {
+      "id": "two-endings",
+      "severity": "caution",
+      "name": "两个结局 · 宽恕与报复互斥",
+      "warning": "最终对宿敌的选择给两个互斥成就：选宽恕得 Into the Sunset，选报复并在决斗中光明正大杀死得 Violence Begets Violence，一遍只能拿一个。这两条属于 7 个隐藏成就里的最后抉择，其余隐藏成就都是剧情自动。",
+      "beforeAchievements": ["ACH_2", "ACH_3"],
+      "action": "把两个结局分到两遍主线各选一次即可；若已通关一遍，也可用关卡选择回到最终关，读档后换另一个选择补拿，不算永久错过。"
+    },
+    {
+      "id": "skills-xp",
+      "severity": "caution",
+      "name": "技能点 · 金砖 XP 只能主线拿",
+      "warning": "全技能、专属武器都靠 XP 解锁，而 XP 主要来自主线里的真相金砖（54 个，每关 3-6 个）。通关后的回忆（Recollections）模式不产生 XP，所以第一遍没收集的金币回头刷不了经验，得重打主线关卡。Perseverance 只需把任一技能类别走到最后一项（全作 3 类、每类 2 把专属武器），不必点满所有技能。",
+      "beforeAchievements": ["ACH_8", "ACH_9", "ACH_17", "ACH_4", "ACH_16"],
+      "action": "第一遍主线边打边把每关金砖收全（游戏内可按关卡追踪位置），顺带拿 True Story（单关全收）与 Unvarnished Truth（全部 54 个）。技能点优先把一类走到底拿 Perseverance，剩余点自然铺满解锁全技能。"
+    },
+    {
+      "id": "chapter-combat",
+      "severity": "caution",
+      "name": "关卡限定战斗成就 · 五处别漏",
+      "warning": "多条战斗成就绑在具体关卡：第一关空中下落杀 5 人、第一关 0.6 秒快枪决斗、第二关从盾孔射死盾兵、第五关子弹时间射飞行炸药并击杀投掷者、第九关蒸汽船格林机枪 20 连击、第十关贴脸霰弹枪一枪崩掉霰弹枪手。错过只能靠关卡选择重打该关。",
+      "beforeAchievements": ["ACH_126", "ACH_125", "ACH_13", "ACH_12", "ACH_14", "ACH_124"],
+      "action": "第一遍顺手做：第一关去找马路上从谷仓二楼窗口跳出会自动开自瞄，连开枪杀 5 人；第五关看到敌人扔炸药立刻开子弹时间，先杀投掷者再打空中炸药；第九关上格林机枪刷连击（Turkey Shoot 也能在街机刷）。有关卡选择，漏了单独重打那一关即可。"
+    },
+    {
+      "id": "arcade-stars",
+      "severity": "info",
+      "name": "街机模式 · 10 关评星",
+      "warning": "街机共 10 个短关，目标分三级：完成全部关卡（每关至少 1 星）拿 The Tally，任意一关拿满 3 星拿 Magnificent Three，全部关卡拿满 3 星拿 Legend Among Legends（全作最稀有成就之一，约 3.9%）。纯技巧挑战，随时可重刷，不涉及错过。",
+      "beforeAchievements": ["ACH_5", "ACH_6", "ACH_7"],
+      "action": "Magnificent Three 建议在第一关刷，约 11 万分即可达 3 星，是最容易的一关。Legend Among Legends 要 10 关全部 3 星，靠练连杀和爆头；先把 The Tally 和 Magnificent Three 收入囊中，再啃全星。"
+    },
+    {
+      "id": "duel-challenge",
+      "severity": "info",
+      "name": "决斗模式 · 15 关与快枪技巧",
+      "warning": "决斗挑战共 15 关，只有 5 条命，耗尽就要从第 1 关重来；全部光明正大取胜拿 Honor Intact。另有两条技巧成就：0.6 秒内光明正大赢一场决斗（Swift Justice，决斗模式第一个敌人最易），以及在获胜的决斗中打中一只鸟（Trick Shot，第 3 个敌人老 Clinton 身后岩石上有秃鹫，需按心跳抢先开枪的不光彩打法）。纯技巧挑战，随时可重来。",
+      "beforeAchievements": ["ACH_123", "ACH_125", "ACH_10"],
+      "action": "先打一遍熟悉 15 关的拔枪时机，再冲 Honor Intact；Swift Justice 和 Trick Shot 可以单独反复重试。Trick Shot 要注意是在「赢下的」决斗中打鸟，用不光彩打法抢先出手。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "首周目 · Normal 全收集 + 一个结局",
+      "goal": "14 关主线边打边收金砖，顺手完成五处关卡战斗成就，结局选其一"
+    },
+    {
+      "id": 2,
+      "name": "二周目 · True West + 另一个结局",
+      "goal": "真实西部难度再通关一次，叠加拿齐三个难度成就，结局选另一个"
+    },
+    {
+      "id": 3,
+      "name": "街机与决斗 · 模式收尾",
+      "goal": "街机 10 关评星、决斗 15 关全胜，补齐剩下的技巧成就"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ACH_1",
+      "phase": 1,
+      "category": "story",
+      "note": "流程自动获得：开场向人如实讲述你与 Pat Garrett 的会面。"
+    },
+    {
+      "id": "ACH_118",
+      "phase": 1,
+      "category": "story",
+      "note": "流程自动获得：找到并击杀 Johnny Ringo。"
+    },
+    {
+      "id": "ACH_119",
+      "phase": 1,
+      "category": "story",
+      "note": "流程自动获得：在密苏里沼泽发现一艘沉船。"
+    },
+    {
+      "id": "ACH_120",
+      "phase": 1,
+      "category": "story",
+      "note": "流程自动获得：找到并击杀 Jim Reed。"
+    },
+    {
+      "id": "ACH_121",
+      "phase": 1,
+      "category": "story",
+      "note": "任意难度完成故事模式（14 关）。难度叠加，True West 通关也会一起跳这个。",
+      "checkpoint": "difficulty-stack",
+      "warning": true
+    },
+    {
+      "id": "ACH_2",
+      "phase": 1,
+      "category": "story",
+      "note": "结局选「宽恕」宿敌。与报复结局互斥，第一遍先拿这个。",
+      "checkpoint": "two-endings",
+      "warning": true
+    },
+    {
+      "id": "ACH_17",
+      "phase": 1,
+      "category": "normal",
+      "note": "故事模式解锁第一个技能，开局攒够 xp 点一下即可。"
+    },
+    {
+      "id": "ACH_8",
+      "phase": 1,
+      "category": "grind",
+      "note": "故事模式解锁全部技能。xp 主要来自主线金砖，回忆模式不给 xp，所以第一遍就收全金砖最省事。",
+      "checkpoint": "skills-xp",
+      "warning": true
+    },
+    {
+      "id": "ACH_9",
+      "phase": 1,
+      "category": "grind",
+      "note": "在单一技能类别里解锁两把专属武器。全作 3 类、每类 2 把，把任意一类走到最后一项即可，不必点满全部技能。"
+    },
+    {
+      "id": "ACH_4",
+      "phase": 1,
+      "category": "collectible",
+      "note": "收齐全部 54 个真相金砖（每关 3-6 个，游戏内可按关卡追踪）。xp 大头，第一遍主线就要收全。",
+      "checkpoint": "skills-xp",
+      "warning": true
+    },
+    {
+      "id": "ACH_16",
+      "phase": 1,
+      "category": "collectible",
+      "note": "在任意单个关卡内找齐该关所有真相金砖，配合每关收集自然拿到。"
+    },
+    {
+      "id": "ACH_126",
+      "phase": 1,
+      "category": "normal",
+      "note": "第一关空中下落时杀 5 个敌人：去找马的路上从谷仓二楼窗口跳出，会自动激活自瞄，连开枪即可。",
+      "checkpoint": "chapter-combat",
+      "warning": true
+    },
+    {
+      "id": "ACH_125",
+      "phase": 1,
+      "category": "normal",
+      "note": "0.6 秒内光明正大赢一场决斗：决斗模式第一个敌人最易，卡准他开始动作时先拔枪。"
+    },
+    {
+      "id": "ACH_13",
+      "phase": 1,
+      "category": "normal",
+      "note": "第二关盾兵顶盾时，从盾上的孔洞射穿击杀他。"
+    },
+    {
+      "id": "ACH_12",
+      "phase": 1,
+      "category": "normal",
+      "note": "第五关在子弹时间里射中飞行的炸药棒并击杀投掷者：看到敌人扔炸药立刻开减速，先杀人再打空中炸药。",
+      "checkpoint": "chapter-combat",
+      "warning": true
+    },
+    {
+      "id": "ACH_14",
+      "phase": 1,
+      "category": "normal",
+      "note": "达成 20 连击。第九关蒸汽船格林机枪最容易，也可在街机模式刷。"
+    },
+    {
+      "id": "ACH_124",
+      "phase": 1,
+      "category": "normal",
+      "note": "第十关贴脸用霰弹枪一枪崩死霰弹枪手。英文描述有误导，目标是带血条的壮汉霰弹枪手，沼泽关也多。",
+      "checkpoint": "chapter-combat",
+      "warning": true
+    },
+    {
+      "id": "ACH_11",
+      "phase": 1,
+      "category": "grind",
+      "note": "累计在子弹时间（Concentration）下战斗 15 分钟，正常游玩会自然推进。"
+    },
+    {
+      "id": "ACH_15",
+      "phase": 2,
+      "category": "story",
+      "note": "困难难度完成故事模式。难度叠加，打完 True West 会自动跳这个。"
+    },
+    {
+      "id": "ACH_122",
+      "phase": 2,
+      "category": "story",
+      "note": "True West（真实西部）难度完成故事模式。第一遍通关任意难度后解锁，第二遍打它一次收齐三个难度成就。",
+      "checkpoint": "difficulty-stack",
+      "warning": true
+    },
+    {
+      "id": "ACH_3",
+      "phase": 2,
+      "category": "story",
+      "note": "结局选「报复」并在决斗中光明正大杀死宿敌。与宽恕结局互斥，放第二遍拿。",
+      "checkpoint": "two-endings",
+      "warning": true
+    },
+    {
+      "id": "ACH_5",
+      "phase": 3,
+      "category": "normal",
+      "note": "完成全部 10 个街机任务，每关至少拿 1 星即可（1 星只需完成，不看分数）。"
+    },
+    {
+      "id": "ACH_6",
+      "phase": 3,
+      "category": "normal",
+      "note": "任意街机任务拿满 3 星。第一关 Lincoln County 最容易，约 11 万分即可。"
+    },
+    {
+      "id": "ACH_7",
+      "phase": 3,
+      "category": "grind",
+      "note": "街机模式全部关卡拿满 3 星，全作最稀有成就之一（约 3.9%）。靠练连杀与爆头，随时可重刷。",
+      "checkpoint": "arcade-stars",
+      "warning": true
+    },
+    {
+      "id": "ACH_123",
+      "phase": 3,
+      "category": "grind",
+      "note": "决斗挑战 15 关全部光明正大取胜。只有 5 条命，耗尽要从第 1 关重来。",
+      "checkpoint": "duel-challenge",
+      "warning": true
+    },
+    {
+      "id": "ACH_10",
+      "phase": 3,
+      "category": "normal",
+      "note": "在赢下的决斗中打中一只鸟。决斗模式第 3 个敌人老 Clinton 身后岩石上有秃鹫，需按心跳抢先开枪的不光彩打法，先打鸟再赢决斗。"
+    }
+  ]
+}
