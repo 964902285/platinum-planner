@@ -1,113 +1,577 @@
 {
   "appid": "815370",
   "name": "绿色地狱",
-  "curated": false,
-  "phases": [],
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 3,
+    "estimatedHours": "80-120（本体约 50-60h，亚马逊之魂 DLC 约 30-50h，含长期生存刷天数）",
+    "difficulty": 8,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://greenhell.gamepedia.com/wiki/Achievements",
+    "updatedAt": "2026-12-17",
+    "summary": "本作 68 项成就分本体 40 项与「亚马逊之魂」DLC 28 项，没有章节选择，剧情限定成就必须在结局之前做完，最容易翻车的就是终局那一步。最少按三遍规划：第一遍用普通难度跑剧情，把教程、死藤水、解药、万恶之源蘑菇、50 份文件和双结局一起拿下——好坏结局互斥，但只要第四杯死藤水之前手动备份存档，交与不交解药各读一次档就能一遍拿全；「贪婪」还要求通关时背包里一直带着非法金矿的黄金袋。第二遍改用绿色地狱难度通关，该难度没有手动存档、只有喝死藤水会回满状态并充当检查点，死亡就从上次死藤水重来，照废弃野人营→翻车点→非法金矿→λ-2→简易机场→λ-1→亚巴瓦卡村的顺序走，全程尽量步行防大猫突袭。第三遍进「亚马逊之魂」做三个部落的信任、仪式、传说和畜牧。素食 25 天、和平 10 天、生存 10 天可以在同一份丛林之王难度存档里合并刷，靠反复睡觉加喝汤快速跳天数；百病缠身要求十种伤病同时挂在身上，务必先存档，肢体部位冲突就读档重来。七项挑战是独立短局，失败重开即可；旅行 64 公里、种植 12 种植物、解锁 60 个地图点这类累计成就放进生存模式长档里自然刷满，不必专程跑。"
+  },
+  "checkpoints": [
+    {
+      "id": "final-story-choice",
+      "severity": "critical",
+      "name": "终局决策点 · 第四杯死藤水之前（双结局 / 黄金袋 / 剧情收集）",
+      "warning": "剧情模式没有章节选择，好坏结局互斥，一旦喝下第四杯死藤水并确认结局就无法回头，只能整段剧情重来；「贪婪」还要求通关那一刻背包里带着黄金袋。「图书管理员」「万恶之源蘑菇」也都是剧情模式限定，结局后无法补。这是全局不可改的一次性决策，忘记备份就等于一周目报废。",
+      "beforeAchievements": [
+        "ACH_BAD_ENDING",
+        "ACH_GOOD_ENDING",
+        "ACH_GREEDY",
+        "ACH_ALL_READABLE",
+        "ACH_FIND_STORYCAVE"
+      ],
+      "action": "剧情推到亚巴瓦卡村、喝下第四杯死藤水之前，手动备份一份存档：先在欧米伽营地拿解药、去非法金矿拾黄金袋并一直背在身上，读完 50 份文件、采到 33W 29S 的万恶之源蘑菇，再交出解药拿好结局；读回备份改成不交解药拿坏结局。备份必须在触发结局之前完成，越过这一步就再没有低成本补救。"
+    },
+    {
+      "id": "green-hell-run",
+      "severity": "caution",
+      "name": "绿色地狱难度通关 · 无手动存档的固定路线",
+      "warning": "绿色地狱难度下不能手动存档，只有喝死藤水会回满状态并充当检查点，死亡就得从上次死藤水重来。想在普通剧情里顺手拿这条行不通，必须单独跑一遍。",
+      "beforeAchievements": [
+        "ACH_ENDING_GREENHELL"
+      ],
+      "action": "开局做 2 长矛、1 弓箭、1 石刀和 4 件香蕉叶防具，带水壶备水。按废弃野人营（第 1 杯）→翻车点取汽油→非法金矿取钩爪→λ-2（第 2 杯）→简易机场取攀爬设备→λ-1（第 3 杯）→亚巴瓦卡村（第 4 杯）→坏结局推进；每次喝死藤水都回满状态，路上有啥吃啥、采点草药，全程步行防大猫突袭、留意脚下毒物。死了就从上次死藤水重来，不必重开整局。"
+    },
+    {
+      "id": "difficulty-survival-combo",
+      "severity": "caution",
+      "name": "三项长期生存成就 · 合并到同一份档，破戒就得重开",
+      "warning": "素食 25 天、和平 10 天、丛林之王难度生存 10 天要求不同，但可以在一份丛林之王难度存档里合并完成。前 10 天不能杀任何动物和野人、不能破坏蜂巢、不能使用陷阱，一旦破戒就得重开这 10 天档。",
+      "beforeAchievements": [
+        "ACH_SURVIVE_10",
+        "ACH_VEGAN",
+        "ACH_PACIFIST"
+      ],
+      "action": "开一份丛林之王难度新档，全程只吃蘑菇和植物性食物满 25 天，前 10 天严格不杀生不用陷阱。大猫不刷在蟒蛇岛可在此安家，鳄鱼来了就爬支架躲，篝火除煮汤外都浇灭以免刷野人。快刷天数靠反复睡觉加喝汤补生命，提前在蟒蛇岛多囤龟壳。"
+    },
+    {
+      "id": "all-debuffs-at-once",
+      "severity": "caution",
+      "name": "百病缠身 · 十种伤病同时挂在身上",
+      "warning": "「百病缠身」要求水蛭、蠕虫、疹子、发烧、中毒、食物中毒、寄生虫、失眠、污泥加任一伤口同时存在。水蛭、蠕虫、疹子、伤口这四种必须长在不同肢体，互相覆盖就得重来；全球解锁率极低，是本体最容易卡的一条。",
+      "beforeAchievements": [
+        "ACH_CATCH_AT_ONCE",
+        "ACH_ALL_SICKNESS"
+      ],
+      "action": "开自定义模式关掉大部分负面选项（击杀幻象野人成就没做就保留理智值），从废弃野人营沿河往南走到蚁窝，先搭存档点备好有毒食物。睡觉得蠕虫，久不睡得水蛭和失眠，到河边喝水挖泥得寄生虫和污泥，踩水中刺魟得发烧中毒和毒伤口（留一条腿给它），过独木桥到蚁窝得疹子，最后吃蜘蛛得食物中毒。务必在拿水蛭和失眠后存一次档，被覆盖就读档重来。"
+    },
+    {
+      "id": "seven-challenges",
+      "severity": "caution",
+      "name": "七项挑战 · 七个独立短局，失败可重开",
+      "warning": "「我不怕任何工作」要在单人菜单的挑战模式里完成全部 7 项：营地、木筏、功能强大的营地、猎人、渔夫、无线电、铁匠。每项都是独立短局、失败重开即可，但功能强大的营地和铁匠对资源准备有硬要求，没规划会白跑。",
+      "beforeAchievements": [
+        "ACH_ALL_CHALLENGES"
+      ],
+      "action": "每项开局都先做长矛、弓箭、石刀、石斧和 4 件甲胄。功能强大的营地需要 6 木炭和 2 竹木，开局直奔制毒厂拿竹木和木炭，回来再生火凑炭。猎人开局做弓箭，绿蜥蜴刷废弃野人营、凯门蜥蜴刷坠机处。渔夫开局自带捕虾笼和鱼竿，食人鱼和孔雀鲈用鱼竽陷阱、骨舌鱼用弓。无线电先打人少的 A 点再打 B 点，弓箭爆头省弹药。铁匠需约 13 块铁，出生含泉洞挖 2 块，再搜翻车点、渡口、制毒厂南侧洞穴，在制毒厂多建熔炉烧灰烬。"
+    },
+    {
+      "id": "soa-tribe-trust",
+      "severity": "info",
+      "name": "亚马逊之魂 · 三部落信任 / 仪式 / 传说一次做完",
+      "warning": "DLC 28 项成就都在「亚马逊之魂」独立模式里，开放世界可反复做任务、没有永久错过点。三个部落各需 800 点信任才能开仪式，加上全部传说和主线，收尾成就会在所有 SoA 成就齐了以后自动跳。",
+      "beforeAchievements": [
+        "ACH_GAIN_REPUTATION_800_PLANTING",
+        "ACH_GAIN_REPUTATION_800_HUNTING",
+        "ACH_GAIN_REPUTATION_800_FISHING",
+        "COMPLETE_ALL_SOA_ACHIEVEMENTS"
+      ],
+      "action": "一趟 SoA 流程里按部落集中清任务：送 9 名小孩回村、火化 10 具尸体、烧 10 堆毒废料、帮 5 名渔夫、修 10 座图腾、救 9 名妇女、找 5 张地图和 3 座村落顺手全做。穆阿吉传说做诅咒之水、嚎哭之魂、白色恶魔、工匠；翁加拉卡做血泪、丛林馈赠、死亡之舞；哈巴库做幸运之鱼、守护者、死亡使者、吞灵者。信任满 800 后分别完成三场仪式，再修好船上无线电汇报、抵达亚巴瓦卡村完成最终试炼并通关主线。"
+    },
+    {
+      "id": "animal-husbandry",
+      "severity": "info",
+      "name": "畜牧三连 · 抓捕 → 喂养 → 繁殖",
+      "warning": "「新朋友」「情感支持」「生命轮回」是一条连续链：先活捉动物入栏，再养到 50% 信任才能抚摸，最后要同种一雄一雌才会繁殖。没有时间门槛，照顺序做即可，不算错过。",
+      "beforeAchievements": [
+        "ACH_NEW_FRIEND",
+        "ACH_EMOTIONAL_SUPPORT",
+        "ACH_CIRCLE_OF_LIFE"
+      ],
+      "action": "用竹制吹箭枪打晕并活捉水豚、野猪或貘，放进动物围栏解锁「新朋友」；持续投喂照料到信任度 50% 以上再抚摸解锁「情感支持」；最后在围栏里凑齐同种一雄一雌让它们交配，解锁「生命轮回」。可与 SoA 流程并行推进。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 剧情主线（普通难度，终局前备份存档）",
+      "goal": "跑一遍普通难度剧情，拿教程、死藤水、解药、万恶之源蘑菇、50 份文件、双结局和黄金袋。关键是第四杯死藤水之前备份存档，一次读档切两个结局；顺手做生火、工具、净水、庇护所、生存一夜、死亡、吃人肉、杀野人、蛆虫疗伤、乌龟汤等基础成就。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 绿色地狱难度通关与高难生存",
+      "goal": "单独跑一遍绿色地狱难度通关；丛林之王难度一份档合并刷素食 25 天、和平 10 天、生存 10 天；挑战模式完成营地、木筏、强力营地、猎人、渔夫、无线电、铁匠 7 项短局。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 生存刷满（累计 / 收集 / 疾病类）",
+      "goal": "在生存模式长档里把旅行 64 公里、移除 50 只水蛭、12 种疾病、十病齐发、5 层失眠、篝火 5 天、9 种水生动物、丛林之王狩猎、3 处雪人包裹、4 种生火工具、种植 12 种植物、60 个地图点、技能满级、金属护甲刷满。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 亚马逊之魂 DLC 与畜牧",
+      "goal": "进 SoA 模式做三部落信任、仪式、传说、村落、主线与无线电汇报，凑齐 28 项 DLC 成就触发收尾成就；顺带完成抓捕、喂养、繁殖三连畜牧成就。"
+    }
+  ],
   "achievements": [
     {
-      "id": "ACH_START_FIRE",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "ACH_1ST_TOOL",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "ACH_SAFE_WATER",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "ACH_JUST_DIE",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "ACH_WELCOME",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "ACH_SAVEGAME",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "ACH_KILL_TRIBE",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "ACH_HOME",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
       "id": "ACH_TUTORIAL",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "开局跟随教学完整走完新手教程，过场结束后自动解锁，无法跳过。"
     },
     {
-      "id": "ACH_LEECHES",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "ACH_AYAHUASKA",
+      "phase": 1,
+      "category": "story",
+      "note": "剧情推到废弃野人营，按提示调制并喝下第一杯死藤水（Ayahuasca），剧情白送。"
     },
     {
-      "id": "ACH_MAGGOT_WOUND",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "ACH_CURE",
+      "phase": 1,
+      "category": "story",
+      "note": "剧情到欧米伽营地，进帐篷最里层冰箱取血液样本，与研究桌互动放入样本和一只活箭毒蛙合成解药即可。"
     },
     {
-      "id": "ACH_CANIBAL",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "ACH_FIND_STORYCAVE",
+      "phase": 1,
+      "category": "collectible",
+      "note": "到坐标 33W 29S 的幽暗蘑菇洞穴拾取万恶之源蘑菇。可从亚巴瓦卡村继续向前从墙壁攀爬点进入，也可在蟒蛇岛德尔塔营地下方搭两层支架爬上去提前拿。剧情模式限定，见下方决策点。",
+      "warning": true,
+      "checkpoint": "final-story-choice"
+    },
+    {
+      "id": "ACH_BAD_ENDING",
+      "phase": 1,
+      "category": "missable",
+      "note": "坏结局：不做解药，或终局时选「我不知道」，直接去亚巴瓦卡村喝死藤水完成最终仪式。与好结局互斥，靠结局前的备份存档读档补。见下方决策点。",
+      "warning": true,
+      "checkpoint": "final-story-choice"
+    },
+    {
+      "id": "ACH_GOOD_ENDING",
+      "phase": 1,
+      "category": "missable",
+      "note": "好结局：在欧米伽营地拿到解药，终局选择「我找到解药了」带解药离开亚马逊。与坏结局互斥，用结局前的备份存档读档切换。见下方决策点。",
+      "warning": true,
+      "checkpoint": "final-story-choice"
+    },
+    {
+      "id": "ACH_GREEDY",
+      "phase": 1,
+      "category": "missable",
+      "note": "任意难度通关剧情时背包里必须带着黄金袋。黄金袋在非法金矿拾取，和钩爪同一处；一旦进入最终结局就来不及。见下方决策点。",
+      "warning": true,
+      "checkpoint": "final-story-choice"
+    },
+    {
+      "id": "ACH_ENDING_GREENHELL",
+      "phase": 2,
+      "category": "story",
+      "note": "在绿色地狱（Green Hell）最高难度下通关剧情。该难度无手动存档、喝死藤水会回满状态并充当检查点，死亡从上次死藤水重来；按废弃野人营→翻车点→非法金矿→λ-2→简易机场→λ-1→亚巴瓦卡村路线走。见下方决策点。",
+      "warning": true,
+      "checkpoint": "green-hell-run"
     },
     {
       "id": "ACH_TRAVEL",
-      "phase": 0,
+      "phase": 3,
+      "category": "grind",
+      "note": "累计行走 64 公里。生存模式长档里正常跑图探索就会涨，计数跨存档累计，不必专程刷。"
+    },
+    {
+      "id": "ACH_START_FIRE",
+      "phase": 1,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "用手摇钻或钻火弓配合火绒生火并点燃，任意模式首次生火即解锁。"
+    },
+    {
+      "id": "ACH_WELCOME",
+      "phase": 1,
+      "category": "normal",
+      "note": "在丛林里完整活过第一个夜晚，用床睡过或熬夜到天亮都算。"
+    },
+    {
+      "id": "ACH_SURVIVE_10",
+      "phase": 2,
+      "category": "grind",
+      "note": "在丛林之王（King of the Jungle）或更高难度下存活 10 天。可与素食 25 天合并：丛林之王难度只吃素撑到 10 天，本条和「和平主义者」一起跳。见下方决策点。",
+      "warning": true,
+      "checkpoint": "difficulty-survival-combo"
+    },
+    {
+      "id": "ACH_JUST_DIE",
+      "phase": 1,
+      "category": "normal",
+      "note": "让角色死一次。最快是被毒伤、猛兽或野人打死，随便作死一次即可。"
+    },
+    {
+      "id": "ACH_CANIBAL",
+      "phase": 1,
+      "category": "normal",
+      "note": "击杀野人后从尸体割下人肉吃掉，生吃、烤熟、烟熏、风干都算；会大幅降低理智。"
+    },
+    {
+      "id": "ACH_KILL_TRIBE",
+      "phase": 1,
+      "category": "normal",
+      "note": "用任意武器击杀一名瓦拉哈野人，剧情里自卫反击即可完成。"
+    },
+    {
+      "id": "ACH_1ST_TOOL",
+      "phase": 1,
+      "category": "normal",
+      "note": "制作第一件工具，例如石刀或长矛，开局照教程就会做。"
+    },
+    {
+      "id": "ACH_VEGAN",
+      "phase": 2,
+      "category": "grind",
+      "note": "在欢迎来到丛林（Welcome to the Jungle）或更高难度下，仅靠蘑菇和植物性食物存活 25 天，全程不碰任何肉类。反复睡觉加喝汤补生命快速跳天数。见下方决策点。",
+      "warning": true,
+      "checkpoint": "difficulty-survival-combo"
+    },
+    {
+      "id": "ACH_PACIFIST",
+      "phase": 2,
+      "category": "grind",
+      "note": "丛林之王或更高难度下存活 10 天，期间不杀动物和野人、不破坏蜂巢、不用陷阱。大猫不刷在蟒蛇岛可在此安家，鳄鱼来就爬支架躲，篝火除煮汤外都浇灭。破戒就得重开这 10 天档。见下方决策点。",
+      "warning": true,
+      "checkpoint": "difficulty-survival-combo"
+    },
+    {
+      "id": "ACH_WILLSON",
+      "phase": 3,
+      "category": "collectible",
+      "note": "到西海岸坐标 55W 27S，在岩石后方干草堆里找到画着人脸的足球（致敬《荒岛余生》的威尔逊）并互动。"
+    },
+    {
+      "id": "ACH_MAX_SKILL",
+      "phase": 3,
+      "category": "grind",
+      "note": "把任意一项技能练到满级。最快是赤手空拳对着红腿陆龟打约 10 分钟。"
+    },
+    {
+      "id": "ACH_IRONMAN",
+      "phase": 3,
+      "category": "normal",
+      "note": "打造并穿戴全套 4 件金属护甲。用泥砖熔炉熔铁矿，空铸模加熔铁做护甲模具烧出装甲板，3 块装甲板加 2 根绳子加 1 片香蕉叶合成金属护甲；建议配合铁匠挑战做。"
+    },
+    {
+      "id": "ACH_SAVEGAME",
+      "phase": 1,
+      "category": "normal",
+      "note": "在已建好的庇护所床铺上互动保存游戏即可。"
+    },
+    {
+      "id": "ACH_SANITY_TRIBE",
+      "phase": 1,
+      "category": "normal",
+      "note": "把理智值压到低位，会出现幻象野人，击杀一个即可；吃生或毒箭毒蛙能快速降理智。若百病缠身成就还没做，可在自定义模式保留理智开关来刷。"
+    },
+    {
+      "id": "ACH_LEECHES",
+      "phase": 3,
+      "category": "grind",
+      "note": "累计从身上移除 50 只水蛭。在河边和雨林多待就会附上，打开身体检查逐一移除，计数跨存档累计。"
+    },
+    {
+      "id": "ACH_MAGGOT_WOUND",
+      "phase": 1,
+      "category": "normal",
+      "note": "让伤口不治疗直到感染溃烂，再往感染伤口上放蛆虫清理，最后包扎，按这个顺序完成即解锁。"
+    },
+    {
+      "id": "ACH_HOME",
+      "phase": 1,
+      "category": "normal",
+      "note": "打开笔记本选一个庇护所或带屋顶的自定义框架，放下蓝图补齐材料建成即可。"
+    },
+    {
+      "id": "ACH_SAFE_WATER",
+      "phase": 1,
+      "category": "normal",
+      "note": "喝干净的水——把生水煮沸或用滤水器过滤后再喝，雨水也算。"
+    },
+    {
+      "id": "ACH_INSOMIA",
+      "phase": 3,
+      "category": "grind",
+      "note": "累计获得 5 层失眠。长时间不睡觉就会逐层叠加，靠高能量食物和汤维持体力；睡一次会清层数，所以要连着熬夜。"
+    },
+    {
+      "id": "ACH_FIREPLACE_GOING",
+      "phase": 3,
+      "category": "grind",
+      "note": "在欢迎来到丛林或更高难度下，让同一堆篝火连续燃烧超过 5 天，期间不断添柴别让它熄灭。可与 5 层失眠一起做。"
+    },
+    {
+      "id": "ACH_TURTLE",
+      "phase": 1,
+      "category": "normal",
+      "note": "杀死红腿陆龟并割肉，用龟壳当锅在篝火上煮出乌龟汤即可。"
+    },
+    {
+      "id": "ACH_FISHING",
+      "phase": 3,
+      "category": "collectible",
+      "note": "捕获 9 种水生动物：黄金螺岸边捡，骨舌鱼、刺魟、红蟹用矛或弓，食人鱼和孔雀鲈用鱼竽陷阱，神仙鱼和盘丽鱼用钓竿，明虾用捕虾笼。建议配合渔夫挑战做。"
+    },
+    {
+      "id": "ACH_KING_OF_THE_JUNGLE",
+      "phase": 3,
+      "category": "normal",
+      "note": "狩猎响尾蛇、美洲豹、美洲狮、黑凯门鳄，以及亚马逊食鸟蛛、巴西漫游蜘蛛、蝎子 3 种蛛形纲动物。"
+    },
+    {
+      "id": "ACH_SNOWMAN",
+      "phase": 3,
+      "category": "collectible",
+      "note": "在 3 个不同地点找到雪人包裹：制毒厂南侧洞穴、坐标 52W 29S 的山洞、简易机场。"
+    },
+    {
+      "id": "ACH_ALL_FIRE_TOOLS",
+      "phase": 3,
+      "category": "collectible",
+      "note": "解锁 4 种生火工具蓝图：手摇钻（小木棍加木棍）、手摇钻（小木棍加木板）、部落生火器、钻火弓，后两种在地图上定点拾取。"
+    },
+    {
+      "id": "ACH_CATCH_AT_ONCE",
+      "phase": 3,
+      "category": "normal",
+      "note": "同时身患水蛭、蠕虫、疹子、发烧、中毒、食物中毒、寄生虫、失眠、污泥和任一伤口共 10 种状态。水蛭、蠕虫、疹子、伤口必须长在不同肢体，留一条腿踩刺魟拿毒伤；先存档，被覆盖就读档重来。见下方决策点。",
+      "warning": true,
+      "checkpoint": "all-debuffs-at-once"
     },
     {
       "id": "ACH_ALL_SICKNESS",
-      "phase": 0,
+      "phase": 3,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "累计体验 12 种不同疾病和伤口。踩篝火得擦伤、被大猫抓得撕裂伤、伤口不治感染、被蛇咬得毒伤和发烧、碰蚁窝得疹子、睡地上得虫子、喝生水得寄生虫、挖河泥得污泥、一直不睡得失眠、吃毒物得食物中毒。可与十病齐发一起刷。",
+      "warning": true,
+      "checkpoint": "all-debuffs-at-once"
+    },
+    {
+      "id": "ACH_ALL_CHALLENGES",
+      "phase": 2,
+      "category": "normal",
+      "note": "在单人菜单的挑战模式完成全部 7 项：营地、木筏、功能强大的营地、猎人、渔夫、无线电、铁匠。每项独立短局、失败可重开；开局先做长矛、弓箭、石刀、石斧和 4 件甲胄。见下方决策点。",
+      "warning": true,
+      "checkpoint": "seven-challenges"
+    },
+    {
+      "id": "ACH_FARMER",
+      "phase": 3,
+      "category": "grind",
+      "note": "种植并收获 12 种不同植物。小型种植箱种船子草、烟草、玉簪、绿九节等，大型种植箱种香蕉、木薯、棕榈、竹子等，分别用干花、种子、根块培育。"
+    },
+    {
+      "id": "ACH_FULL_MAP",
+      "phase": 3,
+      "category": "collectible",
+      "note": "在地图上解锁 60 个地点。多探索洞穴、营地、废墟、地标即可，与「图书管理员」同步推进。"
+    },
+    {
+      "id": "ACH_ALL_READABLE",
+      "phase": 1,
+      "category": "collectible",
+      "note": "剧情模式下累计阅读 50 份收集品（笔记、研究文件等），探索解锁 60 个地图地标时基本会顺带读满。剧情模式限定，必须在终局之前读完，见下方决策点。",
+      "warning": true,
+      "checkpoint": "final-story-choice"
+    },
+    {
+      "id": "ACH_GAIN_REPUTATION_800_PLANTING",
+      "phase": 4,
+      "category": "dlc",
+      "note": "亚马逊之魂模式下，为穆阿吉（Mu'agi）部落做任务和传说累计赚满 800 点信任。"
+    },
+    {
+      "id": "ACH_GAIN_REPUTATION_800_HUNTING",
+      "phase": 4,
+      "category": "dlc",
+      "note": "亚马逊之魂模式下，为翁加拉卡（Un'garaca）部落累计赚满 800 点信任。"
+    },
+    {
+      "id": "ACH_GAIN_REPUTATION_800_FISHING",
+      "phase": 4,
+      "category": "dlc",
+      "note": "亚马逊之魂模式下，为哈巴库（Habbacu）部落累计赚满 800 点信任。"
+    },
+    {
+      "id": "ACH_BRING_9_KIDS_BACK",
+      "phase": 4,
+      "category": "dlc",
+      "note": "亚马逊之魂模式下找到 9 名走失儿童，分别护送回各自对应的村庄。"
     },
     {
       "id": "ACH_HEAL_10_TRIBES",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 4,
+      "category": "dlc",
+      "note": "亚马逊之魂模式下找到受伤的部落成员并为其治疗，救回一名猎人即可解锁。"
+    },
+    {
+      "id": "ACH_BURN_10_CORPSES",
+      "phase": 4,
+      "category": "dlc",
+      "note": "亚马逊之魂模式下找到悬挂的部落尸体，搭柴堆火化 10 具。"
+    },
+    {
+      "id": "ACH_BURN_10_TRASHES",
+      "phase": 4,
+      "category": "dlc",
+      "note": "亚马逊之魂模式下找到并烧毁 10 堆有毒废料。"
+    },
+    {
+      "id": "ACH_HELP_5_FISHERMEN",
+      "phase": 4,
+      "category": "dlc",
+      "note": "亚马逊之魂模式下帮助 5 名遇难渔夫，交付他们需要的捕鱼工具。"
+    },
+    {
+      "id": "ACH_REBUILD_10_TOTEMS",
+      "phase": 4,
+      "category": "dlc",
+      "note": "亚马逊之魂模式下找到并修复 10 座破损的部落图腾。"
+    },
+    {
+      "id": "ACH_FREE_9_WOMEN",
+      "phase": 4,
+      "category": "dlc",
+      "note": "亚马逊之魂模式下找到 9 名被囚禁的部落妇女并打开牢笼解救，部分牢笼在 36W39S、48W33S、35W31S。"
+    },
+    {
+      "id": "ACH_FIND_5_MAPS",
+      "phase": 4,
+      "category": "dlc",
+      "note": "亚马逊之魂模式下找到 5 张地图碎片，探索各村落和营地时顺手收齐。"
+    },
+    {
+      "id": "ACH_COMPLETE_SOA3_STORY",
+      "phase": 4,
+      "category": "dlc",
+      "note": "通关亚马逊之魂（Spirits of Amazonia）主线剧情，即「这就是开始」。见下方决策点。",
+      "warning": true,
+      "checkpoint": "soa-tribe-trust"
+    },
+    {
+      "id": "RAPORT_BACK_TO_THE_BASE",
+      "phase": 4,
+      "category": "dlc",
+      "note": "亚马逊之魂模式下找到天线并修好船上的无线电，向基地汇报（This is Jake Higgins...）。"
+    },
+    {
+      "id": "COMPLETE_MUAGI_TRIAL",
+      "phase": 4,
+      "category": "dlc",
+      "note": "穆阿吉部落信任达到 800 后完成穆阿吉仪式。见下方决策点。",
+      "warning": true,
+      "checkpoint": "soa-tribe-trust"
+    },
+    {
+      "id": "COMPLETE_HABBAKU_TRIAL",
+      "phase": 4,
+      "category": "dlc",
+      "note": "哈巴库部落信任达到 800 后完成哈巴库仪式。见下方决策点。",
+      "warning": true,
+      "checkpoint": "soa-tribe-trust"
+    },
+    {
+      "id": "COMPLETE_UNGARACA_TRIAL",
+      "phase": 4,
+      "category": "dlc",
+      "note": "翁加拉卡部落信任达到 800 后完成翁加拉卡仪式。见下方决策点。",
+      "warning": true,
+      "checkpoint": "soa-tribe-trust"
+    },
+    {
+      "id": "REACH_YABAHUACA_VILLAGE",
+      "phase": 4,
+      "category": "dlc",
+      "note": "亚马逊之魂模式下沿山洞、独木桥路线抵达亚巴瓦卡村。"
+    },
+    {
+      "id": "PASS_YABAHUACA_TRIAL",
+      "phase": 4,
+      "category": "dlc",
+      "note": "在亚巴瓦卡村完成「Work hard, play hard」试炼。"
+    },
+    {
+      "id": "DISCOVER_VILLAGE_MUAGI",
+      "phase": 4,
+      "category": "dlc",
+      "note": "亚马逊之魂模式下探索发现穆阿吉（Mu'agi）村落。"
+    },
+    {
+      "id": "DISCOVER_VILLAGE_HABBAKU",
+      "phase": 4,
+      "category": "dlc",
+      "note": "亚马逊之魂模式下探索发现哈巴库（Habbacu）村落。"
+    },
+    {
+      "id": "DISCOVER_VILLAGE_UNGARACA",
+      "phase": 4,
+      "category": "dlc",
+      "note": "亚马逊之魂模式下探索发现翁加拉卡（Un'garaca）村落。"
+    },
+    {
+      "id": "COMPLETE_ALL_MUAGI_LEGENDS",
+      "phase": 4,
+      "category": "dlc",
+      "note": "亚马逊之魂模式下完成穆阿吉全部 4 个传说：诅咒之水、嚎哭之魂、白色恶魔、工匠。见下方决策点。",
+      "warning": true,
+      "checkpoint": "soa-tribe-trust"
+    },
+    {
+      "id": "COMPLETE_ALL_UNGARACA_LEGENDS",
+      "phase": 4,
+      "category": "dlc",
+      "note": "亚马逊之魂模式下完成翁加拉卡全部 3 个传说：血泪、丛林馈赠、死亡之舞。见下方决策点。",
+      "warning": true,
+      "checkpoint": "soa-tribe-trust"
+    },
+    {
+      "id": "COMPLETE_ALL_HABBAKU_LEGENDS",
+      "phase": 4,
+      "category": "dlc",
+      "note": "亚马逊之魂模式下完成哈巴库全部 4 个传说：幸运之鱼、守护者、死亡使者、吞灵者。见下方决策点。",
+      "warning": true,
+      "checkpoint": "soa-tribe-trust"
+    },
+    {
+      "id": "COMPLETE_ALL_SOA_ACHIEVEMENTS",
+      "phase": 4,
+      "category": "dlc",
+      "note": "完成亚马逊之魂全部相关成就后自动解锁（Thats the spirit!），部落任务、仪式、传说和主线做完即可，属于收尾成就。见下方决策点。",
+      "warning": true,
+      "checkpoint": "soa-tribe-trust"
+    },
+    {
+      "id": "ACH_NEW_FRIEND",
+      "phase": 4,
+      "category": "dlc",
+      "note": "用竹制吹箭枪活捉水豚、野猪或貘，放进动物围栏即可。见下方决策点。",
+      "warning": true,
+      "checkpoint": "animal-husbandry"
+    },
+    {
+      "id": "ACH_EMOTIONAL_SUPPORT",
+      "phase": 4,
+      "category": "dlc",
+      "note": "照料围栏里的动物把信任度养到 50% 以上，再抚摸它解锁。见下方决策点。",
+      "warning": true,
+      "checkpoint": "animal-husbandry"
+    },
+    {
+      "id": "ACH_CIRCLE_OF_LIFE",
+      "phase": 4,
+      "category": "dlc",
+      "note": "围栏里放入同种的一雄一雌两只动物让它们交配繁殖即可。见下方决策点。",
+      "warning": true,
+      "checkpoint": "animal-husbandry"
     }
   ]
 }

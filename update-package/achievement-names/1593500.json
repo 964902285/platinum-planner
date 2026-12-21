@@ -1,0 +1,187 @@
+[
+  {
+    "id": "ACHIEVEMENT_ALL",
+    "name": "Father and Son",
+    "desc": "Obtain all other achievements"
+  },
+  {
+    "id": "ACHIEVEMENT_1",
+    "name": "The Journey Begins",
+    "desc": "Defend your home from The Stranger"
+  },
+  {
+    "id": "ACHIEVEMENT_2",
+    "name": "A New Friend",
+    "desc": "Survive the Witch’s Woods"
+  },
+  {
+    "id": "ACHIEVEMENT_3",
+    "name": "Feels Like Home",
+    "desc": "Allow the Light Elves to return home"
+  },
+  {
+    "id": "ACHIEVEMENT_4",
+    "name": "Dragon Slayer",
+    "desc": "Defeat the Dragon of the Mountain"
+  },
+  {
+    "id": "ACHIEVEMENT_5",
+    "name": "Troubling Consequences",
+    "desc": "Defeat Magni and Modi"
+  },
+  {
+    "id": "ACHIEVEMENT_6",
+    "name": "Hello, Old Friend",
+    "desc": "Retrieve the Blades of Chaos"
+  },
+  {
+    "id": "ACHIEVEMENT_7",
+    "name": "Promise Fulfilled",
+    "desc": "Heal Atreus"
+  },
+  {
+    "id": "ACHIEVEMENT_8",
+    "name": "Round 2",
+    "desc": "Rescue Atreus"
+  },
+  {
+    "id": "ACHIEVEMENT_9",
+    "name": "Past Haunts",
+    "desc": "Ride the ship out of Helheim"
+  },
+  {
+    "id": "ACHIEVEMENT_10",
+    "name": "Twilight Beckons",
+    "desc": "Defeat Baldur"
+  },
+  {
+    "id": "ACHIEVEMENT_11",
+    "name": "Last Wish",
+    "desc": "Spread the ashes"
+  },
+  {
+    "id": "ACHIEVEMENT_12",
+    "name": "Beneath the Surface",
+    "desc": "Explore all the Lake of Nine has to offer"
+  },
+  {
+    "id": "ACHIEVEMENT_13",
+    "name": "Death Happened Here",
+    "desc": "Fully explore Veithurgard"
+  },
+  {
+    "id": "ACHIEVEMENT_14",
+    "name": "Trilingual",
+    "desc": "Learn the languages of Muspelheim and Niflheim"
+  },
+  {
+    "id": "ACHIEVEMENT_15",
+    "name": "Dwarven Ingenuity",
+    "desc": "Upgrade a piece of armor"
+  },
+  {
+    "id": "ACHIEVEMENT_16",
+    "name": "Nice Moves",
+    "desc": "Obtain a Runic Attack Gem"
+  },
+  {
+    "id": "ACHIEVEMENT_17",
+    "name": "Iðunn’s Orchard",
+    "desc": "Fully upgrade your Health"
+  },
+  {
+    "id": "ACHIEVEMENT_18",
+    "name": "Quick Tempered",
+    "desc": "Fully upgrade your rage"
+  },
+  {
+    "id": "ACHIEVEMENT_19",
+    "name": "Best Dressed",
+    "desc": "Craft an outfit for Atreus"
+  },
+  {
+    "id": "ACHIEVEMENT_20",
+    "name": "Enchanted",
+    "desc": "Slot an Enchantment into your armor"
+  },
+  {
+    "id": "ACHIEVEMENT_21",
+    "name": "All Will Fall",
+    "desc": "Kill 1,000 Enemies"
+  },
+  {
+    "id": "ACHIEVEMENT_22",
+    "name": "Dangerous Skies",
+    "desc": "Free all of the Dragons"
+  },
+  {
+    "id": "ACHIEVEMENT_23",
+    "name": "Like Oil and Water",
+    "desc": "Complete all of Brok and Sindri’s Favors"
+  },
+  {
+    "id": "ACHIEVEMENT_24",
+    "name": "Curator",
+    "desc": "Collect all of the Artifacts"
+  },
+  {
+    "id": "ACHIEVEMENT_25",
+    "name": "Allfather Blinded",
+    "desc": "Kill all of Odin’s Ravens"
+  },
+  {
+    "id": "ACHIEVEMENT_26",
+    "name": "The Best Moves",
+    "desc": "Fully upgrade a Runic Attack"
+  },
+  {
+    "id": "ACHIEVEMENT_27",
+    "name": "Worthy",
+    "desc": "Fully upgrade the Leviathan Axe"
+  },
+  {
+    "id": "ACHIEVEMENT_28",
+    "name": "Why Fight It?",
+    "desc": "Fully upgrade the Blades of Chaos"
+  },
+  {
+    "id": "ACHIEVEMENT_29",
+    "name": "Path of the Zealot",
+    "desc": "Obtain Traveler armor set"
+  },
+  {
+    "id": "ACHIEVEMENT_30",
+    "name": "Primordial",
+    "desc": "Obtain Ancient armor set"
+  },
+  {
+    "id": "ACHIEVEMENT_31",
+    "name": "Unfinished Business",
+    "desc": "Assist all of the wayward spirits"
+  },
+  {
+    "id": "ACHIEVEMENT_32",
+    "name": "Treasure Hunter",
+    "desc": "Use treasure maps to find all of the dig spots"
+  },
+  {
+    "id": "ACHIEVEMENT_33",
+    "name": "The Truth",
+    "desc": "Read all of the Jötnar shrines"
+  },
+  {
+    "id": "ACHIEVEMENT_34",
+    "name": "Fire and Brimstone",
+    "desc": "Complete all of the Trials of Muspelheim"
+  },
+  {
+    "id": "ACHIEVEMENT_35",
+    "name": "Darkness and Fog",
+    "desc": "Retrieve all treasure from the Workshop’s center chamber"
+  },
+  {
+    "id": "ACHIEVEMENT_36",
+    "name": "Chooser of the Slain",
+    "desc": "Defeat the nine Valkyries"
+  }
+]

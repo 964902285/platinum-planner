@@ -1,0 +1,297 @@
+[
+  {
+    "id": "ACHIEVEMENT_01",
+    "name": "In With the Gang",
+    "desc": "Complete Night Market Chase."
+  },
+  {
+    "id": "ACHIEVEMENT_02",
+    "name": "That'll Show 'em",
+    "desc": "Complete Payback."
+  },
+  {
+    "id": "ACHIEVEMENT_03",
+    "name": "A Big Betrayal",
+    "desc": "Complete Dockyard Heist."
+  },
+  {
+    "id": "ACHIEVEMENT_04",
+    "name": "Big Smiles All Around",
+    "desc": "Complete Big Smile Lee."
+  },
+  {
+    "id": "ACHIEVEMENT_05",
+    "name": "Minor Face",
+    "desc": "Achieve Face Level 2."
+  },
+  {
+    "id": "ACHIEVEMENT_06",
+    "name": "Gaining Face",
+    "desc": "Achieve Face Level 5."
+  },
+  {
+    "id": "ACHIEVEMENT_07",
+    "name": "Great Face",
+    "desc": "Achieve Face Level 10."
+  },
+  {
+    "id": "ACHIEVEMENT_08",
+    "name": "Fashion Statement",
+    "desc": "Change all your clothes in your wardrobe or a clothing store."
+  },
+  {
+    "id": "ACHIEVEMENT_09",
+    "name": "Stuntman",
+    "desc": "Successfully perform an action hijack."
+  },
+  {
+    "id": "ACHIEVEMENT_10",
+    "name": "A Slap in the Face",
+    "desc": "Kill someone with a fish."
+  },
+  {
+    "id": "ACHIEVEMENT_11",
+    "name": "Take A Bite Out Of Crime",
+    "desc": "Complete a Case."
+  },
+  {
+    "id": "ACHIEVEMENT_12",
+    "name": "Man Around Town",
+    "desc": "Visit Aberdeen, Central, Kennedy Town and North Point."
+  },
+  {
+    "id": "ACHIEVEMENT_13",
+    "name": "Foodie",
+    "desc": "Try 10 different foods or drinks."
+  },
+  {
+    "id": "ACHIEVEMENT_14",
+    "name": "Environmentalist",
+    "desc": "Perform 5 unique environmental kills."
+  },
+  {
+    "id": "ACHIEVEMENT_15",
+    "name": "Gadgetman",
+    "desc": "Pick a lock, plant a bug, trace a phone, crack a safe, and take over a spy camera."
+  },
+  {
+    "id": "ACHIEVEMENT_16",
+    "name": "Safe Driver",
+    "desc": "Cruise for 2 minutes over 60 Km/h without damaging your car."
+  },
+  {
+    "id": "ACHIEVEMENT_17",
+    "name": "Gun Nut",
+    "desc": "Use 10 different firearms to defeat enemies."
+  },
+  {
+    "id": "ACHIEVEMENT_18",
+    "name": "Whatever's Handy",
+    "desc": "Use 10 different melee weapons to defeat enemies."
+  },
+  {
+    "id": "ACHIEVEMENT_19",
+    "name": "Tourist",
+    "desc": "Win a bet on a cockfight."
+  },
+  {
+    "id": "ACHIEVEMENT_20",
+    "name": "Infowlable",
+    "desc": "Win 50,000 on a single cockfight."
+  },
+  {
+    "id": "ACHIEVEMENT_21",
+    "name": "Kleptomaniac",
+    "desc": "Hijack 5 trucks and collect their cargo."
+  },
+  {
+    "id": "ACHIEVEMENT_22",
+    "name": "Sharpshooter",
+    "desc": "Shoot out a cop's tires while fleeing in a police chase."
+  },
+  {
+    "id": "ACHIEVEMENT_23",
+    "name": "Case Closed",
+    "desc": "Complete all cases."
+  },
+  {
+    "id": "ACHIEVEMENT_24",
+    "name": "Mr. Nice Guy",
+    "desc": "Complete all Favors."
+  },
+  {
+    "id": "ACHIEVEMENT_25",
+    "name": "Event Driven",
+    "desc": "Complete half of the open world events."
+  },
+  {
+    "id": "ACHIEVEMENT_26",
+    "name": "Event Planner",
+    "desc": "Complete all of the open world Events."
+  },
+  {
+    "id": "ACHIEVEMENT_27",
+    "name": "Martial Law",
+    "desc": "Defeat all 4 Martial Arts Clubs"
+  },
+  {
+    "id": "ACHIEVEMENT_28",
+    "name": "Wei of the Road",
+    "desc": "Complete all Street Races."
+  },
+  {
+    "id": "ACHIEVEMENT_29",
+    "name": "Ultimate Fighter",
+    "desc": "Unlock ten Triad Upgrades."
+  },
+  {
+    "id": "ACHIEVEMENT_30",
+    "name": "Super Cop",
+    "desc": "Unlock ten Cop Upgrades."
+  },
+  {
+    "id": "ACHIEVEMENT_31",
+    "name": "North Point Scavenger",
+    "desc": "Unlock every lockbox in North Point."
+  },
+  {
+    "id": "ACHIEVEMENT_32",
+    "name": "Central Scavenger",
+    "desc": "Unlock every lockbox in Central."
+  },
+  {
+    "id": "ACHIEVEMENT_33",
+    "name": "West End Scavenger",
+    "desc": "Unlock every lockbox in Kennedy Town and Aberdeen."
+  },
+  {
+    "id": "ACHIEVEMENT_34",
+    "name": "Bounty Hunter",
+    "desc": "Complete all of Roland's Jobs."
+  },
+  {
+    "id": "ACHIEVEMENT_35",
+    "name": "Karaoke Superstar",
+    "desc": "Achieving 90% and above for all songs at the Karaoke Bars in HK."
+  },
+  {
+    "id": "ACHIEVEMENT_36",
+    "name": "Hong Kong Super Hacker",
+    "desc": "Hack every Security Camera in the game."
+  },
+  {
+    "id": "ACHIEVEMENT_37",
+    "name": "Fashion Victim",
+    "desc": "Purchase all clothing."
+  },
+  {
+    "id": "ACHIEVEMENT_38",
+    "name": "Spiritual Healing",
+    "desc": "Pray at all of the Health Shrines."
+  },
+  {
+    "id": "ACHIEVEMENT_39",
+    "name": "Auto Enthusiast",
+    "desc": "Purchase all vehicles."
+  },
+  {
+    "id": "ACHIEVEMENT_40",
+    "name": "Slight Silver",
+    "desc": "Achieve 5 Silver Stat Awards."
+  },
+  {
+    "id": "ACHIEVEMENT_41",
+    "name": "Substantial Silver",
+    "desc": "Achieve 15 Silver Stat Awards."
+  },
+  {
+    "id": "ACHIEVEMENT_42",
+    "name": "Solid Silver",
+    "desc": "Achieve 30 Silver Stat Awards."
+  },
+  {
+    "id": "ACHIEVEMENT_43",
+    "name": "Strike Gold",
+    "desc": "Achieve 1 Gold Stat Award."
+  },
+  {
+    "id": "ACHIEVEMENT_44",
+    "name": "Gold Rush",
+    "desc": "Achieve 5 Gold Stat Awards."
+  },
+  {
+    "id": "ACHIEVEMENT_45",
+    "name": "Golden Touch",
+    "desc": "Achieve 15 Gold Stat Awards."
+  },
+  {
+    "id": "ACHIEVEMENT_46",
+    "name": "Pure Gold",
+    "desc": "Achieve 30 Gold Stat Awards."
+  },
+  {
+    "id": "ACHIEVEMENT_47",
+    "name": "Rookie",
+    "desc": "Complete 10% of all missions, cases, favors, events, jobs and races."
+  },
+  {
+    "id": "ACHIEVEMENT_48",
+    "name": "Officer",
+    "desc": "Complete 25% of all missions, cases, favors, events, jobs and races."
+  },
+  {
+    "id": "ACHIEVEMENT_49",
+    "name": "Detective",
+    "desc": "Complete 50% of all missions, cases, favors, events, jobs and races."
+  },
+  {
+    "id": "ACHIEVEMENT_50",
+    "name": "Chief Inspector",
+    "desc": "Complete 100% of all missions, cases, favors, events, jobs and races."
+  },
+  {
+    "id": "ACHIEVEMENT_51",
+    "name": "Pet Cemetery",
+    "desc": "Send Dogeyes, Ratface and Ponytail back to Hell."
+  },
+  {
+    "id": "ACHIEVEMENT_52",
+    "name": "I Can Haz Banishment",
+    "desc": "Banish Smiley Cat."
+  },
+  {
+    "id": "ACHIEVEMENT_53",
+    "name": "Ghosts and Stuff",
+    "desc": "Complete all secondary content of Nightmare in North Point."
+  },
+  {
+    "id": "ACHIEVEMENT_54",
+    "name": "Cursed Gold",
+    "desc": "Achieve 5 Gold Awards."
+  },
+  {
+    "id": "ACHIEVEMENT_55",
+    "name": "Hell Money",
+    "desc": "Find all the money shrines."
+  },
+  {
+    "id": "ACHIEVEMENT_56",
+    "name": "Bomb Squad",
+    "desc": "Complete End of the World."
+  },
+  {
+    "id": "ACHIEVEMENT_57",
+    "name": "Cult Master",
+    "desc": "Defeat the cultists."
+  },
+  {
+    "id": "ACHIEVEMENT_58",
+    "name": "Hong Kong’s Finest",
+    "desc": "Complete all secondary content of Year of the Snake."
+  },
+  {
+    "id": "ACHIEVEMENT_59",
+    "name": "Goodie Monster",
+    "desc": "Find all the Evidence Collectibles."
+  }
+]

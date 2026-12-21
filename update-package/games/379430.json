@@ -1,120 +1,655 @@
 {
   "appid": "379430",
   "name": "Kingdom Come: Deliverance",
-  "curated": false,
-  "phases": [],
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "100-150（本体主线约 40-50h，全支线与收集约 60-80h；极难档速通约 30-40h；DLC 合计约 20-30h）",
+    "difficulty": 8,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=1800160945&l=schinese",
+    "updatedAt": "2026-12-17",
+    "summary": "82 个成就（含 From the Ashes、A Woman's Lot、Band of Bastards 等 DLC，成就 id 混在同一张表里），至少要开两个档：普通难度一档做掉大部分，极难难度再开一档补六个互斥项。全作最大的坎不是操作而是选择冲突——「慈悲为怀」要求主线不杀任何人（矮子除外），与「嗜血之徒」杀 200 人互斥；「处男之身」要求全程不发生关系，与「有罪之人」跟神父喝醉、「一见钟情」「风流浪子」「与魔共舞」等恋爱支线冲突；「试错法」要求大字不识就把普村重建完，首周目别去学字，否则拖到极难档没有快速移动会非常痛苦。极难档开局选全部负面技能、故意被抓拿「纵火之人」和「天国未临」，再一路速通拿「硬核亨利」「不值一提」。这些冲突项都有明确补救——开新档或读档重来，没有真正永久错过，但务必提前分档规划。其余是海量收集与计数：采一万棵草药、读 20 本书、发现全地图地点、偷 3 万格罗申、满级、赛马第一等，慢慢扫即可。DLC 成就随各 DLC 剧情推进，注意乔汉卡审判的列夫葬礼、恶贯满盈等分支一项一项读档补。"
+  },
+  "checkpoints": [
+    {
+      "id": "hardcore-new-game",
+      "severity": "caution",
+      "name": "极难档 · 六个互斥成就要开新档",
+      "warning": "「硬核亨利」「不值一提」「慈悲为怀」「处男之身」「天国未临」「纵火之人」六项需要另开极难模式新档，且彼此条件苛刻：不值一提要求全选负面技能下极难通关，慈悲为怀要求主线不杀任何人，处男之身要求全程纯洁。它们与首周目的嗜血之徒、恋爱支线等天然互斥，无法在同一档完成。",
+      "beforeAchievements": [
+        "HardcoreHenry",
+        "TisButAScratch",
+        "Merciful",
+        "Virgin",
+        "KingdomDidNotCome",
+        "Firestarter"
+      ],
+      "action": "普通档把其余成就做完后，新建极难模式存档并勾选全部负面技能（为不值一提做准备）。开局在斯卡里茨随手拿点东西、去门口打卫兵后直接投降坐牢，一次拿到纵火之人和天国未临；随后按速通路线推进主线，慈悲为怀全程用毒药、骑马撞击、放狗和潜行代替杀人，普村之战少补刀让队友打，处男之身则全程不买澡堂特殊服务。开新档前建议先关闭花花公子 DLC，避免尾声汉斯卡关。"
+    },
+    {
+      "id": "exclusive-choices",
+      "severity": "caution",
+      "name": "互斥选择 · 有罪之人 / 处男 / 慈悲 / 嗜血",
+      "warning": "几组成就在同一档里二选一：「有罪之人」要和古德温神父喝得烂醉，而「处男之身」要求通关时仍保持纯洁，两者路线冲突；「慈悲为怀」主线不杀人，与「嗜血之徒」杀 200 人无法同档；「一见钟情」「风流浪子」「与魔共舞」等恋爱支线同样会破坏处男之身。首次通关前不规划好就要重开档。",
+      "beforeAchievements": [
+        "Sinner",
+        "Virgin",
+        "Merciful",
+        "SerialKiller",
+        "McLovin",
+        "Casanova",
+        "BadTrip"
+      ],
+      "action": "普通档放心杀满 200 人、与神父喝醉、做三条恋爱支线，把有罪之人、嗜血之徒、一见钟情、风流浪子、与魔共舞一次做齐；处男之身、慈悲为怀留到极难档统一处理。若普通档已经破身或杀了人，这两项就别在该档尝试，直接等新档，不必白费时间。"
+    },
+    {
+      "id": "trial-and-error-literacy",
+      "severity": "caution",
+      "name": "试错法 · 别在重建普村前学字",
+      "warning": "「试错法」要求在大字不识的情况下完成普村（普拉比西拉维奇）重建，只要提前学了字就与该项无缘。若在首周目错过，拖到极难档再做时没有快速移动、地图也不显示地点，为重建来回奔波会成倍增加难度，是攻略反复提醒要首周目搞定的一项。",
+      "beforeAchievements": [
+        "TrialAndError"
+      ],
+      "action": "从开局到「战火洗礼」任务前都别去学写字，保持文盲状态一路推到普村重建完成，试错法到手；之后再用拉泰文书的擦剂等途径补学字。同一段剧情里想把「有罪之人」一起做，就在「扑朔迷离」任务中选与古德温共饮，两项不冲突。"
+    },
+    {
+      "id": "missable-sidelines",
+      "severity": "info",
+      "name": "易漏支线 · 静候差遣 / 华佗转世 / 吾心向主",
+      "warning": "一批支线成就有严格时机：「静候差遣」追求斯蒂芬妮夫人必须在进入弗拉尼克前做完，之后任务直接失败；「华佗转世」要治好莫霍杰德所有病人，漏一个就得读档；「吾心向主」在莎绍修道院，选择直接杀安东尼斯就不进修道院、拿不到成就；「分析帝」了解埃里克的过去要用武力、魅力、口才三段对话依次成功。这些都可在事发前存档补救。",
+      "beforeAchievements": [
+        "Casanova",
+        "PlagueDoctor",
+        "Monk",
+        "Freud",
+        "MasterHuntsman",
+        "Knightrider"
+      ],
+      "action": "进弗拉尼克之前先把静候差遣做完；做瘟疫肆虐前备足缬草、蓟和木炭并存档，按配方逐一给门口带十字架的村民发药；修道院任务选择走流程而非当场杀安东尼斯；分析帝按武力威胁、魅力、口才的顺序对话；赛马第一要在塔尔木堡的比武中取胜，贵族运动有第二天中午的时限，提前到场。"
+    },
+    {
+      "id": "dlc-story-branches",
+      "severity": "info",
+      "name": "DLC 分支 · 乔汉卡审判 / 列夫葬礼 / 佣兵线",
+      "warning": "DLC 成就里有几组分支要注意：「基督徒的葬礼」与「不太基督徒的葬礼」是烧炭工列夫的两种处理方式，一次只能拿一个，得读档补另一个；乔汉卡审判线的「慈悲天使」「教士的忠犬」「正义恶人」「恶贯满盈」需要提前满足一连串行为条件（还钱、拒绝澡堂特殊服务、捐出宝藏、只拳脚不退剑等），条件不够就拿不到目标结局；Band of Bastards 的骑士之魂、小手拉钩、拷打专家、佣兵的荣耀等也绑定特定对话选择。全部可靠读档或重玩 DLC 补齐。",
+      "beforeAchievements": [
+        "ChristianBurial",
+        "NotSoChristianBurial",
+        "ASoulSaved",
+        "ClergyBoy",
+        "InfernalJustice",
+        "FullhouseSinner",
+        "Chivalrous",
+        "PinkyPromis",
+        "Torture",
+        "MercenarysHonor"
+      ],
+      "action": "做乔汉卡线前把饮酒等级压到 10 级以下，按攻略逐条满足行为条件，审判前存档，目标是慈悲天使就全程诚实、只拳脚、捐宝藏；目标是教士的忠犬则反过来把各类不法行为都报告审判官；列夫葬礼先存档做一个结局，读档再选另一种处理；佣兵线的四个对话成就各存一次档分别选择，避免反复重打整段 DLC。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "普通档 · 本体主线与扫尾",
+      "goal": "普通难度一档通关主线、做齐易漏支线与全部收集计数成就，同时完成有罪之人、嗜血之徒和三条恋爱支线。"
+    },
+    {
+      "id": 2,
+      "name": "DLC · 浴火重生 / 女人的命运 / 杂牌军",
+      "goal": "推进三部 DLC 剧情，按分支存档补齐普村重建、乔汉卡审判、卡蓬线、列夫葬礼与佣兵线的成就。"
+    },
+    {
+      "id": 3,
+      "name": "极难档 · 互斥成就补完",
+      "goal": "新建极难档全选负面技能，速通主线拿下硬核亨利、不值一提，并全程不杀、保持纯洁拿到慈悲为怀与处男之身。"
+    }
+  ],
   "achievements": [
     {
-      "id": "Cavalier",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "BlacksmithsSon",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Fatso",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Scrooge",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Ranger",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Anorectic",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Bookworm",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "Alcoholic",
+      "phase": 1,
+      "category": "grind",
+      "note": "酗酒成性：沉迷于饮酒，把饮酒技能练上去、持续喝酒自然解锁。"
     },
     {
       "id": "Insomniac",
-      "phase": 0,
+      "phase": 1,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "熬夜狂魔：连续两天两夜不睡觉，找个安全地方挂机不睡即可。"
     },
     {
-      "id": "Convict",
-      "phase": 0,
+      "id": "Fatso",
+      "phase": 1,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "大快朵颐：连续两天吃撑，一直吃到撑、不中断即可。"
     },
     {
-      "id": "Thief",
-      "phase": 0,
+      "id": "Anorectic",
+      "phase": 1,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "饥肠辘辘：连续饿三天，什么都不吃挂机即可。"
     },
     {
-      "id": "Traveller",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "Bookworm",
+      "phase": 1,
+      "category": "collectible",
+      "note": "博览群书：阅读 20 本书，书在各地书商和修道院能买到，边玩边读。"
     },
     {
-      "id": "Haggler",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "EdwardKelly",
+      "phase": 1,
+      "category": "grind",
+      "note": "扁鹊转世：调制 15 种不同的药剂，炼金台把所有配方各做一遍。"
     },
     {
-      "id": "AWomansLot",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "StealthKiller",
+      "phase": 1,
+      "category": "grind",
+      "note": "刺客之魂：暗杀 20 个敌人，潜行到敌人背后用匕首处决累计 20 次。"
+    },
+    {
+      "id": "Hunter",
+      "phase": 1,
+      "category": "grind",
+      "note": "丛林猎人：猎杀 50 只动物，野外见到鹿、野猪等就打，慢慢累计。"
+    },
+    {
+      "id": "Bard",
+      "phase": 1,
+      "category": "grind",
+      "note": "妙语连珠：把口才技能升到满级，多对话、读书、喝诗人药水加速。"
+    },
+    {
+      "id": "KarelGott",
+      "phase": 1,
+      "category": "grind",
+      "note": "名满天下：在所有城镇和村庄都享有极高人气，靠做委托、行善、名声提升累积。"
+    },
+    {
+      "id": "Completionist",
+      "phase": 1,
+      "category": "collectible",
+      "note": "完美主义：完成所有任务，主线支线全清即可，注意把带时限的支线及时做掉。"
+    },
+    {
+      "id": "Merciful",
+      "phase": 3,
+      "category": "missable",
+      "note": "慈悲为怀：主线剧情中不杀死任何人（矮子除外），放极难档做。用毒药、骑马撞击、放狗和潜行代替杀人，普村之战少补刀让队友打，与嗜血之徒互斥。",
+      "warning": true,
+      "checkpoint": "hardcore-new-game"
     },
     {
       "id": "SerialKiller",
-      "phase": 0,
+      "phase": 1,
+      "category": "grind",
+      "note": "嗜血之徒：累计杀 200 人，普通档正常战斗很快到手，与慈悲为怀互斥。",
+      "warning": true,
+      "checkpoint": "exclusive-choices"
+    },
+    {
+      "id": "Traveller",
+      "phase": 1,
+      "category": "collectible",
+      "note": "大好河山：发现地图上所有地点，按地图逐个跑完所有标记点。"
+    },
+    {
+      "id": "Knightrider",
+      "phase": 1,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "风驰电掣：赢得塔尔木堡的赛马，在贵族运动等赛马任务中拿第一名，注意第二天中午的时限。",
+      "warning": true,
+      "checkpoint": "missable-sidelines"
+    },
+    {
+      "id": "Ranger",
+      "phase": 1,
+      "category": "grind",
+      "note": "水宿山行：累计步行超过 50 公里，正常探索慢慢攒。"
+    },
+    {
+      "id": "Pilgrim",
+      "phase": 1,
+      "category": "collectible",
+      "note": "心虔志诚：发现所有路边神龛和十字架，地图上有标记，逐个拜访。"
+    },
+    {
+      "id": "Thief",
+      "phase": 1,
+      "category": "grind",
+      "note": "江洋大盗：累计偷走总价值 30000 格罗申的物品，多扒窃商人和民宅即可。"
+    },
+    {
+      "id": "LevelCap",
+      "phase": 1,
+      "category": "grind",
+      "note": "我满级了：把角色升到满级，做任务、战斗和炼药积累经验。"
+    },
+    {
+      "id": "Fighter",
+      "phase": 1,
+      "category": "grind",
+      "note": "当世剑圣：在战斗中累计做出超过 100 次连击，多练剑术、用连击技能刷。"
+    },
+    {
+      "id": "Sniper",
+      "phase": 1,
+      "category": "grind",
+      "note": "百步穿杨：以爆头方式杀死 50 个敌人，弓箭或枪械爆头累计。"
+    },
+    {
+      "id": "Haggler",
+      "phase": 1,
+      "category": "grind",
+      "note": "不烂之舌：靠讨价还价累计省下 2000 格罗申，每次买东西都砍价。"
+    },
+    {
+      "id": "Scrooge",
+      "phase": 1,
+      "category": "normal",
+      "note": "善财难舍：手里囤积 5000 格罗申别花，攒够即跳。"
+    },
+    {
+      "id": "Convict",
+      "phase": 1,
+      "category": "normal",
+      "note": "锒铛入狱：在监狱待满三天，被卫兵抓时不交罚款直接服刑即可。"
+    },
+    {
+      "id": "DavidHorak",
+      "phase": 1,
+      "category": "grind",
+      "note": "本草纲目：采集 10000 棵草药，路边见草药就采，配合采药技能慢慢攒，是大工程。"
+    },
+    {
+      "id": "Gambler",
+      "phase": 1,
+      "category": "grind",
+      "note": "究极赌徒：在赌博小游戏里累计赢 1000 格罗申，骰子运气加技巧慢慢赢。"
     },
     {
       "id": "BlacksmithsSon",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "铁匠之子：完成第一个任务，开局剧情自动解锁。"
     },
     {
       "id": "Cavalier",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "白马王子：从库曼人手中救出特丽萨。斯卡里茨剧情后逃下城堡，见三个库曼人围着特丽莎，吹口哨或攻击即可解救。"
+    },
+    {
+      "id": "Awakening",
+      "phase": 1,
+      "category": "story",
+      "note": "大觉醒：加入拉德季大人的卫戍部队，主线剧情自动解锁。"
+    },
+    {
+      "id": "Buddy",
+      "phase": 1,
+      "category": "story",
+      "note": "生死之交：从库曼人手中救出少主卡蓬，主线潜入营救剧情自动解锁。"
+    },
+    {
+      "id": "Ginger",
+      "phase": 1,
+      "category": "story",
+      "note": "黄毛小子：从强盗手中救出金杰。诺伊霍夫马场屠杀后找到金杰帮他回马场，对话即解锁。"
+    },
+    {
+      "id": "Runt",
+      "phase": 1,
+      "category": "story",
+      "note": "罪有应得：杀掉矮子，主线剧情必得，也是慈悲为怀允许的唯一例外。"
+    },
+    {
+      "id": "Monk",
+      "phase": 1,
+      "category": "story",
+      "note": "吾心向主：变成僧侣。莎绍修道院任务中不要当场杀安东尼斯，按流程走完即可，选杀则拿不到。",
+      "warning": true,
+      "checkpoint": "missable-sidelines"
+    },
+    {
+      "id": "Bastard",
+      "phase": 1,
+      "category": "story",
+      "note": "私生子：知道你亲生父亲是谁，主线剧情推进到身世揭露时自动解锁。"
+    },
+    {
+      "id": "Conqueror",
+      "phase": 1,
+      "category": "story",
+      "note": "征服者：打下弗拉尼克的敌方营地，主线剧情必得。"
+    },
+    {
+      "id": "TalmbergPreparation",
+      "phase": 1,
+      "category": "story",
+      "note": "塔尔木人：在塔尔木堡围城任务中完成所有可选目标，别只推主线，围城前把能做的准备全做完。"
+    },
+    {
+      "id": "TheEnd",
+      "phase": 1,
+      "category": "story",
+      "note": "最终一幕：完成全部主线任务，通关即解锁。"
+    },
+    {
+      "id": "Firestarter",
+      "phase": 3,
+      "category": "missable",
+      "note": "纵火之人：被关进斯卡里茨的监狱。开局在村里做点坏事（打人、偷东西），卫兵来抓时不交罚款直接坐牢，老实玩家基本会错过，放到极难档开局顺手拿。",
+      "warning": true,
+      "checkpoint": "hardcore-new-game"
+    },
+    {
+      "id": "Sinner",
+      "phase": 1,
+      "category": "story",
+      "note": "有罪之人：和古德温神父一起喝得烂醉。在「扑朔迷离」任务中选与神父共饮，若用口才说服他则拿不到，与处男之身冲突。",
+      "warning": true,
+      "checkpoint": "exclusive-choices"
+    },
+    {
+      "id": "PlagueDoctor",
+      "phase": 1,
+      "category": "story",
+      "note": "华佗转世：治好莫霍杰德所有病人。备足缬草、蓟和木炭，按配方煎药逐一发给门口带十字架的村民，漏一个要读档。",
+      "warning": true,
+      "checkpoint": "missable-sidelines"
+    },
+    {
+      "id": "McLovin",
+      "phase": 1,
+      "category": "story",
+      "note": "一见钟情：追求特丽莎，走拉泰的青梅竹马支线三次约会，第三次会失去处男之身，与处男之身互斥。",
+      "warning": true,
+      "checkpoint": "exclusive-choices"
+    },
+    {
+      "id": "Casanova",
+      "phase": 1,
+      "category": "story",
+      "note": "风流浪子：追求斯蒂芬妮夫人，走塔尔木堡的静候差遣支线，必须在进入弗拉尼克前做完，否则任务失败。",
+      "warning": true,
+      "checkpoint": "missable-sidelines"
+    },
+    {
+      "id": "Judas",
+      "phase": 1,
+      "category": "missable",
+      "note": "卑鄙小人：在任务《难兄难弟》里背叛你的朋友，关键节点选背叛选项即可，想要其他分支成就需提前存档。"
+    },
+    {
+      "id": "Freud",
+      "phase": 1,
+      "category": "story",
+      "note": "分析帝：了解到埃里克的过去。对话按武力威胁、魅力、口才的顺序依次成功（有失败几率，可存档重试）。",
+      "warning": true,
+      "checkpoint": "missable-sidelines"
+    },
+    {
+      "id": "MasterHuntsman",
+      "phase": 1,
+      "category": "story",
+      "note": "狩猎大师：成为塔尔木堡的猎人，完成对应支线即可。"
+    },
+    {
+      "id": "RobberBaron",
+      "phase": 1,
+      "category": "story",
+      "note": "贵族强盗：完成任务《贵族强盗》，与卡蓬少主系列支线相关，结尾可选择进攻或谈判。"
+    },
+    {
+      "id": "EnoughRope",
+      "phase": 1,
+      "category": "story",
+      "note": "侠肝义胆：累计三次劫法场，遇到处决犯人的场合出手救人。"
+    },
+    {
+      "id": "BadTrip",
+      "phase": 1,
+      "category": "story",
+      "note": "与魔共舞：与恶魔共舞。乌兹茨的魔鬼游戏支线中，从三位村姑背后开锁完成仪式，会失去处男之身，与处男之身互斥。",
+      "warning": true,
+      "checkpoint": "exclusive-choices"
+    },
+    {
+      "id": "Virgin",
+      "phase": 3,
+      "category": "missable",
+      "note": "处男之身：打通整个游戏后仍保持纯洁。全程不买澡堂特殊服务即可正常疗伤，但要做有罪之人、一见钟情、风流浪子、与魔共舞就会破身，故放到极难档单独做。",
+      "warning": true,
+      "checkpoint": "hardcore-new-game"
+    },
+    {
+      "id": "HardcoreHenry",
+      "phase": 3,
+      "category": "missable",
+      "note": "硬核亨利：以极难模式通关游戏。新建极难档一路推完主线即可，通常与不值一提、慈悲为怀等同档完成。",
+      "warning": true,
+      "checkpoint": "hardcore-new-game"
+    },
+    {
+      "id": "TisButAScratch",
+      "phase": 3,
+      "category": "missable",
+      "note": "不值一提：在选择全部负面技能的条件下以极难模式通关。创建极难档时把所有负面效果勾满再通关，是本作最硬的成就之一。",
+      "warning": true,
+      "checkpoint": "hardcore-new-game"
+    },
+    {
+      "id": "KingdomDidNotCome",
+      "phase": 3,
+      "category": "missable",
+      "note": "天国未临：在极难模式中第一次死亡。极难档开局去门口打卫兵、投降或故意被打死即可拿到。",
+      "warning": true,
+      "checkpoint": "hardcore-new-game"
+    },
+    {
+      "id": "Bailiff",
+      "phase": 2,
+      "category": "dlc",
+      "note": "执政官：From the Ashes（浴火重生）DLC，使普拉比西拉维奇重获新生，重建普村主线自动解锁。"
+    },
+    {
+      "id": "TrialAndError",
+      "phase": 2,
+      "category": "dlc",
+      "note": "试错法：From the Ashes DLC，在大字不识的情况下完成普村重建。首周目重建前千万别学字，否则拖到极难档没有快速移动会非常难做。",
+      "warning": true,
+      "checkpoint": "trial-and-error-literacy"
+    },
+    {
+      "id": "Perfectionist",
+      "phase": 2,
+      "category": "dlc",
+      "note": "完美主义：From the Ashes DLC，在普拉比西拉维奇实现日入 2000 格罗申，把村庄经营到高收入即可。注意与本体同名的「完美主义 Completionist」是两个不同成就。"
+    },
+    {
+      "id": "FriendsWithoutBenefits",
+      "phase": 2,
+      "category": "dlc",
+      "note": "真挚友谊：From the Ashes DLC，邀请弗利兹与马修到普拉比西拉维奇，完成对应的村民邀请任务。"
+    },
+    {
+      "id": "MasterOfArena",
+      "phase": 1,
+      "category": "collectible",
+      "note": "比武场大师：从拉泰比武场获得全套盔甲，把比武场的各级别挑战都打赢、集齐奖励装备。"
+    },
+    {
+      "id": "TrueFriend",
+      "phase": 2,
+      "category": "dlc",
+      "note": "真正的朋友：A Woman's Lot（女人的命运）DLC 卡蓬线。卡蓬因春药起疹子时，用口才说服他这只是错觉，任务完成后解锁。"
+    },
+    {
+      "id": "Wingman",
+      "phase": 2,
+      "category": "dlc",
+      "note": "僚机：A Woman's Lot DLC 卡蓬线，让一切按卡蓬大人的计划进行，跟着他的安排走完剧情。"
+    },
+    {
+      "id": "ICanStop",
+      "phase": 2,
+      "category": "dlc",
+      "note": "我可以随时离开：A Woman's Lot DLC 卡蓬线，玩骰子最重要、其他事自会解决，按对应玩笑选项推进。"
+    },
+    {
+      "id": "GhostOfCapon",
+      "phase": 2,
+      "category": "dlc",
+      "note": "卡蓬之魂：A Woman's Lot DLC 卡蓬线，不经过任何人允许就帮卡蓬要回他的项链。"
+    },
+    {
+      "id": "RevenantOfLedechko",
+      "phase": 2,
+      "category": "dlc",
+      "note": "拉镇幽灵：A Woman's Lot DLC 卡蓬线，想出比江湖骗子教的更多的闹鬼方法吓唬拉迪亚茨克村民，把各种吓人手段都试一遍。"
+    },
+    {
+      "id": "ChristianBurial",
+      "phase": 2,
+      "category": "dlc",
+      "note": "基督徒的葬礼：A Woman's Lot DLC 乔汉卡线，确保烧炭工列夫得到永恒的救赎（走正规宗教安葬），与不太基督徒的葬礼互斥，需读档补。",
+      "warning": true,
+      "checkpoint": "dlc-story-branches"
+    },
+    {
+      "id": "NotSoChristianBurial",
+      "phase": 2,
+      "category": "dlc",
+      "note": "不太基督徒的葬礼：A Woman's Lot DLC 乔汉卡线，用非正统方式为列夫的灵魂带来安息，与基督徒的葬礼互斥，读档分别做。",
+      "warning": true,
+      "checkpoint": "dlc-story-branches"
+    },
+    {
+      "id": "Tracker",
+      "phase": 2,
+      "category": "dlc",
+      "note": "追踪者：Band of Bastards（杂牌军）DLC，追踪袭击了农场的入侵者，跟随任务线索找到元凶。"
+    },
+    {
+      "id": "Chivalrous",
+      "phase": 2,
+      "category": "dlc",
+      "note": "骑士之魂：Band of Bastards DLC，说服库诺立刻进攻磨坊，对话中选支持直接进攻的选项。",
+      "warning": true,
+      "checkpoint": "dlc-story-branches"
+    },
+    {
+      "id": "PinkyPromis",
+      "phase": 2,
+      "category": "dlc",
+      "note": "小手拉钩：Band of Bastards DLC，不计代价遵守约定，按承诺推进相关任务。",
+      "warning": true,
+      "checkpoint": "dlc-story-branches"
+    },
+    {
+      "id": "Torture",
+      "phase": 2,
+      "category": "dlc",
+      "note": "拷打专家：Band of Bastards DLC，审讯时留下杰克反思错误，选择不杀而让他反省的分支。",
+      "warning": true,
+      "checkpoint": "dlc-story-branches"
+    },
+    {
+      "id": "MercenarysHonor",
+      "phase": 2,
+      "category": "dlc",
+      "note": "佣兵的荣耀：Band of Bastards DLC，激起佣兵的荣誉感，在对话中选唤起重士荣誉的选项。",
+      "warning": true,
+      "checkpoint": "dlc-story-branches"
+    },
+    {
+      "id": "GameIsOver",
+      "phase": 2,
+      "category": "dlc",
+      "note": "游戏结束：Band of Bastards DLC，巴克斯之戒回到原主人身边。支线要按每隔两小时的节奏依次找杰克、织女者、弓箭手、杨、皮特、库诺，把戒指和迷药依次递送，建议第一次巡逻结束后立刻做、人物最齐。"
+    },
+    {
+      "id": "LostTrinket",
+      "phase": 2,
+      "category": "dlc",
+      "note": "遗失首饰：Band of Bastards DLC，戒指游戏的另一个结局分支，注意别让其他人把戒指截走，与游戏结束走不同选择。"
+    },
+    {
+      "id": "Saviour",
+      "phase": 2,
+      "category": "dlc",
+      "note": "救星亨利：A Woman's Lot DLC 特丽莎线，拯救所有幸存者，搜索各处的村民一个都不落下。"
+    },
+    {
+      "id": "DieByTheSplinter",
+      "phase": 2,
+      "category": "dlc",
+      "note": "刺伤致死：A Woman's Lot DLC 特丽莎线，让亨利遭受致命一击，走对应的危险剧情分支。"
+    },
+    {
+      "id": "AWomansLot",
+      "phase": 2,
+      "category": "dlc",
+      "note": "她的命运：A Woman's Lot DLC，完成特丽莎的剧情，走完这条 DLC 主线自动解锁。"
+    },
+    {
+      "id": "BadGirl",
+      "phase": 2,
+      "category": "dlc",
+      "note": "坏女孩儿：A Woman's Lot DLC 特丽莎线，早起旷工，在需要按时起床的环节选择偷懒。"
+    },
+    {
+      "id": "LikeGhost",
+      "phase": 2,
+      "category": "dlc",
+      "note": "幽灵行动：A Woman's Lot DLC 乔汉卡线，在不被发现的情况下追回帕瓦尔的宝物。潜行潜入库曼营地找到宝藏，和帕瓦尔交谈时撒谎说宝藏已被人找到即可。"
+    },
+    {
+      "id": "OneJob",
+      "phase": 2,
+      "category": "dlc",
+      "note": "连这点事都做不好！：A Woman's Lot DLC 乔汉卡线，和安布洛斯一起喝个酩酊大醉，陪裁缝商人喝到烂醉。"
+    },
+    {
+      "id": "Voyeur",
+      "phase": 2,
+      "category": "dlc",
+      "note": "偷窥癖：A Woman's Lot DLC 乔汉卡线，在不被发现的情况下看看亨斯林的衬裤里有什么，潜行接近且别被发现。"
+    },
+    {
+      "id": "FullhouseSinner",
+      "phase": 2,
+      "category": "dlc",
+      "note": "恶贯满盈：A Woman's Lot DLC 乔汉卡线，犯下乔汉卡能想到的每一种罪。和乔汉卡谈话前要先完成静候差遣、有偷窃、常去澡堂、杀过人（不止矮子）、进过监狱坐过牢等全部条件。",
+      "warning": true,
+      "checkpoint": "dlc-story-branches"
+    },
+    {
+      "id": "InfernalJustice",
+      "phase": 2,
+      "category": "dlc",
+      "note": "正义恶人：A Woman's Lot DLC 乔汉卡线，为罪犯合理量刑，在审判相关情节中选对应的判决分支。",
+      "warning": true,
+      "checkpoint": "dlc-story-branches"
+    },
+    {
+      "id": "ASoulSaved",
+      "phase": 2,
+      "category": "dlc",
+      "note": "慈悲天使：A Woman's Lot DLC 乔汉卡线，让乔汉卡免遭最严重的异端者指控。条件很多：还钱给安布洛斯并扔掉骰子、拒绝澡堂少女的最后服务、捐出帕瓦尔的宝藏、布道遇袭时只拳脚不拔剑、对审判官完全诚实、拿到马修的笔记等，审判前存档逐条满足。",
+      "warning": true,
+      "checkpoint": "dlc-story-branches"
+    },
+    {
+      "id": "ClergyBoy",
+      "phase": 2,
+      "category": "dlc",
+      "note": "教士的忠犬：A Woman's Lot DLC 乔汉卡线，把这一带所有不法行为都报告审判官。需要主线与神父喝酒、完成一个牧师/瓦勒度派/魔鬼游戏/圣人遗骨/偷鸡摸狗等支线掌握各类罪行，再逐条告发。",
+      "warning": true,
+      "checkpoint": "dlc-story-branches"
     }
   ]
 }

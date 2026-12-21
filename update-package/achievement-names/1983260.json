@@ -1,0 +1,252 @@
+[
+  {
+    "id": "DOH_ACH_STILLSHAKING",
+    "name": "初出茅庐",
+    "desc": "通关「新手魔域」。"
+  },
+  {
+    "id": "DOH_ACH_DOUBLETROUBLE",
+    "name": "二次通关",
+    "desc": "通关2座魔域。"
+  },
+  {
+    "id": "DOH_ACH_BEGINNERSLAYER",
+    "name": "狩魔新手",
+    "desc": "通关5座魔域。"
+  },
+  {
+    "id": "DOH_ACH_INTERMEDIATESLAYER",
+    "name": "中级狩魔者",
+    "desc": "通关10座魔域。"
+  },
+  {
+    "id": "DOH_ACH_RENOWNEDSLAYER",
+    "name": "著名狩魔者",
+    "desc": "通关20座魔域。"
+  },
+  {
+    "id": "DOH_ACH_COMPLETIONIST",
+    "name": "完美主义",
+    "desc": "通关所有魔域。"
+  },
+  {
+    "id": "DOH_ACH_BUDDIES",
+    "name": "好伙伴",
+    "desc": "与其他人成为「伙伴」。"
+  },
+  {
+    "id": "DOH_ACH_SOMETHINGROTTEN",
+    "name": "腐朽之地",
+    "desc": "通关隐藏魔域。"
+  },
+  {
+    "id": "DOH_ACH_DETECTIVE",
+    "name": "大侦探",
+    "desc": "揭发瓦格纳村长的企图。"
+  },
+  {
+    "id": "DOH_ACH_TOWNSURVIVOR",
+    "name": "幸存者",
+    "desc": "在怪物的肆虐中活下来。"
+  },
+  {
+    "id": "DOH_ACH_HINTERBERGHERO",
+    "name": "辛特堡英雄",
+    "desc": "阻止瓦格纳村长。"
+  },
+  {
+    "id": "DOH_ACH_SHINY",
+    "name": "闪亮！",
+    "desc": "找到一枚纪念币。"
+  },
+  {
+    "id": "DOH_ACH_SPARKLY",
+    "name": "耀眼！",
+    "desc": "找到5枚纪念币。"
+  },
+  {
+    "id": "DOH_ACH_SHIMMERY",
+    "name": "夺目！",
+    "desc": "找到10枚纪念币。"
+  },
+  {
+    "id": "DOH_ACH_DAZZLING",
+    "name": "璀璨！",
+    "desc": "找到20枚纪念币。"
+  },
+  {
+    "id": "DOH_ACH_COLLECTOR",
+    "name": "大收藏家",
+    "desc": "找到所有纪念币。"
+  },
+  {
+    "id": "DOH_ACH_FURRYFRIEND",
+    "name": "毛孩子",
+    "desc": "与狗狗交朋友。"
+  },
+  {
+    "id": "DOH_ACH_UNLOCKINGPOTENTIAL",
+    "name": "无限可能",
+    "desc": "解锁第三个魔导术槽位。"
+  },
+  {
+    "id": "DOH_ACH_DANCEOFDEATH",
+    "name": "死亡之舞",
+    "desc": "解锁连击计数。"
+  },
+  {
+    "id": "DOH_ACH_ENVIRONMENTALIST",
+    "name": "环保主义者",
+    "desc": "出售300件垃圾。"
+  },
+  {
+    "id": "DOH_ACH_INTROVERT",
+    "name": "内向者",
+    "desc": "独自一人度过3个晚上。"
+  },
+  {
+    "id": "DOH_ACH_GENEROUSSPIRIT",
+    "name": "赠人玫瑰",
+    "desc": "送出受欢迎的礼物。"
+  },
+  {
+    "id": "DOH_ACH_EFFICIENCY",
+    "name": "高效作战",
+    "desc": "将一枚魔符的占用空间缩小至一个槽位。"
+  },
+  {
+    "id": "DOH_ACH_ENCHANTING",
+    "name": "附魔高手",
+    "desc": "为三把剑附魔。"
+  },
+  {
+    "id": "DOH_ACH_NIGHTOWL",
+    "name": "夜猫子",
+    "desc": "熬夜三次。"
+  },
+  {
+    "id": "DOH_ACH_TOUGHANDBUFF",
+    "name": "鸟枪换炮",
+    "desc": "将每种护具都升级一次。"
+  },
+  {
+    "id": "DOH_ACH_ANIMALLOVER",
+    "name": "动物爱好者",
+    "desc": "喂食一头奶牛。"
+  },
+  {
+    "id": "DOH_ACH_WATERYOULOOKINGFOR",
+    "name": "水中宝藏",
+    "desc": "找到藏在瀑布后面的宝箱。"
+  },
+  {
+    "id": "DOH_ACH_CHARMED",
+    "name": "魔符达人",
+    "desc": "将魔符完全填满槽位，不留任何空位。"
+  },
+  {
+    "id": "DOH_ACH_SOCIALITE",
+    "name": "名流",
+    "desc": "在大酒店度过一晚。"
+  },
+  {
+    "id": "DOH_ACH_FRIENDLYOVERTURES",
+    "name": "友谊的开始",
+    "desc": "和三个人的关系达到「朋友」。"
+  },
+  {
+    "id": "DOH_ACH_ALTRUIST",
+    "name": "助人为乐",
+    "desc": "拯救汉娜的小店。"
+  },
+  {
+    "id": "DOH_ACH_GROVETROVE",
+    "name": "宝箱猎人",
+    "desc": "打开辛特森林中所有上锁的宝箱。"
+  },
+  {
+    "id": "DOH_ACH_RUNNINGONFUMES",
+    "name": "疲于狩魔",
+    "desc": "在疲倦状态下通关一座魔域。"
+  },
+  {
+    "id": "DOH_ACH_SOCIALBUTTERFLY",
+    "name": "交际花",
+    "desc": "和亚历克斯备注上的所有人见面。"
+  },
+  {
+    "id": "DOH_ACH_JUSTCHILLING",
+    "name": "随便逛逛",
+    "desc": "一下午的时间内参观三处景点。"
+  },
+  {
+    "id": "DOH_ACH_VIRTUOSO",
+    "name": "魔导大师",
+    "desc": "使用7种不同的魔导术。"
+  },
+  {
+    "id": "DOH_ACH_WEAREAMUSED",
+    "name": "事事可乐",
+    "desc": "乐子属性达到200。"
+  },
+  {
+    "id": "DOH_ACH_RELAXPERT",
+    "name": "一路松驰",
+    "desc": "放松属性达到200。"
+  },
+  {
+    "id": "DOH_ACH_HEARTTOHEART",
+    "name": "交心密友",
+    "desc": "与一名角色的关系升至满级。"
+  },
+  {
+    "id": "DOH_ACH_SLAYER",
+    "name": "狩魔者",
+    "desc": "解决100只怪物。"
+  },
+  {
+    "id": "DOH_ACH_HONORARYMONSTER",
+    "name": "荣誉怪物",
+    "desc": "完成怪物俱乐部任务。"
+  },
+  {
+    "id": "DOH_ACH_UTILITYBELT",
+    "name": "实用腰带",
+    "desc": "一次性装备15个魔符。"
+  },
+  {
+    "id": "DOH_ACH_TOPMODEL",
+    "name": "名模",
+    "desc": "身穿任意服装拍一张自拍。"
+  },
+  {
+    "id": "DOH_ACH_FASHIONISTA",
+    "name": "潮人",
+    "desc": "拥有5件服装。"
+  },
+  {
+    "id": "DOH_ACH_STYLEICON",
+    "name": "潮流偶像",
+    "desc": "拥有10件服装。"
+  },
+  {
+    "id": "DOH_ACH_CONDUITCOLLECTOR",
+    "name": "魔导术收藏家",
+    "desc": "使用12种不同的魔导术。"
+  },
+  {
+    "id": "DOH_ACH_SUPERSTRENGTH",
+    "name": "超人力量",
+    "desc": "达到300物理攻击。"
+  },
+  {
+    "id": "DOH_ACH_ALLTHATGLITTER",
+    "name": "金币闪闪",
+    "desc": "拥有100万枚辛特币。"
+  },
+  {
+    "id": "DOH_ACH_DRESSEDLIKEAPRO",
+    "name": "专业穿搭",
+    "desc": "装备所有职业狩魔者胸甲。"
+  }
+]

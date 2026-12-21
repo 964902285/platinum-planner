@@ -1,0 +1,795 @@
+{
+  "appid": "750920",
+  "name": "Shadow of the Tomb Raider: Definitive Edition",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "30-45（本体约 25h + 7 个 DLC 包各 1-2h；PowerPyx 估本体白金约 25h）",
+    "difficulty": 5,
+    "hasNewGamePlus": true,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.powerpyx.com/shadow-of-the-tomb-raider-trophy-guide-roadmap/",
+    "updatedAt": "2026-12-17",
+    "summary": "99 个成就 = 本体 63 + 7 个 DLC 包 36（Definitive Edition 全包含）。收集类一个都不会永久错过：通关后从主菜单点 Continue 回到结局前，全区域含开局 Cozumel 都开放自由探索，照攻略慢慢补即可。真正要注意的是两处硬陷阱和一批战斗成就：①帕依提提『Find Takiy's Dice』支线里商人会在任务结束后消失、之后只在随机地点出现——推进前务必花 6100 金从她那买下 Lockpick 与 Rope Ascender，否则 100% 会缺关键工具；②『刀剑无情』必须先在帕依提提市场买第一把刀升级，再做『越狱风云』支线，顺序反了会触发故障。14 个战斗类成就（暗杀/爆头/燃烧/友军击杀等）在剧情结束后就没敌人了，算易错过，但都能在流程中找敌人点用『重启检查点』反复刷——关键是别杀光最后一个敌人以免触发自动存档。难度成就会堆叠：首周目一律简单难度（Smart and Resourceful）开，用生存本能标记收集品做 100%；第二周目 NG+ 继承技能装备直接打最高难度『走火入魔』，一遍解锁四档难度成就。技能点集中买满一个分支（专精）并用手动存档回档洗点，武器升级集中一把（推荐弓）。DLC 36 项多为各包古墓计时/得分挑战与指定技能+武器+装束的组合，通关后逐包清即可。"
+  },
+  "checkpoints": [
+    {
+      "id": "two-playthroughs",
+      "severity": "info",
+      "name": "开坑规划 · 先简单周目做 100%，再 NG+ 打最高难度",
+      "warning": "难度成就只在通关整局时结算且会堆叠，首周目一旦选最高难度，就没有生存本能标记收集品、没有攀爬提示、没有谜题提示、没有检查点，做 100% 会事倍功半。理论 1 周目可白金，但 2 周目（简单 + NG+ 最高）实际更快更省事。",
+      "beforeAchievements": [
+        "QuiteTheAdventure",
+        "ApexPredator",
+        "Completionist"
+      ],
+      "action": "首周目选简单难度 Smart and Resourceful，专心做主线、100% 收集与全部战斗成就；通关后开 NG+ 继承技能/金钱/装备，用最高难度 Deadly Obsession（走火入魔）通关，四档难度成就一次全拿。别在简单周目里纠结难度成就。"
+    },
+    {
+      "id": "takiy-merchant",
+      "severity": "critical",
+      "name": "帕依提提 · 支线结束前买齐 Lockpick 与 Rope Ascender",
+      "warning": "『Find Takiy's Dice』支线结束时对话的商人，任务一结束就离开，之后只在随机地点出现、很难再碰到。她卖的 Lockpick（开上锁宝箱）与 Rope Ascender 是 100% 完成必需的工具。错过等于本局很难补齐，直接影响 Completionist。",
+      "beforeAchievements": [
+        "TreasureHunter",
+        "Completionist"
+      ],
+      "action": "做『Find Takiy's Dice』时，任务结束对话那一步先别推进，花 6100 金从她那里买下 Lockpick 和 Rope Ascender 再继续。这是她唯一固定在某地的时候，务必当场买齐。"
+    },
+    {
+      "id": "knife-glitch",
+      "severity": "caution",
+      "name": "刀剑无情 · 先买刀升级，再做越狱风云",
+      "warning": "『刀剑无情』要求完全升级匕首。必须在帕依提提市场先买第一个刀升级（Reinforced Knife，2900 金），再做支线『越狱风云』（Rescue Hakan）拿第二个升级，顺序反了会触发故障（1.05 补丁前会卡死该成就）。",
+      "beforeAchievements": [
+        "FirstBlood",
+        "PrisonBreak"
+      ],
+      "action": "到帕依提提先去市场花 2900 金买 Reinforced Knife，再去接『越狱风云』。若顺序已错，读档回到买升级之前重做即可，不必重开周目。"
+    },
+    {
+      "id": "combat-missables",
+      "severity": "caution",
+      "name": "14 个战斗成就 · 剧情结束后没敌人，找遭遇点重启检查点刷",
+      "warning": "帽子戏法、如影随形、突袭！、扭转局势、看那边！、友军击杀、玩火、快枪手、最后方位、第六感、此时此刻、坚韧不屈、神射手、第一滴血这 14 项全靠打敌人，主线通关后世界不再有敌人，属于易错过。但流程中每个敌人遭遇点都能靠重启检查点反复刷，不算永久失去。",
+      "beforeAchievements": [
+        "MudMonster",
+        "LikeAShadow",
+        "Gunslinger",
+        "camouflage",
+        "Marksman"
+      ],
+      "action": "首周目边推边刷：找一处有敌人的遭遇点，做完对应动作后、在杀光最后一个敌人之前重启检查点（杀光会触发自动存档），反复刷到跳杯。『第一滴血』只能在少数泥墙点做，提前让劳拉涂泥再贴泥墙暗杀；『快枪手』最好在这段前单独存一个手动槽。漏刷的也可通关后 Continue 回流程中补。"
+    },
+    {
+      "id": "specialized-skills",
+      "severity": "info",
+      "name": "专精与技能点 · 集中一个分支买满，存档洗点",
+      "warning": "『专精』要求买齐某一个技能类别（Seeker/Scavenger/Warrior）下的全部技能，技能点分散投入会不够用。技能点靠 XP 获得，本身不会永久错过，属于规划与技巧问题。",
+      "beforeAchievements": [
+        "Specialized",
+        "FirstSteps"
+      ],
+      "action": "先打完主线和挑战古墓让所有技能解锁，把 3 个手动存档槽先覆盖备份，然后只挑一个分支买满跳『专精』；之后回主菜单读档回买技能之前，技能点就回来了，可自由分配。战斗类技能成就也可用这招反复借点。"
+    },
+    {
+      "id": "makeshift-arsenal",
+      "severity": "info",
+      "name": "临时兵工厂 · 资源集中在单把武器",
+      "warning": "『临时兵工厂』只需完全升级 1 件武器，先把材料分散给多把武器会导致这把升不满。资源本身无限、可回头收集，不是错过问题。",
+      "beforeAchievements": [
+        "MakeshiftArsenal",
+        "FirstBlood"
+      ],
+      "action": "买技能 Raposa's Wit 后，把所有材料集中升级默认弓 Recurve Bow（只需 8 个升级、比枪少），帕依提提中央商人处买稀有兽皮补齐缺口。跳杯后再考虑别的武器。"
+    },
+    {
+      "id": "completionist",
+      "severity": "info",
+      "name": "完成者 100% · 378 收集品 + 全部古文物 + 13 支线 + 15 挑战",
+      "warning": "100% 需找齐 378 个收集品、全部古文物收藏、全部支线与 15 项挑战（每项 3-5 个小目标）。『活雷锋』描述写 8 个支线其实是错的，实际要做完全部 13 个；卡 99% 时优先复查古文物收藏与支线。Croft Manor 梦境区内容不计入完成度，可不收。",
+      "beforeAchievements": [
+        "Completionist",
+        "DrCroft",
+        "TombRaider",
+        "GoodSamaritan",
+        "UpToTheChallenge"
+      ],
+      "action": "通关后 Continue 回结局前自由探索，切简单难度用生存本能高亮收集品，尽早买 Eagle's Sight / Owl's Wisdom / Owl's Vision 三技能并找 Archivist Maps 与 Explorer Backpacks 让地图标出点位。卡 87% 的古文物看支线『Investigate Sumaq's Murder』屋后埋的 Antique Knife。"
+    },
+    {
+      "id": "dlc-equipment",
+      "severity": "info",
+      "name": "DLC 36 项 · 7 包古墓挑战与指定技能+武器+装束组合",
+      "warning": "Definitive Edition 含 7 个 DLC 包共 36 项成就：每包一条古墓解谜、计时挑战（铜/银/金）、得分挑战、一条支线，外加一件『获得某技能并装备指定武器+装束』的组合成就。这些不与本体冲突，通关后逐包清即可。",
+      "beforeAchievements": [
+        "AllDLCMissionsComplete",
+        "BleedingEdge",
+        "EyesOfTheStorm",
+        "MoonlitKnight"
+      ],
+      "action": "按 DLC 包逐个做：完成其古墓挑战后打计时/得分挑战拿铜牌以上，做完该包支线；组合成就需先解锁对应技能再装备指定武器与装束（如血边战士=掷弹兵技能+暴徒3-80鬼影+布罗肯鬼影装束）。最后完成全部 7 个 DLC 任务拿『老油条』。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑准备",
+      "goal": "确认两遍路线：首周目简单难度做 100% 与战斗成就，第二遍 NG+ 打最高难度。备好收集地图与 DLC 清单，记住『支线买工具』与『先买刀升级』两处陷阱。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 首周目：简单难度主线 + 战斗成就",
+      "goal": "Smart and Resourceful 难度推完主线（剧情成就自动拿），过程中用重启检查点刷齐 14 个战斗类易错过成就；做 Find Takiy's Dice 时买齐 Lockpick/Rope Ascender，买刀升级再做越狱风云。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 100% 完成：收集 / 古墓 / 支线 / 升级",
+      "goal": "通关后 Continue 回结局前自由探索：378 收集品、全部古文物、13 支线、15 挑战、古墓与墓穴，专精技能（存档洗点）、武器升级集中一把，最后跳 Completionist。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · NG+ 走火入魔难度通关",
+      "goal": "开 NG+ 继承全部技能装备，用 Deadly Obsession 难度通关，四档难度成就一次堆叠解锁。注意无检查点、无标记，最终 Boss 前备好资源。"
+    },
+    {
+      "id": 5,
+      "name": "阶段五 · DLC 全成就",
+      "goal": "逐包清理 7 个 DLC：古墓解谜、计时/得分挑战铜牌以上、支线任务、指定技能+武器+装束组合，最后完成全部 7 个 DLC 任务。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "DecipherAMonolith",
+      "phase": 3,
+      "category": "collectible",
+      "note": "破解 1 座独石碑。需语言熟练度达标后与独石碑互动，再在地图上标出的搜索区挖出宝藏；100% 收集时自然完成。"
+    },
+    {
+      "id": "DrCroft",
+      "phase": 3,
+      "category": "collectible",
+      "note": "完成所有古文物（Artifact）收藏。古文物来自遗物、宝箱与部分支线奖励，在地图菜单查看进度；卡 87% 多为支线漏的 Antique Knife。"
+    },
+    {
+      "id": "SteleHunter",
+      "phase": 3,
+      "category": "collectible",
+      "note": "在主游戏中完成 3 个古墓挑战。随流程或通关后自由探索完成任意 3 座挑战古墓。"
+    },
+    {
+      "id": "TombRaider",
+      "phase": 3,
+      "category": "collectible",
+      "note": "完成主游戏所有古墓挑战。按收集攻略逐座解开，每座古墓还会解锁一个技能。"
+    },
+    {
+      "id": "MudMonster",
+      "phase": 2,
+      "category": "missable",
+      "note": "发动巨蛇之怒 3 次：先买 Serpent's Strike 与 Serpent's Fury 技能，未被发现时对两名靠在一起的敌人潜行击杀后连按三角键连杀。全程用重启检查点刷；剧情结束后无敌人。",
+      "warning": true,
+      "checkpoint": "combat-missables"
+    },
+    {
+      "id": "LikeAShadow",
+      "phase": 2,
+      "category": "missable",
+      "note": "暗杀 25 名敌人。找潜行区潜行击杀 1 人后重启检查点反复刷；烟雾弹与 Serpent's Fury 可加速。剧情结束后无法再刷。",
+      "warning": true,
+      "checkpoint": "combat-missables"
+    },
+    {
+      "id": "ToTheNines",
+      "phase": 3,
+      "category": "collectible",
+      "note": "修复并装备 1 套传奇装束。收集齐某套装束的碎片后在营地修复并穿上即可。"
+    },
+    {
+      "id": "MakeshiftArsenal",
+      "phase": 3,
+      "category": "normal",
+      "note": "完全升级 1 件武器：买 Raposa's Wit 技能后把材料全投给一把武器，推荐弓（只需 8 个升级）。材料无限，漏了可回头收集。",
+      "warning": true,
+      "checkpoint": "makeshift-arsenal"
+    },
+    {
+      "id": "UpToTheChallenge",
+      "phase": 3,
+      "category": "normal",
+      "note": "完成 5 个挑战。挑战物品不会被地图自动标记，需买 Owl's Wisdom 技能配合生存本能高亮；每区触发首个目标后地图会显示任务。"
+    },
+    {
+      "id": "ThreadTheNeedle",
+      "phase": 3,
+      "category": "collectible",
+      "note": "修复 5 件传奇装束碎片。收集 5 个装束碎片后在营地修复，随 100% 收集自然达成。"
+    },
+    {
+      "id": "HelpThyNeighbor",
+      "phase": 3,
+      "category": "normal",
+      "note": "完成 1 个支线任务。三座城市（库阿克雅库/帕依提提/圣胡安）找任务发布者接任意支线完成。"
+    },
+    {
+      "id": "GoodSamaritan",
+      "phase": 3,
+      "category": "normal",
+      "note": "完成 8 个非主线任务。注意描述有误：实际需做完全部 13 个支线（含 Find Takiy's Dice、Rescue Hakan、Investigate Sumaq's Murder 等）才跳杯。",
+      "warning": true,
+      "checkpoint": "completionist"
+    },
+    {
+      "id": "SupriseAirAttack",
+      "phase": 2,
+      "category": "missable",
+      "note": "执行 5 次猎鹰之爪击杀：买 Eagle's Talon 相关技能后从高处/掩体发动空中突袭击杀，累计 5 次。剧情结束后无敌人，需流程中刷。",
+      "warning": true,
+      "checkpoint": "combat-missables"
+    },
+    {
+      "id": "FirstSteps",
+      "phase": 3,
+      "category": "normal",
+      "note": "购买 1 个技能。在任意营地使用技能点买第一个技能即可；技能点规划见『专精』。"
+    },
+    {
+      "id": "Specialized",
+      "phase": 3,
+      "category": "normal",
+      "note": "获得 1 个类别下的所有技能：先打完主线与挑战古墓解锁全技能，挑 Seeker/Scavenger/Warrior 之一买满；可先备份 3 个手动存档，跳杯后读档把技能点洗回来。",
+      "warning": true,
+      "checkpoint": "specialized-skills"
+    },
+    {
+      "id": "TreasureHunter",
+      "phase": 3,
+      "category": "collectible",
+      "note": "找到并打开主游戏所有征服者宝箱。需要 Lockpick——务必在 Find Takiy's Dice 支线里从商人处买到，否则后期很难再找到她。",
+      "warning": true,
+      "checkpoint": "takiy-merchant"
+    },
+    {
+      "id": "AskingPrice",
+      "phase": 3,
+      "category": "normal",
+      "note": "与商人交易 1 件物品。在任意城市商人处买或卖一件即可，流程中自然达成。"
+    },
+    {
+      "id": "TurnTables",
+      "phase": 2,
+      "category": "missable",
+      "note": "杀掉 5 个在搜寻劳拉的敌人：故意被发现后躲进草丛/墙后 10-15 秒，等敌人进入搜索状态再潜行击杀；杀完重启检查点重复，留一个敌人别杀光。",
+      "warning": true,
+      "checkpoint": "combat-missables"
+    },
+    {
+      "id": "LookThere",
+      "phase": 2,
+      "category": "missable",
+      "note": "杀掉 3 个转移注意力的敌人：扔瓶子或用绳箭吊起敌人引其他敌人来调查，再潜行击杀；不要求一次完成，累计 3 次即可。",
+      "warning": true,
+      "checkpoint": "combat-missables"
+    },
+    {
+      "id": "Teamkill",
+      "phase": 2,
+      "category": "missable",
+      "note": "利用友军击杀消灭 5 名敌人：主线『Downpour』自动解锁 Jaguar's Fear 技能后，制作恐惧箭（无声箭+布+箭毒）射中敌人使其狂暴互杀，累计 5 个。",
+      "warning": true,
+      "checkpoint": "combat-missables"
+    },
+    {
+      "id": "PlayingWithFire",
+      "phase": 2,
+      "category": "missable",
+      "note": "同时点燃 2 名敌人：把两个靠得近的敌人用燃烧瓶（瓶子+布合成）同时烧死。推荐 Cozumel 第二个敌人遭遇点（有叉车和瓶子）。",
+      "warning": true,
+      "checkpoint": "combat-missables"
+    },
+    {
+      "id": "Gunslinger",
+      "phase": 2,
+      "category": "missable",
+      "note": "用手枪在 3 秒内进行 3 次爆头击杀：Cozumel 出洞后叉车旁 3 个敌人，从右到左用手枪连爆头。杀光会触发自动存档，建议这段前单独存一个手动槽，失败读档重来。",
+      "warning": true,
+      "checkpoint": "combat-missables"
+    },
+    {
+      "id": "LastKnownPosition",
+      "phase": 2,
+      "category": "missable",
+      "note": "甩掉敌人 10 次：被发现后躲墙后/灌木，约 15 秒等敌人进入搜索状态算一次，重启检查点重复 10 次；留一个敌人活着更快。",
+      "warning": true,
+      "checkpoint": "combat-missables"
+    },
+    {
+      "id": "BeastOfLegend",
+      "phase": 2,
+      "category": "story",
+      "note": "击败纳瓦尔（Boss）。主线剧情战斗，正常推进必得。"
+    },
+    {
+      "id": "SixthSense",
+      "phase": 2,
+      "category": "missable",
+      "note": "在感知（Perception）有效期间猎杀 10 个敌人：买 Eye of the Eagle 技能，用感知植物后在药效内用三角键近战击杀，武器击杀不算。用重启检查点刷。",
+      "warning": true,
+      "checkpoint": "combat-missables"
+    },
+    {
+      "id": "InTheMoment",
+      "phase": 2,
+      "category": "missable",
+      "note": "在专注（Focus）药效期间击杀 10 个敌人：买 Scales of the Serpent 技能，用专注草药后在药效内三角键近战击杀，武器击杀不算。用重启检查点刷。",
+      "warning": true,
+      "checkpoint": "combat-missables"
+    },
+    {
+      "id": "MadeToEndure",
+      "phase": 2,
+      "category": "missable",
+      "note": "在坚忍不拔（Endurance）期间击杀 10 个敌人：买 Heart of the Jaguar 技能，用坚忍草药后在药效内三角键近战击杀，武器击杀不算。用重启检查点刷。",
+      "warning": true,
+      "checkpoint": "combat-missables"
+    },
+    {
+      "id": "ComoTeLlama",
+      "phase": 3,
+      "category": "collectible",
+      "note": "抚摸 5 只羊驼。库阿克雅库附近的羊驼逐只互动抚摸，随探索完成。"
+    },
+    {
+      "id": "UnderwaterArcheologist",
+      "phase": 3,
+      "category": "collectible",
+      "note": "收集 5 个水下古文物。到各区域水下遗迹潜水拾取，随 100% 收集完成。"
+    },
+    {
+      "id": "SeasonedClimber",
+      "phase": 2,
+      "category": "story",
+      "note": "用找到的边沿攀爬装备完成石壁攀爬。主线在库阿克雅库拿到 Overhang Climbing Gear 后攀爬即有白色标记的岩壁，剧情自动达成。"
+    },
+    {
+      "id": "FirstBlood",
+      "phase": 3,
+      "category": "normal",
+      "note": "刀剑无情：完全升级匕首。需先到帕依提提市场买第一个刀升级（Reinforced Knife，2900 金），再做支线『越狱风云』拿第二个升级；顺序反了会触发故障。",
+      "warning": true,
+      "checkpoint": "knife-glitch"
+    },
+    {
+      "id": "BugCollection",
+      "phase": 3,
+      "category": "collectible",
+      "note": "动物学家：收集 20 只小动物。各地抓小动物累计 20 只，随探索与 100% 收集完成。"
+    },
+    {
+      "id": "LegendaryHunter",
+      "phase": 3,
+      "category": "collectible",
+      "note": "狩猎 5 只稀有动物。用生存本能追踪并猎杀 5 只稀有动物，其皮也是高级装备材料。"
+    },
+    {
+      "id": "UntoldRiches",
+      "phase": 3,
+      "category": "collectible",
+      "note": "收集 40 份黄金矿石。矿山与宝箱里拾取，累计 40 份，随探索完成。"
+    },
+    {
+      "id": "Marksman",
+      "phase": 2,
+      "category": "missable",
+      "note": "用弓箭完成 20 次爆头。找敌人遭遇点用弓爆头，留一个敌人不杀，重启检查点重复刷到 20 次。剧情结束后无敌人。",
+      "warning": true,
+      "checkpoint": "combat-missables"
+    },
+    {
+      "id": "camouflage",
+      "phase": 2,
+      "category": "missable",
+      "note": "第一滴血：从泥墙边暗杀 1 名敌人。只能在少数有泥墙的地点做——到库阿克雅库后先在泥地按方块让劳拉涂满泥，再到下一个有泥墙的遭遇点贴墙等敌人走过时暗杀。",
+      "warning": true,
+      "checkpoint": "combat-missables"
+    },
+    {
+      "id": "UnwantedTenants",
+      "phase": 3,
+      "category": "normal",
+      "note": "剿灭库阿克雅库外的土匪，即支线『Deal with the Pillagers』。接任务后清掉土匪营地即可。"
+    },
+    {
+      "id": "PrisonBreak",
+      "phase": 3,
+      "category": "normal",
+      "note": "从异教徒手中解救哈坎，即支线『Rescue Hakan』。注意必须先买第一把刀升级再做，否则『刀剑无情』会出错。",
+      "warning": true,
+      "checkpoint": "knife-glitch"
+    },
+    {
+      "id": "HeartsAndMinds",
+      "phase": 3,
+      "category": "normal",
+      "note": "取回曼科的项链，即支线『Hearts and Minds』。到库阿克雅库接任务并完成。"
+    },
+    {
+      "id": "OnTheGo",
+      "phase": 3,
+      "category": "grind",
+      "note": "忙个不停：制作特殊弹药 50 次。反复制作燃烧弹/恐惧箭等特殊弹药累计 50 次，刷战斗成就时顺手就完成了。"
+    },
+    {
+      "id": "PointofInterest",
+      "phase": 3,
+      "category": "collectible",
+      "note": "从村民处获知 5 处有意思的地点。与三座城市的村民 NPC 对话累计触发 5 个地点标记。"
+    },
+    {
+      "id": "Thanksgiving",
+      "phase": 3,
+      "category": "normal",
+      "note": "用闪光弹射杀 1 只火鸡。拿到信号/照明弹后用其射杀一只野生火鸡即可，见到火鸡时顺手做。"
+    },
+    {
+      "id": "BetterEquipped",
+      "phase": 3,
+      "category": "collectible",
+      "note": "获得 3 件装备。通过古墓、墓穴（Crypt）与支线获得装备，累计 3 件。"
+    },
+    {
+      "id": "PathOfTheStars",
+      "phase": 2,
+      "category": "story",
+      "note": "破解星辰之路。主线剧情中的解谜节点，推进剧情自动完成。"
+    },
+    {
+      "id": "CrimsonBlade",
+      "phase": 2,
+      "category": "story",
+      "note": "亡灵节：拿走月亮神庙的匕首。主线剧情节点，正常推进必得。"
+    },
+    {
+      "id": "RecipeForDisaster",
+      "phase": 2,
+      "category": "story",
+      "note": "灾难配方：从洪水中生还。主线剧情节点，正常推进必得。"
+    },
+    {
+      "id": "SurvivalInstincts",
+      "phase": 2,
+      "category": "story",
+      "note": "生存本能：击败美洲豹女王。主线剧情 Boss 战，正常推进必得。"
+    },
+    {
+      "id": "FireOflife",
+      "phase": 2,
+      "category": "story",
+      "note": "生命之火：进入生命神庙的内室。主线剧情节点，正常推进必得。"
+    },
+    {
+      "id": "TheHiddenCity",
+      "phase": 2,
+      "category": "story",
+      "note": "隐秘之城：找到帕依提提。主线剧情节点，正常推进必得。"
+    },
+    {
+      "id": "TheUnderworld",
+      "phase": 2,
+      "category": "story",
+      "note": "地下世界：逃出灰岩坑。主线剧情节点，正常推进必得。"
+    },
+    {
+      "id": "FamilyTies",
+      "phase": 2,
+      "category": "story",
+      "note": "亲情：从监狱释放乌努拉图。主线剧情节点，正常推进必得。"
+    },
+    {
+      "id": "HeartOfTheSerpent",
+      "phase": 2,
+      "category": "story",
+      "note": "巨蛇之心：寻找圣胡安教会。主线剧情节点，正常推进必得。"
+    },
+    {
+      "id": "TheChosenOne",
+      "phase": 2,
+      "category": "story",
+      "note": "天选之人：找到伊希切尔的银盒子。主线剧情节点，正常推进必得。"
+    },
+    {
+      "id": "BackToPaititi",
+      "phase": 2,
+      "category": "story",
+      "note": "重头开始：回到帕依提提。主线剧情节点，正常推进必得。"
+    },
+    {
+      "id": "QueenOfTheDamned",
+      "phase": 2,
+      "category": "story",
+      "note": "被诅咒的皇后：结交一个不太可能的盟友。主线剧情节点，正常推进必得。"
+    },
+    {
+      "id": "TheLesserEvil",
+      "phase": 2,
+      "category": "story",
+      "note": "非比寻常的冒险：完成主线故事情节。打完主线自动跳杯。"
+    },
+    {
+      "id": "QuiteTheAdventure",
+      "phase": 4,
+      "category": "normal",
+      "note": "手到擒来：以简单难度 Smart and Resourceful 完成游戏。难度成就会堆叠，最高难度通关时一并解锁，不必单独打简单周目。"
+    },
+    {
+      "id": "IAmLaraCroft",
+      "phase": 4,
+      "category": "normal",
+      "note": "成长之路：以中等难度 Rite of Passage 完成游戏。最高难度通关时一并解锁。"
+    },
+    {
+      "id": "OneWithTheJungle",
+      "phase": 4,
+      "category": "normal",
+      "note": "雨林求生：以困难难度 One with the Jungle 完成游戏。最高难度通关时一并解锁。"
+    },
+    {
+      "id": "Archeologist",
+      "phase": 3,
+      "category": "collectible",
+      "note": "考古学家：完成 1 个古文物收藏。主线后期（Mission of San Juan）会自动解锁第一批古文物，正常推进即可。"
+    },
+    {
+      "id": "RestingPlaces",
+      "phase": 3,
+      "category": "collectible",
+      "note": "长眠之地：在主游戏中揭开 3 座墓穴（Crypt）的秘密。找 3 个小挑战房完成即可，随 100% 收集达成。"
+    },
+    {
+      "id": "ApexPredator",
+      "phase": 4,
+      "category": "normal",
+      "note": "走火入魔：以最高难度 Deadly Obsession 完成游戏。建议 NG+ 继承技能装备再打；无检查点、只能在营地存档，最终 Boss 前备好资源。"
+    },
+    {
+      "id": "Completionist",
+      "phase": 3,
+      "category": "collectible",
+      "note": "完成者：到达 100% 完成进度。需 378 收集品 + 全部古文物 + 13 支线 + 15 挑战；通关后 Continue 自由探索补齐，卡 99% 复查古文物与支线。",
+      "warning": true,
+      "checkpoint": "completionist"
+    },
+    {
+      "id": "EchoesOfTheFast",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『熔炉』：在命运锻炉古墓做计时挑战拿到铜/银/金牌任一即可。先完成该古墓解谜再打计时。"
+    },
+    {
+      "id": "BleedingEdge",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『熔炉』血边战士：获得掷弹兵技能，同时装备『暴徒 3-80 - 鬼影』武器和『布罗肯 - 鬼影』装束后跳杯。",
+      "warning": true,
+      "checkpoint": "dlc-equipment"
+    },
+    {
+      "id": "DestinysTrialed",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『熔炉』：完成命运锻炉古墓挑战（解谜通关）。"
+    },
+    {
+      "id": "EchoesOfTheFurious",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『熔炉』：在命运锻炉古墓做得分挑战拿到铜/银/金牌任一即可。"
+    },
+    {
+      "id": "HeirBorn",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『熔炉』：完成过往回音支线任务并发现艾比的血脉起源。"
+    },
+    {
+      "id": "GoWithTheFlow",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『石柱』：完成纪元开创者支线任务。"
+    },
+    {
+      "id": "ThatWasABreeze",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『石柱』：完成乌拉坎之路古墓挑战（解谜通关）。"
+    },
+    {
+      "id": "FloatLikeAButterfly",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『石柱』：在乌拉坎之路古墓做计时挑战拿到铜/银/金牌任一。"
+    },
+    {
+      "id": "StingLikeABee",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『石柱』：在乌拉坎之路古墓做得分挑战拿到铜/银/金牌任一。"
+    },
+    {
+      "id": "EyesOfTheStorm",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『石柱』风暴之眼：获得千里眼技能，同时装备『誓约之弓 - 永恒守护』和『辛奇·奇卡战袍 - 荣誉卫士』。",
+      "warning": true,
+      "checkpoint": "dlc-equipment"
+    },
+    {
+      "id": "Harmony",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『噩梦』：完成恐惧之路支线任务。"
+    },
+    {
+      "id": "MonkeyDo",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『噩梦』：完成猴神音律古墓挑战（解谜通关）。"
+    },
+    {
+      "id": "HowlLong",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『噩梦』：在猴神音律古墓做计时挑战拿到铜/银/金牌任一。"
+    },
+    {
+      "id": "OrganGrinder",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『噩梦』：在猴神音律古墓做得分挑战拿到铜/银/金牌任一。"
+    },
+    {
+      "id": "CreatureComforts",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『噩梦』痛并快乐着：获得苍白气息技能，同时装备『惊魂之斧 - 九阴白骨』和『女皇之肤 - 羽翼巨蛇』。",
+      "warning": true,
+      "checkpoint": "dlc-equipment"
+    },
+    {
+      "id": "HeAintHeavy",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『生存代价』：完成巨龙与王子支线任务。"
+    },
+    {
+      "id": "MushroomWithAView",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『生存代价』：完成第六封印古墓挑战（解谜通关）。"
+    },
+    {
+      "id": "GoCart",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『生存代价』：在第六封印古墓做计时挑战拿到铜/银/金牌任一。"
+    },
+    {
+      "id": "Cannonized",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『生存代价』：在第六封印古墓做得分挑战拿到铜/银/金牌任一。"
+    },
+    {
+      "id": "DressedForSuccess",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『生存代价』衣锦还乡：获得猛禽之眼技能，同时装备『沉默钉刺 - 毒蝎』和『猎杀者 - 精锐』。",
+      "warning": true,
+      "checkpoint": "dlc-equipment"
+    },
+    {
+      "id": "WholeWorldBlind",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『巨蛇之心』：完成双墓支线任务。"
+    },
+    {
+      "id": "HydroPower",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『巨蛇之心』：完成弑神试炼古墓挑战（解谜通关）。"
+    },
+    {
+      "id": "Rapids",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『巨蛇之心』：在弑神试炼古墓做计时挑战拿到铜/银/金牌任一。"
+    },
+    {
+      "id": "GoFish",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『巨蛇之心』：在弑神试炼古墓做得分挑战拿到铜/银/金牌任一。"
+    },
+    {
+      "id": "SpoiledForChoice",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『巨蛇之心』花多眼乱：获得神之馈赠技能，装备『巨蛇之弓 - 弑神者』和『龙鳞 - 史诗』。",
+      "warning": true,
+      "checkpoint": "dlc-equipment"
+    },
+    {
+      "id": "LeapingLizards",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『大凯门鳄』：完成愤怒之神支线任务。"
+    },
+    {
+      "id": "CaimanConquered",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『大凯门鳄』：完成兹帕纳的渴求古墓挑战（解谜通关）。"
+    },
+    {
+      "id": "ZipIt",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『大凯门鳄』：在兹帕纳的渴求古墓做计时挑战拿到铜/银/金牌任一。"
+    },
+    {
+      "id": "OffshoreCount",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『大凯门鳄』：在兹帕纳的渴求古墓做得分挑战拿到铜/银/金牌任一。"
+    },
+    {
+      "id": "ReadyToRumble",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『大凯门鳄』蠢蠢欲动：获得火山喷发技能，同时装备『秘语灾劫 - 瘟疫』和『爬虫皮革 - 利维坦』。",
+      "warning": true,
+      "checkpoint": "dlc-equipment"
+    },
+    {
+      "id": "ChelGame",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『归途』：在守护之母古墓做计时挑战拿到铜/银/金牌任一。"
+    },
+    {
+      "id": "ChelAttack",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『归途』：在守护之母古墓做得分挑战拿到铜/银/金牌任一。"
+    },
+    {
+      "id": "PutHerselfTogether",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『归途』：完成守护之母古墓挑战（解谜通关）。"
+    },
+    {
+      "id": "MoonlightSonata",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『归途』：完成永恒赏赐支线任务。"
+    },
+    {
+      "id": "MoonlitKnight",
+      "phase": 5,
+      "category": "dlc",
+      "note": "DLC『归途』月光骑士：获得魔法之触技能，同时装备『银色之击 - 月光』和『午夜守望者 - 先知』。",
+      "warning": true,
+      "checkpoint": "dlc-equipment"
+    },
+    {
+      "id": "AllDLCMissionsComplete",
+      "phase": 5,
+      "category": "dlc",
+      "note": "老油条：完成全部 7 个可下载内容任务并获得剃发战士长袍。7 个 DLC 包的支线全做完即可。",
+      "warning": true,
+      "checkpoint": "dlc-equipment"
+    }
+  ]
+}

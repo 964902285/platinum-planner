@@ -1,0 +1,490 @@
+{
+  "appid": "409720",
+  "name": "《生化奇兵2：传承版》",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "16-26（主线 12-18 ＋ 密涅瓦密室 DLC 3-5 ＋ 守护者试炼 2-4）",
+    "difficulty": 7,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": false,
+    "source": "https://www.trueachievements.com/game/BioShock-2-Remastered/achievements",
+    "updatedAt": "2026-12-18",
+    "summary": "本作全成就的核心难点有两处。第一是小妹妹抉择与结局绑定：「救世主」要求全程救下所有小妹妹并且饶过格蕾丝、斯坦利、吉尔三人，任何一次采集或错杀都必须读档重来；而打造类成就又需要大量亚当，采集小妹妹更划算，两边天然冲突。稳妥做法是一遍走全救＋饶人路线拿「救世主」和对应结局，另一遍采集刷亚当补「采集大师」等消耗型成就。第二是「守护者试炼」和 DLC「密涅瓦密室」各自带一整套独立成就（试炼星级、完美守护者、SUDO、ADAM 瘾君子等），必须专门进这两个模式打，主线里拿不到。游戏没有章节选择、通关即结束，所以小妹妹、录音日记、报纸日志这类收集务必在打最终 BOSS 前回头补齐；三位 NPC 的杀／饶决定尤其要提前存档，一旦进错结局就得整周目重来。好在各抉择点前都能手动存档，读档换选项是主要补救手段。"
+  },
+  "checkpoints": [
+    {
+      "id": "three-npcs",
+      "severity": "caution",
+      "name": "三位 NPC 抉择 · 格蕾丝／斯坦利／吉尔只能饶不能杀（救世主路线）",
+      "warning": "「救世主」要求救出所有小妹妹，且饶过格蕾丝、斯坦利、吉尔三人一命。这三位的杀／饶是剧情固定时点的决定，一旦杀错，本周目的「救世主」就作废，且结局走向也会变。错过无法在本次游玩中回头，只能读档或重开。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_177"
+      ],
+      "action": "在贫民窟遇格蕾丝、狄俄尼索斯公园遇斯坦利、喷泉未来公司遇吉尔之前各自手动存档。三人一律选放过：格蕾丝只拿东西不攻击、斯坦利看完物品直接走、吉尔别按那闪光的处决开关。若手滑杀错，读该决定前的存档重来即可。"
+    },
+    {
+      "id": "save-vs-harvest",
+      "severity": "caution",
+      "name": "小妹妹抉择 · 救世主全救，采集大师另走一遍",
+      "warning": "「救世主」要求救下所有小妹妹（一个都不能采集），而「采集大师」需要靠小妹妹采集累计 600 份亚当，「小妹妹处理专家」允许全救或全采。「救世主」与大量采集天然冲突：本周目只要采集过一个小妹妹就拿不到救世主。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_177",
+        "ACHIEVEMENT_165",
+        "ACHIEVEMENT_175"
+      ],
+      "action": "第一遍全救小妹妹、饶过三 NPC，专拿「救世主」和好结局，每个小妹妹动手前存档防止误按采集。第二遍（或单独刷）全采集快速攒够 600 亚当拿「采集大师」，顺带把消耗型成就做满。全程记录暂停菜单里的小妹妹图标，终局前回头补齐。"
+    },
+    {
+      "id": "final-boss",
+      "severity": "caution",
+      "name": "最终 BOSS · 通关即锁定，收集务必提前做完",
+      "warning": "本作没有章节选择、通关后无法自由回头。100 份录音日记、报纸与日志（「考古学家」要求单周目集齐）、研究全满、武器与质体升级等一旦通关后才发现遗漏，只能再开一周目。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_181",
+        "ACHIEVEMENT_1666",
+        "ACHIEVEMENT_162"
+      ],
+      "action": "打最终 BOSS 之前手动存档，对照攻略逐项核对录音日记、报纸日志、研究相机目标、14 处武器升级点和 11 种质体是否齐全，缺的在这一遍全部补完再推进结局。"
+    },
+    {
+      "id": "protector-trials",
+      "severity": "info",
+      "name": "守护者试炼 · 独立模式，星级与亚当收集单独打",
+      "warning": "「石蕊试验」「严峻的考验」「火焰试炼」分别要拿 6／18／36 颗星，「家庭之敌」要全部试炼 A 级，「守护天使」要完成所有额外试炼，「完美守护者」「换个更大的桶」要求在试炼里收集 100%／50% 亚当。这些成就只能在守护者试炼模式里拿，主线推进不会解锁。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_203",
+        "ACHIEVEMENT_205",
+        "ACHIEVEMENT_206",
+        "ACHIEVEMENT_207",
+        "ACHIEVEMENT_208",
+        "ACHIEVEMENT_209"
+      ],
+      "action": "从主菜单单独进入守护者试炼模式，逐个试炼拿到 A 级评价累计星数，全部试炼打通后再清额外试炼。亚当收集类成就挑一个试炼反复打，先在一局拿满 100%，再累计到 50% 总量。试炼里被打死可读检查点重来，不消耗主线存档。"
+    },
+    {
+      "id": "minervas-den",
+      "severity": "info",
+      "name": "密涅瓦密室 DLC · 一整套独立成就",
+      "warning": "「登入」「获得 Root 权限」「SUDO」「登出」是密涅瓦密室剧情成就，「亚当物质瘾君子」要处理该 DLC 里所有小妹妹，「镭射枪型克星」「收集垃圾」要在 DLC 里消灭特定大老爹和 10 个扫地机器人。这些都要单独进 DLC 才能拿。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_212",
+        "ACHIEVEMENT_210",
+        "ACHIEVEMENT_213",
+        "ACHIEVEMENT_217"
+      ],
+      "action": "主菜单选择进入「密涅瓦密室」，随剧情推进拿四个流程成就；留意 6 个小妹妹全部处理掉拿「亚当物质瘾君子」，遇到镭射枪型大老爹和扫地机器人时逐个清掉。DLC 里的「喷火战机」小游戏打 9999 分拿「最高分」。"
+    },
+    {
+      "id": "no-vita-hard",
+      "severity": "info",
+      "name": "硬核通关 · 最高难度＋不用重生舱，建议合并一遍",
+      "warning": "「力挽狂澜」要在最高难度通关，「真·钢筋铁骨」要全程不使用重生舱通关。两条都是整周目条件，中途破例就得重来；但它们可以和采集路线或救世主路线中的一遍合并，不必单独再刷一遍。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_176",
+        "ACHIEVEMENT_178"
+      ],
+      "action": "把最高难度＋不碰重生舱叠加在同一遍里：死亡后读手动存档而不是靠重生舱复活。开新档前确认难度已调到最高，全程留心别误触重生舱。若某一遍中途破例，读破例前的存档继续，不必从头再打。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑规划",
+      "goal": "确定两遍主线：一遍全救＋饶三 NPC 拿救世主与好结局，一遍全采集刷满亚当类成就；硬核两条条件合并进其中一遍。备好录音日记／报纸日志／武器升级位置攻略。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 第一遍主线（全救＋饶人＋全收集）",
+      "goal": "12-18 小时。救下所有小妹妹、饶过三位 NPC 拿「救世主」和好结局，同时收集 100 份录音日记、报纸日志，研究全满、武器与质体升级。每次抉择前手动存档，终局前回头核对遗漏。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 第二遍主线（全采集＋硬核）",
+      "goal": "叠加最高难度与不用重生舱，全采集小妹妹攒够 600 亚当，完成采集与消耗类成就；同时把各类击杀、破解、陷阱类成就做满。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 守护者试炼＋密涅瓦密室",
+      "goal": "单独打通守护者试炼全部关卡拿星级与亚当成就，再进密涅瓦密室 DLC 拿剧情、小妹妹与小游戏成就。共约 5-9 小时。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ACHIEVEMENT_141",
+      "phase": 2,
+      "category": "story",
+      "note": "回到极乐城废墟，主线开场的剧情成就，推进流程白送。"
+    },
+    {
+      "id": "ACHIEVEMENT_142",
+      "phase": 2,
+      "category": "story",
+      "note": "在火车站抵御兰姆的进攻，主线剧情白送。"
+    },
+    {
+      "id": "ACHIEVEMENT_143",
+      "phase": 2,
+      "category": "story",
+      "note": "在莱恩娱乐中心与辛克莱会师，主线剧情白送。"
+    },
+    {
+      "id": "ACHIEVEMENT_144",
+      "phase": 2,
+      "category": "boss",
+      "note": "在贫民窟与兰姆的亲信格蕾丝对决。想拿「救世主」就只拿物品别杀她。见下方三位 NPC 抉择。"
+    },
+    {
+      "id": "ACHIEVEMENT_145",
+      "phase": 2,
+      "category": "boss",
+      "note": "击败牧师，主线剧情战斗白送。"
+    },
+    {
+      "id": "ACHIEVEMENT_146",
+      "phase": 2,
+      "category": "story",
+      "note": "发现狄俄尼索斯公园的秘密，主线剧情白送。走全救路线时在此遇到斯坦利，记得放过他。"
+    },
+    {
+      "id": "ACHIEVEMENT_147",
+      "phase": 2,
+      "category": "story",
+      "note": "进入兰姆的要塞，主线剧情白送。"
+    },
+    {
+      "id": "ACHIEVEMENT_148",
+      "phase": 2,
+      "category": "story",
+      "note": "与最初的小妹妹团聚，主线剧情白送。"
+    },
+    {
+      "id": "ACHIEVEMENT_149",
+      "phase": 2,
+      "category": "story",
+      "note": "乘辛克莱逃生舱前往地面，主线剧情白送。"
+    },
+    {
+      "id": "ACHIEVEMENT_150",
+      "phase": 2,
+      "category": "ending",
+      "note": "逃出极乐城，主线通关白送。最终 BOSS 前记得先补齐所有收集，通关后无法回头。见下方最终 BOSS 决策点。"
+    },
+    {
+      "id": "ACHIEVEMENT_151",
+      "phase": 2,
+      "category": "normal",
+      "note": "在采集者花园购买一格质体或模块栏位，开局有钱就能买。"
+    },
+    {
+      "id": "ACHIEVEMENT_152",
+      "phase": 2,
+      "category": "grind",
+      "note": "把质体栏位升到上限，需要花不少钱。破解贩卖机压低物价、多采集小妹妹攒亚当更容易。"
+    },
+    {
+      "id": "ACHIEVEMENT_154",
+      "phase": 2,
+      "category": "normal",
+      "note": "在人民力量站升级任意一种武器一次，流程中顺手完成。"
+    },
+    {
+      "id": "ACHIEVEMENT_155",
+      "phase": 2,
+      "category": "normal",
+      "note": "给任意武器植入第三个也是最后一个升级选项，即把一把武器完全升满。"
+    },
+    {
+      "id": "ACHIEVEMENT_157",
+      "phase": 2,
+      "category": "normal",
+      "note": "用破解枪远程破解一个目标。拿到破解枪后对着远处机器破解一次即可。"
+    },
+    {
+      "id": "ACHIEVEMENT_158",
+      "phase": 2,
+      "category": "normal",
+      "note": "每种机器都至少成功破解一次（安保机器人、炮台、摄像头、贩卖机等），流程中各类机器都会遇到。"
+    },
+    {
+      "id": "ACHIEVEMENT_159",
+      "phase": 3,
+      "category": "grind",
+      "note": "用破解枪远程破解 30 台机器。流程中持续破解可自然累积，不够就对可重置机器反复刷。"
+    },
+    {
+      "id": "ACHIEVEMENT_156",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到全部 14 处人民力量武器升级点。对照位置攻略逐个拿，终局前回头核对补齐。"
+    },
+    {
+      "id": "ACHIEVEMENT_160",
+      "phase": 2,
+      "category": "normal",
+      "note": "用研究相机给一个修补者拍照，拿到相机后拍第一张即可。"
+    },
+    {
+      "id": "ACHIEVEMENT_161",
+      "phase": 2,
+      "category": "collectible",
+      "note": "把任意一个研究领域完全拍满。对着同一类目标反复拍照升到研究完成即可。"
+    },
+    {
+      "id": "ACHIEVEMENT_162",
+      "phase": 2,
+      "category": "collectible",
+      "note": "彻底完成全部 9 类研究对象的研究。对照研究相机清单逐类拍满，稀有目标别漏。见下方最终 BOSS 决策点。"
+    },
+    {
+      "id": "ACHIEVEMENT_163",
+      "phase": 2,
+      "category": "boss",
+      "note": "连续解决 3 只大老爹且战斗中不死。挑三个大老爹逐个击杀，死亡就读档重来，可用破解过的炮台和质体辅助。"
+    },
+    {
+      "id": "ACHIEVEMENT_164",
+      "phase": 2,
+      "category": "story",
+      "note": "第一次收养新的小妹妹，主线剧情白送。"
+    },
+    {
+      "id": "ACHIEVEMENT_165",
+      "phase": 3,
+      "category": "grind",
+      "note": "用小妹妹累计采集 600 份亚当。全采集那遍顺带刷满，或在一个小妹妹身上反复采集（靠存档刷新）补足。见下方小妹妹抉择决策点。",
+      "warning": true,
+      "checkpoint": "save-vs-harvest"
+    },
+    {
+      "id": "ACHIEVEMENT_166",
+      "phase": 2,
+      "category": "normal",
+      "note": "在采集者花园把某个质体升到 3 级，需要花钱和亚当，优先升常用的一个。"
+    },
+    {
+      "id": "ACHIEVEMENT_167",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到或购买全部 11 种基本质体。对照质体清单逐个集齐，缺的去采集者花园买。见下方最终 BOSS 决策点。"
+    },
+    {
+      "id": "ACHIEVEMENT_168",
+      "phase": 2,
+      "category": "boss",
+      "note": "抵御大姐姐的攻击且战斗中不死。大姐姐来袭时靠破解炮台和陷阱辅助，死亡读档重来。"
+    },
+    {
+      "id": "ACHIEVEMENT_170",
+      "phase": 3,
+      "category": "grind",
+      "note": "只用被破解的安保机器累计击败 50 名敌人。破解炮台和安保机器人后让它们击杀敌人，反复刷够数。"
+    },
+    {
+      "id": "ACHIEVEMENT_171",
+      "phase": 3,
+      "category": "grind",
+      "note": "只用陷阱累计击败 30 名敌人。布置陷阱铆钉／孢子针等引敌踩中，专门刷够 30 个。"
+    },
+    {
+      "id": "ACHIEVEMENT_172",
+      "phase": 2,
+      "category": "normal",
+      "note": "用敌人自己扔出的投掷物反过来打死他。把敌人的手雷／火焰瓶引到它自己脚下即可，流程中留意机会。"
+    },
+    {
+      "id": "ACHIEVEMENT_173",
+      "phase": 2,
+      "category": "normal",
+      "note": "一次采集全程不受伤、没人碰到小妹妹。布好陷阱和破解炮台守住角落，挑简单的采集点做。"
+    },
+    {
+      "id": "ACHIEVEMENT_174",
+      "phase": 2,
+      "category": "grind",
+      "note": "在自动售货机上累计花 2000 美元。买补给和升级时顺带累积，钱不够就多采集小妹妹换钱。"
+    },
+    {
+      "id": "ACHIEVEMENT_175",
+      "phase": 2,
+      "category": "missable",
+      "note": "采集或解救游戏中所有的小妹妹，全救或全采都算。终局前对照暂停菜单把每个小妹妹都处理掉，通关后无法回头。见下方小妹妹抉择决策点。",
+      "warning": true,
+      "checkpoint": "save-vs-harvest"
+    },
+    {
+      "id": "ACHIEVEMENT_176",
+      "phase": 3,
+      "category": "ending",
+      "note": "在最高难度下通关游戏。与第二遍采集路线合并，开新档前确认难度调到最高。见下方硬核通关决策点。",
+      "warning": true,
+      "checkpoint": "no-vita-hard"
+    },
+    {
+      "id": "ACHIEVEMENT_177",
+      "phase": 2,
+      "category": "ending",
+      "note": "救出所有小妹妹且饶过格蕾丝、斯坦利、吉尔三人。三人抉择前各自存档，一律放过，任何一次错杀都要读档。见下方三位 NPC 抉择决策点。",
+      "warning": true,
+      "checkpoint": "three-npcs"
+    },
+    {
+      "id": "ACHIEVEMENT_178",
+      "phase": 3,
+      "category": "ending",
+      "note": "通关且全程不使用重生舱。死亡就读手动存档复活，和最高难度合并成同一遍。见下方硬核通关决策点。",
+      "warning": true,
+      "checkpoint": "no-vita-hard"
+    },
+    {
+      "id": "ACHIEVEMENT_181",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到 100 份音频日记。对照位置攻略逐关收集，终局前回头补齐。见下方最终 BOSS 决策点。"
+    },
+    {
+      "id": "ACHIEVEMENT_193",
+      "phase": 2,
+      "category": "story",
+      "note": "向极乐城的创始人致敬（「9-讽刺」），特定场景的隐藏互动，跟着收集攻略找准致敬地点互动即可。"
+    },
+    {
+      "id": "ACHIEVEMENT_203",
+      "phase": 4,
+      "category": "dlc",
+      "note": "守护者试炼模式累计拿 6 颗星。进试炼模式逐关完成挑战即可。见下方守护者试炼决策点。",
+      "warning": true,
+      "checkpoint": "protector-trials"
+    },
+    {
+      "id": "ACHIEVEMENT_204",
+      "phase": 4,
+      "category": "dlc",
+      "note": "守护者试炼累计拿 18 颗星，多打几关累积。见下方守护者试炼决策点。",
+      "warning": true,
+      "checkpoint": "protector-trials"
+    },
+    {
+      "id": "ACHIEVEMENT_205",
+      "phase": 4,
+      "category": "dlc",
+      "note": "守护者试炼累计拿 36 颗星，把各试炼打到高评价。见下方守护者试炼决策点。",
+      "warning": true,
+      "checkpoint": "protector-trials"
+    },
+    {
+      "id": "ACHIEVEMENT_206",
+      "phase": 4,
+      "category": "dlc",
+      "note": "在所有守护者试炼中都拿到 A 级评价。见下方守护者试炼决策点。",
+      "warning": true,
+      "checkpoint": "protector-trials"
+    },
+    {
+      "id": "ACHIEVEMENT_207",
+      "phase": 4,
+      "category": "dlc",
+      "note": "完成所有额外守护者试炼，即解锁并打通全部附加挑战。见下方守护者试炼决策点。",
+      "warning": true,
+      "checkpoint": "protector-trials"
+    },
+    {
+      "id": "ACHIEVEMENT_208",
+      "phase": 4,
+      "category": "dlc",
+      "note": "在一项守护者试炼里收集 100% 的亚当。挑一关把亚当全捡完再结算。见下方守护者试炼决策点。",
+      "warning": true,
+      "checkpoint": "protector-trials"
+    },
+    {
+      "id": "ACHIEVEMENT_209",
+      "phase": 4,
+      "category": "dlc",
+      "note": "在所有守护者试炼里累计收集 50% 的可用亚当。多关累计即可。见下方守护者试炼决策点。",
+      "warning": true,
+      "checkpoint": "protector-trials"
+    },
+    {
+      "id": "ACHIEVEMENT_210",
+      "phase": 4,
+      "category": "dlc",
+      "note": "处理密涅瓦密室里所有的小妹妹（该 DLC 里共 6 个，采集或解救都算），不必非要采集。见下方密涅瓦密室决策点。",
+      "warning": true,
+      "checkpoint": "minervas-den"
+    },
+    {
+      "id": "ACHIEVEMENT_211",
+      "phase": 4,
+      "category": "dlc",
+      "note": "在密涅瓦密室里消灭一个镭射枪型（Lancer）大老爹，遇到时用陷阱和质体配合击杀。见下方密涅瓦密室决策点。",
+      "warning": true,
+      "checkpoint": "minervas-den"
+    },
+    {
+      "id": "ACHIEVEMENT_213",
+      "phase": 4,
+      "category": "dlc",
+      "note": "摧毁密涅瓦密室里全部 10 个扫地机器人，DLC 流程中逐个打掉。见下方密涅瓦密室决策点。",
+      "warning": true,
+      "checkpoint": "minervas-den"
+    },
+    {
+      "id": "ACHIEVEMENT_214",
+      "phase": 4,
+      "category": "dlc",
+      "note": "到达极乐城中心处理室，密涅瓦密室剧情白送。见下方密涅瓦密室决策点。",
+      "warning": true,
+      "checkpoint": "minervas-den"
+    },
+    {
+      "id": "ACHIEVEMENT_215",
+      "phase": 4,
+      "category": "dlc",
+      "note": "到达运算核心，密涅瓦密室剧情白送。见下方密涅瓦密室决策点。",
+      "warning": true,
+      "checkpoint": "minervas-den"
+    },
+    {
+      "id": "ACHIEVEMENT_212",
+      "phase": 4,
+      "category": "dlc",
+      "note": "从里德·沃尔手中夺取思考者的控制权，密涅瓦密室剧情终段白送。见下方密涅瓦密室决策点。",
+      "warning": true,
+      "checkpoint": "minervas-den"
+    },
+    {
+      "id": "ACHIEVEMENT_217",
+      "phase": 4,
+      "category": "dlc",
+      "note": "在密涅瓦密室的「喷火战机」小游戏里单局拿到 9999 分。见下方密涅瓦密室决策点。",
+      "warning": true,
+      "checkpoint": "minervas-den"
+    },
+    {
+      "id": "ACHIEVEMENT_216",
+      "phase": 4,
+      "category": "dlc",
+      "note": "逃出密涅瓦的巢穴，DLC 通关白送。见下方密涅瓦密室决策点。",
+      "warning": true,
+      "checkpoint": "minervas-den"
+    },
+    {
+      "id": "ACHIEVEMENT_1444",
+      "phase": 3,
+      "category": "ending",
+      "note": "钻头闯关：全程只用钻头、质体和破解造成伤害通关。与最高难度／无重生舱那遍合并，中途开枪就得重来。"
+    },
+    {
+      "id": "ACHIEVEMENT_1666",
+      "phase": 2,
+      "category": "collectible",
+      "note": "在单次通关中收集所有报纸和日志，对照攻略在同一遍里集齐，终局前回头补齐。见下方最终 BOSS 决策点。"
+    },
+    {
+      "id": "ACHIEVEMENT_1111",
+      "phase": 2,
+      "category": "collectible",
+      "note": "守护小妹妹不受任何伤害完成所有采集。破解炮台、布陷阱守住采集点，挑简单场景逐个达成。"
+    }
+  ]
+}

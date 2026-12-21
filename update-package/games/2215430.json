@@ -1,0 +1,605 @@
+{
+  "appid": "2215430",
+  "name": "Ghost of Tsushima导演剪辑版",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "70-100（本体主线 10-20 + 据点支线收集 + 壹岐岛 + 奇谈联机 + 二周目速通）",
+    "difficulty": 7,
+    "hasNewGamePlus": true,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3262020601",
+    "updatedAt": "2026-12-17",
+    "summary": "导演剪辑版共 77 项成就，一周目最多拿 75 项，剩两项（在哑人阿陌处购物、通关新游戏+主线）必须二周目，所以最少两周目。好消息是本体没有通关即锁死的成就：支线、收集、解放据点全都能在通关后的自由探索里回补，解放一个地区的全部据点还会自动清雾并显示该地区所有支线图标，因此首遍只管推主线、其余留到通关后集中扫。真正要提前动手的只有三件事：一是本作有一定概率出现任务标记失效、任务无法推进的进程故障，务必每完成一个任务就手动存一次档，遇到卡住读回旧档即可；二是「一落千丈」建议趁蒙古据点还在时把哨塔弓箭手踢下去，据点清光后只剩随机巡逻兵，成功率大降；三是奇谈（四人联机）模式的十项成就里，四职业全升 20 级、黄金生存最终波、突袭三章、单场召唤五次魅影都相当硬，趁在线人数多时优先组队做。「传奇重生」只需本体成就齐全就会跳，不含壹岐岛与二周目内容，不用刻意追。二周目新游戏+继承全部收藏与强化，开局跳过序章，速刷两项即可白金。"
+  },
+  "checkpoints": [
+    {
+      "id": "two-playthroughs",
+      "severity": "info",
+      "name": "开坑规划 · 至少两周目，二周目专门速刷两项",
+      "warning": "「盛大开幕」要求在新游戏+里向哑人阿陌购物，「万世传奇」要求在新游戏+里再通关一遍本体主线，这两项一周目拿不到（「盛大开幕」个别情况下可提前跳，但不要指望）。",
+      "beforeAchievements": [
+        "_autoGenTrophy_0058",
+        "_autoGenTrophy_0059",
+        "livinglegend"
+      ],
+      "action": "第一周目只推主线，通关后利用自由探索把据点、支线、收集、壹岐岛、奇谈全部做完；标题界面开新游戏+，开局湖中央直接找阿陌买一件物品拿「盛大开幕」，然后只推主线速通拿「万世传奇」。新游戏+继承所有收藏与武技强化，不必重头刷。"
+    },
+    {
+      "id": "manual-saves",
+      "severity": "caution",
+      "name": "全程 · 勤做手动存档，防任务进程故障",
+      "warning": "本作有约两成概率遇到任务标记失效、主线或支线变得无法推进的进程故障；若长时间不存档，可能被迫重打几十小时。「传奇重生」还要求本体成就齐全，一个被卡住的支线会直接挡住白金。",
+      "beforeAchievements": [
+        "livinglegend",
+        "_autoGenTrophy_0018"
+      ],
+      "action": "每完成一个任务就手动存一次档，至少每小时存一次，存满格后覆盖最旧的；不要开了支线长期搁置，开始就做完。遇到卡住就读回较早的手动存档重来，别硬推。"
+    },
+    {
+      "id": "one-fall",
+      "severity": "caution",
+      "name": "一落千丈 · 趁据点还在尽早踢人下崖",
+      "warning": "「一落千丈」要把敌人从高处踢落并摔死才算。蒙古据点里的哨塔弓箭手站位固定，最好用；据点全部解放后这些固定目标就没了，只能等随机巡逻兵，成功率明显下降。",
+      "beforeAchievements": [
+        "_autoGenTrophy_0024"
+      ],
+      "action": "趁地图上还有据点，找站在哨塔或塔顶的弓箭手，先把他打成残血，再用疾风架势针对长枪的重击把人踢下去；失败就读档重试。通关后仍可用自由探索里的巡逻兵补，只是更费时间。"
+    },
+    {
+      "id": "iki-hidden",
+      "severity": "info",
+      "name": "壹岐岛 · 无图标隐藏故事与染料商人易漏",
+      "warning": "「公序良俗」对应的五段隐藏故事不显示任务图标，得主动在指定地点触发；「黑白大师」和「双手沾血」依赖两个染料商人，其中猩红商人要打完暗湾木剑对决才会出现。",
+      "beforeAchievements": [
+        "_autoGenTrophy_0066",
+        "_autoGenTrophy_0038",
+        "_autoGenTrophy_0072",
+        "_autoGenTrophy_0070"
+      ],
+      "action": "在壹岐岛依次找埋葬船长、养蜂人、被烧毁房屋的人、拯救平民、与流寇墓地的流寇对话（需穿忠赖的铠甲）触发五段隐藏故事。打完暗湾比武大会全部木剑对决后回境井寨右下找猩红商人买第一件（免费），再做完「境井一正的遗物」拿马铠并找六个家纹战旗拿染料。"
+    },
+    {
+      "id": "legends-online",
+      "severity": "info",
+      "name": "奇谈模式 · 十项联机成就建议优先组队",
+      "warning": "奇谈模式是四人联机玩法，十项成就里「终极武者」（四职业全升 20 级）、「超凡脱俗」（突袭三章）、「百里挑一」（黄金生存最终波）、「痛苦阻塞」（单场对决召唤五次魅影）都很硬，其中突袭与魅影必须跟真人配合。",
+      "beforeAchievements": [
+        "_autoGenTrophy_0055",
+        "_autoGenTrophy_0056",
+        "_autoGenTrophy_0057",
+        "_autoGenTrophy_0053",
+        "_autoGenTrophy_0052",
+        "_autoGenTrophy_0054",
+        "_autoGenTrophy_0076",
+        "_autoGenTrophy_0074",
+        "_autoGenTrophy_0073",
+        "_autoGenTrophy_0075"
+      ],
+      "action": "先联机把四职业练到 20 级（先把装等堆到 110 再换职业刷高难度经验会快很多），再组队打突袭三章和黄金生存；「神明斗士」单人对决就能赢，「痛苦阻塞」必须联机，买五次魅影各 5 魂共 25 魂，趁对面没被击杀时召唤。装等 110 的装备去做精通挑战拿绑定，黄金以上难度出的诅咒装备穿戴完成挑战即可净化。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑准备与本体主线",
+      "goal": "确认走两周目路线，养成每任务手动存档的习惯。只推本体三章主线（约 10-20 小时）拿齐 12 项剧情成就，顺手学四种架势，别急着满地图收集。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 本体据点、支线与战斗收集",
+      "goal": "通关后自由探索：解放三地区全部据点清雾，做完人物支线与七个传说故事，补齐 20 记录、20 珍宝、灯塔神社俳句温泉竹场等收集，并完成完美招架反击、失衡 50 次、全对决等战斗成就。「一落千丈」趁据点还在时早做。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · DLC 壹岐岛",
+      "goal": "本体第二章后接「追溯往昔」前往壹岐岛，推完苍鹰主线、解放全岛，做完全部主支线、传说故事、父亲回忆与不显示图标的五段隐藏故事，完成箭术挑战、动物圣所、木剑对决与各类活动。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 奇谈模式联机",
+      "goal": "十项联机成就，趁在线人数多时优先组队：四职业升 20 级、完成全部故事、突袭三章、黄金生存最终波、单场召唤五次魅影、110 装等绑定与诅咒装备净化。"
+    },
+    {
+      "id": 5,
+      "name": "阶段五 · 新游戏+ 速通与白金",
+      "goal": "开新游戏+，开局找阿陌购物拿「盛大开幕」，继承强化只推主线速通拿「万世传奇」；本体成就齐全后「传奇重生」自动跳杯。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "livinglegend",
+      "phase": 5,
+      "category": "normal",
+      "note": "本体部分成就全部解锁即自动跳杯，不含壹岐岛与新游戏+内容，也不用刻意去刷——把据点、支线、收集、奇谈做完自然到手。",
+      "warning": true,
+      "checkpoint": "manual-saves"
+    },
+    {
+      "id": "_autoGenTrophy_0001",
+      "phase": 1,
+      "category": "story",
+      "note": "序章取回境井家传太刀，剧情白送。"
+    },
+    {
+      "id": "_autoGenTrophy_0002",
+      "phase": 1,
+      "category": "story",
+      "note": "第一章为帮结奈进攻营寨、暗杀敌人而背弃信条，剧情白送。"
+    },
+    {
+      "id": "_autoGenTrophy_0003",
+      "phase": 1,
+      "category": "story",
+      "note": "第一章邀请斗笠帮浪人龙三入伙，剧情白送。"
+    },
+    {
+      "id": "_autoGenTrophy_0004",
+      "phase": 1,
+      "category": "story",
+      "note": "第一章把结奈的弟弟隆从蒙古人手中救出，剧情白送。"
+    },
+    {
+      "id": "_autoGenTrophy_0005",
+      "phase": 1,
+      "category": "story",
+      "note": "第一章把志村大人从汗王掌控中解救出来，剧情白送。"
+    },
+    {
+      "id": "_autoGenTrophy_0006",
+      "phase": 1,
+      "category": "story",
+      "note": "第二章帮助遣川的平民抵抗完敌军，剧情白送。"
+    },
+    {
+      "id": "_autoGenTrophy_0007",
+      "phase": 1,
+      "category": "story",
+      "note": "第二章回境井家宅取回父亲的铠甲，剧情白送。"
+    },
+    {
+      "id": "_autoGenTrophy_0008",
+      "phase": 1,
+      "category": "story",
+      "note": "第二章为亡友大义灭亲、斩尽叛徒（龙三），剧情白送。"
+    },
+    {
+      "id": "_autoGenTrophy_0009",
+      "phase": 1,
+      "category": "story",
+      "note": "第二章屠城后承认自己就是战鬼，剧情白送。"
+    },
+    {
+      "id": "_autoGenTrophy_0010",
+      "phase": 1,
+      "category": "story",
+      "note": "第三章在北方冰天雪地与盟友重新会合，剧情白送。"
+    },
+    {
+      "id": "_autoGenTrophy_0011",
+      "phase": 1,
+      "category": "story",
+      "note": "第三章与汗王对峙，剧情白送。"
+    },
+    {
+      "id": "_autoGenTrophy_0012",
+      "phase": 1,
+      "category": "story",
+      "note": "第三章击败志村后回陋屋查看房内物件，放下过去接受新职责，本体主线至此结束。"
+    },
+    {
+      "id": "_autoGenTrophy_0013",
+      "phase": 2,
+      "category": "story",
+      "note": "完成典雄的全部故事（共九部分），需推进到第三章后才能全部做完；解放严原据点清雾后支线会显示在地图上。"
+    },
+    {
+      "id": "_autoGenTrophy_0014",
+      "phase": 2,
+      "category": "story",
+      "note": "完成政子夫人的全部故事（共九部分），需第三章后；其中第八部分「共谋者」算全对决成就。"
+    },
+    {
+      "id": "_autoGenTrophy_0015",
+      "phase": 2,
+      "category": "story",
+      "note": "完成石川师父的全部故事（共九部分），需第三章后才能全部做完。"
+    },
+    {
+      "id": "_autoGenTrophy_0016",
+      "phase": 2,
+      "category": "story",
+      "note": "完成结奈的全部故事（共四部分），第二章后才能做全；第四部分「血书」算全对决成就。"
+    },
+    {
+      "id": "_autoGenTrophy_0017",
+      "phase": 2,
+      "category": "collectible",
+      "note": "完成本体全部七个传说故事。解放各地区据点清雾后图标自动出现；注意「恐惧的代价」和「有债必偿」两条隐藏支线不显示图标，需分别在上县黄金寺右下敲不开的房屋、丰玉黑染料商左下竹林找 NPC 接取。壹岐岛两个传说不计入本成就。"
+    },
+    {
+      "id": "_autoGenTrophy_0018",
+      "phase": 2,
+      "category": "story",
+      "note": "完成本体所有支线（含人物支线）。解放每区全部据点后支线自动上地图，但有两条隐藏支线「恐惧的代价」「有债必偿」不显示，需按攻略位置主动接取，见下方决策点。",
+      "warning": true,
+      "checkpoint": "manual-saves"
+    },
+    {
+      "id": "_autoGenTrophy_0019",
+      "phase": 2,
+      "category": "normal",
+      "note": "完美招架后接反击击败 20 个敌人。次数累计，流程中自然达成；差得多用据点的盾兵反复练完美招架。"
+    },
+    {
+      "id": "_autoGenTrophy_0020",
+      "phase": 2,
+      "category": "normal",
+      "note": "用弓箭射中正恐慌逃窜的敌人。先把敌人打残或惊动到逃跑状态，再补一箭；据点清场前较容易遇到。"
+    },
+    {
+      "id": "_autoGenTrophy_0021",
+      "phase": 2,
+      "category": "normal",
+      "note": "在一次对峙（决斗）中击败最多数量的敌人。多见于据点对峙，尽量把人数打满再收尾。"
+    },
+    {
+      "id": "_autoGenTrophy_0022",
+      "phase": 2,
+      "category": "normal",
+      "note": "成功使敌人失衡 50 次。用磐石架势或战鬼兵器反复破防，次数累计，流程中自然到手。"
+    },
+    {
+      "id": "_autoGenTrophy_0023",
+      "phase": 2,
+      "category": "boss",
+      "note": "本体所有对决 BOSS 全胜，共 25 个、不含壹岐岛。除主线外还包括小川道场、荣誉的背后、未竟之事、无辜盗贼、血书、共谋者，以及七个传说故事里的对决（「小次郎的六把刀」要先打五个斗笠帮浪人共六场）。"
+    },
+    {
+      "id": "_autoGenTrophy_0024",
+      "phase": 2,
+      "category": "missable",
+      "note": "把敌人从高处踢落并摔死才算。趁蒙古据点还在，把哨塔弓箭手打残血后用疾风架势重击踢下；据点清光后只能靠随机巡逻兵，成功率大降。失败读档重试，见下方决策点。",
+      "warning": true,
+      "checkpoint": "one-fall"
+    },
+    {
+      "id": "_autoGenTrophy_0025",
+      "phase": 2,
+      "category": "normal",
+      "note": "用战鬼架势击杀 20 个敌人。在镜井状态进入战鬼架势连斩，次数累计。"
+    },
+    {
+      "id": "_autoGenTrophy_0026",
+      "phase": 2,
+      "category": "grind",
+      "note": "把本体名望升到最高「对马岛战鬼」，共 11 阶。解放据点、完成主支线、地图随机事件都涨名望，全清后自然满级。"
+    },
+    {
+      "id": "_autoGenTrophy_0027",
+      "phase": 1,
+      "category": "story",
+      "note": "习得磐石、流水、疾风、皎月四种架势。跟随主线与对应师父/传说故事解锁，剧情推进白送。"
+    },
+    {
+      "id": "_autoGenTrophy_0028",
+      "phase": 2,
+      "category": "collectible",
+      "note": "获得全部战鬼兵器投掷技能。在技能菜单里用技能点买齐所有投掷类忍具技能，与壹岐岛无关。"
+    },
+    {
+      "id": "_autoGenTrophy_0029",
+      "phase": 2,
+      "category": "grind",
+      "note": "把境井太刀升到顶级。需要大量补给，优先在解放据点时搜刮营寨物资；开局去严原箭峰神社拿稻荷神护身符可让拾取量近乎翻倍。"
+    },
+    {
+      "id": "_autoGenTrophy_0030",
+      "phase": 2,
+      "category": "normal",
+      "note": "在六个符咒栏位里全部装备符咒。攒够符咒后打开装备菜单一键填满六格即可。"
+    },
+    {
+      "id": "_autoGenTrophy_0031",
+      "phase": 2,
+      "category": "collectible",
+      "note": "累计收集 10 份礼物（村民赠送的物品）。流程中自然达成，不够就多清据点与支线。"
+    },
+    {
+      "id": "_autoGenTrophy_0032",
+      "phase": 2,
+      "category": "collectible",
+      "note": "获得 30 件装饰用具（发型、面具、护符外观等）。商人处购买及支线奖励累计，通关后集中买齐。"
+    },
+    {
+      "id": "_autoGenTrophy_0033",
+      "phase": 2,
+      "category": "collectible",
+      "note": "重新点亮对马岛所有灯塔。需推进到第三章后所有灯塔才可进入，按地图图标逐个点亮。"
+    },
+    {
+      "id": "_autoGenTrophy_0034",
+      "phase": 1,
+      "category": "story",
+      "note": "第二章发现卯麦湾，主线推进时自动触发。"
+    },
+    {
+      "id": "_autoGenTrophy_0035",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到并参拜对马岛全部神道神社。解放据点清雾后图标显示，逐个前往参拜。"
+    },
+    {
+      "id": "_autoGenTrophy_0036",
+      "phase": 2,
+      "category": "collectible",
+      "note": "向对马岛 10 个隐藏神龛鞠躬参拜。神龛不显示图标，按攻略位置找全，卑弥呼神社类隐藏点别漏。"
+    },
+    {
+      "id": "_autoGenTrophy_0037",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到一根荣誉之柱并收走其刀具（如盐井村东侧、上县各处），互动一次即可。"
+    },
+    {
+      "id": "_autoGenTrophy_0038",
+      "phase": 2,
+      "category": "collectible",
+      "note": "分别从黑色、白色染料商人处各买一件物品，两位商人均在严原，位置固定，见下方决策点。",
+      "warning": true,
+      "checkpoint": "iki-hidden"
+    },
+    {
+      "id": "_autoGenTrophy_0039",
+      "phase": 2,
+      "category": "normal",
+      "note": "装扮成传奇盗贼（Cooper 家族），把对应面具/服装等装扮穿戴齐整套即可触发。"
+    },
+    {
+      "id": "_autoGenTrophy_0040",
+      "phase": 2,
+      "category": "normal",
+      "note": "在某个朋友的墓前演奏「风暴挽歌」。需先学会该笛曲（相关传说故事后），再到墓前吹奏。"
+    },
+    {
+      "id": "_autoGenTrophy_0041",
+      "phase": 2,
+      "category": "normal",
+      "note": "进入照相模式（手柄十字键右+按右摇杆，键盘 P 键）随便调整一个场景参数即可，几秒钟完成。"
+    },
+    {
+      "id": "_autoGenTrophy_0042",
+      "phase": 2,
+      "category": "collectible",
+      "note": "收集 20 份记录（书卷）。穿行者服装后附近有记录会亮绿色萤火虫、手柄震动，照着找省很多跑图。"
+    },
+    {
+      "id": "_autoGenTrophy_0043",
+      "phase": 2,
+      "category": "collectible",
+      "note": "收集 20 个蒙古珍宝。同样靠行者服装的萤火虫提示定位，解放据点时顺手搜。"
+    },
+    {
+      "id": "_autoGenTrophy_0044",
+      "phase": 2,
+      "category": "collectible",
+      "note": "完成对马岛全部温泉、俳句、稻荷神社和竹场四类活动。数量多但都标在地图上，清雾后逐个跑。"
+    },
+    {
+      "id": "_autoGenTrophy_0045",
+      "phase": 2,
+      "category": "normal",
+      "note": "在严原解放 12 个被占领的区域（据点）。解放据点会清掉本区地图迷雾并显示支线图标。"
+    },
+    {
+      "id": "_autoGenTrophy_0046",
+      "phase": 2,
+      "category": "normal",
+      "note": "解放严原全部被占领的区域。最后一城需完成该章主线才能解放。"
+    },
+    {
+      "id": "_autoGenTrophy_0047",
+      "phase": 2,
+      "category": "normal",
+      "note": "在丰玉解放 8 个被占领的区域。"
+    },
+    {
+      "id": "_autoGenTrophy_0048",
+      "phase": 2,
+      "category": "normal",
+      "note": "解放丰玉全部被占领的区域。"
+    },
+    {
+      "id": "_autoGenTrophy_0049",
+      "phase": 2,
+      "category": "normal",
+      "note": "在上县解放 7 个被占领的区域。"
+    },
+    {
+      "id": "_autoGenTrophy_0050",
+      "phase": 2,
+      "category": "normal",
+      "note": "解放上县全部被占领的区域。"
+    },
+    {
+      "id": "_autoGenTrophy_0051",
+      "phase": 2,
+      "category": "normal",
+      "note": "解放整个对马岛（严原、丰玉、上县三区全清），前一个成就完成后自然跳杯。"
+    },
+    {
+      "id": "_autoGenTrophy_0052",
+      "phase": 4,
+      "category": "online",
+      "note": "奇谈模式完成突袭「伊拉」全部三个章节，需 100+ 装等，模式难度极高且解谜多，强烈建议四人开麦组队，见下方决策点。",
+      "warning": true,
+      "checkpoint": "legends-online"
+    },
+    {
+      "id": "_autoGenTrophy_0053",
+      "phase": 4,
+      "category": "online",
+      "note": "奇谈模式四个职业（武士、猎人、浪人、刺客）全部升到 20 级。先把装等堆到 110 再换职业刷高难度经验会快很多，见下方决策点。",
+      "warning": true,
+      "checkpoint": "legends-online"
+    },
+    {
+      "id": "_autoGenTrophy_0054",
+      "phase": 4,
+      "category": "online",
+      "note": "奇谈模式在黄金难度的生存模式里撑到最终波次，难度高，建议满装等组队，见下方决策点。",
+      "warning": true,
+      "checkpoint": "legends-online"
+    },
+    {
+      "id": "_autoGenTrophy_0055",
+      "phase": 4,
+      "category": "online",
+      "note": "奇谈模式完成任意一个故事模式故事，联机或单人都可，进模式随便打通一个即可。"
+    },
+    {
+      "id": "_autoGenTrophy_0056",
+      "phase": 4,
+      "category": "online",
+      "note": "奇谈模式以同一个难度完成全部故事（例如全故事青铜难度通关）。建议先低难度刷满。"
+    },
+    {
+      "id": "_autoGenTrophy_0057",
+      "phase": 4,
+      "category": "online",
+      "note": "奇谈模式任一职业升到 20 级。优先刺客，低等级速刷很快；再换别职业联机刷白银/黄金故事，见下方决策点。",
+      "warning": true,
+      "checkpoint": "legends-online"
+    },
+    {
+      "id": "_autoGenTrophy_0058",
+      "phase": 5,
+      "category": "normal",
+      "note": "新游戏+开局跳过序章，在湖中央直接找哑人阿陌（鬼之花商人）买任意一件物品即可，见下方决策点。",
+      "warning": true,
+      "checkpoint": "two-playthroughs"
+    },
+    {
+      "id": "_autoGenTrophy_0059",
+      "phase": 5,
+      "category": "story",
+      "note": "在新游戏+里再次通关本体主线（仁的旅途）。继承全部收藏与强化，只推主线速通即可，见下方决策点。",
+      "warning": true,
+      "checkpoint": "two-playthroughs"
+    },
+    {
+      "id": "_autoGenTrophy_0060",
+      "phase": 3,
+      "category": "story",
+      "note": "壹岐岛主线结尾撑过苍鹰的药效并向新朋友告别，剧情白送。"
+    },
+    {
+      "id": "_autoGenTrophy_0061",
+      "phase": 3,
+      "category": "story",
+      "note": "完成壹岐岛全部主支线故事。解放全岛据点清雾后支线图标自动出现，逐条做完。"
+    },
+    {
+      "id": "_autoGenTrophy_0062",
+      "phase": 3,
+      "category": "grind",
+      "note": "在壹岐岛把名望升到「将功赎罪」称号。清据点、做主支线与传说故事、完成各类活动都会涨。"
+    },
+    {
+      "id": "_autoGenTrophy_0063",
+      "phase": 3,
+      "category": "boss",
+      "note": "壹岐岛主线结尾击败苍鹰、赶走入侵者并解放全岛，剧情白送。"
+    },
+    {
+      "id": "_autoGenTrophy_0064",
+      "phase": 3,
+      "category": "collectible",
+      "note": "完成壹岐岛两个传说故事（「黑手陆的传说」拿猿神铠甲、「境井一正的遗物」拿马铠），解放全岛据点后图标自动出现。"
+    },
+    {
+      "id": "_autoGenTrophy_0065",
+      "phase": 3,
+      "category": "collectible",
+      "note": "完成全部关于父亲的回忆（蓝色记忆点，骑马回放剧情要看完整段），分布在壹岐岛各处。"
+    },
+    {
+      "id": "_autoGenTrophy_0066",
+      "phase": 3,
+      "category": "collectible",
+      "note": "完成壹岐岛五段不显示图标的隐藏故事：埋葬船长、养蜂人、被烧毁房屋的人、拯救平民、穿忠赖铠甲与流寇对话后的箭术挑战，见下方决策点。",
+      "warning": true,
+      "checkpoint": "iki-hidden"
+    },
+    {
+      "id": "_autoGenTrophy_0067",
+      "phase": 3,
+      "category": "normal",
+      "note": "壹岐岛左下猿岩攀爬途中，对捂眼猴用烟雾弹、捂耳猴用吹笛、捂嘴猴用参拜动作，三段过场看完即可。"
+    },
+    {
+      "id": "_autoGenTrophy_0068",
+      "phase": 3,
+      "category": "normal",
+      "note": "壹岐岛全部箭术挑战达到青铜或以上，穿忠赖铠甲配合专注打靶更稳。"
+    },
+    {
+      "id": "_autoGenTrophy_0069",
+      "phase": 3,
+      "category": "collectible",
+      "note": "完成壹岐岛全部动物圣所，按地图图标逐个完成。"
+    },
+    {
+      "id": "_autoGenTrophy_0070",
+      "phase": 3,
+      "category": "boss",
+      "note": "暗湾比武大会全部木剑对决，最后一个对手较难、得三分后会变招，多用完美闪避/格挡；带水神护身符和猿神铠甲更稳，见下方决策点。",
+      "warning": true,
+      "checkpoint": "iki-hidden"
+    },
+    {
+      "id": "_autoGenTrophy_0071",
+      "phase": 3,
+      "category": "collectible",
+      "note": "完成壹岐岛全部俳句、温泉、神道神社和击竹四类活动，清雾后按地图图标跑全。"
+    },
+    {
+      "id": "_autoGenTrophy_0072",
+      "phase": 3,
+      "category": "collectible",
+      "note": "从猩红染料商人买一件物品（首次免费）并给境井马铠染色；商人需打完暗湾木剑对决才出现，见下方决策点。",
+      "warning": true,
+      "checkpoint": "iki-hidden"
+    },
+    {
+      "id": "_autoGenTrophy_0073",
+      "phase": 4,
+      "category": "online",
+      "note": "把一件装等 110 的装备绑定到一个职业。110 装备主要靠生存模式白金难度或每周梦魇挑战首通奖励，见下方决策点。",
+      "warning": true,
+      "checkpoint": "legends-online"
+    },
+    {
+      "id": "_autoGenTrophy_0074",
+      "phase": 4,
+      "category": "online",
+      "note": "奇谈对决模式赢一场，单人对局即可完成，不需要队友。"
+    },
+    {
+      "id": "_autoGenTrophy_0075",
+      "phase": 4,
+      "category": "online",
+      "note": "穿戴黄金及以上难度概率掉落的诅咒装备完成一次挑战（中途退出也算），净化后装备消失并给精通点，见下方决策点。",
+      "warning": true,
+      "checkpoint": "legends-online"
+    },
+    {
+      "id": "_autoGenTrophy_0076",
+      "phase": 4,
+      "category": "online",
+      "note": "在一场对决比赛里召唤五个魅影。必须联机（对面是真人玩家才可召唤），累计买五次、每次 5 魂共 25 魂，见下方决策点。",
+      "warning": true,
+      "checkpoint": "legends-online"
+    }
+  ]
+}

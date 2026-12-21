@@ -1,0 +1,340 @@
+{
+  "appid": "1593500",
+  "name": "战神4",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "30-40（本体主线 12-14 + 通关后收集补漏约 20）",
+    "difficulty": 4,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.powerpyx.com/god-of-war-2018-trophy-guide-roadmap/",
+    "updatedAt": "2026-12-17",
+    "summary": "本作是白金门槛很低的一周目游戏：37 个成就没有一个是永久错过的，难度也不影响解锁，简单难度全程即可，通关后进入自由探索能把所有遗漏一次补清，官方攻略明确不需要新游戏+，扩展内容也没有额外成就。建议主线放心推（12 到 14 小时会白送十多个剧情成就），通关后按区域收集指南扫尾：45 件文物、51 只渡鸦、11 座巨人神坛、12 张藏宝图，以及游魂与龙的支线都能回头补。真正要花时间的是三处：先找齐 8 个紫色语言密码箱开启穆斯贝尔海姆和尼福尔海姆；前者刷完试炼拿金杯，后者攒够迷雾回响开中央宝库，注意在迷宫里死亡会丢掉本次收益，务必活着回铁匠铺结算；最后把 8 个女武神头颅摆上王座召唤女王，这是全游戏最难的一场，建议降到简单难度、武器护甲升满后再打。利维坦之斧和混沌之刃的最后一级升级分别要用到尼福尔海姆和穆斯贝尔海姆的通关后素材，别在前期纠结。"
+  },
+  "checkpoints": [
+    {
+      "id": "post-game-freeroam",
+      "severity": "info",
+      "name": "总体路线 · 无错过成就，一周目通关后自由补",
+      "warning": "全游戏没有任何永久错过类成就，难度也不影响解锁。通关主线后进入自由探索，所有收集、支线、试炼都能回头完成，无需新游戏+或多周目。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_ALL",
+        "ACHIEVEMENT_11"
+      ],
+      "action": "首周目按简单或普通难度放心推剧情，遇到收集就顺手拿，不必刻意查攻略。通关后进入自由探索阶段，再对照区域收集指南逐区扫尾即可。"
+    },
+    {
+      "id": "ciphers-realms",
+      "severity": "info",
+      "name": "语言密码箱 · 开启两个挑战国度",
+      "warning": "穆斯贝尔海姆和尼福尔海姆需要各 4 个紫色语言密码箱（共 8 个）才能开启，这类箱子不在地图标记、也不计入完成度。剧情结尾蛇腹里有一个会错过，但箱子总数多于需求，不影响成就。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_14",
+        "ACHIEVEMENT_34",
+        "ACHIEVEMENT_35"
+      ],
+      "action": "对照收集指南找齐 8 个带白色面锁的紫色宝箱，用阿特柔斯的匕首打开读密码。找齐后其余紫色宝箱只给升级材料，可不再管。"
+    },
+    {
+      "id": "niflheim-echoes",
+      "severity": "caution",
+      "name": "尼福尔海姆 · 攒迷雾回响，死了会丢本次收益",
+      "warning": "『黑暗与迷雾』要求取得工坊中央密室的全部宝藏，累计需约 68500 迷雾回响。迷宫中一旦死亡会退回进雾区前的存档，本次收益全部丢失。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_35",
+        "ACHIEVEMENT_27"
+      ],
+      "action": "每次进迷宫开箱、杀敌、收材料，攒够就活着返回辛德里铁匠铺结算，把资源卖成回响再进下一趟。正常约 4 趟、每趟 15 到 20 千回响即可；带足回响再开中央宝库并兑换冰焰。"
+    },
+    {
+      "id": "valkyrie-queen",
+      "severity": "info",
+      "name": "女武神女王 · 最难一战，留到最后",
+      "warning": "『英灵的决定者』要求击败全部 9 位女武神，其中女王希格伦血量约为普通女武神的四倍，还会使用前八位的全部招式，是全游戏最难 BOSS。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_36"
+      ],
+      "action": "先击败 8 位普通女武神并收集头颅，到米德加尔特北部的女武神议会摆上王座召唤女王。降到简单难度、武器护甲升满，再带复活石来打，放在白金收尾阶段。"
+    },
+    {
+      "id": "weapon-upgrades",
+      "severity": "info",
+      "name": "两把武器满级 · 最后一级要通关后才拿得到",
+      "warning": "利维坦之斧升到 6 级需要尼福尔海姆中央密室的寒霜之焰，混沌之刃升到 5 级需要穆斯贝尔海姆女武神掉落的材料，两者都要通关后进入对应国度才能完成。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_27",
+        "ACHIEVEMENT_28"
+      ],
+      "action": "主线阶段先把武器升到当前上限，通关后按各自国度收集素材：斧头去尼福尔海姆攒回响换寒霜之焰，双刀去穆斯贝尔海姆打女武神拿材料，再到铁匠铺完成最后一级。"
+    },
+    {
+      "id": "collectibles",
+      "severity": "info",
+      "name": "收集品 · 通关后按区域指南扫尾",
+      "warning": "文物 45 件、奥丁渡鸦 51 只、巨人神坛 11 座、藏宝图挖掘点 12 处、游魂支线 5 条、龙 3 条等收集数量多，但都可通关后回头补，且地图大多有追踪器。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_24",
+        "ACHIEVEMENT_25",
+        "ACHIEVEMENT_33",
+        "ACHIEVEMENT_32",
+        "ACHIEVEMENT_31",
+        "ACHIEVEMENT_22"
+      ],
+      "action": "通关后按区域收集指南逐区清理，地图有追踪器的直接照标记走。巨人神坛不显示在追踪器上，需单独对照指南找齐 11 座。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 主线通关（简单或普通难度）",
+      "goal": "放心体验剧情，12 到 14 小时通关，沿途白送十多个剧情成就；遇到紫色宝箱和收集顺手拿，不必刻意找攻略。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 通关后自由探索收集",
+      "goal": "按区域收集指南扫尾：文物、渡鸦、巨人神坛、藏宝图、游魂与龙支线、护甲套装、1000 击杀；找齐 8 个语言密码箱开启两个挑战国度。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 两国度试炼与女武神收尾",
+      "goal": "完成穆斯贝尔海姆试炼与尼福尔海姆中央宝库，把两把武器升满，最后召唤并击败女武神女王，白金达成。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ACHIEVEMENT_ALL",
+      "phase": 3,
+      "category": "ending",
+      "note": "集齐其余全部成就后自动解锁的白金成就，通常在击败女武神女王那一步跳。"
+    },
+    {
+      "id": "ACHIEVEMENT_1",
+      "phase": 1,
+      "category": "story",
+      "note": "守住家园击退陌生人，完成第一主线任务『被标记之树』，剧情白送。"
+    },
+    {
+      "id": "ACHIEVEMENT_2",
+      "phase": 1,
+      "category": "story",
+      "note": "在女巫森林中存活，主线早期剧情白送。"
+    },
+    {
+      "id": "ACHIEVEMENT_3",
+      "phase": 1,
+      "category": "story",
+      "note": "让光精灵回家，完成阿尔夫海姆相关主线，剧情白送。"
+    },
+    {
+      "id": "ACHIEVEMENT_4",
+      "phase": 1,
+      "category": "boss",
+      "note": "击败山中巨龙，主线『山腹之中』BOSS 战剧情白送。"
+    },
+    {
+      "id": "ACHIEVEMENT_5",
+      "phase": 1,
+      "category": "boss",
+      "note": "击败马格尼与莫迪，主线『魔法凿子』BOSS 战剧情白送。"
+    },
+    {
+      "id": "ACHIEVEMENT_6",
+      "phase": 1,
+      "category": "story",
+      "note": "取回混沌之刃，主线『病痛』中拿到双刀并击退敌人时解锁。"
+    },
+    {
+      "id": "ACHIEVEMENT_7",
+      "phase": 1,
+      "category": "story",
+      "note": "治好阿特柔斯，完成主线『病痛』，剧情白送。"
+    },
+    {
+      "id": "ACHIEVEMENT_8",
+      "phase": 1,
+      "category": "story",
+      "note": "救出阿特柔斯，完成主线『重返顶峰』，剧情白送。"
+    },
+    {
+      "id": "ACHIEVEMENT_9",
+      "phase": 1,
+      "category": "story",
+      "note": "驾船驶出赫尔海姆，完成主线『逃离赫尔海姆』，剧情白送。"
+    },
+    {
+      "id": "ACHIEVEMENT_10",
+      "phase": 1,
+      "category": "boss",
+      "note": "击败巴德尔，主线『触及约顿海姆』BOSS 战剧情白送。"
+    },
+    {
+      "id": "ACHIEVEMENT_11",
+      "phase": 1,
+      "category": "ending",
+      "note": "撒下骨灰，完成最终主线『母亲的骨灰』即通关，剧情白送。"
+    },
+    {
+      "id": "ACHIEVEMENT_12",
+      "phase": 2,
+      "category": "normal",
+      "note": "探索九界湖的全部区域、驱散地图迷雾。按收集指南走遍湖上各岛会自动解锁。"
+    },
+    {
+      "id": "ACHIEVEMENT_13",
+      "phase": 2,
+      "category": "normal",
+      "note": "完整探索维瑟加德区域，需找齐该处的文物、传说标记、渡鸦等收集品，位于九界湖东北角。"
+    },
+    {
+      "id": "ACHIEVEMENT_14",
+      "phase": 2,
+      "category": "normal",
+      "note": "学会穆斯贝尔海姆和尼福尔海姆的语言，即找齐 8 个紫色语言密码箱，见下方决策点。",
+      "warning": true,
+      "checkpoint": "ciphers-realms"
+    },
+    {
+      "id": "ACHIEVEMENT_15",
+      "phase": 2,
+      "category": "normal",
+      "note": "升级任意一件盔甲。到布罗克或辛德里铁匠铺，先制作并装备盔甲，再在升级菜单升一次即可。"
+    },
+    {
+      "id": "ACHIEVEMENT_16",
+      "phase": 1,
+      "category": "story",
+      "note": "获得一颗符文攻击宝石，主线『通往山峰之路』中打开阿特柔斯指出的箱子时解锁。"
+    },
+    {
+      "id": "ACHIEVEMENT_17",
+      "phase": 2,
+      "category": "collectible",
+      "note": "完全升级生命值，需在诺恩宝箱里集齐 9 个伊登苹果。对照收集指南逐个开启诺恩宝箱。"
+    },
+    {
+      "id": "ACHIEVEMENT_18",
+      "phase": 2,
+      "category": "collectible",
+      "note": "完全升级怒气值，需集齐 9 个血蜜酒号角，同样藏在诺恩宝箱中，与生命升级共约 18 个宝箱。"
+    },
+    {
+      "id": "ACHIEVEMENT_19",
+      "phase": 2,
+      "category": "normal",
+      "note": "为阿特柔斯制作一套盔甲。到铁匠铺的阿特柔斯护甲菜单做任意一套即可，最便宜的约需 1 万银币。"
+    },
+    {
+      "id": "ACHIEVEMENT_20",
+      "phase": 2,
+      "category": "normal",
+      "note": "给盔甲镶嵌一个附魔。先升级盔甲或做自带附魔槽的高级盔甲，再在防具菜单把附魔装进槽里。"
+    },
+    {
+      "id": "ACHIEVEMENT_21",
+      "phase": 2,
+      "category": "grind",
+      "note": "击杀 1000 名敌人，白金途中通常自然达成。差一点就去穆斯贝尔海姆试炼的热身选项反复刷波次。"
+    },
+    {
+      "id": "ACHIEVEMENT_22",
+      "phase": 2,
+      "category": "collectible",
+      "note": "解放全部 3 条龙（法夫纳、雷金、奥特）。每条龙对应一条支线，摧毁三座龙祠后回去解开龙的锁链。"
+    },
+    {
+      "id": "ACHIEVEMENT_23",
+      "phase": 2,
+      "category": "collectible",
+      "note": "完成布罗克与辛德里的全部 5 条差事（含铁匠、家族生意等）。全部可在通关后完成，还能奖励两套高级护甲。"
+    },
+    {
+      "id": "ACHIEVEMENT_24",
+      "phase": 2,
+      "category": "collectible",
+      "note": "收集全部 45 件文物。地面闪光收集物，各区地图有追踪器，通关后按指南逐个找齐。"
+    },
+    {
+      "id": "ACHIEVEMENT_25",
+      "phase": 2,
+      "category": "collectible",
+      "note": "击杀全部 51 只奥丁渡鸦。绿色乌鸦藏得较隐蔽，靠近会有金属声，按区域指南逐只找。"
+    },
+    {
+      "id": "ACHIEVEMENT_26",
+      "phase": 2,
+      "category": "normal",
+      "note": "完全升级一个符文攻击。推荐升级剧情最早拿到的『赫尔之触』，总共约 5000 经验，在武器菜单里升两级即可。"
+    },
+    {
+      "id": "ACHIEVEMENT_27",
+      "phase": 3,
+      "category": "normal",
+      "note": "把利维坦之斧升到 6 级。最后一级需在尼福尔海姆中央密室拿寒霜之焰并兑换冰焰，见下方决策点。",
+      "warning": true,
+      "checkpoint": "weapon-upgrades"
+    },
+    {
+      "id": "ACHIEVEMENT_28",
+      "phase": 3,
+      "category": "normal",
+      "note": "把混沌之刃升到 5 级。最后一级需穆斯贝尔海姆女武神掉落的材料兑换混沌之焰，见下方决策点。",
+      "warning": true,
+      "checkpoint": "weapon-upgrades"
+    },
+    {
+      "id": "ACHIEVEMENT_29",
+      "phase": 2,
+      "category": "normal",
+      "note": "做出整套旅人护甲（胸、腕、腰三件）。材料由旅人敌人掉落，约击杀 4 到 5 个即可，漏掉的材料可在铁匠铺失物栏找回。"
+    },
+    {
+      "id": "ACHIEVEMENT_30",
+      "phase": 2,
+      "category": "normal",
+      "note": "做出整套古代护甲（胸、腕、腰三件）。材料由古代人掉落，约击杀 3 到 4 个即可。"
+    },
+    {
+      "id": "ACHIEVEMENT_31",
+      "phase": 2,
+      "category": "collectible",
+      "note": "协助全部 5 个游魂支线。其中『时间治愈一切』较隐蔽，需先读北里堡垒结尾的传说卷轴触发。"
+    },
+    {
+      "id": "ACHIEVEMENT_32",
+      "phase": 2,
+      "category": "collectible",
+      "note": "用藏宝图找到全部挖掘点，共 12 张藏宝图与挖掘点，对照指南逐个完成。"
+    },
+    {
+      "id": "ACHIEVEMENT_33",
+      "phase": 2,
+      "category": "collectible",
+      "note": "阅读全部 11 座巨人神坛。这类木门不在地图追踪器上显示，需单独对照指南找齐。"
+    },
+    {
+      "id": "ACHIEVEMENT_34",
+      "phase": 3,
+      "category": "boss",
+      "note": "完成穆斯贝尔海姆全部试炼。用 4 个密码开启国度后，前五个试炼各打普通与困难，击败女武神后打三个不可能难度拿钥匙，最后通关第六试炼，见下方决策点。",
+      "warning": true,
+      "checkpoint": "ciphers-realms"
+    },
+    {
+      "id": "ACHIEVEMENT_35",
+      "phase": 3,
+      "category": "collectible",
+      "note": "取得尼福尔海姆工坊中央密室的全部宝藏，累计约需 68500 迷雾回响，死亡会丢本次收益，见下方决策点。",
+      "warning": true,
+      "checkpoint": "niflheim-echoes"
+    },
+    {
+      "id": "ACHIEVEMENT_36",
+      "phase": 3,
+      "category": "boss",
+      "note": "击败全部 9 位女武神（含女王），需先收集 8 个头颅摆上王座召唤女王。全游戏最难 BOSS 战，降简单难度、满装备最后打，见下方决策点。",
+      "warning": true,
+      "checkpoint": "valkyrie-queen"
+    }
+  ]
+}

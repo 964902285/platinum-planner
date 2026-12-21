@@ -1,0 +1,835 @@
+{
+  "appid": "208650",
+  "name": "蝙蝠侠：阿卡姆骑士",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "80-120（本体主线约 20h + 全收集与二周目 + 37 个 DLC 成就，挑战关占比很大）",
+    "difficulty": 8,
+    "hasNewGamePlus": true,
+    "freeExplorationAfterEnding": true,
+    "source": "https://powerpyx.com/guides/batman-arkham-knight-trophy-guide.html",
+    "updatedAt": "2026-12-17",
+    "summary": "本作共 113 个成就，本体 76 个、DLC 37 个，是阿卡姆三部曲里成就最多、肝度最高的一款。好消息是本体几乎没有永久错过的成就：主线通关后有自由探索，收集、支线、杂项挑战都能回头补；坏消息是体量惊人——本体要打二周目 New Story+（「The Long Halloween」要求在新故事+里再打一次蝙蝠侠对稻草人），还要集齐 243 项谜语人挑战把谜语人关进 GCPD，再刷各角色的 AR 挑战星级。DLC 是重头戏：Season of Infamy 追加 12 个剧情成就，另有蝙蝠女、红头罩、哈莉等角色包和多种蝙蝠车包的 21／33 星挑战成就，全部装齐才能白金；其中蝙蝠女「A Matter of Family」DLC 的「Weird War Tales」是唯一标红的可错过项，必须在那段用黑客技术击败 15 名敌人的流程里当场完成。结局方面，完整启动 Knightfall Protocol 需要先达成 100% 完成度，务必把谜语人收集留到结局前清完。推荐路线：本体主线→自由探索清支线与收集→新故事+二周目→谜语人复仇→AR 挑战星级→逐一套 DLC。"
+  },
+  "checkpoints": [
+    {
+      "id": "two-playthroughs",
+      "severity": "info",
+      "name": "开坑规划 · New Story+ 二周目跑不掉",
+      "warning": "「The Long Halloween」要求在新故事+（New Story +）里再打一遍蝙蝠侠对稻草人；要拿全成就至少两遍主线。任意难度通关都会解锁二周目，难度不影响成就。",
+      "beforeAchievements": [
+        "EACID_MP_The_Long_Halloween",
+        "EACID_MP_Knightfall"
+      ],
+      "action": "首周目任选难度推主线、顺手做支线，通关后自由探索补收集；二周目开新故事+专门过主线拿「The Long Halloween」。装备与收集进度继承，不必重复刷。"
+    },
+    {
+      "id": "knightfall-100",
+      "severity": "critical",
+      "name": "结局 · Knightfall Protocol 前的 100% 门槛",
+      "warning": "「Knightfall」要在剧情结尾启动 Knightfall Protocol，而完整的协议要求游戏达成 100% 完成度——其中包含集齐全部谜语人收集品（243 项挑战）并把谜语人关进 GCPD。一旦推进到结局并触发协议，就失去在这座城市自由补收集的窗口。",
+      "beforeAchievements": [
+        "EACID_MP_Knightfall",
+        "EACID_RI_Riddle_Me_That"
+      ],
+      "action": "不要在还没清完谜语人收集时冲主线结尾。先在自由探索里把 315 件谜语人收集品（179 奖杯、40 谜题、6 炸弹暴徒、90 可破坏物）扫完、做完 10 项试炼、把谜语人关进 GCPD，确认地图完成度到 100%，再回头推进结局启动协议。"
+    },
+    {
+      "id": "riddler-trials",
+      "severity": "caution",
+      "name": "谜语人 · 10 项试炼按顺序 + 谜语人收集",
+      "warning": "「Riddle Me That」要求完成全部 243 项谜语人挑战并把谜语人收押，10 项试炼（传给第一把钥匙到「Nine Lives」）必须按顺序完成，且要先拿齐收集品才能把谜语人关进 GCPD。部分收集品要剧情后期道具（如冷凝炸弹）才能拿到。",
+      "beforeAchievements": [
+        "EACID_RI_The_Road_to_Hell",
+        "EACID_RI_Nine_Lives",
+        "EACID_RI_Riddle_Me_That"
+      ],
+      "action": "先通主线拿到全部道具再回来收集。街头审问绿色高亮的谜语人线人，把收集位置刷到地图；按试炼顺序逐个做完拿 10 把钥匙，最后凑齐 243 项挑战关押谜语人。冷凝炸弹在 Panessa Studios 出电梯房间自取，是部分奖杯必需。"
+    },
+    {
+      "id": "weird-war-tales",
+      "severity": "caution",
+      "name": "DLC 蝙蝠女 · Weird War Tales 一次性机会",
+      "warning": "「Weird War Tales」属于「A Matter of Family」蝙蝠女 DLC，要求在某段流程里用任意黑客手段击败 15 名敌人。这是全作少数几个错过就要重打 DLC 的成就，DLC 剧情段落过后回头补不到。",
+      "beforeAchievements": [
+        "EACID_DLCBatGirl_HackingThugDefeated"
+      ],
+      "action": "进蝙蝠女 DLC 前先存一份档。流程中遇到可黑客的敌人（如控制敌人互相攻击、引爆环境）时集中用黑客击杀，边打边数够 15 名；不够就重读 DLC 开头存档再刷一次。"
+    },
+    {
+      "id": "ar-star-grind",
+      "severity": "info",
+      "name": "AR 挑战星级 · 角色包与蝙蝠车包的重复劳动",
+      "warning": "大量 DLC 成就要求在 AR 挑战里拿 21 星或 33 星，且指定角色（罗宾、夜翼、猫女、亚扎瑞尔、蝙蝠女、红头罩、哈莉）或指定蝙蝠车（1960 电视版、1989 电影版、2008 暗黑骑士版、2016 蝙蝠侠大战超人版、原版阿卡姆）。这些不与主线冲突，但数量多、耗时，是清不清的差别。",
+      "beforeAchievements": [
+        "EACID_DLCRobin_The_Big_Leagues",
+        "EACID_DLCBmobBurton_Street_Demonz",
+        "EACID_OT_Absolution"
+      ],
+      "action": "把每个角色/蝙蝠车的 AR 挑战当成独立小目标，先冲到目标星数就换下一个，不必满星。缺哪个 DLC 角色或车就去商店把它领进游戏库；全部星级累计还会顺带解锁「Absolution」等总星数成就。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 本体主线",
+      "goal": "任选难度通一遍主线，自然解锁 19 个剧情成就与「Master of Fear」。支线任务随主线推进解锁，可边打边做。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 自由探索清支线与收集",
+      "goal": "通关后自由探索：做完 7 条 Most Wanted 支线、集齐 315 件谜语人收集品、完成 10 项试炼并关押谜语人，同时清掉滑翔、漂移、坦克等杂项挑战。结局前务必确认 100% 完成度。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · New Story+ 二周目",
+      "goal": "打一遍新故事+，拿到「The Long Halloween」。装备收集进度继承，专注主线即可。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · DLC 与 AR 挑战",
+      "goal": "逐套清理 37 个 DLC 成就：Season of Infamy 12 个剧情成就、各角色与蝙蝠车的 21/33 星 AR 挑战、蝙蝠女 DLC 的收集与黑客成就。蝙蝠女 DLC 进前先存档，别漏「Weird War Tales」。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "EACID_MP_A_Battle_Within",
+      "phase": 1,
+      "category": "story",
+      "note": "主线剧情成就，与内心挣扎的段落结束后自动解锁，流程必得。"
+    },
+    {
+      "id": "EACID_MP_A_Heart_Broken_in_Two",
+      "phase": 1,
+      "category": "story",
+      "note": "主线剧情成就，攻下秘密基地后自动解锁，流程必得。"
+    },
+    {
+      "id": "EACID_OT_Absolution",
+      "phase": 4,
+      "category": "grind",
+      "note": "在 AR 挑战里累计拿到 69 颗星，各角色与各蝙蝠车挑战的星星都算，随着其他星级成就一起刷自然到手。",
+      "warning": true,
+      "checkpoint": "ar-star-grind"
+    },
+    {
+      "id": "EACID_MW_Angel_in_the_Dark",
+      "phase": 2,
+      "category": "normal",
+      "note": "Most Wanted 支线「Heir to the Cowl」：找到屋顶上 4 个亚扎瑞尔燃烧蝙蝠标记并完成对应战斗试炼，主线后期才开放。"
+    },
+    {
+      "id": "EACID_MP_As_the_Crow_Flies",
+      "phase": 1,
+      "category": "story",
+      "note": "主线剧情成就，逃出 ACE 化工厂后自动解锁，流程必得。"
+    },
+    {
+      "id": "EACID_MP_Be_Not_Afraid",
+      "phase": 1,
+      "category": "story",
+      "note": "主线剧情成就，赢得哥谭之战后自动解锁，流程必得。"
+    },
+    {
+      "id": "EACID_MW_Beautiful_Boy",
+      "phase": 2,
+      "category": "normal",
+      "note": "支线「Own the Roads」相关，摧毁哥谭市第二座民兵武器库，按地图标记逐个拆除即可。"
+    },
+    {
+      "id": "EACID_OT_Black_and_White",
+      "phase": 2,
+      "category": "normal",
+      "note": "驾驶蝙蝠车从 8 个不同跳台各完成一次超过 100 米的跳跃。先在地图上标好 100 米参照点，某些跳台记录不准可多跳几次。"
+    },
+    {
+      "id": "EACID_MW_Blind_Love",
+      "phase": 2,
+      "category": "normal",
+      "note": "支线相关，摧毁哥谭市第三座民兵武器库，按地图标记拆除。"
+    },
+    {
+      "id": "EACID_OT_Blunt_Trauma",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成全部 22 种捕食者击倒。建议在主线教学关「Predator Fundamentals」里做绝大多数，天花板块倒去「Smash and Grab」挑战补；需先买 Grapple Takedown 技能。注意有记录漏洞，做了不跳就重做。",
+      "warning": true,
+      "checkpoint": "riddler-trials"
+    },
+    {
+      "id": "EACID_MP_Brothers_in_Arms",
+      "phase": 1,
+      "category": "story",
+      "note": "主线剧情成就，蝙蝠侠与罗宾双人组段落结束后自动解锁。"
+    },
+    {
+      "id": "EACID_MP_City_of_Fear",
+      "phase": 1,
+      "category": "story",
+      "note": "主线剧情成就，守住盟友要塞的战斗结束后自动解锁。"
+    },
+    {
+      "id": "EACID_MP_Cold_World",
+      "phase": 2,
+      "category": "normal",
+      "note": "摧毁哥谭市第一座民兵武器库，剧情早期会自动摧毁一处，其余按地图标记拆。"
+    },
+    {
+      "id": "EACID_MP_Creature_of_the_Night",
+      "phase": 1,
+      "category": "story",
+      "note": "主线剧情成就，获得城市自由行动能力后自动解锁，流程必得。"
+    },
+    {
+      "id": "EACID_OT_Cycle_of_Violence",
+      "phase": 2,
+      "category": "normal",
+      "note": "在自由连击（FreeFlow）战斗中使用 100 次快捷道具，流程中慢慢累积即可，不必刻意刷。"
+    },
+    {
+      "id": "EACID_MW_Dark_Allegiances",
+      "phase": 2,
+      "category": "normal",
+      "note": "Most Wanted 支线相关，抓捕稻草人的高级指挥官，随对应支线任务完成解锁。"
+    },
+    {
+      "id": "EACID_MP_Dark_Wings_Fly_Away_in_Fear",
+      "phase": 1,
+      "category": "story",
+      "note": "主线剧情成就，揭开 Cloudburst 真相的段落结束后自动解锁。"
+    },
+    {
+      "id": "EACID_MW_Days_of_Fire",
+      "phase": 2,
+      "category": "normal",
+      "note": "Most Wanted 支线「Gotham on Fire」：找到 3 个遭萤火虫袭击的消防站，用蝙蝠车追击直到燃料耗尽再弹射抓住他。"
+    },
+    {
+      "id": "EACID_OT_Dead_to_Rights",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Brutality 101」：在一次 FreeFlow 连击里做出 15 种不同战斗动作。先买齐解锁新招的技能，推荐在 AR 战斗挑战「Batman & Nightwing」里完成。"
+    },
+    {
+      "id": "EACID_OT_Death_and_Glory",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成 20 次恐惧击倒，主线潜行段落与挑战里自然累积。"
+    },
+    {
+      "id": "EACID_RI_Death_by_Design",
+      "phase": 2,
+      "category": "collectible",
+      "note": "谜语人第 7 项试炼，按顺序完成后拿到对应钥匙。10 项试炼须依次解锁，见下方决策点。",
+      "warning": true,
+      "checkpoint": "riddler-trials"
+    },
+    {
+      "id": "EACID_MW_Death_of_Innocents",
+      "phase": 2,
+      "category": "normal",
+      "note": "Most Wanted 支线「The Line of Duty」：找到并救出 15 名消防员，部分位置要主线后期才进得去，最后把队长带回 GCPD。"
+    },
+    {
+      "id": "EACID_MW_Double_Jeopardy",
+      "phase": 2,
+      "category": "normal",
+      "note": "剧情相关支线成就，与老对手正面对决的段落完成后解锁。"
+    },
+    {
+      "id": "EACID_OT_Dreamland",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Savage Metal」：不用 immobilizer 把 10 辆民兵运输车撞翻，驾驶蝙蝠车在街上找运输车逐个冲撞。"
+    },
+    {
+      "id": "EACID_MP_Fear_of_Faith",
+      "phase": 1,
+      "category": "story",
+      "note": "主线剧情成就，救出 ACE 化工厂工人后自动解锁。"
+    },
+    {
+      "id": "EACID_MP_Fear_of_Success",
+      "phase": 1,
+      "category": "story",
+      "note": "主线剧情成就，躲过稻草人的伏击后自动解锁，流程必得。"
+    },
+    {
+      "id": "EACID_OT_Fortunate_Son",
+      "phase": 4,
+      "category": "grind",
+      "note": "AR 挑战累计 46 颗星，随着各角色星级一起刷自然到手。",
+      "warning": true,
+      "checkpoint": "ar-star-grind"
+    },
+    {
+      "id": "EACID_MW_Gates_of_Gotham",
+      "phase": 2,
+      "category": "normal",
+      "note": "摧毁哥谭市全部民兵瞭望塔，属于 Deathstroke 支线链的一部分，按地图标记逐个拆。"
+    },
+    {
+      "id": "EACID_OT_Gotham_After_Midnight",
+      "phase": 2,
+      "category": "normal",
+      "note": "在离地不到 20 米的高度连续滑翔 400 米。从高处俯冲加速后贴地拉起滑翔，为保险可滑满 400 米。"
+    },
+    {
+      "id": "EACID_MW_Gotham_Underground",
+      "phase": 2,
+      "category": "normal",
+      "note": "Most Wanted 支线「Campaign for Disarmament」：拆除全部 14 个民兵爆炸物，用蝙蝠车绞盘上传病毒并抵御无人机，最后引爆。第一处剧情早期自动拆除。"
+    },
+    {
+      "id": "EACID_MW_Jekyll_and_Hyde",
+      "phase": 2,
+      "category": "normal",
+      "note": "Miagani 岛银行抢劫支线，阻止抢劫并把主谋关进 GCPD，随支线推进解锁。"
+    },
+    {
+      "id": "EACID_MP_Journey_into_Knight",
+      "phase": 1,
+      "category": "story",
+      "note": "主线开局成就，势均力敌的第一场战斗之后自动解锁，流程必得。"
+    },
+    {
+      "id": "EACID_MP_Judgement_Day",
+      "phase": 1,
+      "category": "story",
+      "note": "主线剧情成就，地下乱斗获胜后自动解锁。"
+    },
+    {
+      "id": "EACID_MP_Knightfall",
+      "phase": 1,
+      "category": "ending",
+      "note": "在剧情结尾启动 Knightfall Protocol。完整的协议要求 100% 完成度，务必先清完谜语人收集、确认地图完成度到 100% 再推结局。",
+      "warning": true,
+      "checkpoint": "knightfall-100"
+    },
+    {
+      "id": "EACID_RI_Lethal_Pursuits",
+      "phase": 2,
+      "category": "collectible",
+      "note": "谜语人第 9 项试炼，按顺序完成后拿到对应钥匙，见下方决策点。",
+      "warning": true,
+      "checkpoint": "riddler-trials"
+    },
+    {
+      "id": "EACID_MP_Living_Hell",
+      "phase": 1,
+      "category": "story",
+      "note": "主线剧情成就，审问民兵装甲车司机后自动解锁。"
+    },
+    {
+      "id": "EACID_MW_Manhunt",
+      "phase": 2,
+      "category": "normal",
+      "note": "Most Wanted 支线「The Perfect Crime」：扫描 6 具残缺尸体（部分要主线后期），追踪并抓住连环杀手 Pig 教授，关进 GCPD。"
+    },
+    {
+      "id": "EACID_MP_Master_of_Fear",
+      "phase": 1,
+      "category": "boss",
+      "note": "主线通关成就，蝙蝠侠对稻草人（Wayne vs Crane）获胜后自动解锁，流程必得。"
+    },
+    {
+      "id": "EACID_RI_Nine_Lives",
+      "phase": 2,
+      "category": "collectible",
+      "note": "谜语人最后一项（第 10）试炼，完成后拿到最后一把钥匙，是 10 项试炼的收尾。",
+      "warning": true,
+      "checkpoint": "riddler-trials"
+    },
+    {
+      "id": "EACID_MP_No_Mans_Land",
+      "phase": 1,
+      "category": "story",
+      "note": "主线剧情成就，恢复哥谭各岛桥梁供电后自动解锁。"
+    },
+    {
+      "id": "EACID_RI_Pieces_of_the_Puzzle",
+      "phase": 2,
+      "category": "collectible",
+      "note": "谜语人第 2 项试炼，按顺序完成后拿到对应钥匙，见下方决策点。",
+      "warning": true,
+      "checkpoint": "riddler-trials"
+    },
+    {
+      "id": "EACID_MW_Practice_Run",
+      "phase": 2,
+      "category": "normal",
+      "note": "摧毁哥谭市第四座民兵武器库，按地图标记拆除即可。"
+    },
+    {
+      "id": "EACID_RI_Riddle_Me_That",
+      "phase": 2,
+      "category": "collectible",
+      "note": "完成全部 243 项谜语人挑战、做完 10 项试炼并把谜语人关进 GCPD。需在结局前清完，见下方决策点。",
+      "warning": true,
+      "checkpoint": "knightfall-100"
+    },
+    {
+      "id": "EACID_RI_Riddler_on_the_Rampage",
+      "phase": 2,
+      "category": "collectible",
+      "note": "谜语人第 4 项试炼，按顺序完成后拿到对应钥匙，见下方决策点。",
+      "warning": true,
+      "checkpoint": "riddler-trials"
+    },
+    {
+      "id": "EACID_RI_Riddles_in_the_Dark",
+      "phase": 2,
+      "category": "collectible",
+      "note": "「The Cat and the Bat」，谜语人第 3 项试炼，按顺序完成后拿到对应钥匙。",
+      "warning": true,
+      "checkpoint": "riddler-trials"
+    },
+    {
+      "id": "EACID_OT_Rite_of_Passage",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Dirty Tricks」：驾驶蝙蝠车累计漂移 3 分钟。要先加速再漂移，原地打转不计数。"
+    },
+    {
+      "id": "EACID_MW_Scar_of_the_Bat",
+      "phase": 2,
+      "category": "normal",
+      "note": "Most Wanted 支线「Creature of the Night」：追踪并治愈人蝠，4 部分任务完成后把 Man-Bat 关进 GCPD。"
+    },
+    {
+      "id": "EACID_OT_Seduction_of_the_Gun",
+      "phase": 2,
+      "category": "normal",
+      "note": "用蝙蝠车火炮对轻型坦克打出 50 次暴击，坦克挑战或 AR 战斗里慢慢累积。"
+    },
+    {
+      "id": "EACID_OT_Sins_of_Youth",
+      "phase": 4,
+      "category": "grind",
+      "note": "AR 挑战累计 23 颗星，刷角色挑战时很快达到。",
+      "warning": true,
+      "checkpoint": "ar-star-grind"
+    },
+    {
+      "id": "EACID_MP_Strange_Deadfellows",
+      "phase": 1,
+      "category": "story",
+      "note": "主线剧情成就，部署 Cloudburst 反制措施后自动解锁。"
+    },
+    {
+      "id": "EACID_MW_Streets_of_Gotham",
+      "phase": 2,
+      "category": "normal",
+      "note": "摧毁全部 20 个民兵检查站，属于 Deathstroke 支线链，按地图标记逐个拆。"
+    },
+    {
+      "id": "EACID_RI_The_Burning_Question",
+      "phase": 2,
+      "category": "collectible",
+      "note": "谜语人第 5 项试炼，按顺序完成后拿到对应钥匙，见下方决策点。",
+      "warning": true,
+      "checkpoint": "riddler-trials"
+    },
+    {
+      "id": "EACID_MW_The_Cult",
+      "phase": 2,
+      "category": "normal",
+      "note": "救出祭品并把行刑者关进 GCPD，随对应支线任务完成解锁。"
+    },
+    {
+      "id": "EACID_MP_The_Frequency_of_Fear",
+      "phase": 1,
+      "category": "story",
+      "note": "主线剧情成就，扫描哥谭定位稻草人位置后自动解锁。"
+    },
+    {
+      "id": "EACID_MP_The_Long_Halloween",
+      "phase": 3,
+      "category": "ending",
+      "note": "在新故事+（New Story +）里再次击败稻草人（Wayne vs Crane）。必须打二周目，见下方决策点。",
+      "warning": true,
+      "checkpoint": "two-playthroughs"
+    },
+    {
+      "id": "EACID_RI_The_Primal_Riddle",
+      "phase": 2,
+      "category": "collectible",
+      "note": "谜语人第 6 项试炼，按顺序完成后拿到对应钥匙，见下方决策点。",
+      "warning": true,
+      "checkpoint": "riddler-trials"
+    },
+    {
+      "id": "EACID_OT_The_Real_Deal",
+      "phase": 2,
+      "category": "normal",
+      "note": "不用蝙蝠车击倒 20 辆行驶中的汽车，用蝙蝠侠的飞踢或抓钩在街上完成。"
+    },
+    {
+      "id": "EACID_RI_The_Riddle_Factory",
+      "phase": 2,
+      "category": "collectible",
+      "note": "谜语人第 8 项试炼，按顺序完成后拿到对应钥匙，见下方决策点。",
+      "warning": true,
+      "checkpoint": "riddler-trials"
+    },
+    {
+      "id": "EACID_RI_The_Riddle_Unanswered",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Point of Impact」：用火神炮连续 5 发命中且不中断、不受伤。推荐在 AR 挑战「One Man Army」里反复尝试，出现「5x Perfect Bonus」即达成。"
+    },
+    {
+      "id": "EACID_MW_The_Road_Home",
+      "phase": 2,
+      "category": "normal",
+      "note": "摧毁全部民兵装甲车（APC），属于 Deathstroke 支线链，按地图标记逐个处理。"
+    },
+    {
+      "id": "EACID_RI_The_Road_to_Hell",
+      "phase": 2,
+      "category": "collectible",
+      "note": "谜语人第 1 项试炼，完成后拿到第一把钥匙，10 项试炼的起点。",
+      "warning": true,
+      "checkpoint": "riddler-trials"
+    },
+    {
+      "id": "EACID_OT_The_Twilight_Kingdom",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Run Through the Jungle」：一次连续滑翔从三座主桥下穿过。需先推进主线让桥梁通电降下，从蝙蝠车弹射或高处跳下找准角度，穿第三座桥约 30 秒后解锁。"
+    },
+    {
+      "id": "EACID_MW_Touch_of_Death",
+      "phase": 2,
+      "category": "normal",
+      "note": "抓捕军火商并关进 GCPD，随对应支线任务完成解锁。"
+    },
+    {
+      "id": "EACID_MP_Trail_of_Fear",
+      "phase": 1,
+      "category": "normal",
+      "note": "把第一名超级反派关进 GCPD，剧情早期抓到第一个反派时自然解锁。"
+    },
+    {
+      "id": "EACID_MW_Two_Faces_of_Fear",
+      "phase": 2,
+      "category": "normal",
+      "note": "Bleake 岛银行抢劫支线，阻止抢劫即可，随支线推进解锁。"
+    },
+    {
+      "id": "EACID_MW_Two_Sides_of_the_Same_Coin",
+      "phase": 2,
+      "category": "normal",
+      "note": "Founders 岛银行抢劫支线，阻止抢劫即可，随支线推进解锁。"
+    },
+    {
+      "id": "EACID_OT_Unseen",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Choice of Weapons」：在一场坦克战里成功使用全部 5 种蝙蝠车武器。无人机病毒、电磁脉冲、导弹齐射要剧情后期才解锁，可在 AR 蝙蝠车战斗挑战里完成。"
+    },
+    {
+      "id": "EACID_MP_Who_Rules_The_Night",
+      "phase": 1,
+      "category": "boss",
+      "note": "主线最终 BOSS 成就，蝙蝠侠对阿卡姆骑士（Batman vs the Arkham Knight）获胜后自动解锁。"
+    },
+    {
+      "id": "EACID_MP_With_a_Vengeance",
+      "phase": 1,
+      "category": "story",
+      "note": "主线剧情成就，击退重装炮兵增援后自动解锁。"
+    },
+    {
+      "id": "EACID_DLCBatGirl_Colletable",
+      "phase": 4,
+      "category": "dlc",
+      "note": "蝙蝠女「A Matter of Family」DLC：打碎全部牙齿、气球和八音盒（共 30 件，全在室外）。用侦探模式找，蝙蝠镖打牙齿和气球，八音盒靠近触发，DLC 通关后自由探索可继续收集。"
+    },
+    {
+      "id": "EACID_DLCBatGirl_HostageMerryGoRound",
+      "phase": 4,
+      "category": "dlc",
+      "note": "蝙蝠女 DLC：在旋转木马处救出人质，随 DLC 剧情推进解锁。"
+    },
+    {
+      "id": "EACID_DLCBatGirl_HostageFerrisWheel",
+      "phase": 4,
+      "category": "dlc",
+      "note": "蝙蝠女 DLC：在摩天轮处救出人质，随 DLC 剧情推进解锁。"
+    },
+    {
+      "id": "EACID_DLCBatGirl_HostageGhostShip",
+      "phase": 4,
+      "category": "dlc",
+      "note": "蝙蝠女 DLC：在幽灵船处救出人质，随 DLC 剧情推进解锁。"
+    },
+    {
+      "id": "EACID_DLCBatGirl_JokerDefeated",
+      "phase": 4,
+      "category": "dlc",
+      "note": "蝙蝠女 DLC 剧情成就，救出父亲后自动解锁。"
+    },
+    {
+      "id": "EACID_DLCBatGirl_ScareHackThugDefeated",
+      "phase": 4,
+      "category": "dlc",
+      "note": "蝙蝠女 DLC：在一次恐惧效果持续时间内击败 4 名敌人，用蝙蝠女的恐惧技能集中控场完成。"
+    },
+    {
+      "id": "EACID_DLCBatGirl_HackingThugDefeated",
+      "phase": 4,
+      "category": "dlc",
+      "note": "蝙蝠女 DLC：用任意黑客手段击败 15 名敌人。这段流程过去就补不了，是唯一标红的可错过项，务必在 DLC 里当场数够，进 DLC 前先存档。",
+      "warning": true,
+      "checkpoint": "weird-war-tales"
+    },
+    {
+      "id": "EACID_DLCBatGirl_HiddenTapes",
+      "phase": 4,
+      "category": "dlc",
+      "note": "蝙蝠女 DLC：揭开公园的隐秘历史，完成 5 个未标记的谜题（前 4 个任意顺序，第 5 个需先完成前 4 个）。用远程黑客装置激活，DLC 通关后可继续做。"
+    },
+    {
+      "id": "EACID_DLCHarley_NightwingDefeated",
+      "phase": 4,
+      "category": "dlc",
+      "note": "哈莉·奎恩剧情包：救出朋友后自动解锁，DLC 剧情必得。"
+    },
+    {
+      "id": "EACID_DLCRedhood_BlackMaskDefeated",
+      "phase": 4,
+      "category": "dlc",
+      "note": "红头罩剧情包：瓦解该行动后自动解锁，DLC 剧情必得。"
+    },
+    {
+      "id": "EACID_DLCBmobBurton_Street_Demonz",
+      "phase": 4,
+      "category": "dlc",
+      "note": "用 1989 电影版蝙蝠车在 AR 挑战里拿到 33 颗星，需拥有对应蝙蝠车包。",
+      "warning": true,
+      "checkpoint": "ar-star-grind"
+    },
+    {
+      "id": "EACID_DLCBmobTumbler_Gangland_Express",
+      "phase": 4,
+      "category": "dlc",
+      "note": "用 2008 版 Tumbler 蝙蝠车在 AR 挑战里拿到 33 颗星，需拥有对应蝙蝠车包。",
+      "warning": true,
+      "checkpoint": "ar-star-grind"
+    },
+    {
+      "id": "EACID_DLCStoryGCPD_Rough_Justice",
+      "phase": 4,
+      "category": "dlc",
+      "note": "GCPD 围城剧情包：阻止企鹅人逃离 GCPD 后自动解锁，DLC 剧情必得。"
+    },
+    {
+      "id": "EACID_DLCBmobClassic_A_Cut_Above",
+      "phase": 4,
+      "category": "dlc",
+      "note": "「Joy Ride」：用 1960 年代电视剧版蝙蝠车在 AR 挑战里拿到 33 颗星，需拥有对应蝙蝠车包。",
+      "warning": true,
+      "checkpoint": "ar-star-grind"
+    },
+    {
+      "id": "EACID_DLCStoryCatwoman_Final_Jeopardy",
+      "phase": 4,
+      "category": "dlc",
+      "note": "猫女复仇剧情包：闯入谜语人秘密据点完成复仇后自动解锁。"
+    },
+    {
+      "id": "EACID_DLCStoryTwoFace_Succession_Plans",
+      "phase": 4,
+      "category": "dlc",
+      "note": "双面人剧情包：闯入 Hell's Gate 总部并抓住双面人后自动解锁。"
+    },
+    {
+      "id": "EACID_DLCBmobSnyder_The_Worlds_Finest",
+      "phase": 4,
+      "category": "dlc",
+      "note": "用 2016 蝙蝠侠大战超人版蝙蝠车在 AR 挑战里拿到 21 颗星，需拥有对应蝙蝠车包。",
+      "warning": true,
+      "checkpoint": "ar-star-grind"
+    },
+    {
+      "id": "EACID_DLCRobin_The_Big_Leagues",
+      "phase": 4,
+      "category": "dlc",
+      "note": "用罗宾在 AR 挑战里拿到 21 颗星，需拥有罗宾角色包。",
+      "warning": true,
+      "checkpoint": "ar-star-grind"
+    },
+    {
+      "id": "EACID_DLCNightwing_Acts_of_Violence",
+      "phase": 4,
+      "category": "dlc",
+      "note": "用夜翼在 AR 挑战里拿到 21 颗星，需拥有夜翼角色包。",
+      "warning": true,
+      "checkpoint": "ar-star-grind"
+    },
+    {
+      "id": "EACID_DLCCatwoman_Relentless",
+      "phase": 4,
+      "category": "dlc",
+      "note": "用猫女在 AR 挑战里拿到 21 颗星，需拥有猫女角色包。",
+      "warning": true,
+      "checkpoint": "ar-star-grind"
+    },
+    {
+      "id": "EACID_DLCAzrael_Shock_and_Awe",
+      "phase": 4,
+      "category": "dlc",
+      "note": "用亚扎瑞尔在 AR 挑战里拿到 21 颗星，需拥有对应角色包。",
+      "warning": true,
+      "checkpoint": "ar-star-grind"
+    },
+    {
+      "id": "EACID_DLCBatgirl_Motherlode",
+      "phase": 4,
+      "category": "dlc",
+      "note": "用蝙蝠女在 AR 挑战里拿到 21 颗星，需拥有对应角色包。",
+      "warning": true,
+      "checkpoint": "ar-star-grind"
+    },
+    {
+      "id": "EACID_DLCRedhood_Higher_Learning",
+      "phase": 4,
+      "category": "dlc",
+      "note": "用红头罩在 AR 挑战里拿到 21 颗星，需拥有对应角色包。",
+      "warning": true,
+      "checkpoint": "ar-star-grind"
+    },
+    {
+      "id": "EACID_DLCHarley_Vengeance_Unlimited",
+      "phase": 4,
+      "category": "dlc",
+      "note": "用哈莉·奎恩在 AR 挑战里拿到 21 颗星，需拥有对应角色包。",
+      "warning": true,
+      "checkpoint": "ar-star-grind"
+    },
+    {
+      "id": "EACID_DLCVillainRas_The_Demon_Lives_Again",
+      "phase": 4,
+      "category": "dlc",
+      "note": "Season of Infamy 拉斯·艾尔·古尔篇：追踪刺客的踪迹，随该 DLC 剧情推进解锁。"
+    },
+    {
+      "id": "EACID_DLCVillainRas_Daughter_Of_The_Demon",
+      "phase": 4,
+      "category": "dlc",
+      "note": "Season of Infamy 拉斯篇：发现拉萨路之池，随该 DLC 剧情推进解锁。"
+    },
+    {
+      "id": "EACID_DLCVillainRas_Ashes_To_Ashes",
+      "phase": 4,
+      "category": "dlc",
+      "note": "Season of Infamy 拉斯篇：终结刺客联盟的战争，该 DLC 剧情收尾成就。"
+    },
+    {
+      "id": "EACID_DLCVillainHatter_The_Scene_Of_The_Crime",
+      "phase": 4,
+      "category": "dlc",
+      "note": "Season of Infamy 疯帽匠篇：救出疯帽匠的第一名人质，随该 DLC 剧情推进解锁。"
+    },
+    {
+      "id": "EACID_DLCVillainHatter_Mind_Games",
+      "phase": 4,
+      "category": "dlc",
+      "note": "「Head Games」，Season of Infamy 疯帽匠篇：救出第二名人质，随该 DLC 剧情推进解锁。"
+    },
+    {
+      "id": "EACID_DLCVillainHatter_In_Storybook_Endings",
+      "phase": 4,
+      "category": "dlc",
+      "note": "Season of Infamy 疯帽匠篇：把疯帽匠关进 GCPD，该 DLC 剧情收尾成就。"
+    },
+    {
+      "id": "EACID_DLCVillainFreeze_Cold_Case",
+      "phase": 4,
+      "category": "dlc",
+      "note": "Season of Infamy 急冻人篇：审问民兵中尉，随该 DLC 剧情推进解锁。"
+    },
+    {
+      "id": "EACID_DLCVillainFreeze_Out_In_The_Cold",
+      "phase": 4,
+      "category": "dlc",
+      "note": "Season of Infamy 急冻人篇：追踪低温舱，随该 DLC 剧情推进解锁。"
+    },
+    {
+      "id": "EACID_DLCVillainFreeze_The_Resurrection_And_The_Life",
+      "phase": 4,
+      "category": "dlc",
+      "note": "Season of Infamy 急冻人篇：在民兵猛攻中存活，该 DLC 剧情收尾成就。"
+    },
+    {
+      "id": "EACID_DLCVillainCroc_The_Beast_Beneath",
+      "phase": 4,
+      "category": "dlc",
+      "note": "Season of Infamy 鳄鱼人篇：击败囚犯们，随该 DLC 剧情推进解锁。"
+    },
+    {
+      "id": "EACID_DLCVillainCroc_Breaking_The_Skin",
+      "phase": 4,
+      "category": "dlc",
+      "note": "Season of Infamy 鳄鱼人篇：进入高度戒备区，随该 DLC 剧情推进解锁。"
+    },
+    {
+      "id": "EACID_DLCVillainCroc_Evolution",
+      "phase": 4,
+      "category": "dlc",
+      "note": "Season of Infamy 鳄鱼人篇：把鳄鱼人关进 GCPD，该 DLC 剧情收尾成就。"
+    },
+    {
+      "id": "EACID_DLCBmobArkham_Life_After_Death",
+      "phase": 4,
+      "category": "dlc",
+      "note": "用原版阿卡姆蝙蝠车在 AR 挑战里拿到 21 颗星，需拥有对应蝙蝠车包。",
+      "warning": true,
+      "checkpoint": "ar-star-grind"
+    },
+    {
+      "id": "EACID_DLCWhat_the_Butler_Saw",
+      "phase": 4,
+      "category": "dlc",
+      "note": "犯罪斗士挑战包 #6：不用任何道具、不受伤，以蝙蝠侠完成韦恩庄园 AR 挑战，只能用基础连击。"
+    },
+    {
+      "id": "EACID_DLCSecrets_of_the_Batcave",
+      "phase": 4,
+      "category": "dlc",
+      "note": "犯罪斗士挑战包 #6：分别以蝙蝠侠和夜翼、只用重击（Beat Down）无伤完成蝙蝠洞 AR 挑战。"
+    },
+    {
+      "id": "EACID_DLCSilent_Night_Deadly_Night",
+      "phase": 4,
+      "category": "dlc",
+      "note": "犯罪斗士挑战包 #6：分别以蝙蝠侠和罗宾、只用击倒猛击（Knockout Smash）无伤完成寂静骑士 AR 挑战。"
+    },
+    {
+      "id": "EACID_DLCEternal",
+      "phase": 4,
+      "category": "dlc",
+      "note": "犯罪斗士挑战包 #6：以蝙蝠侠完成无尽骑士 AR 挑战，击倒 50 名敌人。"
+    },
+    {
+      "id": "EACID_DLCThe_Chill_in_the_Air",
+      "phase": 4,
+      "category": "dlc",
+      "note": "犯罪斗士挑战包 #6：分别以蝙蝠侠、罗宾、夜翼无伤完成犯罪巷 AR 挑战。"
+    },
+    {
+      "id": "EACID_DLCThe_Curtain_Falls",
+      "phase": 4,
+      "category": "dlc",
+      "note": "犯罪斗士挑战包 #6：以蝙蝠侠、罗宾、夜翼、猫女在君主剧院每一轮都打出完美 FreeFlow，四角色都要过一遍。"
+    },
+    {
+      "id": "EACID_DLCRequiem_for_a_Killer",
+      "phase": 4,
+      "category": "dlc",
+      "note": "犯罪斗士挑战包 #6：以蝙蝠侠在冰山酒廊 AR 挑战里击败一名老对手。"
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "ACRevelations_Ach_12",
+    "name": "The Early Years",
+    "desc": "Complete Desmond Sequence 1."
+  },
+  {
+    "id": "ACRevelations_Ach_13",
+    "name": "Best Served Cold",
+    "desc": "Complete DNA Sequence 1."
+  },
+  {
+    "id": "ACRevelations_Ach_14",
+    "name": "The Reluctant Assassin",
+    "desc": "Complete Desmond Sequence 2."
+  },
+  {
+    "id": "ACRevelations_Ach_15",
+    "name": "Istanbul and Constantinople",
+    "desc": "Complete DNA Sequence 2."
+  },
+  {
+    "id": "ACRevelations_Ach_16",
+    "name": "Escape To New York",
+    "desc": "Complete Desmond Sequence 3."
+  },
+  {
+    "id": "ACRevelations_Ach_17",
+    "name": "Seal the Deal",
+    "desc": "Complete DNA Sequence 3."
+  },
+  {
+    "id": "ACRevelations_Ach_18",
+    "name": "The Prince",
+    "desc": "Complete DNA Sequence 4."
+  },
+  {
+    "id": "ACRevelations_Ach_19",
+    "name": "The Plot Thickens",
+    "desc": "Complete DNA Sequence 5."
+  },
+  {
+    "id": "ACRevelations_Ach_20",
+    "name": "Successes and Failures",
+    "desc": "Complete DNA Sequence 6."
+  },
+  {
+    "id": "ACRevelations_Ach_21",
+    "name": "The Rotten Apple",
+    "desc": "Complete Desmond Sequence 4."
+  },
+  {
+    "id": "ACRevelations_Ach_22",
+    "name": "Old Boss, New Boss",
+    "desc": "Complete DNA Sequence 7."
+  },
+  {
+    "id": "ACRevelations_Ach_23",
+    "name": "Priorities",
+    "desc": "Complete DNA Sequence 8."
+  },
+  {
+    "id": "ACRevelations_Ach_24",
+    "name": "Are You Desmond Miles?",
+    "desc": "Complete Desmond Sequence 5."
+  },
+  {
+    "id": "ACRevelations_Ach_25",
+    "name": "Revelations",
+    "desc": "Complete DNA Sequence 9."
+  },
+  {
+    "id": "ACRevelations_Ach_26",
+    "name": "Fond Memories",
+    "desc": "Achieve 100% Synchronization in all Sequences."
+  },
+  {
+    "id": "ACRevelations_Ach_27",
+    "name": "Holy Wisdom",
+    "desc": "Complete the Hagia Sofia challenge level."
+  },
+  {
+    "id": "ACRevelations_Ach_28",
+    "name": "Capped",
+    "desc": "Collect all animus data fragments."
+  },
+  {
+    "id": "ACRevelations_Ach_30",
+    "name": "Pyromaniac",
+    "desc": "Complete all Bomb Missions."
+  },
+  {
+    "id": "ACRevelations_Ach_31",
+    "name": "Armchair General",
+    "desc": "Control all cities (except Rhodes) simultaneously in the Mediterranian Defense game."
+  },
+  {
+    "id": "ACRevelations_Ach_32",
+    "name": "Iron Curtain",
+    "desc": "Perform a perfect den defense without using the cannon."
+  },
+  {
+    "id": "ACRevelations_Ach_33",
+    "name": "Spider Assassin",
+    "desc": "Climb Hagia Sofia, from the ground to the pinnacle, in under 25 seconds."
+  },
+  {
+    "id": "ACRevelations_Ach_34",
+    "name": "A Friend Indeed",
+    "desc": "Complete all Faction Creed Challenges from a single faction."
+  },
+  {
+    "id": "ACRevelations_Ach_35",
+    "name": "Tax Evasion",
+    "desc": "Get your money back from a Templar tax collector."
+  },
+  {
+    "id": "ACRevelations_Ach_36",
+    "name": "The Mentor",
+    "desc": "Have seven trainees reach the rank of Master Assassin."
+  },
+  {
+    "id": "ACRevelations_Ach_37",
+    "name": "Lightning Strikes",
+    "desc": "Kill 5 guards in 5 seconds using only your hidden blades."
+  },
+  {
+    "id": "ACRevelations_Ach_38",
+    "name": "Overkiller",
+    "desc": "Assassinate 50 guards with the hidden blade."
+  },
+  {
+    "id": "ACRevelations_Ach_39",
+    "name": "Show-Off",
+    "desc": "Parachute onto a zipline."
+  },
+  {
+    "id": "ACRevelations_Ach_41",
+    "name": "Sage",
+    "desc": "Collect all available books."
+  },
+  {
+    "id": "ACRevelations_Ach_42",
+    "name": "Fast Fingers",
+    "desc": "Loot 50 dead guards with thief looting."
+  },
+  {
+    "id": "ACRevelations_Ach_43",
+    "name": "Mosh Pit",
+    "desc": "Have 10 guards poisoned at the same time."
+  },
+  {
+    "id": "ACRevelations_Ach_44",
+    "name": "Mouse Trap",
+    "desc": "Kill 5 guards with a scaffold after they have been stunned by caltrops."
+  },
+  {
+    "id": "ACRevelations_Ach_45",
+    "name": "Craft Maniac",
+    "desc": "Craft 30 bombs."
+  },
+  {
+    "id": "ACRevelations_Ach_46",
+    "name": "My Protégé",
+    "desc": "Have one trainee reach the rank of Master Assassin."
+  },
+  {
+    "id": "ACRevelations_Ach_47",
+    "name": "Almost flying",
+    "desc": "Parachute directly from the top of the Galata Tower to the golden horn."
+  },
+  {
+    "id": "ACRevelations_Ach_48",
+    "name": "Silent but deadly",
+    "desc": "Kill three guards simultaneously with only throwing knives."
+  },
+  {
+    "id": "ACRevelations_Ach_49",
+    "name": "I can see you",
+    "desc": "Kill 5 guards while under the cover of a smoke screen bomb."
+  },
+  {
+    "id": "ACRevelations_Ach_50",
+    "name": "Monster's dance",
+    "desc": "Have a guard incapacitate 3 civilians while he's poisoned."
+  },
+  {
+    "id": "ACRevelations_Ach_51",
+    "name": "Bully",
+    "desc": "Find and beat up Duccio."
+  },
+  {
+    "id": "ACRevelations_Ach_52",
+    "name": "Part of the Creed",
+    "desc": "Take the induction leap of faith"
+  },
+  {
+    "id": "ACRevelations_Ach_53",
+    "name": "Jump they say",
+    "desc": "Reach the Animus memo"
+  },
+  {
+    "id": "ACRevelations_Ach_54",
+    "name": "Enter the Animus",
+    "desc": "Enter the Animus simulation"
+  },
+  {
+    "id": "ACRevelations_Ach_55",
+    "name": "Meet your maker",
+    "desc": "Finish memory five"
+  },
+  {
+    "id": "ACRevelations_Ach_56",
+    "name": "The Loop",
+    "desc": "Experience the loop"
+  },
+  {
+    "id": "ACRevelations_Ach_57",
+    "name": "Find all Pieces",
+    "desc": "Find all of the decipher fragments"
+  },
+  {
+    "id": "ACRevelations_Ach_58",
+    "name": "Breaking the Loop",
+    "desc": "Break the loop, escape the cycle"
+  },
+  {
+    "id": "ACRevelations_Ach_59",
+    "name": "Save yourself",
+    "desc": "Land on a block after falling more than 25 meters"
+  },
+  {
+    "id": "ACRevelations_Ach_60",
+    "name": "Impress Warren Vidic",
+    "desc": "Complete the Animus testing sequence without failing"
+  },
+  {
+    "id": "ACRevelations_Ach_61",
+    "name": "Cross Styx without dying",
+    "desc": "Make it across the river Styx without failing"
+  }
+]

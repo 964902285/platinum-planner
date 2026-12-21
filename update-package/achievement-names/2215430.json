@@ -1,0 +1,387 @@
+[
+  {
+    "id": "livinglegend",
+    "name": "传奇重生",
+    "desc": "获得所有主游戏成就。"
+  },
+  {
+    "id": "_autoGenTrophy_0001",
+    "name": "山雨欲来",
+    "desc": "取回境井家传太刀。"
+  },
+  {
+    "id": "_autoGenTrophy_0002",
+    "name": "无可挽回",
+    "desc": "为帮助新朋友而背弃信条。"
+  },
+  {
+    "id": "_autoGenTrophy_0003",
+    "name": "群狼之友",
+    "desc": "找斗笠帮浪人帮忙。"
+  },
+  {
+    "id": "_autoGenTrophy_0004",
+    "name": "添柴生火",
+    "desc": "将隆从蒙古人手中解救出来。"
+  },
+  {
+    "id": "_autoGenTrophy_0005",
+    "name": "家人团聚",
+    "desc": "将志村大人从汗王的掌控中解救出来。"
+  },
+  {
+    "id": "_autoGenTrophy_0006",
+    "name": "民众的领袖",
+    "desc": "召集遣川的平民。"
+  },
+  {
+    "id": "_autoGenTrophy_0007",
+    "name": "天赋之权",
+    "desc": "取回父亲的铠甲。"
+  },
+  {
+    "id": "_autoGenTrophy_0008",
+    "name": "余烬将熄",
+    "desc": "大义灭友，将叛徒斩尽杀绝。"
+  },
+  {
+    "id": "_autoGenTrophy_0009",
+    "name": "战鬼",
+    "desc": "接受自己的新身份。"
+  },
+  {
+    "id": "_autoGenTrophy_0010",
+    "name": "放逐之盟",
+    "desc": "在北方的冰天雪地与盟友重新会合。"
+  },
+  {
+    "id": "_autoGenTrophy_0011",
+    "name": "统治终结",
+    "desc": "与汗王对峙。"
+  },
+  {
+    "id": "_autoGenTrophy_0012",
+    "name": "物哀",
+    "desc": "放下过去，接受新职责的重担。"
+  },
+  {
+    "id": "_autoGenTrophy_0013",
+    "name": "勇猛僧兵",
+    "desc": "完成所有典雄的故事。"
+  },
+  {
+    "id": "_autoGenTrophy_0014",
+    "name": "复仇武者",
+    "desc": "完成所有政子的故事。"
+  },
+  {
+    "id": "_autoGenTrophy_0015",
+    "name": "不屈弓手",
+    "desc": "完成所有石川的故事。"
+  },
+  {
+    "id": "_autoGenTrophy_0016",
+    "name": "执着盗贼",
+    "desc": "完成所有结奈的故事。"
+  },
+  {
+    "id": "_autoGenTrophy_0017",
+    "name": "传说的讲述者",
+    "desc": "完成所有传说故事。"
+  },
+  {
+    "id": "_autoGenTrophy_0018",
+    "name": "拔刀相助",
+    "desc": "完成所有对马故事。"
+  },
+  {
+    "id": "_autoGenTrophy_0019",
+    "name": "刀光剑影",
+    "desc": "以完美招架后的反击击败 20 个敌人。"
+  },
+  {
+    "id": "_autoGenTrophy_0020",
+    "name": "目击者死",
+    "desc": "用弓箭射中一个正恐慌逃窜的敌人。"
+  },
+  {
+    "id": "_autoGenTrophy_0021",
+    "name": "尽在指掌",
+    "desc": "在一次对峙中击败最多数量的敌人。"
+  },
+  {
+    "id": "_autoGenTrophy_0022",
+    "name": "战鬼上阵",
+    "desc": "成功使敌人失衡 50 次。"
+  },
+  {
+    "id": "_autoGenTrophy_0023",
+    "name": "一山不容二虎",
+    "desc": "在所有决斗中获胜。"
+  },
+  {
+    "id": "_autoGenTrophy_0024",
+    "name": "一落千丈",
+    "desc": "让敌人从高处边缘落下后因坠落伤害而死。"
+  },
+  {
+    "id": "_autoGenTrophy_0025",
+    "name": "阴魂不散",
+    "desc": "使用战鬼架势击杀 20 个敌人。"
+  },
+  {
+    "id": "_autoGenTrophy_0026",
+    "name": "传奇战鬼",
+    "desc": "书写你的传奇，赢得 “对马岛战鬼”这一称号。"
+  },
+  {
+    "id": "_autoGenTrophy_0027",
+    "name": "悟性上佳",
+    "desc": "习得磐石、流水、疾风和皎月架势。"
+  },
+  {
+    "id": "_autoGenTrophy_0028",
+    "name": "浑身解数",
+    "desc": "获得所有战鬼兵器投掷技能。"
+  },
+  {
+    "id": "_autoGenTrophy_0029",
+    "name": "完美风暴",
+    "desc": "将刀升至顶级。"
+  },
+  {
+    "id": "_autoGenTrophy_0030",
+    "name": "如有神助",
+    "desc": "在所有 6 个栏位中装备符咒。"
+  },
+  {
+    "id": "_autoGenTrophy_0031",
+    "name": "馈赠",
+    "desc": "收集 10 份礼物。"
+  },
+  {
+    "id": "_autoGenTrophy_0032",
+    "name": "丰神俊朗",
+    "desc": "获得 30 个装饰用具"
+  },
+  {
+    "id": "_autoGenTrophy_0033",
+    "name": "照亮前路",
+    "desc": "重新点亮对马岛上的所有灯塔。"
+  },
+  {
+    "id": "_autoGenTrophy_0034",
+    "name": "贼窝",
+    "desc": "发现卯麦湾。"
+  },
+  {
+    "id": "_autoGenTrophy_0035",
+    "name": "神明的恩惠",
+    "desc": "找到并参拜对马岛上的所有神道神社。"
+  },
+  {
+    "id": "_autoGenTrophy_0036",
+    "name": "致敬无形者",
+    "desc": "向 10 个对马的隐藏神龛鞠躬参拜。"
+  },
+  {
+    "id": "_autoGenTrophy_0037",
+    "name": "失物招领",
+    "desc": "找到一个荣誉之柱并收集其刀具。"
+  },
+  {
+    "id": "_autoGenTrophy_0038",
+    "name": "黑白大师",
+    "desc": "从黑色染料商人和白色染料商人处购买一件物品。"
+  },
+  {
+    "id": "_autoGenTrophy_0039",
+    "name": "Cooper家族扮演者",
+    "desc": "装扮成一位传奇盗贼。"
+  },
+  {
+    "id": "_autoGenTrophy_0040",
+    "name": "铁匠铺的挽歌",
+    "desc": "在朋友的墓前演奏“风暴挽歌”。"
+  },
+  {
+    "id": "_autoGenTrophy_0041",
+    "name": "片刻永恒",
+    "desc": "在照相模式中对一个场景进行个性化调整。"
+  },
+  {
+    "id": "_autoGenTrophy_0042",
+    "name": "手不释卷",
+    "desc": "收集 20 份记录。"
+  },
+  {
+    "id": "_autoGenTrophy_0043",
+    "name": "知己知彼",
+    "desc": "收集 20 个蒙古珍宝。"
+  },
+  {
+    "id": "_autoGenTrophy_0044",
+    "name": "心神合一",
+    "desc": "完成所有温泉、俳句、稻荷神社和竹场。"
+  },
+  {
+    "id": "_autoGenTrophy_0045",
+    "name": "民众的英雄",
+    "desc": "在严原解放 12 个被占领的区域。"
+  },
+  {
+    "id": "_autoGenTrophy_0046",
+    "name": "夺岛之战……",
+    "desc": "在严原解放所有被占领的区域。"
+  },
+  {
+    "id": "_autoGenTrophy_0047",
+    "name": "谢天谢地",
+    "desc": "在丰玉解放 8 个被占领的区域。"
+  },
+  {
+    "id": "_autoGenTrophy_0048",
+    "name": "保卫圣地……",
+    "desc": "在丰玉解放所有被占领的区域。"
+  },
+  {
+    "id": "_autoGenTrophy_0049",
+    "name": "大肆驱逐",
+    "desc": "在上县解放 7 个被占领的区域。"
+  },
+  {
+    "id": "_autoGenTrophy_0050",
+    "name": "新避风港",
+    "desc": "在上县解放所有被占领的区域。"
+  },
+  {
+    "id": "_autoGenTrophy_0051",
+    "name": "解放众生",
+    "desc": "解放整个对马岛。"
+  },
+  {
+    "id": "_autoGenTrophy_0052",
+    "name": "超凡脱俗",
+    "desc": "完成突袭的所有 3 个章节"
+  },
+  {
+    "id": "_autoGenTrophy_0053",
+    "name": "终极武者",
+    "desc": "所有角色达到 20 级"
+  },
+  {
+    "id": "_autoGenTrophy_0054",
+    "name": "百里挑一",
+    "desc": "在黄金难度的生存模式下完成最终波次。"
+  },
+  {
+    "id": "_autoGenTrophy_0055",
+    "name": "良好开端",
+    "desc": "完成一个奇谈模式故事。"
+  },
+  {
+    "id": "_autoGenTrophy_0056",
+    "name": "了如指掌",
+    "desc": "以单一难度完成所有奇谈模式故事。"
+  },
+  {
+    "id": "_autoGenTrophy_0057",
+    "name": "自我实现",
+    "desc": "任何一个角色达到 20 级。"
+  },
+  {
+    "id": "_autoGenTrophy_0058",
+    "name": "盛大开幕",
+    "desc": "在新游戏+中，从哑人阿陌处购买物品。"
+  },
+  {
+    "id": "_autoGenTrophy_0059",
+    "name": "万世传奇",
+    "desc": "在新游戏+中完成仁的旅途。"
+  },
+  {
+    "id": "_autoGenTrophy_0060",
+    "name": "走出过去",
+    "desc": "撑过苍鹰的药效，向新朋友告别。"
+  },
+  {
+    "id": "_autoGenTrophy_0061",
+    "name": "流寇之友",
+    "desc": "完成全部壹岐岛的故事。"
+  },
+  {
+    "id": "_autoGenTrophy_0062",
+    "name": "众生之福",
+    "desc": "在壹岐岛上书写你的传奇可获得将功赎罪称号。"
+  },
+  {
+    "id": "_autoGenTrophy_0063",
+    "name": "屠夫救赎",
+    "desc": "击败苍鹰，将入侵者赶出蒙古占地，解放壹岐岛。"
+  },
+  {
+    "id": "_autoGenTrophy_0064",
+    "name": "昔日宝藏",
+    "desc": "完成壹岐岛全部传说故事。"
+  },
+  {
+    "id": "_autoGenTrophy_0065",
+    "name": "一正挽歌",
+    "desc": "完成全部关于父亲的回忆。"
+  },
+  {
+    "id": "_autoGenTrophy_0066",
+    "name": "公序良俗",
+    "desc": "发现并完成壹岐岛上全部未被记载的故事。"
+  },
+  {
+    "id": "_autoGenTrophy_0067",
+    "name": "猴子学样",
+    "desc": "猿岩显猴灵。"
+  },
+  {
+    "id": "_autoGenTrophy_0068",
+    "name": "石川高徒",
+    "desc": "全部箭术挑战达到青铜或更高级别。"
+  },
+  {
+    "id": "_autoGenTrophy_0069",
+    "name": "千代子之歌",
+    "desc": "完成全部动物圣所。"
+  },
+  {
+    "id": "_autoGenTrophy_0070",
+    "name": "木屑零落",
+    "desc": "完成暗湾比武大会全部木剑对决。"
+  },
+  {
+    "id": "_autoGenTrophy_0071",
+    "name": "全能勇士",
+    "desc": "完成壹岐岛上的全部俳句、温泉、神道神社和击竹。"
+  },
+  {
+    "id": "_autoGenTrophy_0072",
+    "name": "双手沾血",
+    "desc": "从猩红染料商人处购买一件物品并为你的境井马铠获取一种染料。"
+  },
+  {
+    "id": "_autoGenTrophy_0073",
+    "name": "荣耀连结",
+    "desc": "绑定一件用具至一种职业。"
+  },
+  {
+    "id": "_autoGenTrophy_0074",
+    "name": "神明斗士",
+    "desc": "获得一场奇谈对决比赛的胜利。"
+  },
+  {
+    "id": "_autoGenTrophy_0075",
+    "name": "诅咒消失",
+    "desc": "净化一件被诅咒的用具。"
+  },
+  {
+    "id": "_autoGenTrophy_0076",
+    "name": "痛苦阻塞",
+    "desc": "在一次对决比赛中召唤五个魅影。"
+  }
+]

@@ -1,0 +1,525 @@
+{
+  "appid": "200260",
+  "name": "蝙蝠侠：阿卡姆之城 年度版",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "60-90（本体主线约 15h，全收集与二周目挑战、谜语人复仇 720 枚奖牌才是真正的大头）",
+    "difficulty": 8,
+    "hasNewGamePlus": true,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=2772379636",
+    "updatedAt": "2026-12-17",
+    "summary": "本作通关后可自由探索，本体剧情与收集基本不怕漏，真正的门槛在后面：一是必须打二周目（New Game Plus），「Nightly」和「Perfect Knight - Day 2」都要求通关 NG+；二是谜语人复仇挑战要拿满蝙蝠侠、猫女、罗宾、夜翼四名角色的 700 多枚奖牌，这是全成就最肝、最难的部分，手生的话上百小时也正常。最容易翻车的有两处：日历人的「Storyteller」要在 12 个指定美国节日各聊一次，老老实实等要一整年，直接离线改系统日期约半小时就能做完（见下方决策点）；哈莉·奎恩复仇 DLC 是线性流程，「Party's Over」的 30 个气球一旦漏掉即使重开也不再刷新，「Snap To It」的闪光雷数量有限，都必须在同一次流程里处理干净，错过只能重打 DLC。总体按「主线→通关后自由探索补收集→二周目 NG+→四角色挑战→DLC」五步走最稳。"
+  },
+  "checkpoints": [
+    {
+      "id": "two-playthroughs",
+      "severity": "info",
+      "name": "开坑规划 · 二周目 NG+ 不可避免",
+      "warning": "「Twice Nightly」明确要求完成 New Game Plus，「Perfect Knight - Day 2」更要求二周目里再做一遍全部支线。想一周目白金的念头可以放弃了，本作至少两遍主线。",
+      "beforeAchievements": [
+        "NEW_ACHIEVEMENT_2_9",
+        "NEW_ACHIEVEMENT_2_17"
+      ],
+      "action": "首周目任选普通或困难难度通关即可解锁 NG+，边打边把支线和谜语人收集做了；二周目敌人更强、没有反击提示，但装备技能全继承，专心过主线与 12 条支线。收集品与挑战进度会继承，不必重拿。"
+    },
+    {
+      "id": "calendar-man",
+      "severity": "caution",
+      "name": "日历人 · 12 个节日别硬等一整年",
+      "warning": "「Storyteller」要在所罗门·韦恩法院地下囚室，跟日历人在 12 个指定美国节日各对话一次：元旦、情人节、圣帕特里克节、愚人节、母亲节（5 月第 2 个周日）、父亲节（6 月第 3 个周日）、独立日、圣罗克节（8 月 16 日）、劳动节（9 月第 1 个周一）、万圣节、感恩节（11 月第 4 个周四）、圣诞节。按真实日期等要横跨一年。",
+      "beforeAchievements": [
+        "NEW_ACHIEVEMENT_2_12"
+      ],
+      "action": "离线改系统日期最快：对话一次→出法院存档→改到下一个节日→再进去对话，约半小时做完 12 次，成功后囚室门外墙上的挂历会把对应月份划掉。母亲节、父亲节、劳动节、感恩节按当年日历算准具体日子；改完日期若没刷新，退出法院重进一次。此项通关后也能回来补，不必卡在首周目。"
+    },
+    {
+      "id": "harley-dlc-missable",
+      "severity": "caution",
+      "name": "哈莉·奎恩复仇 DLC · 线性流程的三处一次性机会",
+      "warning": "这段 DLC 是线性的，打过去就回不了头。「Party's Over」的 30 个哈莉气球打破后即使重开存档也不会再出现，必须一次流程里全打掉（罗宾负责开头 6 个和结尾 5 个，蝙蝠侠负责城外 12 个和钢厂 7 个）；「Snap To It」的闪光雷在一次战斗里数量有限、过了场景才补充；「Bomb Squad」要求在 3 分钟内拆完所有炸弹。",
+      "beforeAchievements": [
+        "NEW_ACHIEVEMENT_3_5",
+        "NEW_ACHIEVEMENT_3_2",
+        "NEW_ACHIEVEMENT_3_3"
+      ],
+      "action": "进 DLC 前先存一份档。气球照攻略逐个区域清空、别急着推主线；闪光雷那场把「徒手敌人／武装敌人／环境物体／泰坦」四类目标各留一个，用完再补；拆弹关一次到位，超时就重读 DLC 开头的存档再来。漏了只能从头再打一遍 DLC。"
+    },
+    {
+      "id": "riddler-collectibles",
+      "severity": "caution",
+      "name": "谜语人收集 · 数量大但通关后可回头补",
+      "warning": "蝙蝠侠有 400 多个谜语人收集品，猫女另有 40 个谜题网格，六个人质解救成就和「Genius」也绑在这一套里。它们不会永久错过，主线通关后能自由探索慢慢扫，但纯靠肉眼找极其耗时。",
+      "beforeAchievements": [
+        "NEW_ACHIEVEMENT_1_28",
+        "NEW_ACHIEVEMENT_2_1",
+        "NEW_ACHIEVEMENT_2_18"
+      ],
+      "action": "按 X 开侦测模式，拷问街上的谜语人叛徒（绿色高亮）把收集位置刷到地图上，再破解屋顶监视器补全。收集品进度会继承到 NG+，首周目不必赶，通关后照地图逐个清即可。"
+    },
+    {
+      "id": "challenge-medals",
+      "severity": "info",
+      "name": "奖牌挑战 · 全角色 700 多枚是白金真正的硬骨头",
+      "warning": "谜语人复仇要求蝙蝠侠拿满 72 枚地图奖牌和 108 枚战役奖牌，猫女、罗宾、夜翼各有对应的 72／108 或 78／114 枚。四名角色合计数百枚奖牌，战斗与潜行挑战难度高，是全成就最费时也最考验操作的部分。",
+      "beforeAchievements": [
+        "NEW_ACHIEVEMENT_2_4",
+        "NEW_ACHIEVEMENT_2_7",
+        "NEW_ACHIEVEMENT_2_22",
+        "NEW_ACHIEVEMENT_2_27"
+      ],
+      "action": "先过一遍主线、把技能和道具买齐，再刷挑战。每项奖牌按铜→银→金分档解锁，优先把单个关卡打到金牌再换下一个；连击类成就可以在人数多、空间大的关卡里练。刷不动就换角色缓一缓，进度会保存，不必一次打完。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 首周目主线与支线",
+      "goal": "任选普通或困难难度通关主线，顺手做 12 条支线。剧情成就与大部分人物装备在此自然到手，支线会随主线推进逐步解锁，不必强求一次做完。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 通关后自由探索补漏",
+      "goal": "自由探索扫谜语人收集、救六个人质、完成 AR 特训，并做日历人「Storyteller」（改系统日期）与祭奠「Pay Your Respects」等一次性互动。收集与支线进度会继承到二周目。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 二周目 NG+ 与挑战奖牌",
+      "goal": "打穿 New Game Plus 解锁「Twice Nightly」，并按二周目支线完成「Perfect Knight - Day 2」。同时开始刷四名角色的谜语人复仇奖牌，这是最耗时的部分。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · DLC 收尾",
+      "goal": "猫女、罗宾、夜翼bundle 的剧情与挑战成就，以及线性的哈莉·奎恩复仇 DLC。进哈莉 DLC 前先存档，气球、闪光雷、拆弹三处一次性机会按下方决策点处理。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "NEW_ACHIEVEMENT_1_0",
+      "phase": 1,
+      "category": "story",
+      "note": "开局剧情成就，成为蝙蝠侠后自动解锁，流程必得。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_1",
+      "phase": 1,
+      "category": "story",
+      "note": "主线开场救下被二面人挟持的猫女，剧情必得。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_2",
+      "phase": 1,
+      "category": "story",
+      "note": "主线救治被押的医疗志愿者，剧情必得。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_3",
+      "phase": 1,
+      "category": "story",
+      "note": "主线潜入行动，找到唯一入口后剧情必得。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_4",
+      "phase": 1,
+      "category": "story",
+      "note": "主线中解决老虎部队的武装暴徒，剧情推进到对应节点自动解锁。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_5",
+      "phase": 1,
+      "category": "story",
+      "note": "主线剧情成就，清除干扰、恢复通讯后自动解锁。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_6",
+      "phase": 1,
+      "category": "story",
+      "note": "主线竞技场（Gladiator）战斗坚持到最后一人，剧情必得。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_7",
+      "phase": 1,
+      "category": "story",
+      "note": "主线击败不可阻挡的巨人敌人，剧情必得。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_8",
+      "phase": 1,
+      "category": "story",
+      "note": "主线结局揭晓阿卡姆之城秘密，剧情必得。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_9",
+      "phase": 1,
+      "category": "story",
+      "note": "主线剧情成就，剧情推进到对应节点自动解锁。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_10",
+      "phase": 1,
+      "category": "story",
+      "note": "主线剧情成就，完成对应的躲猫猫式追踪段落即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_11",
+      "phase": 1,
+      "category": "story",
+      "note": "主线剧情成就，生存战斗段落结束后自动解锁。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_12",
+      "phase": 1,
+      "category": "story",
+      "note": "主线剧情成就，从高处坠落的段落结束后自动解锁。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_13",
+      "phase": 1,
+      "category": "story",
+      "note": "主线剧情成就，舞台剧相关段落结束后自动解锁。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_15",
+      "phase": 1,
+      "category": "normal",
+      "note": "支线任务，追踪并阻止签约杀手（Contract 任务），在城内接到电话后按指引完成即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_16",
+      "phase": 1,
+      "category": "normal",
+      "note": "支线任务，追查连环杀手并了结案件，按电话任务指引推进。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_17",
+      "phase": 1,
+      "category": "normal",
+      "note": "支线任务，找出神秘的跟踪者，随主线推进会接到对应任务。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_19",
+      "phase": 1,
+      "category": "normal",
+      "note": "剧情相关成就，摧毁对应目标后自动解锁。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_21",
+      "phase": 1,
+      "category": "normal",
+      "note": "支线任务，阻止电话亭杀手，接任务后按指引赶到现场完成。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_22",
+      "phase": 1,
+      "category": "story",
+      "note": "主线「茶话会」段落，剧情推进到对应节点自动解锁，流程必得。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_23",
+      "phase": 1,
+      "category": "normal",
+      "note": "支线任务，促成分离夫妻团聚。打败急冻人后接任务，需从海上进入房间。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_24",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成全部 AR 增强现实特训。初级简单，高级要按住俯冲加速、松开后调整方向维持滑翔，多练几次约半小时可过。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_25",
+      "phase": 2,
+      "category": "collectible",
+      "note": "收集齐蝙蝠侠全部装备与技能升级。游戏后期在钢厂可找到被小丑绑住的哈莉，对话领取冰爆手雷支线，乘货运电梯下去打败敌人后在房间里拿到最后一件。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_26",
+      "phase": 1,
+      "category": "normal",
+      "note": "支线任务，制止城中暴徒、解救政治犯。满城巡逻时听到暴徒威胁言语即可触发。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_27",
+      "phase": 2,
+      "category": "collectible",
+      "note": "解开第一个谜语人谜题，收集类成就的入门，通关后自由探索时顺手完成。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_28",
+      "phase": 2,
+      "category": "collectible",
+      "note": "救出被谜语人扣押的第一个人质。六个解救成就依次解锁，拷问叛徒拿到位置后逐个去救。",
+      "warning": true,
+      "checkpoint": "riddler-collectibles"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_29",
+      "phase": 2,
+      "category": "collectible",
+      "note": "救出谜语人的第二个人质，与第一个人质成就共用同一套收集流程。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_30",
+      "phase": 2,
+      "category": "collectible",
+      "note": "救出谜语人的第三个人质，按收集进度依次解锁。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_31",
+      "phase": 2,
+      "category": "collectible",
+      "note": "救出谜语人的第四个人质，按收集进度依次解锁。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_0",
+      "phase": 2,
+      "category": "collectible",
+      "note": "救出谜语人的第五个人质，收集进度到位后自动解锁。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_1",
+      "phase": 2,
+      "category": "collectible",
+      "note": "救出谜语人全部人质，完成最后一个人质解救后解锁。",
+      "warning": true,
+      "checkpoint": "riddler-collectibles"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_2",
+      "phase": 3,
+      "category": "grind",
+      "note": "以蝙蝠侠在原版阿卡姆之城地图拿到 24 枚奖牌，铜级分水岭，先挑简单关卡刷满。",
+      "warning": true,
+      "checkpoint": "challenge-medals"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_3",
+      "phase": 3,
+      "category": "grind",
+      "note": "以蝙蝠侠在原版地图拿到 48 枚奖牌，银级，接着铜级成就自然累积。",
+      "warning": true,
+      "checkpoint": "challenge-medals"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_4",
+      "phase": 3,
+      "category": "grind",
+      "note": "以蝙蝠侠拿满原版地图全部 72 枚奖牌，金级，是挑战类最硬的一档。",
+      "warning": true,
+      "checkpoint": "challenge-medals"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_5",
+      "phase": 3,
+      "category": "grind",
+      "note": "以蝙蝠侠在原版战役里拿到 36 枚奖牌，铜级，优先把单关打到金牌再换关更快。",
+      "warning": true,
+      "checkpoint": "challenge-medals"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_6",
+      "phase": 3,
+      "category": "grind",
+      "note": "以蝙蝠侠在原版战役里拿到 72 枚奖牌，银级，随战役挑战推进累积。",
+      "warning": true,
+      "checkpoint": "challenge-medals"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_7",
+      "phase": 3,
+      "category": "grind",
+      "note": "以蝙蝠侠拿满原版战役全部 108 枚奖牌，金级，奖牌挑战的收尾大项。",
+      "warning": true,
+      "checkpoint": "challenge-medals"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_8",
+      "phase": 2,
+      "category": "normal",
+      "note": "任意角色完成一场战斗挑战且不受伤。选顺手的角色打第一关最稳妥，熟练后很好拿。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_9",
+      "phase": 3,
+      "category": "ending",
+      "note": "完成二周目 New Game Plus 即可，主菜单剧情模式下方进入。该模式蝙蝠侠很脆、没有反击提示，但装备技能全继承，完成主线即可。",
+      "warning": true,
+      "checkpoint": "two-playthroughs"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_11",
+      "phase": 2,
+      "category": "normal",
+      "note": "在韦恩夫妇遇难处祭奠，与鲜花互动默哀，镜头旋转结束后解锁。位置固定，通关后也能随时去。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_12",
+      "phase": 2,
+      "category": "missable",
+      "note": "和所罗门·韦恩法院地下囚室的日历人在 12 个指定节日各对话一次。离线改系统日期约半小时做完，每次对话后要出法院存档；通关后也能回来补，只是别按真实日期硬等一年。",
+      "warning": true,
+      "checkpoint": "calendar-man"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_15",
+      "phase": 2,
+      "category": "normal",
+      "note": "施展一套包含蝙蝠侠全部战斗招式的连续技，任意模式均可。腾空攻击、眩晕倒地、伏地重击出手慢，建议放在连击后段，剩三四个敌人时开始串。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_16",
+      "phase": 2,
+      "category": "normal",
+      "note": "在一场战斗里使用 5 种不同的快捷装备速射。装备买齐后挑敌人多的一场，依次按不同速射键即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_17",
+      "phase": 3,
+      "category": "ending",
+      "note": "以蝙蝠侠完成全部挑战：主线、12 条支线（二周目也要重做）、升级、收集、NG+ 和谜语人复仇。是本作的白金总成就，进度会继承，按阶段逐项清空即可。",
+      "warning": true,
+      "checkpoint": "two-playthroughs"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_18",
+      "phase": 4,
+      "category": "dlc",
+      "note": "猫女 DLC：完成猫女全部 40 个谜语人网格收集。用侦测模式找，部分点位要蝙蝠侠先用爆炸凝胶炸墙开路。",
+      "warning": true,
+      "checkpoint": "riddler-collectibles"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_19",
+      "phase": 4,
+      "category": "dlc",
+      "note": "猫女 DLC 剧情成就，拜访一位老朋友后解锁，随猫女剧情自然到手。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_20",
+      "phase": 4,
+      "category": "dlc",
+      "note": "猫女 DLC 成就，偷走一份价值连城的战利品，按猫女任务指引完成。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_21",
+      "phase": 4,
+      "category": "dlc",
+      "note": "猫女 DLC 成就，取回被偷走的物品，随猫女剧情推进解锁。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_22",
+      "phase": 4,
+      "category": "dlc",
+      "note": "猫女 DLC：以猫女拿满原版地图全部 72 枚奖牌。她的钩爪机动和战斗节奏与蝙蝠侠不同，需要重新适应。",
+      "warning": true,
+      "checkpoint": "challenge-medals"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_23",
+      "phase": 4,
+      "category": "dlc",
+      "note": "猫女 DLC：以猫女拿满原版战役全部 108 枚奖牌，她没有电击手段对付双胞胎 BOSS，靠猛攻加跳跃躲避。",
+      "warning": true,
+      "checkpoint": "challenge-medals"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_24",
+      "phase": 4,
+      "category": "dlc",
+      "note": "罗宾 DLC：以罗宾在阿卡姆之城与罗宾包地图拿到 78 枚奖牌。",
+      "warning": true,
+      "checkpoint": "challenge-medals"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_25",
+      "phase": 4,
+      "category": "dlc",
+      "note": "罗宾 DLC：以罗宾在对应战役拿到 114 枚奖牌，挑战量与蝙蝠侠相当。",
+      "warning": true,
+      "checkpoint": "challenge-medals"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_26",
+      "phase": 4,
+      "category": "dlc",
+      "note": "夜翼 DLC：以夜翼在阿卡姆之城与夜翼包地图拿到 78 枚奖牌。",
+      "warning": true,
+      "checkpoint": "challenge-medals"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_27",
+      "phase": 4,
+      "category": "dlc",
+      "note": "夜翼 DLC：以夜翼在对应战役拿到 114 枚奖牌，四角色奖牌挑战的最后一块。",
+      "warning": true,
+      "checkpoint": "challenge-medals"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_28",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC 成就，拿到一件义警少不了的行头，随对应角色 DLC 流程解锁。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_29",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC 成就，找到进入秘密基地的方法，随对应角色 DLC 剧情推进解锁。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_30",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC 成就，清理干船坞区域，随对应角色 DLC 任务完成解锁。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_31",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC 成就，玩笑开在谁身上，随对应角色 DLC 剧情收尾解锁。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_0",
+      "phase": 4,
+      "category": "dlc",
+      "note": "哈莉·奎恩复仇 DLC：用罗宾的钩爪对 5 名不同敌人施展 Zip 踢，DLC 战斗中找机会逐个完成。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_1",
+      "phase": 4,
+      "category": "dlc",
+      "note": "哈莉·奎恩复仇 DLC：用罗宾的盾击命中 5 名不同敌人，DLC 战斗中累积即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_2",
+      "phase": 4,
+      "category": "dlc",
+      "note": "哈莉·奎恩复仇 DLC：用闪光雷分别致盲徒手敌人、武装敌人、环境物体和泰坦各一次。闪光雷数量有限、过了场景才补充，四类目标要留在同一场里处理，错过只能重打 DLC。",
+      "warning": true,
+      "checkpoint": "harley-dlc-missable"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_3",
+      "phase": 4,
+      "category": "dlc",
+      "note": "哈莉·奎恩复仇 DLC：在 3 分钟内拆完所有炸弹，进 DLC 前存档，超时就读档重试。",
+      "warning": true,
+      "checkpoint": "harley-dlc-missable"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_4",
+      "phase": 4,
+      "category": "dlc",
+      "note": "哈莉·奎恩复仇 DLC：以罗宾在一场战斗中使用 5 种不同的快捷装备速射，装备齐后挑敌人多的一场完成。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_5",
+      "phase": 4,
+      "category": "dlc",
+      "note": "哈莉·奎恩复仇 DLC：打掉全部 30 个哈莉气球。被打破的气球重开存档也不会再出现，必须同一次流程全清，漏了只能从头再打一遍 DLC。",
+      "warning": true,
+      "checkpoint": "harley-dlc-missable"
+    }
+  ]
+}

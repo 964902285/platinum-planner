@@ -1,0 +1,282 @@
+[
+  {
+    "id": "TutorialDone",
+    "name": "EXO Dynamics新成员",
+    "desc": "完成训练任务。"
+  },
+  {
+    "id": "HazardUprooted",
+    "name": "连根拔起",
+    "desc": "发现隐患。"
+  },
+  {
+    "id": "ResearchChamber",
+    "name": "追求知识",
+    "desc": "在研究仓内研究一个物品。"
+  },
+  {
+    "id": "InstantResearch",
+    "name": "小小字节漫漫长路",
+    "desc": "扫描一个任意类型的研究样本。"
+  },
+  {
+    "id": "SoilExtract",
+    "name": "灰尘不会伤到你",
+    "desc": "使用土壤离心机提取资源。"
+  },
+  {
+    "id": "CatalyzeComponent",
+    "name": "用科学来证明",
+    "desc": "使用化学实验室合成一种组件。"
+  },
+  {
+    "id": "CollectGas",
+    "name": "放个小屁屁",
+    "desc": "使用大气冷凝器收集一种气体。"
+  },
+  {
+    "id": "BuildRover",
+    "name": "完美新座驾",
+    "desc": "建造一辆任意类型的漫游车。"
+  },
+  {
+    "id": "UseShredder",
+    "name": "为粉碎者分解碎片",
+    "desc": "在粉碎机中粉碎1个物体。"
+  },
+  {
+    "id": "TradePlatform",
+    "name": "垃圾交易行家",
+    "desc": "使用交易平台把碎片交换成其他资源。"
+  },
+  {
+    "id": "HardTerrain",
+    "name": "障碍清除专家",
+    "desc": "使用电钻转化一种坚硬的地形。"
+  },
+  {
+    "id": "GoMantle",
+    "name": "既贪婪又幽深",
+    "desc": "探索任意行星的地幔深度。"
+  },
+  {
+    "id": "PlantSeed",
+    "name": "结交新朋友",
+    "desc": "种植一颗种子。"
+  },
+  {
+    "id": "ChangeSuit",
+    "name": "超有范的那位，你好啊",
+    "desc": "变身成另一件套装。"
+  },
+  {
+    "id": "PuzzleSolve",
+    "name": "感谢你一直以来的帮助",
+    "desc": "解决一个EXO Dynamics研究援助谜题。"
+  },
+  {
+    "id": "EveryComponent",
+    "name": "实验小白鼠",
+    "desc": "使用化学实验室合成所有类别的复合材料。"
+  },
+  {
+    "id": "EveryGas",
+    "name": "气态巨行星",
+    "desc": "使用大气冷凝器收集各种单一种类气体。"
+  },
+  {
+    "id": "ScrapX",
+    "name": "地下拆车厂",
+    "desc": "在粉碎机中粉碎50个物体。"
+  },
+  {
+    "id": "EverySeed",
+    "name": "在异星旅人的花园中",
+    "desc": "种植以下种子：刺莲，鞭叶，跳藤，喘草，蓟鞭，珊瑚泡，以及匕首根。"
+  },
+  {
+    "id": "EveryRaw",
+    "name": "资源总在不起眼的地方",
+    "desc": "使用地形工具采集各种类型的原材料。"
+  },
+  {
+    "id": "EverySmelt",
+    "name": "谁闻谁知道",
+    "desc": "使用熔炉制作提炼各类资源。"
+  },
+  {
+    "id": "BytesGain",
+    "name": "研究科学家",
+    "desc": "通过所有游戏获得100,000个字节。"
+  },
+  {
+    "id": "BytesConcurrent",
+    "name": "信息灌输",
+    "desc": "并发研究速度超过每秒150个字节。"
+  },
+  {
+    "id": "ChamberAll",
+    "name": "宇宙的秘密",
+    "desc": "解开所有闸门仓谜题。"
+  },
+  {
+    "id": "FindChamber",
+    "name": "各式各样的形状",
+    "desc": "找到一个闸门仓。"
+  },
+  {
+    "id": "SolveChamber",
+    "name": "迈向更广阔世界的第一步",
+    "desc": "解开一个闸门仓谜题。"
+  },
+  {
+    "id": "FindEngine",
+    "name": "遇见无限",
+    "desc": "找到一个闸门引擎。"
+  },
+  {
+    "id": "SolveTerranEngine",
+    "name": "希尔瓦觉醒",
+    "desc": "解决希尔瓦的闸门引擎谜题。"
+  },
+  {
+    "id": "SolveBarrenEngine",
+    "name": "德索罗觉醒",
+    "desc": "解决德索罗的闸门引擎谜题。"
+  },
+  {
+    "id": "SolveAridEngine",
+    "name": "卡利多觉醒",
+    "desc": "解决卡利多的闸门引擎谜题。"
+  },
+  {
+    "id": "SolveExoticEngine",
+    "name": "弗沙尼亚觉醒",
+    "desc": "解决弗沙尼亚的闸门引擎谜题。"
+  },
+  {
+    "id": "SolveExomoonEngine",
+    "name": "诺福斯觉醒",
+    "desc": "解决诺福斯的闸门引擎谜题。"
+  },
+  {
+    "id": "SolveTundraEngine",
+    "name": "格拉西欧觉醒",
+    "desc": "解决格拉西欧的闸门引擎谜题。"
+  },
+  {
+    "id": "SolveRadiatedEngine",
+    "name": "阿特洛克斯觉醒",
+    "desc": "解开阿特洛克斯的闸门引擎谜题。"
+  },
+  {
+    "id": "SolveAllEngines",
+    "name": "飞向...",
+    "desc": "解开所有闸门引擎谜题。"
+  },
+  {
+    "id": "LeaveTerran",
+    "name": "发射升空",
+    "desc": "使用航天飞机离开希尔瓦。"
+  },
+  {
+    "id": "LandMoon",
+    "name": "个人一小步",
+    "desc": "拜访德索罗。"
+  },
+  {
+    "id": "LandArid",
+    "name": "又干又热",
+    "desc": "拜访卡利多。"
+  },
+  {
+    "id": "LandExotic",
+    "name": "深入森林",
+    "desc": "拜访弗沙尼亚。"
+  },
+  {
+    "id": "LandExoMoon",
+    "name": "前往森林卫星",
+    "desc": "拜访诺福斯。"
+  },
+  {
+    "id": "LandRadiated",
+    "name": "感到恶心",
+    "desc": "拜访阿特洛克斯。"
+  },
+  {
+    "id": "LandTundra",
+    "name": "冷若冰霜",
+    "desc": "拜访格拉西欧。"
+  },
+  {
+    "id": "FastTravel",
+    "name": "看得见我...",
+    "desc": "使用闸门传送网。"
+  },
+  {
+    "id": "BeatGame",
+    "name": "...无限",
+    "desc": "通过闸门入口进入未知世界。"
+  },
+  {
+    "id": "SlideTime",
+    "name": "双脚紧贴",
+    "desc": "不间断滑行至少10秒。"
+  },
+  {
+    "id": "RoverAirtime",
+    "name": "会飞了为什么还要走？",
+    "desc": "在漫游车中滞空至少10秒。"
+  },
+  {
+    "id": "PlanetDance",
+    "name": "银河布加洛舞",
+    "desc": "在每个行星上跳舞。"
+  },
+  {
+    "id": "BackpackFirework",
+    "name": "宝贝你就是烟花",
+    "desc": "10秒内发射10个烟花。"
+  },
+  {
+    "id": "MPSession",
+    "name": "EXO Dynamics外展参与",
+    "desc": "加入或开启一个多人游戏模式。"
+  },
+  {
+    "id": "GuestResearch",
+    "name": "借我用下就一下",
+    "desc": "在另一款异星旅人游戏中使用研究仓来搞一些研究。"
+  },
+  {
+    "id": "MPCore",
+    "name": "地心历险记",
+    "desc": "在多人游戏中探索任意行星的核心部分。"
+  },
+  {
+    "id": "MPTime",
+    "name": "EXO Dynamics外展主张",
+    "desc": "在多人游戏模式中累计游戏时间超过4个小时。"
+  },
+  {
+    "id": "CoOpShuttle",
+    "name": "星际大道之旅",
+    "desc": "与另一位玩家乘坐同一架航天飞机在行星上着陆。"
+  },
+  {
+    "id": "AllAchievements",
+    "name": "EXO Dynamics征服太阳系",
+    "desc": "在异星旅人中获得每个成就。"
+  },
+  {
+    "id": "WandererFirstProbe",
+    "name": "首次发现",
+    "desc": "使用探测器扫描仪来寻找某个神秘的古老探测器。"
+  },
+  {
+    "id": "WandererAllProbes",
+    "name": "流浪者之路",
+    "desc": "遇见流浪者。"
+  }
+]

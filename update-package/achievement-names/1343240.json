@@ -1,0 +1,192 @@
+[
+  {
+    "id": "ACH_DEFEAT_VARG",
+    "name": "Varg",
+    "desc": "击败Varg。"
+  },
+  {
+    "id": "ACH_DEFEAT_MAGICIAN",
+    "name": "Odur",
+    "desc": "击败Odur。"
+  },
+  {
+    "id": "ACH_DEFEAT_BAT",
+    "name": "倒吊女王",
+    "desc": "击败倒吊女王。"
+  },
+  {
+    "id": "ACH_DEFEAT_CORVUS",
+    "name": "Corvus",
+    "desc": "击败Corvus。"
+  },
+  {
+    "id": "ACH_DEFEAT_URD",
+    "name": "Urd",
+    "desc": "击败Urd。"
+  },
+  {
+    "id": "ACH_DEFEAT_MAGICIAN_LV2",
+    "name": "突变Odur",
+    "desc": "击败突变Odur。"
+  },
+  {
+    "id": "ACH_DEFEAT_PUPPET",
+    "name": "愚者之神",
+    "desc": "击败愚者之神。"
+  },
+  {
+    "id": "ACH_DEFEAT_BUG",
+    "name": "深渊之声",
+    "desc": "击败深渊之声。"
+  },
+  {
+    "id": "ACH_ENDING_001",
+    "name": "混沌力量",
+    "desc": "达成“混沌力量”结局。"
+  },
+  {
+    "id": "ACH_ENDING_002",
+    "name": "邪恶之血力量",
+    "desc": "达成“邪恶之血力量”结局。"
+  },
+  {
+    "id": "ACH_ENDING_003",
+    "name": "纯洁之血祝福",
+    "desc": "达成“纯洁之血祝福”结局。"
+  },
+  {
+    "id": "ACH_ENDING_004",
+    "name": "协调力量",
+    "desc": "达成“协调力量”结局。"
+  },
+  {
+    "id": "ACH_ENDING_005",
+    "name": "净化之力",
+    "desc": "达成“净化之力”结局。"
+  },
+  {
+    "id": "ACH_COMPLETE_LEVEL_TUTORIAL",
+    "name": "黑暗！！！",
+    "desc": "完成教程。"
+  },
+  {
+    "id": "ACH_COMPLETE_LEVEL_CIRCUS",
+    "name": "树海",
+    "desc": "完成“树海”关卡。"
+  },
+  {
+    "id": "ACH_COMPLETE_LEVEL_GARDEN",
+    "name": "王室花园",
+    "desc": "完成“王室花园”关卡。"
+  },
+  {
+    "id": "ACH_COMPLETE_LEVEL_FORTRESS",
+    "name": "赫尔墨斯要塞",
+    "desc": "完成“赫尔墨斯要塞”关卡。"
+  },
+  {
+    "id": "ACH_COMPLETE_ALL_LEVELS",
+    "name": "完整的记忆",
+    "desc": "完成全部关卡。"
+  },
+  {
+    "id": "ACH_FIRST_ENTER_LEVEL",
+    "name": "开始回忆",
+    "desc": "开始首次进行回忆。"
+  },
+  {
+    "id": "ACH_FIRST_REAVE_WEAPON",
+    "name": "试驾",
+    "desc": "首次掠夺一把瘟疫武器。"
+  },
+  {
+    "id": "ACH_FIRST_REACH_BEACON",
+    "name": "休息一下",
+    "desc": "首次在信标处休息。"
+  },
+  {
+    "id": "ACH_FIRST_DEATH",
+    "name": "中断的记忆",
+    "desc": "首次死亡。"
+  },
+  {
+    "id": "ACH_FIRST_UNLOCK_WEAPON",
+    "name": "是我的了！",
+    "desc": "首次解锁一把瘟疫武器。"
+  },
+  {
+    "id": "ACH_FIRST_CRAFT_FORMULA",
+    "name": "这就是炼金术？",
+    "desc": "首次制作药水。"
+  },
+  {
+    "id": "ACH_FIRST_MAX_LEVEL_WEAPON",
+    "name": "武器大师",
+    "desc": "首次完全升级一把瘟疫武器。"
+  },
+  {
+    "id": "ACH_FIRST_FULL_UPGRADE_POTION",
+    "name": "炼金术士",
+    "desc": "完全升级一瓶药水。"
+  },
+  {
+    "id": "ACH_COLLECT_ALL_INGREDIENTS",
+    "name": "草药采集者",
+    "desc": "收集全部药水原料。"
+  },
+  {
+    "id": "ACH_COLLECT_ALL_FORMULAS",
+    "name": "瘟疫医生",
+    "desc": "收集全部药水配方。"
+  },
+  {
+    "id": "ACH_COLLECT_ALL_WEAPONS",
+    "name": "瘟疫之主",
+    "desc": "解锁全部瘟疫武器。"
+  },
+  {
+    "id": "ACH_COLLECT_ALL_LORES",
+    "name": "优秀倾听者",
+    "desc": "收集全部传说。"
+  },
+  {
+    "id": "ACH_COLLECT_ALL_STORIES",
+    "name": "记忆编织者",
+    "desc": "收集全部故事片段。"
+  },
+  {
+    "id": "ACH_COLLECT_EVERYTHING",
+    "name": "大收藏家",
+    "desc": "收集收藏中的全部条目。"
+  },
+  {
+    "id": "ACH_DEFEAT_TUTORIAL_VARG",
+    "name": "你不能通过！！！",
+    "desc": "在教程中耗尽Varg的第一个生命条。"
+  },
+  {
+    "id": "ACH_DEFEAT_BOSS_NO_POTION",
+    "name": "小菜一碟",
+    "desc": "不使用药水击败任意头目。"
+  },
+  {
+    "id": "ACH_MISC_BREAK_1000_BARRELS",
+    "name": "前方需要滚动",
+    "desc": "打碎1000个桶。"
+  },
+  {
+    "id": "ACH_MISC_MAX_LEVEL",
+    "name": "巅峰演出",
+    "desc": "达到最高等级。"
+  },
+  {
+    "id": "ACH_ALL_ENDING",
+    "name": "记忆追寻者",
+    "desc": "达成所有结局。"
+  },
+  {
+    "id": "ACH_ALL_ACHIEVEMENT_DESC",
+    "name": "Thymesia",
+    "desc": "解锁全部成就。"
+  }
+]

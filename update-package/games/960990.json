@@ -1,0 +1,435 @@
+{
+  "appid": "960990",
+  "name": "超凡双生",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "15-25（一遍剧情约 10h，其余靠章节选择刷互斥选择、结局与附加内容）",
+    "difficulty": 2,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.playstationtrophies.org/forum/topic/199920-beyond-two-souls-~-trophy-guide-and-road-map/",
+    "updatedAt": "2026-12-17",
+    "summary": "这是互动剧情游戏，没有战斗难度，白金难度全在「多结局 + 互斥选择」的规划上。关键结论：通关后可用章节选择（Chapter Select）回到任意章节改选，所以没有任何成就真正绝版——分支成就都靠「一遍救人、一遍害人 + 章节选择补另一侧」解决，最少 2 遍（其中一遍必须全程双人模式）。最容易翻车的唯一一处是「相伴到最后」：必须从开头到结尾全程 Duo 模式，中途用单人自动存档过任何一段就得从头再来，所以开局就定好这一遍专做双人（需第二手柄或 Beyond Touch 手机 App，Steam 上可本地双人）。第二难点是「所有结局」：结局由黑太阳章「彼岸/现实/自杀」+ 尾声选人 + 全员生/死组合而成，约 5-6 种收尾，需反复重玩黑太阳/无家可归章，游戏会记住已看过的结局，不用担心重看。其余成对互斥：复仇↔冷血（教训青少年/烧房 vs 不碰他们）、以眼还眼↔894732 探员（审讯沉默 vs 说实话）、来生↔活着（进异界 vs 留现实）、更好的世界↔拯救所有（全死 vs 全救）；外加「无法控制」要在一遍里做满 6 件艾登恶行、完美爱人↔休闲女孩两种约会装扮、探险家收齐全部附加内容。章节选择能补几乎所有漏项，唯一要未雨绸缪的是双人全流程那一遍。"
+  },
+  "checkpoints": [
+    {
+      "id": "coop-duo",
+      "severity": "info",
+      "name": "双人模式 · 留一遍从头到尾全程 Duo",
+      "warning": "「两个灵魂」「相伴到最后」需要在双人（Duo）模式完成场景/整部游戏。「相伴到最后」必须从开头到结尾全程 Duo：中途若有一段用单人模式并自动存档，就得从游戏开头重来。需要第二手柄，或用手机 App Beyond Touch 充当第二玩家（Steam 本地双人即可，无需联机）。",
+      "beforeAchievements": [
+        "STEAM_ACHIEVEMENT_36",
+        "STEAM_ACHIEVEMENT_43"
+      ],
+      "action": "开坑就把第一遍设为全程双人模式，两个角色分别分配手柄/键鼠，中途切换角色或提示时始终确认保持 Duo，别让单人存档覆盖。若没有第二手柄，可用手机装 Beyond Touch；社区也有单手柄伪装双人的做法。把这一遍同时用来救人线 + 收集附加内容。"
+    },
+    {
+      "id": "save-vs-betterworld",
+      "severity": "caution",
+      "name": "全员生 vs 全员死 · 两条互斥路线分两遍",
+      "warning": "「拯救所有」（救下所有能救的角色）与「更好的世界」（让所有可能角色死去再选彼岸）互斥，一遍只能走一条：无家可归章救/不救沃尔特与吉米、纳瓦霍章救/不救保罗、黑太阳章救/不救科尔与雷恩。选错另一条靠章节选择改选重打即可，不会绝版。",
+      "beforeAchievements": [
+        "STEAM_ACHIEVEMENT_45",
+        "STEAM_ACHIEVEMENT_41"
+      ],
+      "action": "第一遍走救人线：无家可归章用艾登破门救沃尔特、附身吉米跳到安全处；纳瓦霍章回房间用艾登治好保罗；黑太阳章科尔被袭时用朱迪背起并让艾登疗伤、说服道金斯/救雷恩。第二遍或章节选择重打这些章节，反过来放任他们死亡，最后在黑太阳结尾选去彼岸解「更好的世界」。"
+    },
+    {
+      "id": "revenge-coldblood",
+      "severity": "caution",
+      "name": "复仇 vs 冷血 · 派对章互斥选择",
+      "warning": "「复仇」要求用艾登教训至少 3 名青少年或点燃房子；「冷血」要求完全不吓唬、不教训青少年。两者在派对（The Party）章互斥，用章节选择重打该章做另一侧即可。",
+      "beforeAchievements": [
+        "STEAM_ACHIEVEMENT_7",
+        "STEAM_ACHIEVEMENT_8"
+      ],
+      "action": "一遍在派对章用艾登连续教训 3 名青少年或纵火烧房解「复仇」；另一遍（章节选择重打派对章）全程不碰青少年、不恐吓解「冷血」。"
+    },
+    {
+      "id": "interrogation-choices",
+      "severity": "caution",
+      "name": "审讯 · 沉默 vs 说实话，二选一",
+      "warning": "「以眼还眼」要求审讯全程不说话；「894732 号探员」要求在审讯中说出实话。两个成就在同一段审讯里互斥，需章节选择重打该章分别做。",
+      "beforeAchievements": [
+        "STEAM_ACHIEVEMENT_29",
+        "STEAM_ACHIEVEMENT_30"
+      ],
+      "action": "第一遍审讯全程保持沉默（不回答任何问题）解「以眼还眼」；再用章节选择回到该章，这次如实回答问题解「894732 号探员」。"
+    },
+    {
+      "id": "afterlife-vs-life",
+      "severity": "caution",
+      "name": "来生 vs 活着 · 黑太阳终局互斥选择",
+      "warning": "「选择来生」（进入异世界/彼岸）与「选择活着」（留在现实世界）是黑太阳章结尾的互斥选项，一遍只能选一个，靠重打黑太阳章分别解。",
+      "beforeAchievements": [
+        "STEAM_ACHIEVEMENT_32",
+        "STEAM_ACHIEVEMENT_33"
+      ],
+      "action": "一次终局选进入彼岸解「选择来生」，用章节选择重打黑太阳章、这次选留在现实解「选择活着」。这两个选择同时影响结局收集，可与「所有结局」一起规划。"
+    },
+    {
+      "id": "romance-dates",
+      "severity": "caution",
+      "name": "约会与恋情 · 完美爱人 / 休闲女孩 / 爱上雷恩",
+      "warning": "「完美爱人」（做饭+打扫+洗澡+穿优雅装+放音乐）与「休闲女孩」（点披萨+看电视+穿休闲装）是同居章两种相反互动；「爱上雷恩」要和雷恩上床；「从不孤单」只需开始任意一段恋情。装扮与互动互斥，需章节选择重打补另一侧。",
+      "beforeAchievements": [
+        "STEAM_ACHIEVEMENT_17",
+        "STEAM_ACHIEVEMENT_18",
+        "STEAM_ACHIEVEMENT_19",
+        "STEAM_ACHIEVEMENT_39"
+      ],
+      "action": "一遍按完美爱人流程：做饭、打扫、洗澡、换优雅裙、放音乐；另一遍（章节选择重打）点披萨、看电视、换休闲装解休闲女孩。在初夜/相关章与雷恩发展关系并上床解「爱上雷恩」，任意一段恋情即可解「从不孤单」。"
+    },
+    {
+      "id": "uncontrollable",
+      "severity": "caution",
+      "name": "无法控制 · 一遍内做满 6 件艾登恶行",
+      "warning": "「无法控制」要求扮演艾登时抓住每个机会作恶，社区总结为 6 件特定恶行，分散在多章：实验章掐死凯瑟琳、大使馆章附身警卫让其跳楼、派对章教训青少年/纵火、打雪仗后掐住男孩、加油站/教堂/枪店/直升机破坏等。漏做可用章节选择回到对应章节补。",
+      "beforeAchievements": [
+        "STEAM_ACHIEVEMENT_38",
+        "STEAM_ACHIEVEMENT_6",
+        "STEAM_ACHIEVEMENT_22"
+      ],
+      "action": "第一遍就刻意作恶：实验结束卡牌/砸屋后 aura 变红时掐死凯瑟琳；大使馆让艾登上楼附身右侧警卫使其跳楼；派对章教训青少年或纵火；打雪仗后掐住男孩；摧毁加油站/教堂/枪店/直升机（解「大杀四方的艾登」）。做完 6 件即跳「无法控制」，漏了用章节选择针对性重打。"
+    },
+    {
+      "id": "all-endings",
+      "severity": "caution",
+      "name": "所有结局 · 黑太阳/无家可归章反复重玩",
+      "warning": "「所有结局...」要看完全部结局场景（约 24 段、约 6 种收尾组合）。结局由「全员生/全员死」+ 黑太阳终局「彼岸/现实/自杀」+ 尾声选谁（朱迪独处/佐伊/杰/雷恩）组合而成。看似要重玩十几次，实际一遍全生后再反复重打黑太阳章、再从头无家可归章走全死一遍即可；游戏会记住已看过的结局。",
+      "beforeAchievements": [
+        "STEAM_ACHIEVEMENT_44",
+        "STEAM_ACHIEVEMENT_37"
+      ],
+      "action": "先全生一遍、终局选彼岸解「结局」并记一种；再用章节选择重打黑太阳章拿现实/自杀等其余收尾；然后回到无家可归章一路放任全员死亡重推到结尾，再重打黑太阳章补齐全死组结局。尾声每个选项（独处/佐伊/杰/雷恩）各看一次。已看结局不重复计数，放心重玩。"
+    },
+    {
+      "id": "bonuses",
+      "severity": "info",
+      "name": "探险家 · 附加内容收集",
+      "warning": "「探险家」要求发现所有附加内容（收藏品/奖金），分散在各章，章节选择可回到任意章节收集，没有错过窗口。这是纯收集提醒，不涉及失误。",
+      "beforeAchievements": [
+        "STEAM_ACHIEVEMENT_42"
+      ],
+      "action": "照收集攻略按章节逐处拿附加内容，第一遍顺手收，漏的用章节选择回对应章节补；可与各章成就一起清。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 第一遍：全程双人 + 救人线",
+      "goal": "开局设为全程 Duo 模式（解两个灵魂/相伴到最后），一路走救人线（拯救所有），收集全部附加内容，并在本遍做满 6 件艾登恶行解无法控制；拿齐随剧情自动解锁的剧情成就与各训练/潜行/战斗成就。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 第二遍：害人线 + 互斥选择",
+      "goal": "从头或章节选择走全员死亡线解更好的世界；补齐复仇/冷血、以眼还眼/894732 探员、来生/活着、完美爱人/休闲女孩、爱上雷恩等互斥选择的另一侧。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 收尾：全结局 + 补漏",
+      "goal": "反复重打黑太阳章与无家可归章凑齐全生/全死 × 彼岸/现实/自杀 × 尾声各人选的所有结局，解「所有结局...」；用章节选择补齐任何遗漏的附加内容与分支，最后白金。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "STEAM_ACHIEVEMENT_1",
+      "phase": 1,
+      "category": "story",
+      "note": "其他人？：第一次扮演艾登。实验章首次切换操控艾登时剧情白送。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_2",
+      "phase": 1,
+      "category": "story",
+      "note": "顺从：自愿停止实验。实验章结尾选择主动终止实验即可，剧情选择白送。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_3",
+      "phase": 1,
+      "category": "normal",
+      "note": "队友情深：用朱迪和艾登一起做 3 次恶作剧。操控两人在场景里搞 3 次小捣蛋（附身/互动）即可累计。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_4",
+      "phase": 1,
+      "category": "story",
+      "note": "灵体学徒：用艾登降服灵体。剧情中与邪恶灵体战斗获胜时白送，前期自动解锁。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_5",
+      "phase": 1,
+      "category": "normal",
+      "note": "对不起：原谅朱迪的父亲。相关剧情选择里选择原谅父亲（内森）即可，见 checkpoint save-vs-betterworld 的救人线。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_6",
+      "phase": 1,
+      "category": "normal",
+      "note": "不是我的父亲：用艾登掐住菲利普的脖子。大楼章与菲利普对峙时用艾登掐他，也是「无法控制」的恶行之一。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_7",
+      "phase": 1,
+      "category": "missable",
+      "note": "复仇：用艾登教训至少 3 名青少年或点燃房子。在派对章做，与冷血互斥，另一侧用章节选择补。见 checkpoint revenge-coldblood。",
+      "warning": true,
+      "checkpoint": "revenge-coldblood"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_8",
+      "phase": 2,
+      "category": "missable",
+      "note": "冷血：完全不用艾登吓唬或教训青少年。派对章全程不碰青少年，与复仇互斥，章节选择重打该章补。见 checkpoint revenge-coldblood。",
+      "warning": true,
+      "checkpoint": "revenge-coldblood"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_9",
+      "phase": 1,
+      "category": "story",
+      "note": "永远在一起：保护朱迪免受攻击。相关章节剧情自动解锁，跟着剧情走即可。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_10",
+      "phase": 1,
+      "category": "story",
+      "note": "通道关闭：成功关闭聚魂器通道（冷凝器章）。剧情白送。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_11",
+      "phase": 1,
+      "category": "normal",
+      "note": "通灵大师：与聚魂器混合体中的所有死尸通灵。在冷凝器章逐一与每具尸体通灵，别漏。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_12",
+      "phase": 1,
+      "category": "normal",
+      "note": "完美战士：成功完成大部分体能训练。CIA 训练章把各项体能训练都完成达标即可。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_13",
+      "phase": 1,
+      "category": "normal",
+      "note": "战斗学徒：每场战斗都以被击中少于 5 次获胜。CIA 战斗训练按要求控制受击次数通关。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_14",
+      "phase": 1,
+      "category": "normal",
+      "note": "潜匿学徒：完成所有潜匿训练而不被发现。CIA 潜行训练章全程避开视线下完成。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_15",
+      "phase": 1,
+      "category": "normal",
+      "note": "干净利落：仅用艾登关闭监视器并完成任务。CIA 任务章只用艾登完成（附身/关监控），不切朱迪。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_16",
+      "phase": 1,
+      "category": "normal",
+      "note": "占有欲强的间谍：仅使用谢赫（酋长）完成任务。对应章节全程用谢赫角色完成，不切其他角色。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_17",
+      "phase": 1,
+      "category": "missable",
+      "note": "完美爱人：做饭、打扫房间、洗澡、穿优雅衣服、放音乐。同居/初夜章按这五件事全做一遍；与休闲女孩互斥，另一侧章节选择补。见 checkpoint romance-dates。",
+      "warning": true,
+      "checkpoint": "romance-dates"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_18",
+      "phase": 2,
+      "category": "missable",
+      "note": "休闲派女孩：点披萨、看电视、穿休闲衣服。同居章按休闲路线做，与完美爱人互斥，章节选择重打补。见 checkpoint romance-dates。",
+      "warning": true,
+      "checkpoint": "romance-dates"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_19",
+      "phase": 2,
+      "category": "normal",
+      "note": "爱上雷恩：与雷恩上床。在酒吧/初夜线与雷恩发展关系并选择亲密互动，见 checkpoint romance-dates。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_20",
+      "phase": 1,
+      "category": "normal",
+      "note": "潜匿大师：成功抵达教堂而不被发现。教堂潜行章全程避开守卫视线抵达即可。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_21",
+      "phase": 1,
+      "category": "normal",
+      "note": "来抓我呀：不被逮捕的情况下逃离火车。火车章一路躲开军警逃出即解锁。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_22",
+      "phase": 1,
+      "category": "normal",
+      "note": "大杀四方的艾登：摧毁加油站、教堂、枪支商店和直升机。艾登的 apocalypse 章按提示把这四处全毁掉，同时也是「无法控制」恶行的一部分。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_23",
+      "phase": 1,
+      "category": "normal",
+      "note": "逃脱术大师：被逮捕 3 次且每次都成功逃脱。剧情里故意被抓 3 次再逃出，累计达成。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_24",
+      "phase": 1,
+      "category": "normal",
+      "note": "吃饭的钱：赚够钱在晚餐时吃巧克力。无家可归章靠街头表演/讨钱赚够餐费即可。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_25",
+      "phase": 1,
+      "category": "normal",
+      "note": "聪明的小偷：关闭超市的摄像头。无家可归章进超市前用艾登关掉监控再行动。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_26",
+      "phase": 1,
+      "category": "normal",
+      "note": "奇迹：照顾星期二的孩子、治疗吉米并为斯坦通灵。无家可归章救下婴儿、用艾登治好吉米、给斯坦通灵三件事都做（属救人线）。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_27",
+      "phase": 1,
+      "category": "story",
+      "note": "巫术女孩：成功完成整个仪式。纳瓦霍章跟随剧情完成仪式，白送。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_28",
+      "phase": 1,
+      "category": "normal",
+      "note": "不只是沙子：从沙尘暴中逃离且被击中少于 3 次。沙漠章控制受击次数冲出沙暴即可。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_29",
+      "phase": 1,
+      "category": "missable",
+      "note": "以眼还眼：审讯过程中不说话。审讯章全程保持沉默，与 894732 探员互斥，另一侧章节选择补。见 checkpoint interrogation-choices。",
+      "warning": true,
+      "checkpoint": "interrogation-choices"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_30",
+      "phase": 2,
+      "category": "missable",
+      "note": "894732 号探员：在审讯中说实话。审讯章如实回答问题，与以眼还眼互斥，章节选择重打补。见 checkpoint interrogation-choices。",
+      "warning": true,
+      "checkpoint": "interrogation-choices"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_31",
+      "phase": 1,
+      "category": "story",
+      "note": "轻而易举：使用将军的角色前往污染防护盾。黑太阳章随剧情用将军身份行动时白送。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_32",
+      "phase": 1,
+      "category": "missable",
+      "note": "选择来生：进入异世界（彼岸）。黑太阳章终局选进入彼岸；与选择活着互斥，重打该章补另一侧。见 checkpoint afterlife-vs-life。",
+      "warning": true,
+      "checkpoint": "afterlife-vs-life"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_33",
+      "phase": 2,
+      "category": "missable",
+      "note": "选择活着：留在现实世界。黑太阳章终局选留在现实；与选择来生互斥，章节选择重打补。见 checkpoint afterlife-vs-life。",
+      "warning": true,
+      "checkpoint": "afterlife-vs-life"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_34",
+      "phase": 1,
+      "category": "normal",
+      "note": "说服道金斯：帮助道金斯看清真相。黑太阳章找到纳森后选择「说服/移动」让道金斯醒悟（救人线关键一步）。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_35",
+      "phase": 1,
+      "category": "story",
+      "note": "黑太阳坠落：关闭黑太阳。黑太阳章剧情白送。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_36",
+      "phase": 1,
+      "category": "normal",
+      "note": "两个灵魂：在双人模式下启动一个场景。第一遍全程设为 Duo，开场任一场景双人启动即解锁。见 checkpoint coop-duo。",
+      "warning": true,
+      "checkpoint": "coop-duo"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_37",
+      "phase": 1,
+      "category": "story",
+      "note": "结局：发现一个可能的现实。看完第一次结局（终局+尾声）自动解锁。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_38",
+      "phase": 1,
+      "category": "missable",
+      "note": "无法控制：扮演艾登时抓住每个机会作恶。需在一遍内做满 6 件指定恶行（掐凯瑟琳、逼警卫跳楼、教训青少年/纵火、掐雪仗男孩等），漏了章节选择重打对应章。见 checkpoint uncontrollable。",
+      "warning": true,
+      "checkpoint": "uncontrollable"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_39",
+      "phase": 2,
+      "category": "normal",
+      "note": "从不孤单：开始至少一段恋情。与任意角色发展恋爱关系即可，可与爱上雷恩同步完成。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_40",
+      "phase": 1,
+      "category": "normal",
+      "note": "灵体大师：在每一场与邪恶灵体的战斗中取得胜利。所有灵体战都不能输，输了读档/章节选择重打该场。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_41",
+      "phase": 2,
+      "category": "missable",
+      "note": "更好的世界：让每个可能的角色死去，然后选彼岸。第二遍走全死线（不救沃尔特/吉米/保罗/科尔/雷恩），终局选进入异世界；与拯救所有互斥。见 checkpoint save-vs-betterworld。",
+      "warning": true,
+      "checkpoint": "save-vs-betterworld"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_42",
+      "phase": 3,
+      "category": "collectible",
+      "note": "探险家：发现所有附加内容。按章节收集攻略拿齐全部附加内容，漏的用章节选择补。见 checkpoint bonuses。"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_43",
+      "phase": 1,
+      "category": "normal",
+      "note": "相伴到最后：在双人模式下完成游戏。必须从头到尾全程 Duo 通关，中途单人自动存档就得重来；用第二手柄或手机 App 全程保持双人。见 checkpoint coop-duo。",
+      "warning": true,
+      "checkpoint": "coop-duo"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_44",
+      "phase": 3,
+      "category": "missable",
+      "note": "所有结局...：看到所有的结局。全生/全死 × 彼岸/现实/自杀 × 尾声各人选，组合约 6 种收尾，反复重打黑太阳/无家可归章；游戏记住已看结局。见 checkpoint all-endings。",
+      "warning": true,
+      "checkpoint": "all-endings"
+    },
+    {
+      "id": "STEAM_ACHIEVEMENT_45",
+      "phase": 1,
+      "category": "missable",
+      "note": "拯救所有：救下所有可以救的角色。第一遍走救人线（沃尔特/吉米/保罗/诺拉/科尔/雷恩全救），终局选彼岸即可同时解；与更好的世界互斥。见 checkpoint save-vs-betterworld。",
+      "warning": true,
+      "checkpoint": "save-vs-betterworld"
+    }
+  ]
+}

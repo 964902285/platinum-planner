@@ -1,92 +1,428 @@
 {
   "appid": "704850",
   "name": "Thief Simulator",
-  "curated": false,
-  "phases": [],
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "25-40（本体 20-25 + 私人收藏 DLC 5-15，含节日限时事件与刷 10 万金额）",
+    "difficulty": 5,
+    "hasNewGamePlus": true,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.steamsolo.com/guide/100-achievements-guide-thief-simulator-thief-simulator",
+    "updatedAt": "2026-12-17",
+    "summary": "本作是开放式沙盒偷窃游戏，本体没有任何永久错过的成就——金额与数量类都是累计计数，节日成就靠改系统日期随时能补，通关后开 NG+ 还保留全部装备继续玩。最少按 2 遍规划：第一遍走完 Vinny 主线并在工业区完成复仇直到片尾字幕（拿到「Debt free man」和 NG+ 资格），边打边在 BlackBay 卖赃物累计 10 万金额、顺手做车辆、破坏和收集；第二遍其实只需在主菜单点一下 New Game+，成就「A what?」立刻跳出，不用真的重玩。最容易翻车的三处：①「A what?」描述说要在 NG+ 买 15 万隐身装置，实际只要开启 NG+ 就跳杯，别被描述骗去刷钱；②开启 NG+ 会覆盖当前存档，务必把 DLC 收藏和节日成就全部收尾后再点；③私人收藏 DLC 的「White Gloves」（一件都不损坏）与「Butterfingers」（每件都损坏）、「Not For Sale」（同时陈列四套收藏和奥雷连柜）与「Everything Has a Price」（卖掉奥雷连柜）互相冲突，需分存档或利用 NG+ 分周期完成，动手前先备份存档。DLC 需等级 27 接「私人预展」合约，庭院保安与激光安保较难，藏品摔坏会永久贬值。Egg hunt 偶尔不跳杯，5 枚彩蛋都在 Richie R.（见下方决策点）。"
+  },
+  "checkpoints": [
+    {
+      "id": "dlc-mutual-exclusion",
+      "severity": "caution",
+      "name": "私人收藏 DLC · 四对互斥成就，务必分存档或分周期",
+      "warning": "DLC 有两组互相冲突的成就：White Gloves 要求偷四套收藏时一件都不损坏，Butterfingers 要求把四套收藏的每一件都损坏；Not For Sale 要求四套收藏和奥雷连柜同时陈列，Everything Has a Price 却要卖掉奥雷连柜。藏品一旦摔坏就永久损坏、价格减半，在同一存档里两条只能二选一。",
+      "beforeAchievements": [
+        "ACHPCWHITEGLOVES",
+        "ACHPCBUTTERFINGERS",
+        "ACHPCNOTFORSALE",
+        "ACHPCSOLD"
+      ],
+      "action": "进渡鸦岭前先备份存档。方案一：先在一个存档里全程轻拿轻放完成 White Gloves，并把四套收藏加奥雷连柜全部陈列在家拿 Not For Sale；再读备份档，故意摔坏每一件做 Butterfingers，最后卖掉奥雷连柜拿 Everything Has a Price。方案二：用 NG+ 重开一轮专门补另一组。别先卖柜子或先摔藏品，否则本轮就没法陈列/完好拿齐。"
+    },
+    {
+      "id": "ng-plus-cloak",
+      "severity": "caution",
+      "name": "NG+ · 先收尾再开启，否则覆盖存档",
+      "warning": "「A what?」描述写的是在 NG+ 买隐身装置，实际改成只要开启一次 NG+ 就跳杯，不必真去买 15 万的道具。但开启 NG+ 会覆盖当前存档进度，若在收尾前就点下去，DLC 陈列状态和节日收集都要重来。",
+      "beforeAchievements": [
+        "ACHCLOAK"
+      ],
+      "action": "先把本体杂项、节日成就和 DLC 全部收尾并确认跳杯，把最后一个没拿的成就留在 NG+。通关看见片尾字幕后回主菜单，选择 New Game+ 并确认，「A what?」立刻解锁；想保住旧存档可先复制一份存档文件，或用主机端删本地存档的技巧绕开覆盖。"
+    },
+    {
+      "id": "seasonal-events",
+      "severity": "info",
+      "name": "节日限时成就 · 改系统日期随时补",
+      "warning": "万圣节三项（糖果袋、诡异玩偶、南瓜）只在 10 月 1 日到 11 月 30 日出现，圣诞三项（礼物、雪橇车、玩具箱）只在 12 月 1 日到次年 1 月 31 日出现，错过窗口游戏里就不会刷新这些物品。",
+      "beforeAchievements": [
+        "ACHHALLOWEENCANDY",
+        "ACHHALLOWEENDOLLS",
+        "ACHHALLOWEENPUMPKINS",
+        "ACHXMAS",
+        "ACHXMASSLEIGH",
+        "ACHBIGTOYS"
+      ],
+      "action": "把电脑系统日期改到对应区间再进游戏即可触发：万圣节 10/01-11/30，圣诞 12/01-01/31。糖果袋在 Greenview 102/103/104/105/107/108/112/113；4 个玩偶都在 Industrial 306 鬼屋；7 个南瓜分布在 Greenview 与 Industrial 306；礼物共 39 个在各 house 圣诞树下；雪橇车与 6 个大玩具箱都在 Industrial 307。大件要搬进车后备箱才算偷到，最后上 BlackBay 挂卖。"
+    },
+    {
+      "id": "grind-wealth",
+      "severity": "info",
+      "name": "财富再分配四档 · 累计偷够 10 万，卖 BlackBay 更划算",
+      "warning": "四档金额成就是累计计数，不必一次偷够；拆解/破坏类委托拿到的钱不计入，只算偷来的物品价值。",
+      "beforeAchievements": [
+        "ACHCASH1",
+        "ACHCASH2",
+        "ACHCASH3",
+        "ACHCASH4"
+      ],
+      "action": "每次入户都把背包塞满，优先 Richie R. 街的保险箱物品、珠宝、钟表、带 Antique 前缀的古董、工业区画作和车辆。回基地电脑上 BlackBay 卖，价格远高于当铺；嫌后备箱小先买 $30000 的厢式货车扩容。工业区跑几趟就能凑满 10 万。"
+    },
+    {
+      "id": "sneaky-sneak",
+      "severity": "info",
+      "name": "潜行大师 · 10 次 S 级盗窃不被发现",
+      "warning": "盗窃评级在离开地图边界时结算，被住户、路人、保安、警察、摄像头或警报发现都会掉级，需重做一次。",
+      "beforeAchievements": [
+        "ACHSNEAK"
+      ],
+      "action": "挑无人的房子，只偷值钱且没偷过的新物件（偷过的东西和金额越高越容易拿 S）；避开监控、用摄像头标记住户作息，得手后从地图边界撤出结算。NG+ 买到隐身装置后做这条最省事。"
+    },
+    {
+      "id": "egg-hunt-bug",
+      "severity": "caution",
+      "name": "彩蛋狩猎 · 偶尔不跳杯，需重拿或重进游戏",
+      "warning": "Egg hunt 是本体唯一偶尔出故障的成就，5 枚法贝热彩蛋都找齐后可能不弹出，重新进一次游戏或重拿一遍通常能解决。",
+      "beforeAchievements": [
+        "ACHEGG"
+      ],
+      "action": "在 Richie R. 找齐 5 枚：205 二楼办公室、207 阳台房间桌上、207 厨房角落、208 车库架上、208 二楼上锁房间柜子里（要撬锁），不必一次拿完。全拿到没跳杯就退出重进游戏再核对一遍。"
+    },
+    {
+      "id": "dlc-setup",
+      "severity": "info",
+      "name": "私人收藏 DLC · 解锁条件与博物馆级安保",
+      "warning": "DLC 需在基地电脑的偷盗合约里接「私人预展」（策展人），最低等级 27；渡鸦岭 4 座庄园分别属于钟表匠、小提琴家、教授和金融家，配了展柜、压力板、画框警报和激光，安保远难于本体。",
+      "beforeAchievements": [
+        "ACHPCVOGEL",
+        "ACHPCSEER",
+        "ACHPCSPECIALIST"
+      ],
+      "action": "先把本体等级练到 27 再接合约，备好展柜切割器、传感器欺骗器、文物修复工具包和大型艺术品运输箱：切展柜、骗压力垫、拆警报画框时别触发警报（ Specialist 要各做 5 次）；搬大师作品用带轮运输箱推着走，避免摔坏贬值。四套收藏在藏身处架上摆齐后去 BlackBay 找买家。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 主线推进与车辆/金额",
+      "goal": "走完 Vinny 主线并在工业区完成复仇直到片尾字幕，拿「Debt free man」并解开 NG+ 资格；边打边在 BlackBay 卖赃物累计 10 万金额，顺手偷 5 辆指定车、黑掉 10 个控制面板、做 10 次 S 级盗窃。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 本体杂项与节日限时",
+      "goal": "用 Rent-A-Thug 委托和入户搜刮凑齐破坏 10 窗/10 马桶/10 盘子、偷 10 烤面包机/5 电视/5 主机/10 画、彩蛋狩猎、VHS，以及万圣节和圣诞限时物品（改系统日期触发）。开启 NG+ 前务必全部收尾。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 私人收藏 DLC",
+      "goal": "等级 27 接「私人预展」进入渡鸦岭，集齐钟表匠/小提琴家/教授/金融家四套收藏与奥雷连柜；备份存档后分周期处理四对互斥成就（完好 vs 全损坏、陈列 vs 卖柜），并完成 Specialist 与 Nobody Saw the Seer。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 开启 NG+ 收尾",
+      "goal": "确认其余 43 项全部跳杯后，回主菜单选择 New Game+ 并确认，「A what?」立刻解锁。若想保留旧存档，先复制存档文件。"
+    }
+  ],
   "achievements": [
     {
-      "id": "ACHCASH1",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "ACHTV",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "ACHWINDOWS",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "ACHCASH2",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "ACHCAR1",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
       "id": "ACHALARMS",
-      "phase": 0,
+      "phase": 1,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "黑客大师：禁用 10 个控制面板。买到 Hacking PDA 后才能做，面板是那种要把两端连起来的电子锁，Richie R. 街几乎每户都有，累计 10 个即可。"
     },
     {
-      "id": "ACHSNEAK",
-      "phase": 0,
+      "id": "ACHALLCARS",
+      "phase": 1,
       "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "ACHCAR3",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "ACHCASH3",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "ACHCAR4",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "爱车狂：偷 5 辆车。把五个 Car enthusiast 对应的车偷齐即可达成；另外 Industrial St. 304 还有一辆橙色 Vulcan Spectre 但不计入专属成就。"
     },
     {
       "id": "ACHART1",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "艺术鉴赏家：偷 10 幅画。工业区各户和 Richie R. 的画作都算，累计偷满 10 幅并带出地图边界结算。",
+      "warning": true,
+      "checkpoint": "grind-wealth"
+    },
+    {
+      "id": "ACHBRICK",
+      "phase": 2,
+      "category": "normal",
+      "note": "好手艺：用砖块砸破一扇窗户。砖堆在 Greenview 街道多处（Wiki 标为 B1-B12），捡一块朝任意窗户扔出去即可。"
+    },
+    {
+      "id": "ACHCAR1",
+      "phase": 1,
+      "category": "normal",
+      "note": "爱车达人 1：偷 Bolthorn 86 Classic。停在 Greenview 104 的车库里，需要汽车撬锁枪（Car Lock Pick Gun）。"
+    },
+    {
+      "id": "ACHCAR2",
+      "phase": 1,
+      "category": "normal",
+      "note": "爱车达人 2：偷 Aisan Cougar。停在 Greenview 101 的车库里，需要汽车撬锁枪。"
+    },
+    {
+      "id": "ACHCAR3",
+      "phase": 1,
+      "category": "normal",
+      "note": "爱车达人 3：偷 Bolthorn Family MkV。停在 Richie R. 201 的车库里，需要汽车撬锁枪。"
+    },
+    {
+      "id": "ACHCAR4",
+      "phase": 1,
+      "category": "normal",
+      "note": "爱车达人 4：偷 Vulcan Spectre。停在 Richie R. 205 的车库里，需要汽车钥匙信号克隆器（Car Key Signal Cloner）。"
+    },
+    {
+      "id": "ACHCAR5",
+      "phase": 1,
+      "category": "normal",
+      "note": "爱车达人 5：偷 Kubra GTS。停在 Richie R. 207 的车库里，需要汽车钥匙信号克隆器。"
+    },
+    {
+      "id": "ACHCASH1",
+      "phase": 1,
+      "category": "grind",
+      "note": "财富再分配 1：累计偷到价值 5000 的物品。流程中自然达成；多塞满背包，回基地电脑上 BlackBay 卖。",
+      "warning": true,
+      "checkpoint": "grind-wealth"
+    },
+    {
+      "id": "ACHCASH2",
+      "phase": 1,
+      "category": "grind",
+      "note": "财富再分配 2：累计偷到价值 20000 的物品。多跑 Richie R. 和高价值工业区，累计计数不必一次完成。",
+      "warning": true,
+      "checkpoint": "grind-wealth"
+    },
+    {
+      "id": "ACHCASH3",
+      "phase": 1,
+      "category": "grind",
+      "note": "财富再分配 3：累计偷到价值 50000 的物品。保险箱物品、珠宝、古董、画作和车辆价值最高，优先拿。",
+      "warning": true,
+      "checkpoint": "grind-wealth"
     },
     {
       "id": "ACHCASH4",
-      "phase": 0,
+      "phase": 1,
+      "category": "grind",
+      "note": "财富再分配 4：累计偷到价值 100000 的物品。四档里最耗时，买厢式货车扩容量、工业区多跑几趟即可。",
+      "warning": true,
+      "checkpoint": "grind-wealth"
+    },
+    {
+      "id": "ACHCONSOLES",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "游戏主机玩家：偷 5 台游戏主机。逐户搜刮累计 5 台，带出地图边界才算数。"
+    },
+    {
+      "id": "ACHDISHES",
+      "phase": 2,
+      "category": "normal",
+      "note": "谁还需要盘子：用撬棍砸碎 10 个盘子。每户厨房都有，砸东西会引来附近的人，新手教学第一间房无人看守最适合刷。"
+    },
+    {
+      "id": "ACHFREEMAN",
+      "phase": 1,
+      "category": "story",
+      "note": "无债一身轻：被解雇。走完 Vinny 的主线（The Real / Final Deal 之后）剧情自动触发，白送成就。"
+    },
+    {
+      "id": "ACHSNEAK",
+      "phase": 1,
+      "category": "normal",
+      "note": "潜行高手：完成 10 次 S 级盗窃且全程不被发现。评级在离开地图时结算，偷新物件和金额越高越容易拿 S；见下方决策点。",
+      "warning": true,
+      "checkpoint": "sneaky-sneak"
+    },
+    {
+      "id": "ACHTOILETS",
+      "phase": 2,
+      "category": "normal",
+      "note": "管道专家：用撬棍砸碎 10 个马桶。各户卫生间都有，教学第一间房无人看守可稳定刷。"
+    },
+    {
+      "id": "ACHTV",
+      "phase": 2,
+      "category": "normal",
+      "note": "看电视太多伤身：偷 5 台电视。四种电视款式都计入，大件要放进车后备箱才能带走并计数。"
+    },
+    {
+      "id": "ACHWINDOWS",
+      "phase": 2,
+      "category": "normal",
+      "note": "新鲜空气：用撬棍砸碎 10 扇窗户。砸窗声会惊动住户，教学第一间房最安全。"
+    },
+    {
+      "id": "ACHTOAST",
+      "phase": 2,
+      "category": "normal",
+      "note": "烤面包机全能：偷 10 个烤面包机。普通烤面包机和老式烤面包机都算，多在厨房和车库出现；Greenview 101/104/105/108/109/110/112、Richie R. 205/207 都有。"
+    },
+    {
+      "id": "ACHEGG",
+      "phase": 2,
+      "category": "collectible",
+      "note": "彩蛋狩猎：在 Richie R. 找到 5 枚法贝热彩蛋——205 二楼办公室、207 阳台房间桌上、207 厨房角落、208 车库架上、208 二楼上锁房间的柜子（需撬锁）。不必一次拿完，偶尔不跳杯见下方决策点。",
+      "warning": true,
+      "checkpoint": "egg-hunt-bug"
+    },
+    {
+      "id": "ACHXMAS",
+      "phase": 2,
+      "category": "missable",
+      "note": "反向圣诞老人：在 BlackBay 卖掉全部圣诞礼物。共 39 个，藏在各户圣诞树下，橙白色礼物要搬进后备箱；只在 12/01-01/31 出现，改系统日期可随时触发，见下方决策点。",
+      "warning": true,
+      "checkpoint": "seasonal-events"
+    },
+    {
+      "id": "ACHCLOAK",
+      "phase": 4,
+      "category": "missable",
+      "note": "什么东西？：开启 New Game+。成就描述写的是在 NG+ 买隐身装置，实际只要通关后在主菜单选一次 NG+ 就跳杯，不必真买。注意开启会覆盖存档，务必最后再做，见下方决策点。",
+      "warning": true,
+      "checkpoint": "ng-plus-cloak"
+    },
+    {
+      "id": "ACHEQUIPMENT",
+      "phase": 2,
+      "category": "normal",
+      "note": "装备精良：偷 5 个施工黄色箱子。都在 Industrial St. 305 工地：正门保安亭、一楼楼梯箱上、二楼木板、二楼边缘露天架、三楼木板（需助跑跳或从集装箱跳下）。"
+    },
+    {
+      "id": "ACHCARFORKLIFT",
+      "phase": 2,
+      "category": "normal",
+      "note": "叉车工作流：偷走叉车。停在 Industrial St. 305 工地角落，无需特殊工具，绕开保安沿角落坡道开出去即可。"
+    },
+    {
+      "id": "ACHCARSKIDLOADER",
+      "phase": 2,
+      "category": "normal",
+      "note": "刹车痕迹：偷走滑移装载机。在 Industrial St. 305 工地空地上，无需工具；把车倒上围栏斜坡后跑步跳进工地，从旁边坡道开出。"
+    },
+    {
+      "id": "ACHHALLOWEENCANDY",
+      "phase": 2,
+      "category": "missable",
+      "note": "手到擒来：偷并在 BlackBay 卖 8 袋糖果。全在 Greenview 102/103/104/105/107/108/112/113，多为儿童房书桌和餐厅桌上；只在 10/01-11/30 出现，改系统日期可补，见下方决策点。",
+      "warning": true,
+      "checkpoint": "seasonal-events"
+    },
+    {
+      "id": "ACHHALLOWEENDOLLS",
+      "phase": 2,
+      "category": "missable",
+      "note": "毛骨悚然：偷并在 BlackBay 卖 4 个诡异玩偶。全在 Industrial 306 鬼屋：车库人体模型旁、一楼被模型挡住的门后（用手电开关照模型开门）、阁楼两只玩具猴之间、屋后地窖（需蹲下进）。万圣节限时，见下方决策点。",
+      "warning": true,
+      "checkpoint": "seasonal-events"
+    },
+    {
+      "id": "ACHHALLOWEENPUMPKINS",
+      "phase": 2,
+      "category": "missable",
+      "note": "万圣节来了：偷并在 BlackBay 卖 7 个南瓜灯。Greenview 101 门廊、106 阳台、107 栅栏、108 门廊雨棚、113 栏杆，另有 2 个在 Industrial 306（阁楼窗跳下的雨棚和树篱迷宫顶）。要搬进后备箱，万圣节限时，见下方决策点。",
+      "warning": true,
+      "checkpoint": "seasonal-events"
+    },
+    {
+      "id": "ACHXMASSLEIGH",
+      "phase": 2,
+      "category": "missable",
+      "note": "我的雪橇呢？：偷走圣诞老人雪橇车。停在 Industrial St. 307，需要高级黑客笔记本和汽车撬锁枪；只在 12/01-01/31 出现，改系统日期可补，见下方决策点。",
+      "warning": true,
+      "checkpoint": "seasonal-events"
+    },
+    {
+      "id": "ACHBIGTOYS",
+      "phase": 2,
+      "category": "missable",
+      "note": "贪心男孩的玩具：偷 6 个大玩具箱。全在 Industrial St. 307 两间仓库内（货架顶、木箱上、红色集装箱里、桌上等），要搬进后备箱；圣诞限时，见下方决策点。",
+      "warning": true,
+      "checkpoint": "seasonal-events"
+    },
+    {
+      "id": "ACHVHS",
+      "phase": 2,
+      "category": "grind",
+      "note": "VHS 最棒：在 BlackBay 卖 5 盘 VHS 录像带。流程中搜刮积累，凑够 5 盘挂卖即可。"
+    },
+    {
+      "id": "ACHPCVOGEL",
+      "phase": 3,
+      "category": "dlc",
+      "note": "私人收藏 DLC「借用时间」：偷齐钟表匠收藏（Horologist Collection）的每一件。等级 27 接「私人预展」进渡鸦岭钟表匠庄园，集齐整套后在藏身处陈列或到 BlackBay 找买家。"
+    },
+    {
+      "id": "ACHPCCADENZA",
+      "phase": 3,
+      "category": "dlc",
+      "note": "私人收藏 DLC「返场」：偷齐小提琴家收藏（Virtuoso Collection）的每一件。潜入渡鸦岭小提琴家的音乐厅庄园，避开排练时段的住户拿齐整套。"
+    },
+    {
+      "id": "ACHPCHALE",
+      "phase": 3,
+      "category": "dlc",
+      "note": "私人收藏 DLC「厚重来历」：偷齐古董商收藏（Antiquarian Collection）的每一件。潜入渡鸦岭教授的庄园，避开灯光和红外线，集齐整套。"
+    },
+    {
+      "id": "ACHPCREEVE",
+      "phase": 3,
+      "category": "dlc",
+      "note": "私人收藏 DLC「白墙」：偷齐鉴赏家收藏（Connoisseur Collection）的每一件。潜入渡鸦岭金融家的压轴庄园，注意激光、武装守卫和备用电源摄像头。"
+    },
+    {
+      "id": "ACHPCCABINET",
+      "phase": 3,
+      "category": "dlc",
+      "note": "私人收藏 DLC「真正的私人收藏」：重组奥雷连柜（Aurelian Cabinet）。在四座收藏家庄园里找齐柜子的所有部件并拼回藏身处。"
+    },
+    {
+      "id": "ACHPCNOTFORSALE",
+      "phase": 3,
+      "category": "dlc",
+      "note": "私人收藏 DLC「非卖品」：让四套收藏和奥雷连柜同时陈列在藏身处。必须在卖柜子和摔坏藏品之前做，与卖柜成就冲突，见下方决策点。",
+      "warning": true,
+      "checkpoint": "dlc-mutual-exclusion"
+    },
+    {
+      "id": "ACHPCSPECIALIST",
+      "phase": 3,
+      "category": "dlc",
+      "note": "私人收藏 DLC「专家」：切开 5 个展柜、欺骗 5 个压力垫、拆下 5 个带警报画框且都不触发警报。用展柜切割器和传感器欺骗器，触发就重来，建议先备份存档，见下方决策点。",
+      "warning": true,
+      "checkpoint": "dlc-setup"
+    },
+    {
+      "id": "ACHPCSEER",
+      "phase": 3,
+      "category": "dlc",
+      "note": "私人收藏 DLC「无人看见占卜师」：在无人察觉的情况下偷走 La Veggente。挑无人的时段下手，NG+ 买到隐身装置后会轻松很多，见下方决策点。",
+      "warning": true,
+      "checkpoint": "dlc-setup"
+    },
+    {
+      "id": "ACHPCSOLD",
+      "phase": 3,
+      "category": "dlc",
+      "note": "私人收藏 DLC「万物皆有价」：卖掉奥雷连柜。先完成需要陈列柜子的成就再卖，与「非卖品」冲突，见下方决策点。",
+      "warning": true,
+      "checkpoint": "dlc-mutual-exclusion"
+    },
+    {
+      "id": "ACHPCWHITEGLOVES",
+      "phase": 3,
+      "category": "dlc",
+      "note": "私人收藏 DLC「白手套」：偷齐四套收藏且一件都不损坏。全程用大型艺术品运输箱搬运、轻拿轻放，与「笨手笨脚」冲突，见下方决策点。",
+      "warning": true,
+      "checkpoint": "dlc-mutual-exclusion"
+    },
+    {
+      "id": "ACHPCBUTTERFINGERS",
+      "phase": 3,
+      "category": "dlc",
+      "note": "私人收藏 DLC「笨手笨脚」：把四套收藏的每一件都损坏。完成白手套后读备份档或在 NG+ 新一轮里专门摔坏所有藏品，与白手套冲突，见下方决策点。",
+      "warning": true,
+      "checkpoint": "dlc-mutual-exclusion"
     }
   ]
 }

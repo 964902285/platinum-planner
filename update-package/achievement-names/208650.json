@@ -1,0 +1,567 @@
+[
+  {
+    "id": "EACID_MP_A_Battle_Within",
+    "name": "A Battle Within",
+    "desc": "Fight for your sanity."
+  },
+  {
+    "id": "EACID_MP_A_Heart_Broken_in_Two",
+    "name": "A Heart Broken in Two",
+    "desc": "Secure the secret base."
+  },
+  {
+    "id": "EACID_OT_Absolution",
+    "name": "Absolution",
+    "desc": "Achieve 69 Stars in AR Challenges."
+  },
+  {
+    "id": "EACID_MW_Angel_in_the_Dark",
+    "name": "Angel in the Dark",
+    "desc": "Complete the trials and prove you are a worthy successor."
+  },
+  {
+    "id": "EACID_MP_As_the_Crow_Flies",
+    "name": "As the Crow Flies",
+    "desc": "Escape from ACE Chemicals."
+  },
+  {
+    "id": "EACID_MP_Be_Not_Afraid",
+    "name": "Be Not Afraid",
+    "desc": "Win the war for Gotham."
+  },
+  {
+    "id": "EACID_MW_Beautiful_Boy",
+    "name": "Beautiful Boy",
+    "desc": "Destroy the second weapons cache in Gotham City."
+  },
+  {
+    "id": "EACID_OT_Black_and_White",
+    "name": "A Leap of Faith",
+    "desc": "Complete 8 different jumps over 100 meters."
+  },
+  {
+    "id": "EACID_MW_Blind_Love",
+    "name": "Blind Love",
+    "desc": "Destroy the third weapons cache in Gotham City."
+  },
+  {
+    "id": "EACID_OT_Blunt_Trauma",
+    "name": "Blunt Trauma",
+    "desc": "Perform every type of predator takedown."
+  },
+  {
+    "id": "EACID_MP_Brothers_in_Arms",
+    "name": "Brotherhood of the Fist",
+    "desc": "Return of the Dynamic Duo."
+  },
+  {
+    "id": "EACID_MP_City_of_Fear",
+    "name": "City of Fear",
+    "desc": "Defend the assault on your ally's fortress."
+  },
+  {
+    "id": "EACID_MP_Cold_World",
+    "name": "Cold World",
+    "desc": "Destroy the first weapons cache in Gotham City."
+  },
+  {
+    "id": "EACID_MP_Creature_of_the_Night",
+    "name": "Creature of the Night",
+    "desc": "Freedom of the city."
+  },
+  {
+    "id": "EACID_OT_Cycle_of_Violence",
+    "name": "Cycle of Violence",
+    "desc": "Use 100 Quick Gadgets while in free flow combat."
+  },
+  {
+    "id": "EACID_MW_Dark_Allegiances",
+    "name": "Dark Allegiances",
+    "desc": "Apprehend Scarecrow's senior commander."
+  },
+  {
+    "id": "EACID_MP_Dark_Wings_Fly_Away_in_Fear",
+    "name": "Dark Wings Fly Away in Fear",
+    "desc": "What is the Cloudburst?"
+  },
+  {
+    "id": "EACID_MW_Days_of_Fire",
+    "name": "Days of Fire",
+    "desc": "Extinguish the fires in Gotham City."
+  },
+  {
+    "id": "EACID_OT_Dead_to_Rights",
+    "name": "Brutality 101",
+    "desc": "Perform 15 different combat moves in one FreeFlow."
+  },
+  {
+    "id": "EACID_OT_Death_and_Glory",
+    "name": "Death and Glory",
+    "desc": "Perform 20 fear takedowns."
+  },
+  {
+    "id": "EACID_RI_Death_by_Design",
+    "name": "Death by Design",
+    "desc": "Obtain a key by completing the seventh Riddler trial."
+  },
+  {
+    "id": "EACID_MW_Death_of_Innocents",
+    "name": "Death of Innocents",
+    "desc": "Rescue station 17 fire crew."
+  },
+  {
+    "id": "EACID_MW_Double_Jeopardy",
+    "name": "Double Jeopardy",
+    "desc": "Face off with an old friend."
+  },
+  {
+    "id": "EACID_OT_Dreamland",
+    "name": "Savage Metal",
+    "desc": "Smash 10 militia transport vehicles off the road without using the immobilizer."
+  },
+  {
+    "id": "EACID_MP_Fear_of_Faith",
+    "name": "Fear of Faith",
+    "desc": "Rescue the ACE Chemical workers."
+  },
+  {
+    "id": "EACID_MP_Fear_of_Success",
+    "name": "Fear of Success",
+    "desc": "Survive Scarecrow's ambush."
+  },
+  {
+    "id": "EACID_OT_Fortunate_Son",
+    "name": "Fortunate Son",
+    "desc": "Achieve 46 Stars in AR Challenges."
+  },
+  {
+    "id": "EACID_MW_Gates_of_Gotham",
+    "name": "Gates of Gotham",
+    "desc": "Destroy all of the militia watchtowers."
+  },
+  {
+    "id": "EACID_OT_Gotham_After_Midnight",
+    "name": "Gotham After Midnight",
+    "desc": "Glide for 400 meters while less than 20 meters from the ground."
+  },
+  {
+    "id": "EACID_MW_Gotham_Underground",
+    "name": "Gotham Underground",
+    "desc": "Defuse all of the militia explosive ordinance in Gotham City."
+  },
+  {
+    "id": "EACID_MW_Jekyll_and_Hyde",
+    "name": "Jekyll & Hyde",
+    "desc": "Stop the bank heist on Miagani Island and lock up the master mind in GCPD."
+  },
+  {
+    "id": "EACID_MP_Journey_into_Knight",
+    "name": "Journey into Knight",
+    "desc": "Even The Odds."
+  },
+  {
+    "id": "EACID_MP_Judgement_Day",
+    "name": "Judgment Day",
+    "desc": "Win the rumble down under."
+  },
+  {
+    "id": "EACID_MP_Knightfall",
+    "name": "Knightfall",
+    "desc": "Initiate Knightfall Protocol."
+  },
+  {
+    "id": "EACID_RI_Lethal_Pursuits",
+    "name": "Lethal Pursuits",
+    "desc": "Obtain a key by completing the ninth Riddler trial."
+  },
+  {
+    "id": "EACID_MP_Living_Hell",
+    "name": "Living Hell",
+    "desc": "Interrogate the Militia APC Driver."
+  },
+  {
+    "id": "EACID_MW_Manhunt",
+    "name": "The Monster Machine",
+    "desc": "Track down and apprehend the serial killer."
+  },
+  {
+    "id": "EACID_MP_Master_of_Fear",
+    "name": "Master of Fear",
+    "desc": "Wayne vs Crane."
+  },
+  {
+    "id": "EACID_RI_Nine_Lives",
+    "name": "Nine Lives",
+    "desc": "Obtain a key by completing the last Riddler trial."
+  },
+  {
+    "id": "EACID_MP_No_Mans_Land",
+    "name": "No Man's Land",
+    "desc": "Restore power to the bridges of Gotham City."
+  },
+  {
+    "id": "EACID_RI_Pieces_of_the_Puzzle",
+    "name": "Pieces of the Puzzle",
+    "desc": "Obtain a key by completing the second Riddler trial."
+  },
+  {
+    "id": "EACID_MW_Practice_Run",
+    "name": "Practice Run",
+    "desc": "Destroy the fourth weapons cache in Gotham City."
+  },
+  {
+    "id": "EACID_RI_Riddle_Me_That",
+    "name": "Riddle Me That",
+    "desc": "Lock up the Riddler in GCPD."
+  },
+  {
+    "id": "EACID_RI_Riddler_on_the_Rampage",
+    "name": "Riddler on the Rampage",
+    "desc": "Obtain a key by completing the fourth Riddler trial."
+  },
+  {
+    "id": "EACID_RI_Riddles_in_the_Dark",
+    "name": "The Cat and the Bat",
+    "desc": "Obtain a key by completing the third Riddler trial."
+  },
+  {
+    "id": "EACID_OT_Rite_of_Passage",
+    "name": "Dirty Tricks",
+    "desc": "Achieve 3 minutes of drifting time in the Batmobile."
+  },
+  {
+    "id": "EACID_MW_Scar_of_the_Bat",
+    "name": "Scar of the Bat",
+    "desc": "Cure the doctor."
+  },
+  {
+    "id": "EACID_OT_Seduction_of_the_Gun",
+    "name": "Seduction of the Gun",
+    "desc": "Achieve 50 critical shots on light tanks."
+  },
+  {
+    "id": "EACID_OT_Sins_of_Youth",
+    "name": "Sins of Youth",
+    "desc": "Achieve 23 Stars in AR Challenges."
+  },
+  {
+    "id": "EACID_MP_Strange_Deadfellows",
+    "name": "Strange Deadfellows",
+    "desc": "Deploy the Cloudburst countermeasures."
+  },
+  {
+    "id": "EACID_MW_Streets_of_Gotham",
+    "name": "Streets of Gotham",
+    "desc": "Destroy all of the militia checkpoints."
+  },
+  {
+    "id": "EACID_RI_The_Burning_Question",
+    "name": "The Burning Question",
+    "desc": "Obtain a key by completing the fifth Riddler trial."
+  },
+  {
+    "id": "EACID_MW_The_Cult",
+    "name": "The Cult",
+    "desc": "Save the sacrificial victim and lock up the executioner in GCPD."
+  },
+  {
+    "id": "EACID_MP_The_Frequency_of_Fear",
+    "name": "The Frequency of Fear",
+    "desc": "Scan Gotham City to pinpoint Scarecrow's location."
+  },
+  {
+    "id": "EACID_MP_The_Long_Halloween",
+    "name": "The Long Halloween",
+    "desc": "Wayne vs Crane in New Story +."
+  },
+  {
+    "id": "EACID_RI_The_Primal_Riddle",
+    "name": "The Primal Riddle",
+    "desc": "Obtain a key by completing the sixth Riddler trial."
+  },
+  {
+    "id": "EACID_OT_The_Real_Deal",
+    "name": "The Real Deal",
+    "desc": "Takedown 20 moving cars without using the Batmobile."
+  },
+  {
+    "id": "EACID_RI_The_Riddle_Factory",
+    "name": "The Riddle Factory",
+    "desc": "Obtain a key by completing the eighth Riddler trial."
+  },
+  {
+    "id": "EACID_RI_The_Riddle_Unanswered",
+    "name": "Point of Impact",
+    "desc": "Perform 5 perfect shots in a row with the Vulcan Gun without taking damage."
+  },
+  {
+    "id": "EACID_MW_The_Road_Home",
+    "name": "The Road Home",
+    "desc": "Destroy all of the militia APC's."
+  },
+  {
+    "id": "EACID_RI_The_Road_to_Hell",
+    "name": "The Road to Hell",
+    "desc": "Successfully complete the first Riddler trial."
+  },
+  {
+    "id": "EACID_OT_The_Twilight_Kingdom",
+    "name": "Run Through the Jungle",
+    "desc": "Fly under 3 main bridges between the islands in one continuous glide."
+  },
+  {
+    "id": "EACID_MW_Touch_of_Death",
+    "name": "Touch of Death",
+    "desc": "Apprehend the weapons dealer and lock him up in GCPD."
+  },
+  {
+    "id": "EACID_MP_Trail_of_Fear",
+    "name": "Trail of Fear",
+    "desc": "Lock up your first Supervillain in GCPD."
+  },
+  {
+    "id": "EACID_MW_Two_Faces_of_Fear",
+    "name": "Two Faces of Fear!",
+    "desc": "Stop the bank heist on Bleake Island."
+  },
+  {
+    "id": "EACID_MW_Two_Sides_of_the_Same_Coin",
+    "name": "Two Sides of the Same Coin!",
+    "desc": "Stop the bank heist on Founders' Island."
+  },
+  {
+    "id": "EACID_OT_Unseen",
+    "name": "Choice of Weapons",
+    "desc": "Use all five Batmobile weapons successfully in one tank battle."
+  },
+  {
+    "id": "EACID_MP_Who_Rules_The_Night",
+    "name": "Who Rules The Night",
+    "desc": "Batman vs the Arkham Knight."
+  },
+  {
+    "id": "EACID_MP_With_a_Vengeance",
+    "name": "With a Vengeance!",
+    "desc": "Take on the heavy artillery reinforcements."
+  },
+  {
+    "id": "EACID_DLCBatGirl_Colletable",
+    "name": "A Blade of Memory",
+    "desc": "Destroy all Teeth, Balloons and Jack-In-The-Boxes."
+  },
+  {
+    "id": "EACID_DLCBatGirl_HostageMerryGoRound",
+    "name": "A House Made of Spun Glass",
+    "desc": "Free the hostages at the Merry-go-round."
+  },
+  {
+    "id": "EACID_DLCBatGirl_HostageFerrisWheel",
+    "name": "A Fire in the Heavens",
+    "desc": "Free the hostages at the Ferris Wheel."
+  },
+  {
+    "id": "EACID_DLCBatGirl_HostageGhostShip",
+    "name": "The Laughing Fish!",
+    "desc": "Free the hostages at the Ghost Ship."
+  },
+  {
+    "id": "EACID_DLCBatGirl_JokerDefeated",
+    "name": "A Courtship of Razors",
+    "desc": "Rescue your father."
+  },
+  {
+    "id": "EACID_DLCBatGirl_ScareHackThugDefeated",
+    "name": "Ambush",
+    "desc": "Defeat 4 enemies within the duration of a single scare effect."
+  },
+  {
+    "id": "EACID_DLCBatGirl_HackingThugDefeated",
+    "name": "Weird War Tales",
+    "desc": "Defeat 15 enemies using any type of hacking."
+  },
+  {
+    "id": "EACID_DLCBatGirl_HiddenTapes",
+    "name": "All Snug in Their Beds",
+    "desc": "Uncover the secret history of the park."
+  },
+  {
+    "id": "EACID_DLCHarley_NightwingDefeated",
+    "name": "Cuckoo for Incarceration",
+    "desc": "Rescue your friend."
+  },
+  {
+    "id": "EACID_DLCRedhood_BlackMaskDefeated",
+    "name": "Under The Red Hood",
+    "desc": "Shut down this operation."
+  },
+  {
+    "id": "EACID_DLCBmobBurton_Street_Demonz",
+    "name": "Street Demonz",
+    "desc": "Achieve 33 Stars in AR Challenges using the 1989 Movie Batmobile."
+  },
+  {
+    "id": "EACID_DLCBmobTumbler_Gangland_Express",
+    "name": "Gangland Express",
+    "desc": "Achieve 33 Stars in AR Challenges using the 2008 Tumbler Batmobile."
+  },
+  {
+    "id": "EACID_DLCStoryGCPD_Rough_Justice",
+    "name": "Rough Justice",
+    "desc": "Stop Penguin's escape from GCPD."
+  },
+  {
+    "id": "EACID_DLCBmobClassic_A_Cut_Above",
+    "name": "Joy Ride",
+    "desc": "Achieve 33 Stars in AR Challenges using the 1960's TV Series Batmobile."
+  },
+  {
+    "id": "EACID_DLCStoryCatwoman_Final_Jeopardy",
+    "name": "The Cat Came Back",
+    "desc": "Break into Riddler's secret hideout and exact your revenge."
+  },
+  {
+    "id": "EACID_DLCStoryTwoFace_Succession_Plans",
+    "name": "Succession Plans",
+    "desc": "Break into Hell's Gate HQ and apprehend Two-Face."
+  },
+  {
+    "id": "EACID_DLCBmobSnyder_The_Worlds_Finest",
+    "name": "The World's Finest",
+    "desc": "Achieve 21 Stars in AR Challenges using the 2016 Batman v Superman Batmobile."
+  },
+  {
+    "id": "EACID_DLCRobin_The_Big_Leagues",
+    "name": "The Big Leagues",
+    "desc": "Achieve 21 Stars in AR Challenges playing as Robin."
+  },
+  {
+    "id": "EACID_DLCNightwing_Acts_of_Violence",
+    "name": "Acts of Violence",
+    "desc": "Achieve 21 Stars in AR Challenges playing as Nightwing."
+  },
+  {
+    "id": "EACID_DLCCatwoman_Relentless",
+    "name": "Relentless",
+    "desc": "Achieve 21 Stars in AR Challenges playing as Catwoman."
+  },
+  {
+    "id": "EACID_DLCAzrael_Shock_and_Awe",
+    "name": "Shock and Awe",
+    "desc": "Achieve 21 Stars in AR Challenges playing as Azrael."
+  },
+  {
+    "id": "EACID_DLCBatgirl_Motherlode",
+    "name": "Motherlode",
+    "desc": "Achieve 21 Stars in AR Challenges playing as Batgirl."
+  },
+  {
+    "id": "EACID_DLCRedhood_Higher_Learning",
+    "name": "Higher Learning",
+    "desc": "Achieve 21 Stars in AR Challenges playing as Red Hood."
+  },
+  {
+    "id": "EACID_DLCHarley_Vengeance_Unlimited",
+    "name": "Vengeance Unlimited",
+    "desc": "Achieve 21 Stars in AR Challenges playing as Harley Quinn."
+  },
+  {
+    "id": "EACID_DLCVillainRas_The_Demon_Lives_Again",
+    "name": "The Demon Lives Again!",
+    "desc": "Follow the assassin's trail."
+  },
+  {
+    "id": "EACID_DLCVillainRas_Daughter_Of_The_Demon",
+    "name": "Daughter Of The Demon!",
+    "desc": "Discover the Lazarus pit."
+  },
+  {
+    "id": "EACID_DLCVillainRas_Ashes_To_Ashes",
+    "name": "Ashes to Ashes",
+    "desc": "End the League of Assassins' war."
+  },
+  {
+    "id": "EACID_DLCVillainHatter_The_Scene_Of_The_Crime",
+    "name": "The Scene of the Crime",
+    "desc": "Rescue Mad Hatter's first hostage."
+  },
+  {
+    "id": "EACID_DLCVillainHatter_Mind_Games",
+    "name": "Head Games",
+    "desc": "Rescue Mad Hatter's second hostage."
+  },
+  {
+    "id": "EACID_DLCVillainHatter_In_Storybook_Endings",
+    "name": "In Storybook Endings",
+    "desc": "Lock up Mad Hatter in GCPD."
+  },
+  {
+    "id": "EACID_DLCVillainFreeze_Cold_Case",
+    "name": "Cold Case",
+    "desc": "Interrogate the Militia Lieutenant."
+  },
+  {
+    "id": "EACID_DLCVillainFreeze_Out_In_The_Cold",
+    "name": "Out in the Cold",
+    "desc": "Track down the cryopod."
+  },
+  {
+    "id": "EACID_DLCVillainFreeze_The_Resurrection_And_The_Life",
+    "name": "The Resurrection and the Life",
+    "desc": "Survive the Militia onslaught."
+  },
+  {
+    "id": "EACID_DLCVillainCroc_The_Beast_Beneath",
+    "name": "The Beast Beneath",
+    "desc": "Defeat the prisoners."
+  },
+  {
+    "id": "EACID_DLCVillainCroc_Breaking_The_Skin",
+    "name": "Breaking the Skin",
+    "desc": "Gain access to the high security area."
+  },
+  {
+    "id": "EACID_DLCVillainCroc_Evolution",
+    "name": "Evolution",
+    "desc": "Lockup Killer Croc in GCPD."
+  },
+  {
+    "id": "EACID_DLCBmobArkham_Life_After_Death",
+    "name": "Life After Death",
+    "desc": "Achieve 21 Stars in AR Challenges using the Original Arkham Batmobile."
+  },
+  {
+    "id": "EACID_DLCWhat_the_Butler_Saw",
+    "name": "What the Butler Saw",
+    "desc": "Complete the Wayne Manor AR Challenge as Batman without using any gadgets or taking any damage."
+  },
+  {
+    "id": "EACID_DLCSecrets_of_the_Batcave",
+    "name": "Secrets of the Batcave",
+    "desc": "Complete the Batcave AR Challenge unharmed as Batman and Nightwing, using only Beat Downs."
+  },
+  {
+    "id": "EACID_DLCSilent_Night_Deadly_Night",
+    "name": "Silent Night, Deadly Night",
+    "desc": "Complete the Silent Knight AR Challenge unharmed as Batman and Robin, using only Knockout Smashes."
+  },
+  {
+    "id": "EACID_DLCEternal",
+    "name": "Eternal",
+    "desc": "Complete the Endless Knight AR Challenge, taking out 50 Enemies as Batman."
+  },
+  {
+    "id": "EACID_DLCThe_Chill_in_the_Air",
+    "name": "The Chill in the Air",
+    "desc": "Complete the Crime Alley AR Challenge unharmed as Batman, Robin and Nightwing."
+  },
+  {
+    "id": "EACID_DLCThe_Curtain_Falls",
+    "name": "The Curtain Falls",
+    "desc": "Flawless FreeFlow in every round of the Monarch Theatre as Batman, Robin, Nightwing and Catwoman."
+  },
+  {
+    "id": "EACID_DLCRequiem_for_a_Killer",
+    "name": "Requiem for a Killer",
+    "desc": "Defeat an old adversary in the Iceberg Lounge AR Challenge, playing as Batman."
+  }
+]

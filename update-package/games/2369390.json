@@ -1,0 +1,721 @@
+{
+  "appid": "2369390",
+  "name": "Far Cry® 6",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "45-70（本体约 20-30 + 三个精神世界 DLC 约 15-20 + 异界迷失约 4，叛军领袖还需跨 3 周现实时间）",
+    "difficulty": 6,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.powerpyx.com/far-cry-6-trophy-guide-roadmap/",
+    "updatedAt": "2026-12-17",
+    "summary": "本体一周目即可白金，难度随意、通关后能自由回头补，但有三个必须先知道的点：第一，序章拿到船后立刻开船驶向开阔水域触发秘密过场，这就是「隐于乱世」，主线全通后再也拿不到，只能重开新档；第二，潜入占领基地与用安全控制中心关监控这类成就（游击忍者、没想到吧）要趁主线结束前基地还多的时候做，之后每周只刷新少量基地，改系统日期可加速；第三，「禁止复辟」要求干掉 3 名叛军领袖，通关后每周才刷一个，至少跨 3 周现实时间且绕过方法已失效，越早开坑越好。四个 DLC 里，范斯、贝根、约瑟夫三个精神世界都要先通 1 级才解锁 5 级，收集品可跨多次挑战累计，建议先收集再冲 5 级；《异界迷失》的 15 分钟速通要放到最后，先集齐 5 块碎片拿到抓钩和鞋子。仅「相互依赖」必须另一名玩家，其余都能单人完成。"
+  },
+  "checkpoints": [
+    {
+      "id": "miami-ending",
+      "severity": "critical",
+      "name": "序章后 · 迈阿密秘密结局，错过要重开新档",
+      "warning": "FC6_Ach_2「隐于乱世」要求找到去迈阿密的路。这是明确的限时隐藏流程：完成全部主线任务后就无法再获得，只能开新游戏重来。指南将其标为唯一真正错过的成就。",
+      "beforeAchievements": [
+        "FC6_Ach_2"
+      ],
+      "action": "序章结束拿到船之后，先别进主地图，直接开船驶向开阔水域，触发黑屏与秘密过场即可跳杯。拿到后会被放回上一个自动存档，可继续正常游玩当前存档，进度不丢。"
+    },
+    {
+      "id": "fnd-base-early",
+      "severity": "caution",
+      "name": "基地类成就 · 潜入占领与关监控要趁早",
+      "warning": "FC6_Ach_7「游击忍者」要在不被发现的情况下占领一座国防军基地，FC6_Ach_43「没想到吧！」要在基地用安全控制中心关掉所有摄像头和警报。全占领后无法一次性重置，通关后每周只刷新少量基地，拖到最后会很难受。",
+      "beforeAchievements": [
+        "FC6_Ach_7",
+        "FC6_Ach_43"
+      ],
+      "action": "主线结束前趁未占领基地还多，用消音武器潜入找一个做「游击忍者」；再潜入带钥匙卡门的基地，干掉军官拿卡后到安全控制中心关掉监控。若在通关后才想起，可等每周刷新，或在系统设置里把日期往前调一周来循环基地。"
+    },
+    {
+      "id": "insurgent-weekly",
+      "severity": "critical",
+      "name": "叛军领袖 · 3 周现实时间硬门槛",
+      "warning": "FC6_Ach_37「禁止复辟！」要求干掉 3 名叛军领袖。这是通关后才解锁的「叛乱」（Insurgency）机制，每周（周一）才刷新一到两名，3 名至少跨 3 周现实时间，过去能连续刷的捷径已被修复。",
+      "beforeAchievements": [
+        "FC6_Ach_37"
+      ],
+      "action": "通关后第一周就启动：每周一上线看重夺后的省份，夺回目标点让叛军领袖显形，然后前往击杀；每周只能推进一名，连续三周完成。开坑越早越好，不要等其它成就都补完才想起。"
+    },
+    {
+      "id": "co-dependent",
+      "severity": "info",
+      "name": "合作成就 · 唯一必须约人的一项",
+      "warning": "FC6_Ach_8「相互依赖」需要和一名合作玩家一起占领一座国防军基地，是全游戏唯一明确必须有另一名真人参与的成就；加入方不会保存剧情进度，也不跳单人限定成就。",
+      "beforeAchievements": [
+        "FC6_Ach_8"
+      ],
+      "action": "打通序章、能进合作模式后提前约好队友，让对方加入你的世界，一起打下任意一座基地即可。其余成就尽量在单人模式下做。"
+    },
+    {
+      "id": "mind-level5",
+      "severity": "info",
+      "name": "三个精神世界 DLC · 先通 1 级再冲 5 级",
+      "warning": "范斯、贝根、约瑟夫三个 DLC 各自的「精神等级 5 逃脱」成就（FC6_Ach_68 / 78 / 88）都必须先把该 DLC 在等级 1 通关才会解锁 5 级；直接冲高级打不过，而且收集品、武器升级很吃钱。",
+      "beforeAchievements": [
+        "FC6_Ach_68",
+        "FC6_Ach_78",
+        "FC6_Ach_88"
+      ],
+      "action": "每个 DLC 先按等级 1 打通，顺路收集日记页、摇头娃娃、幻视并解锁军火库武器；然后在等级 5 反复刷「试炼」（Trials）关卡攒钱把武器箱升满，再以等级 5 逃脱，25000 分成就也会同时到手。"
+    },
+    {
+      "id": "lbw-speedrun",
+      "severity": "info",
+      "name": "异界迷失 · 15 分钟速通放最后做",
+      "warning": "FC6_Ach_93「完美无瑕」要求 15 分钟内完成一次《异界迷失》通关。第一次游玩只能走固定路线，也没有抓钩和加速鞋等装备，硬冲时间基本不可能。",
+      "beforeAchievements": [
+        "FC6_Ach_93"
+      ],
+      "action": "先跑通各关卡集齐 5 块容器碎片、拿到抓钩与鞋子等装备，再挑战速通。走「破碎堡垒 → 迷宫（用分形炸弹抄近路）→ 风暴跑道 → 死于黑暗 → 涌动碎片」这条路线，约 12 分钟有余量；全程用探索者难度。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 本体主线（序章后先做秘密结局）",
+      "goal": "开局选外观拿到 FC6_Ach_1；序章拿到船立刻出海触发 FC6_Ach_2 秘密过场；之后正常推主线，完成各地区最终任务招募三派、打完「希望之战」通关。主线结束前顺手做潜入基地与关监控两项。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 本体开放世界、收集与特别行动",
+      "goal": "占领全部基地、10 个检查站、16 门防空炮；收集 49 把独特武器、5 只神话动物、15 个 U 盘与密码箱、4 辆座驾、所有公鸡与背包；完成特别行动精通 3 五个挑战，并约人做合作成就。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 叛军领袖（跨三周现实时间）",
+      "goal": "通关后每周杀一名叛军领袖，共三周；等待期间并行做其它成就，不要空等。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 精神世界 DLC：范斯 / 贝根 / 约瑟夫",
+      "goal": "三个 DLC 各先通 1 级，收集日记页、摇头娃娃、幻视，解锁并升满军火库；再以 5 级逃脱并顺带拿 25000 分成就。共 30 个成就。"
+    },
+    {
+      "id": 5,
+      "name": "阶段五 · 《异界迷失》DLC",
+      "goal": "首次固定路线拿分形炸弹，之后收集 5 块容器碎片与各关杂项成就，最后用抓钩与鞋子在 15 分钟内速通一次拿到 FC6_Ach_93。共 11 个成就。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "FC6_Ach_1",
+      "phase": 1,
+      "category": "story",
+      "note": "开局选择丹尼的外观即可，剧情白送。"
+    },
+    {
+      "id": "FC6_Ach_2",
+      "phase": 1,
+      "category": "ending",
+      "note": "序章拿到船后先别进主地图，开船驶向开阔水域触发黑屏秘密过场；完成全部主线后就无法获得，见「迈阿密秘密结局」决策点。",
+      "warning": true,
+      "checkpoint": "miami-ending"
+    },
+    {
+      "id": "FC6_Ach_3",
+      "phase": 1,
+      "category": "story",
+      "note": "完成艾尔斯特地区最终任务「被驱逐者」，招募 67 传奇一代与道德军团。"
+    },
+    {
+      "id": "FC6_Ach_4",
+      "phase": 1,
+      "category": "story",
+      "note": "完成马德里加达地区最终任务「蒙泰罗的正义」，招募蒙泰罗家族。"
+    },
+    {
+      "id": "FC6_Ach_5",
+      "phase": 1,
+      "category": "story",
+      "note": "完成黄金谷地区最终任务「死亡天使」，招募超限屠戮。"
+    },
+    {
+      "id": "FC6_Ach_6",
+      "phase": 1,
+      "category": "ending",
+      "note": "完成最终任务「希望之战」夺回雅拉，通关剧情白送。"
+    },
+    {
+      "id": "FC6_Ach_7",
+      "phase": 2,
+      "category": "normal",
+      "note": "不被发现的情况下占领任意一座国防军基地；建议主线结束前趁基地多、用消音武器潜入，见「基地类成就要趁早」决策点。",
+      "warning": true,
+      "checkpoint": "fnd-base-early"
+    },
+    {
+      "id": "FC6_Ach_8",
+      "phase": 2,
+      "category": "online",
+      "note": "与一名合作玩家共同占领一座国防军基地；这是唯一必须有另一名玩家参与的成就。",
+      "warning": true,
+      "checkpoint": "co-dependent"
+    },
+    {
+      "id": "FC6_Ach_9",
+      "phase": 2,
+      "category": "normal",
+      "note": "占领地图上全部 21 座国防军基地，清光里面敌人即可。"
+    },
+    {
+      "id": "FC6_Ach_10",
+      "phase": 2,
+      "category": "normal",
+      "note": "带回 3 辆完好无损的国防军资源载具到游击队营地。"
+    },
+    {
+      "id": "FC6_Ach_11",
+      "phase": 2,
+      "category": "normal",
+      "note": "占领 10 个检查站（全图共 26 个），敌人较少、还要砸掉一块牌子。"
+    },
+    {
+      "id": "FC6_Ach_12",
+      "phase": 2,
+      "category": "normal",
+      "note": "炸毁 16 门防空炮，任何爆炸物都行；清完空域后飞鼠装和直升机更好用。"
+    },
+    {
+      "id": "FC6_Ach_13",
+      "phase": 2,
+      "category": "normal",
+      "note": "截获 10 次军队空投。"
+    },
+    {
+      "id": "FC6_Ach_14",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成雅拉故事「三圣祝福」。"
+    },
+    {
+      "id": "FC6_Ach_15",
+      "phase": 2,
+      "category": "normal",
+      "note": "赢得一场斗鸡比赛。"
+    },
+    {
+      "id": "FC6_Ach_16",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成 3 场大奖赛（格兰皮雷奥竞速）。"
+    },
+    {
+      "id": "FC6_Ach_17",
+      "phase": 2,
+      "category": "normal",
+      "note": "赢得一场多米诺比赛。"
+    },
+    {
+      "id": "FC6_Ach_18",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成一项特别行动，推进支线时自然解锁。"
+    },
+    {
+      "id": "FC6_Ach_19",
+      "phase": 2,
+      "category": "normal",
+      "note": "成功完成 5 次匪帮行动。"
+    },
+    {
+      "id": "FC6_Ach_20",
+      "phase": 2,
+      "category": "normal",
+      "note": "骑在马上对敌人施展载具弯刀处决。"
+    },
+    {
+      "id": "FC6_Ach_21",
+      "phase": 2,
+      "category": "collectible",
+      "note": "收集 49 把独特武器；普通武器不计，地图标记会显示独特武器位置。"
+    },
+    {
+      "id": "FC6_Ach_22",
+      "phase": 2,
+      "category": "normal",
+      "note": "在任意游击队营地把一项设施升到满级。"
+    },
+    {
+      "id": "FC6_Ach_23",
+      "phase": 2,
+      "category": "collectible",
+      "note": "获取雅拉全部破敌背包（共 5 个）。"
+    },
+    {
+      "id": "FC6_Ach_24",
+      "phase": 2,
+      "category": "normal",
+      "note": "在餐厅购买 15 份餐饭。"
+    },
+    {
+      "id": "FC6_Ach_25",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到 15 个 U 盘（USB 歌曲）。"
+    },
+    {
+      "id": "FC6_Ach_26",
+      "phase": 2,
+      "category": "collectible",
+      "note": "开启 15 个密码箱（密码图表箱）。"
+    },
+    {
+      "id": "FC6_Ach_27",
+      "phase": 2,
+      "category": "collectible",
+      "note": "收集全部 4 辆座驾。"
+    },
+    {
+      "id": "FC6_Ach_28",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到全部公鸡，成就只需其中 13 只。"
+    },
+    {
+      "id": "FC6_Ach_29",
+      "phase": 2,
+      "category": "normal",
+      "note": "招募 5 名搭档（阿米戈）。"
+    },
+    {
+      "id": "FC6_Ach_30",
+      "phase": 2,
+      "category": "normal",
+      "note": "抚摸鳄鱼帅宝（Guapo），开局附近就能遇到。"
+    },
+    {
+      "id": "FC6_Ach_31",
+      "phase": 2,
+      "category": "normal",
+      "note": "给奇查隆装备「霸王上弓」服装。"
+    },
+    {
+      "id": "FC6_Ach_32",
+      "phase": 2,
+      "category": "normal",
+      "note": "用乔佐干扰 10 名士兵。"
+    },
+    {
+      "id": "FC6_Ach_33",
+      "phase": 2,
+      "category": "normal",
+      "note": "在被通缉（热度满格）期间干掉 10 名士兵，多场主线自带满热度状态。"
+    },
+    {
+      "id": "FC6_Ach_34",
+      "phase": 2,
+      "category": "normal",
+      "note": "用炸药炸死一条鲨鱼。"
+    },
+    {
+      "id": "FC6_Ach_35",
+      "phase": 2,
+      "category": "normal",
+      "note": "捕捞 10 条鱼。"
+    },
+    {
+      "id": "FC6_Ach_36",
+      "phase": 2,
+      "category": "normal",
+      "note": "用警报器陷阱干掉一名士兵。"
+    },
+    {
+      "id": "FC6_Ach_37",
+      "phase": 3,
+      "category": "grind",
+      "note": "通关后每周刷新叛军领袖，干掉 3 名至少跨 3 周现实时间，见「叛军领袖的现实时间门槛」决策点。",
+      "warning": true,
+      "checkpoint": "insurgent-weekly"
+    },
+    {
+      "id": "FC6_Ach_38",
+      "phase": 2,
+      "category": "normal",
+      "note": "干掉 10 名特种部队士兵，热度满格时刷新较多。"
+    },
+    {
+      "id": "FC6_Ach_39",
+      "phase": 2,
+      "category": "normal",
+      "note": "用电磁脉冲设备瘫痪并劫持一辆坦克。"
+    },
+    {
+      "id": "FC6_Ach_40",
+      "phase": 2,
+      "category": "collectible",
+      "note": "猎杀全部 5 只神话动物（仅限单人战役）。"
+    },
+    {
+      "id": "FC6_Ach_41",
+      "phase": 2,
+      "category": "normal",
+      "note": "单次滑铲滑行 200 米，找长下坡并先装备滑铲特长。"
+    },
+    {
+      "id": "FC6_Ach_42",
+      "phase": 2,
+      "category": "normal",
+      "note": "用载具碾过 10 名士兵。"
+    },
+    {
+      "id": "FC6_Ach_43",
+      "phase": 2,
+      "category": "normal",
+      "note": "在国防军基地用安全控制中心关闭所有摄像头和警报，需要军官掉的钥匙卡，见「基地类成就要趁早」决策点。",
+      "warning": true,
+      "checkpoint": "fnd-base-early"
+    },
+    {
+      "id": "FC6_Ach_44",
+      "phase": 2,
+      "category": "normal",
+      "note": "从高出目标 50 米的位置将其干掉。"
+    },
+    {
+      "id": "FC6_Ach_45",
+      "phase": 2,
+      "category": "normal",
+      "note": "让中毒的士兵击杀 5 名其他敌人。"
+    },
+    {
+      "id": "FC6_Ach_46",
+      "phase": 2,
+      "category": "normal",
+      "note": "装备一整套同系列套装。"
+    },
+    {
+      "id": "FC6_Ach_47",
+      "phase": 2,
+      "category": "normal",
+      "note": "给一把野路子武器装上全部模组。"
+    },
+    {
+      "id": "FC6_Ach_48",
+      "phase": 2,
+      "category": "normal",
+      "note": "建造所有种类的营地设施（仅限单人战役）。"
+    },
+    {
+      "id": "FC6_Ach_49",
+      "phase": 2,
+      "category": "normal",
+      "note": "在一辆座驾上安装 10 个零件。"
+    },
+    {
+      "id": "FC6_Ach_50",
+      "phase": 2,
+      "category": "grind",
+      "note": "达到指挥官（Comandante）等级。"
+    },
+    {
+      "id": "FC6_Ach_51",
+      "phase": 2,
+      "category": "normal",
+      "note": "在 PG-240X 温度计不超过 50% 热度的情况下完成任意特别行动。"
+    },
+    {
+      "id": "FC6_Ach_52",
+      "phase": 2,
+      "category": "normal",
+      "note": "在任意特别行动中找到一箱隐藏游击币。"
+    },
+    {
+      "id": "FC6_Ach_53",
+      "phase": 2,
+      "category": "normal",
+      "note": "在任意特别行动中于洛拉的线人挑战里解救 30 名人质。"
+    },
+    {
+      "id": "FC6_Ach_54",
+      "phase": 3,
+      "category": "boss",
+      "note": "以精通 3 难度完成特别行动「鳄鱼」。"
+    },
+    {
+      "id": "FC6_Ach_55",
+      "phase": 3,
+      "category": "boss",
+      "note": "以精通 3 难度完成特别行动「中生代」。"
+    },
+    {
+      "id": "FC6_Ach_56",
+      "phase": 3,
+      "category": "boss",
+      "note": "以精通 3 难度完成特别行动「特莱斯·桑托斯城堡」。"
+    },
+    {
+      "id": "FC6_Ach_57",
+      "phase": 3,
+      "category": "boss",
+      "note": "以精通 3 难度完成特别行动「伊甸门」。"
+    },
+    {
+      "id": "FC6_Ach_58",
+      "phase": 3,
+      "category": "boss",
+      "note": "以精通 3 难度完成特别行动「马塞奥」。"
+    },
+    {
+      "id": "FC6_Ach_59",
+      "phase": 4,
+      "category": "dlc",
+      "note": "范斯 DLC《范斯：疯狂》：收集三块银龙刃碎片，完成最终 5 波战斗逃出范斯意识。"
+    },
+    {
+      "id": "FC6_Ach_60",
+      "phase": 4,
+      "category": "dlc",
+      "note": "范斯 DLC：以至少 25000 分逃出范斯意识；在精通 5 难度下自然达成。"
+    },
+    {
+      "id": "FC6_Ach_61",
+      "phase": 4,
+      "category": "dlc",
+      "note": "范斯 DLC：同时携带至少 8000 现金，建议精通 5 难度刷钱。"
+    },
+    {
+      "id": "FC6_Ach_62",
+      "phase": 4,
+      "category": "dlc",
+      "note": "范斯 DLC：探索范斯意识内全部 20 个地点。"
+    },
+    {
+      "id": "FC6_Ach_63",
+      "phase": 4,
+      "category": "dlc",
+      "note": "范斯 DLC：解锁军火库全部武器（仅限单人），需完成地图上所有武器挑战。"
+    },
+    {
+      "id": "FC6_Ach_64",
+      "phase": 4,
+      "category": "dlc",
+      "note": "范斯 DLC：集齐全部 7 页日记，可跨多次挑战累计，死亡不丢。"
+    },
+    {
+      "id": "FC6_Ach_65",
+      "phase": 4,
+      "category": "dlc",
+      "note": "范斯 DLC：集齐全部 10 个范斯摇头娃娃，看到就射碎。"
+    },
+    {
+      "id": "FC6_Ach_66",
+      "phase": 4,
+      "category": "dlc",
+      "note": "范斯 DLC：看完全部 18 个幻视，跑太快可能不再出现，需要再跑一次。"
+    },
+    {
+      "id": "FC6_Ach_67",
+      "phase": 4,
+      "category": "grind",
+      "note": "范斯 DLC：把军火库全部武器箱升到满级，建议精通 5 反复刷「试炼」（Trials）关卡攒钱。"
+    },
+    {
+      "id": "FC6_Ach_68",
+      "phase": 4,
+      "category": "dlc",
+      "note": "范斯 DLC：先把 DLC 在精通 1 通关解锁 5 级，再以精通 5 逃出，见「精神世界精通 5」决策点。",
+      "warning": true,
+      "checkpoint": "mind-level5"
+    },
+    {
+      "id": "FC6_Ach_69",
+      "phase": 4,
+      "category": "dlc",
+      "note": "贝根 DLC《贝根：控制》：集齐三块面具碎片，在宫殿撑过 5 波敌人后逃出。"
+    },
+    {
+      "id": "FC6_Ach_70",
+      "phase": 4,
+      "category": "dlc",
+      "note": "贝根 DLC：以至少 25000 分逃出贝根意识，精通 5 下轻松达成。"
+    },
+    {
+      "id": "FC6_Ach_71",
+      "phase": 4,
+      "category": "dlc",
+      "note": "贝根 DLC：同时携带至少 8000 敬仰点数，精通 5 刷钱最快。"
+    },
+    {
+      "id": "FC6_Ach_72",
+      "phase": 4,
+      "category": "dlc",
+      "note": "贝根 DLC：探索贝根意识内全部 21 个地点，宫殿也算一个。"
+    },
+    {
+      "id": "FC6_Ach_73",
+      "phase": 4,
+      "category": "dlc",
+      "note": "贝根 DLC：解锁军火库全部 9 把武器（仅限单人），手枪初始就有。"
+    },
+    {
+      "id": "FC6_Ach_74",
+      "phase": 4,
+      "category": "dlc",
+      "note": "贝根 DLC：集齐全部 7 页日记，可跨多次挑战累计。"
+    },
+    {
+      "id": "FC6_Ach_75",
+      "phase": 4,
+      "category": "dlc",
+      "note": "贝根 DLC：集齐全部 10 个贝根摇头娃娃，射击收集。"
+    },
+    {
+      "id": "FC6_Ach_76",
+      "phase": 4,
+      "category": "dlc",
+      "note": "贝根 DLC：看完全部 16 个幻视，部分跑太快会消失，需再跑一次。"
+    },
+    {
+      "id": "FC6_Ach_77",
+      "phase": 4,
+      "category": "grind",
+      "note": "贝根 DLC：同时装备 8 种力量，解锁 8 个槽位共需约 10700 敬仰点数。"
+    },
+    {
+      "id": "FC6_Ach_78",
+      "phase": 4,
+      "category": "dlc",
+      "note": "贝根 DLC：先以精通 1 通关解锁 5 级，再以精通 5 逃出，见「精神世界精通 5」决策点。",
+      "warning": true,
+      "checkpoint": "mind-level5"
+    },
+    {
+      "id": "FC6_Ach_79",
+      "phase": 4,
+      "category": "dlc",
+      "note": "约瑟夫 DLC《约瑟夫：崩塌》：在记忆中集齐三块破碎十字架碎片后逃出约瑟夫意识。"
+    },
+    {
+      "id": "FC6_Ach_80",
+      "phase": 4,
+      "category": "dlc",
+      "note": "约瑟夫 DLC：以至少 25000 分逃出约瑟夫意识，精通 5 下轻松达成。"
+    },
+    {
+      "id": "FC6_Ach_81",
+      "phase": 4,
+      "category": "dlc",
+      "note": "约瑟夫 DLC：同时携带至少 8000 赎罪点数且期间不能死亡。"
+    },
+    {
+      "id": "FC6_Ach_82",
+      "phase": 4,
+      "category": "dlc",
+      "note": "约瑟夫 DLC：探索约瑟夫意识内全部 21 个地点，大型建筑基本都算。"
+    },
+    {
+      "id": "FC6_Ach_83",
+      "phase": 4,
+      "category": "dlc",
+      "note": "约瑟夫 DLC：解锁军火库全部 8 把武器（仅限单人），每把需打数波敌人。"
+    },
+    {
+      "id": "FC6_Ach_84",
+      "phase": 4,
+      "category": "dlc",
+      "note": "约瑟夫 DLC：集齐全部 7 页日记，多在任务区域附近。"
+    },
+    {
+      "id": "FC6_Ach_85",
+      "phase": 4,
+      "category": "dlc",
+      "note": "约瑟夫 DLC：集齐全部 10 个约瑟夫摇头娃娃，靠近会听到尖细的喃喃声。"
+    },
+    {
+      "id": "FC6_Ach_86",
+      "phase": 4,
+      "category": "dlc",
+      "note": "约瑟夫 DLC：看完全部 8 个幻视，都在记忆任务里。"
+    },
+    {
+      "id": "FC6_Ach_87",
+      "phase": 4,
+      "category": "grind",
+      "note": "约瑟夫 DLC：在镜子中解锁约瑟夫全部特性，总共需要超过 45000 赎罪点数。"
+    },
+    {
+      "id": "FC6_Ach_88",
+      "phase": 4,
+      "category": "dlc",
+      "note": "约瑟夫 DLC：先以精通 1 通关解锁 5 级，再以精通 5 逃出，见「精神世界精通 5」决策点。",
+      "warning": true,
+      "checkpoint": "mind-level5"
+    },
+    {
+      "id": "FC6_Ach_89",
+      "phase": 5,
+      "category": "dlc",
+      "note": "《异界迷失》DLC：集齐 5 块容器碎片后击败最终 Boss，在费的帮助下逃出容器。"
+    },
+    {
+      "id": "FC6_Ach_90",
+      "phase": 5,
+      "category": "dlc",
+      "note": "《异界迷失》DLC：收集全部 5 块容器碎片，走不同路径抵达各关终点即可。"
+    },
+    {
+      "id": "FC6_Ach_91",
+      "phase": 5,
+      "category": "dlc",
+      "note": "《异界迷失》DLC：进入传送门完成第一关「破碎堡垒」，首次游玩兼教程，自然解锁。"
+    },
+    {
+      "id": "FC6_Ach_92",
+      "phase": 5,
+      "category": "dlc",
+      "note": "《异界迷失》DLC：连续完成 5 个裂缝且不用闪光重生；用探索者难度并小心坠落伤害。"
+    },
+    {
+      "id": "FC6_Ach_93",
+      "phase": 5,
+      "category": "dlc",
+      "note": "《异界迷失》DLC：15 分钟内完成一次通关；先集齐 5 块碎片拿到抓钩和鞋子再挑战，见「异界迷失速通」决策点。",
+      "warning": true,
+      "checkpoint": "lbw-speedrun"
+    },
+    {
+      "id": "FC6_Ach_94",
+      "phase": 5,
+      "category": "dlc",
+      "note": "《异界迷失》DLC：用道具击杀 25 个防御单位；道具在枪箱里拿，用完去弹药箱补。"
+    },
+    {
+      "id": "FC6_Ach_95",
+      "phase": 5,
+      "category": "dlc",
+      "note": "《异界迷失》DLC：单次挑战「迷宫」时用近战击杀 10 个防御单位。"
+    },
+    {
+      "id": "FC6_Ach_96",
+      "phase": 5,
+      "category": "dlc",
+      "note": "《异界迷失》DLC：在「沉没的埃斯佩兰萨」下潜到 185 米；过了淹没的教堂后从左侧门外往黑暗深处游。"
+    },
+    {
+      "id": "FC6_Ach_97",
+      "phase": 5,
+      "category": "dlc",
+      "note": "《异界迷失》DLC：单次挑战「死于黑暗」时击杀 20 个防御单位，看到敌人就杀。"
+    },
+    {
+      "id": "FC6_Ach_98",
+      "phase": 5,
+      "category": "dlc",
+      "note": "《异界迷失》DLC：操控费时在「指挥官费」里炸毁 30 个防御单位，敌人密集时一次多放几颗炸弹。"
+    },
+    {
+      "id": "FC6_Ach_99",
+      "phase": 5,
+      "category": "dlc",
+      "note": "《异界迷失》DLC：通关「颜色大战」且丹尼血量不掉到临界；用探索者难度并随时回血。"
+    }
+  ]
+}

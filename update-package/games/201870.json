@@ -1,0 +1,463 @@
+{
+  "appid": "201870",
+  "name": "刺客信条：启示录",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "20-30（主线约 12h + 100%同步与收集约 10h + 戴斯蒙之旅/失落档案 DLC 约 4h）",
+    "difficulty": 5,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3386488613",
+    "updatedAt": "2026-12-17",
+    "summary": "本作剧情成就（DNA 序列 1-9）全白送，通关后开放自由漫游，任何遗漏都能回头补，几乎没有传统意义上的永久错过点，一周目即可白金。真正会卡人的不是游戏机制而是 Steam 版本环境问题：育碧更新移除多人后把「戴斯蒙之旅」和「失落档案」DLC 文件弄坏了，直接点会无限加载或闪退，约 15 个成就（5 个戴斯蒙序列 + 10 个失落档案）拿不到——开坑前要先按社区指南覆盖修复补丁/放入 1.save 存档、并删掉 systemdetection.dll，这是最重要的准备。其次是「过往回忆」要求 9 段主线全部 100% 同步，部分记忆有易漏的附加目标，用 DNA 菜单重玩该记忆即可补，不算卡死。收集品方面 100 个 Animus 碎片拿到 50 个后剩下一半会在地图显示，28 本书集齐后回主菜单加载才跳杯，10 页伊沙克·巴夏回忆录开启圣索菲亚挑战关。还有个老 BUG：序列7记忆3刺杀后战斗在高帧率下会闪退，把分辨率调成 60Hz 打过再调回即可。整体是收集+同步+战斗技巧活，难度不高但很琐碎。"
+  },
+  "checkpoints": [
+    {
+      "id": "dlc-access",
+      "severity": "info",
+      "name": "戴斯蒙之旅 / 失落档案 · Steam 版必须先修复才能进",
+      "warning": "Steam 版启示录的更新删掉了多人，也破坏了「戴斯蒙之旅」和「失落档案」DLC：主菜单点失落档案无反应，Animus 岛进戴斯蒙之旅会卡在无限加载。不修复的话约 15 个成就（Ach_12/14/16/21/24 五个戴斯蒙序列 + 10 个失落档案成就）无法取得。",
+      "beforeAchievements": [
+        "ACRevelations_Ach_12",
+        "ACRevelations_Ach_24",
+        "ACRevelations_Ach_52",
+        "ACRevelations_Ach_58"
+      ],
+      "action": "开坑前按社区指南操作：下载「启示录补丁[UplaySteam通用]」覆盖到游戏目录（或把 1.save 放到 Ubisoft Game Launcher\\savegames\\账号ID\\40），记得删除会破坏体验的 systemdetection.dll；打开 DLC 闪回桌面属正常，等一下会进内容。这些都是配置修复、随时可做，不影响成就判定。"
+    },
+    {
+      "id": "fps-crash",
+      "severity": "info",
+      "name": "序列7记忆3 · 高帧率闪退 workaround",
+      "warning": "序列7记忆3「叛徒」刺杀夏库鲁后的战斗，在高帧率下会直接跳出游戏，导致该段 100% 同步和剧情成就卡住。这是技术性配置问题，不涉及错过。",
+      "beforeAchievements": [
+        "ACRevelations_Ach_22"
+      ],
+      "action": "打到这段前把分辨率/刷新率调成 60Hz，完成战斗后再调回即可。若已闪退，从 DNA 菜单重玩该记忆一次。"
+    },
+    {
+      "id": "full-sync",
+      "severity": "caution",
+      "name": "过往回忆 · 9 段主线全部 100% 同步",
+      "warning": "「过往回忆」要求 9 段主线 DNA 序列全部 100% 同步（不含次要记忆）。部分记忆有易漏的附加目标，第一次没做到会导致同步不满，但可用 DNA 菜单重玩该记忆补做，属可低成本补救。",
+      "beforeAchievements": [
+        "ACRevelations_Ach_26"
+      ],
+      "action": "每打完一段就在 DNA 菜单看同步率，缺哪个附加目标就重玩那条记忆专门完成。注意几个坑：序列4记忆1要比尤瑟夫更快到托普卡帕（跳下城墙走近路）；序列6记忆1要反复撞目标引到稻草堆再暗杀；序列8记忆3次要目标杀20人可用扔尸体的方式凑数。"
+    },
+    {
+      "id": "collectibles",
+      "severity": "info",
+      "name": "收集品 · 100 碎片 / 28 书 / 10 回忆录 / 20 解码碎片",
+      "warning": "收集类成就均可在自由漫游中随时补，不涉及错过：100 个 Animus 数据碎片（拿到 50 个后剩余位置自动显示）、28 本书、10 页伊沙克·巴夏回忆录、失落档案里 20 个解码碎片。多为数量累计，容易漏数但可回头找。",
+      "beforeAchievements": [
+        "ACRevelations_Ach_28",
+        "ACRevelations_Ach_41",
+        "ACRevelations_Ach_27",
+        "ACRevelations_Ach_57"
+      ],
+      "action": "碎片随手拿，到 50 个后开鹰眼按地图标记收齐剩下的。28 本书 = 索菲亚记忆3本 + 马可波罗任务7本 + 君士坦丁堡书店14本 + 卡帕多西亚书店4本，买齐后回主菜单在加载画面跳杯。10 页回忆录收齐后圣索菲亚大教堂出现圣殿骑士图标，进喷水池做「圣索菲亚的秘密」拿「上帝智慧」。解码碎片按失落档案各记忆的攻略逐个找，靠近会有 Animus 音效提示。"
+    },
+    {
+      "id": "combat-feats",
+      "severity": "info",
+      "name": "战斗技巧成就 · 反复重玩即可，无需周目",
+      "warning": "「迅雷不及掩耳/无声无息/捕鼠陷阱/怪物之舞/我看得见你」等要求特定条件（5 秒袖剑杀 5 人、飞刀同时杀 3 人、鹰架砸 5 人、中毒守卫打 3 平民、烟幕杀 5 人），属技巧型成就，失败可无限重试，不涉及错过。",
+      "beforeAchievements": [
+        "ACRevelations_Ach_37",
+        "ACRevelations_Ach_48",
+        "ACRevelations_Ach_44",
+        "ACRevelations_Ach_50",
+        "ACRevelations_Ach_49"
+      ],
+      "action": "用 DNA 菜单重玩合适记忆反复尝试：飞刀同时杀3人可重玩序列1记忆5开头（面前正好3人）；烟幕+袖剑可到地图西南石门处（4巡逻+6站桩）一次完成多个；捕鼠陷阱用欺敌弹引敌到鹰架旁扔蒺藜弹再拆架，累计5人即可；怪物之舞给敌人下毒镖后在附近扔钱币弹引平民靠近。"
+    },
+    {
+      "id": "guild-defense",
+      "severity": "info",
+      "name": "公会与据点 · 纸上谈兵/铁幕/师徒/教条挑战",
+      "warning": "「纸上谈兵」（地中海防卫战控制除罗得岛外所有城市）、「铁幕」（不用大炮完美防守据点）、「我的徒弟/导师」（培养 1/7 名刺客大师）、「真正盟友」（单一公会全部教条挑战）都属经营/刷子内容，随时可做，不涉及错过。",
+      "beforeAchievements": [
+        "ACRevelations_Ach_31",
+        "ACRevelations_Ach_32",
+        "ACRevelations_Ach_46",
+        "ACRevelations_Ach_36",
+        "ACRevelations_Ach_34"
+      ],
+      "action": "地中海防卫战在刺客据点/皮里·雷耶斯店内进入，做合约提升控制率后收复城市。据点防守用屋顶刺客+手枪、攻城车前多放木墙，不用大炮即可拿铁幕；即使据点都派了大师，也可重玩序列2记忆6触发一次塔防。刺客靠防卫战或召唤击杀升到10级再派驻据点即可升大师。教条挑战选刺客公会最省事。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑准备",
+      "goal": "先修复 Steam 版戴斯蒙之旅/失落档案 DLC 访问（覆盖补丁或放 1.save，删 systemdetection.dll），验证能进；把高帧率闪退的序列7记忆3预留 60Hz 设置。备好收集地图（MapGenie）。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 主线 DNA 序列 1-9 + 100% 同步 + 戴斯蒙之旅",
+      "goal": "推完 9 段 DNA 主线剧情（成就白送），每段同步不满的重玩补做拿「过往回忆」；收集数据碎片解锁并打完戴斯蒙序列 1-5；注意序列7记忆3调 60Hz 防闪退。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 收集与公会支线",
+      "goal": "收齐 100 Animus 碎片、28 本书、10 页回忆录并做圣索菲亚挑战关；完成炸弹任务、地中海防卫战、据点防守、刺客大师培养、公会教条挑战及各杂项成就。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 战斗技巧 + 失落档案 DLC",
+      "goal": "反复重玩记忆完成袖剑/飞刀/烟幕/鹰架等技巧成就；打完失落档案 10 个成就（含 20 个解码碎片、不走失败地贯穿全流程）。通关后自由漫游补任何遗漏。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ACRevelations_Ach_12",
+      "phase": 2,
+      "category": "dlc",
+      "note": "完成戴斯蒙序列 1。需在 Animus 岛进剧情模式对面的窄门进入戴斯蒙之旅；收集 5 个数据碎片解锁。Steam 版需先修复 DLC 访问。",
+      "warning": true,
+      "checkpoint": "dlc-access"
+    },
+    {
+      "id": "ACRevelations_Ach_13",
+      "phase": 2,
+      "category": "story",
+      "note": "完成 DNA 序列 1，主线剧情白送。"
+    },
+    {
+      "id": "ACRevelations_Ach_14",
+      "phase": 2,
+      "category": "dlc",
+      "note": "完成戴斯蒙序列 2。累计 10 个数据碎片解锁，进 Animus 岛窄门完成。",
+      "warning": true,
+      "checkpoint": "dlc-access"
+    },
+    {
+      "id": "ACRevelations_Ach_15",
+      "phase": 2,
+      "category": "story",
+      "note": "完成 DNA 序列 2，主线剧情白送。"
+    },
+    {
+      "id": "ACRevelations_Ach_16",
+      "phase": 2,
+      "category": "dlc",
+      "note": "完成戴斯蒙序列 3。累计 15 个数据碎片解锁，进 Animus 岛窄门完成。",
+      "warning": true,
+      "checkpoint": "dlc-access"
+    },
+    {
+      "id": "ACRevelations_Ach_17",
+      "phase": 2,
+      "category": "story",
+      "note": "完成 DNA 序列 3，主线剧情白送。"
+    },
+    {
+      "id": "ACRevelations_Ach_18",
+      "phase": 2,
+      "category": "story",
+      "note": "完成 DNA 序列 4，主线剧情白送。"
+    },
+    {
+      "id": "ACRevelations_Ach_19",
+      "phase": 2,
+      "category": "story",
+      "note": "完成 DNA 序列 5，主线剧情白送。"
+    },
+    {
+      "id": "ACRevelations_Ach_20",
+      "phase": 2,
+      "category": "story",
+      "note": "完成 DNA 序列 6，主线剧情白送。"
+    },
+    {
+      "id": "ACRevelations_Ach_21",
+      "phase": 2,
+      "category": "dlc",
+      "note": "完成戴斯蒙序列 4。累计 20 个数据碎片解锁，进 Animus 岛窄门完成。",
+      "warning": true,
+      "checkpoint": "dlc-access"
+    },
+    {
+      "id": "ACRevelations_Ach_22",
+      "phase": 2,
+      "category": "story",
+      "note": "完成 DNA 序列 7，主线剧情白送。⚠️ 序列7记忆3刺杀后战斗在高帧率下会闪退，先把分辨率调成 60Hz 再打。",
+      "warning": true,
+      "checkpoint": "fps-crash"
+    },
+    {
+      "id": "ACRevelations_Ach_23",
+      "phase": 2,
+      "category": "story",
+      "note": "完成 DNA 序列 8，主线剧情白送。"
+    },
+    {
+      "id": "ACRevelations_Ach_24",
+      "phase": 2,
+      "category": "dlc",
+      "note": "完成戴斯蒙序列 5。累计 30 个数据碎片解锁，是戴斯蒙之旅最后一段；通关解锁艾吉奥的戴斯蒙服装。Steam 版需先修复 DLC 访问。",
+      "warning": true,
+      "checkpoint": "dlc-access"
+    },
+    {
+      "id": "ACRevelations_Ach_25",
+      "phase": 2,
+      "category": "story",
+      "note": "完成 DNA 序列 9 即通关结局，剧情白送。"
+    },
+    {
+      "id": "ACRevelations_Ach_26",
+      "phase": 2,
+      "category": "normal",
+      "note": "9 段主线 DNA 序列全部达成 100% 同步（不含次要记忆）。部分记忆有易漏附加目标，用 DNA 菜单重玩该记忆补做即可。",
+      "warning": true,
+      "checkpoint": "full-sync"
+    },
+    {
+      "id": "ACRevelations_Ach_27",
+      "phase": 3,
+      "category": "collectible",
+      "note": "完成圣索菲亚大教堂挑战关卡。收齐 10 页伊沙克·巴夏回忆录后教堂出现圣殿骑士图标，进喷水池开始「圣索菲亚的秘密」，做完即解锁。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "ACRevelations_Ach_28",
+      "phase": 3,
+      "category": "collectible",
+      "note": "收集全部 100 个 Animus 数据碎片。拿到 50 个后剩余 50 个位置自动在地图显示，开鹰眼逐个收；同时用于解锁戴斯蒙序列。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "ACRevelations_Ach_30",
+      "phase": 3,
+      "category": "normal",
+      "note": "完成全部炸弹任务（Bomb Missions），在刺客据点接取并做完即可。"
+    },
+    {
+      "id": "ACRevelations_Ach_31",
+      "phase": 3,
+      "category": "normal",
+      "note": "在地中海防卫战中控制除罗得岛外的所有城市。在刺客据点/皮里·雷耶斯店内进入，做合约提升控制率后收复城市。",
+      "warning": true,
+      "checkpoint": "guild-defense"
+    },
+    {
+      "id": "ACRevelations_Ach_32",
+      "phase": 3,
+      "category": "normal",
+      "note": "不使用大炮达成一次完美据点防御。屋顶放满刺客、用手枪清敌、攻城车前多放木墙；据点都派大师后也可重玩序列2记忆6触发塔防。",
+      "warning": true,
+      "checkpoint": "guild-defense"
+    },
+    {
+      "id": "ACRevelations_Ach_33",
+      "phase": 4,
+      "category": "normal",
+      "note": "25 秒内从地面爬到圣索菲亚大教堂（Hagia Sofia，地图东侧大教堂）顶端穹尖。正面有很多窗可快速上爬，没什么难度。"
+    },
+    {
+      "id": "ACRevelations_Ach_34",
+      "phase": 3,
+      "category": "normal",
+      "note": "完成任意一个公会的全部教条挑战（Faction Creed Challenges）。选刺客公会最简单，共 3 组 7 项挑战。",
+      "warning": true,
+      "checkpoint": "guild-defense"
+    },
+    {
+      "id": "ACRevelations_Ach_35",
+      "phase": 3,
+      "category": "normal",
+      "note": "把钱从圣殿骑士收税员手里拿回来：先付钱给他，再用扒窃把钱偷回即可。"
+    },
+    {
+      "id": "ACRevelations_Ach_36",
+      "phase": 3,
+      "category": "grind",
+      "note": "将 7 名刺客学徒训练至刺客大师。靠地中海防卫战或大街上按 T 召唤刺客击杀目标攒经验到 10 级，再派驻据点即升级。",
+      "warning": true,
+      "checkpoint": "guild-defense"
+    },
+    {
+      "id": "ACRevelations_Ach_37",
+      "phase": 4,
+      "category": "normal",
+      "note": "5 秒内仅用袖剑击杀 5 名守卫。地图西南石门处有 4 巡逻+6 站桩敌人，先扔烟幕弹再用袖剑连杀 5 人；可与「我看得见你」一起完成。",
+      "warning": true,
+      "checkpoint": "combat-feats"
+    },
+    {
+      "id": "ACRevelations_Ach_38",
+      "phase": 4,
+      "category": "grind",
+      "note": "用袖剑暗杀 50 名守卫。流程中自然累积，不够就重玩记忆专杀。"
+    },
+    {
+      "id": "ACRevelations_Ach_39",
+      "phase": 4,
+      "category": "normal",
+      "note": "用降落伞降落到一条滑索（zipline）上。先备好降落伞，跳下后在合适位置落到滑索即可。"
+    },
+    {
+      "id": "ACRevelations_Ach_41",
+      "phase": 3,
+      "category": "collectible",
+      "note": "收集全部 28 本书：索菲亚记忆 3 本 + 马可波罗任务 7 本 + 君士坦丁堡书店 14 本 + 卡帕多西亚书店 4 本。买齐后回主菜单，加载画面跳杯。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "ACRevelations_Ach_42",
+      "phase": 3,
+      "category": "grind",
+      "note": "用盗贼扒窃从 50 名死亡守卫身上搜刮战利品，流程中多搜尸体即可累积。"
+    },
+    {
+      "id": "ACRevelations_Ach_43",
+      "phase": 4,
+      "category": "normal",
+      "note": "让 10 名守卫同时中毒。用樱桃炸弹或曼陀罗（毒）炸弹在敌人密集处引爆，累计同时中毒 10 人。"
+    },
+    {
+      "id": "ACRevelations_Ach_44",
+      "phase": 4,
+      "category": "normal",
+      "note": "守卫被蒺藜炸弹扎到单脚跳时，用鹰架一次砸死（累计 5 人即可）。扔欺敌弹引敌到鹰架附近→蒺藜弹→跑过去拆架。",
+      "warning": true,
+      "checkpoint": "combat-feats"
+    },
+    {
+      "id": "ACRevelations_Ach_45",
+      "phase": 3,
+      "category": "grind",
+      "note": "制作 30 枚炸弹，收集材料反复制作即可累积。"
+    },
+    {
+      "id": "ACRevelations_Ach_46",
+      "phase": 3,
+      "category": "normal",
+      "note": "将 1 名刺客学徒训练至刺客大师。做法同「导师」，先升到 10 级再派驻据点。",
+      "warning": true,
+      "checkpoint": "guild-defense"
+    },
+    {
+      "id": "ACRevelations_Ach_47",
+      "phase": 4,
+      "category": "normal",
+      "note": "从加拉达塔（Galata Tower，刺客总部东侧）顶端直接用降落伞滑翔到金角湾水面。先备好降落伞，朝南跳出后开伞落到水里。"
+    },
+    {
+      "id": "ACRevelations_Ach_48",
+      "phase": 4,
+      "category": "normal",
+      "note": "仅用飞刀同时击杀 3 名守卫。重玩序列1记忆5开头，面前正好 3 名无甲敌人，切飞刀蓄力一次击杀即可。",
+      "warning": true,
+      "checkpoint": "combat-feats"
+    },
+    {
+      "id": "ACRevelations_Ach_49",
+      "phase": 4,
+      "category": "normal",
+      "note": "在烟幕弹掩护下击杀 5 名守卫。地图西南石门处扔烟幕后袖剑连杀，可与「迅雷不及掩耳」同时完成。",
+      "warning": true,
+      "checkpoint": "combat-feats"
+    },
+    {
+      "id": "ACRevelations_Ach_50",
+      "phase": 4,
+      "category": "normal",
+      "note": "让一名中毒守卫击倒 3 位平民。给敌人下毒镖后在附近扔钱币弹引平民来捡，中毒敌人会攻击他们。",
+      "warning": true,
+      "checkpoint": "combat-feats"
+    },
+    {
+      "id": "ACRevelations_Ach_51",
+      "phase": 3,
+      "category": "normal",
+      "note": "找到并揍杜丘（Duccio）。序列4记忆3后他会在君士坦丁堡 Constantine 区出现（地图红标），在井边用拳头击倒，不要用武器。"
+    },
+    {
+      "id": "ACRevelations_Ach_52",
+      "phase": 4,
+      "category": "dlc",
+      "note": "失落档案：完成入教信仰之跃（induction leap of faith）。从主菜单进失落档案 DLC，流程白送；Steam 版需先修复 DLC 访问。",
+      "warning": true,
+      "checkpoint": "dlc-access"
+    },
+    {
+      "id": "ACRevelations_Ach_53",
+      "phase": 4,
+      "category": "dlc",
+      "note": "失落档案：抵达 Animus 备忘录，完成记忆三即解锁。Steam 版需先修复 DLC 访问。",
+      "warning": true,
+      "checkpoint": "dlc-access"
+    },
+    {
+      "id": "ACRevelations_Ach_54",
+      "phase": 4,
+      "category": "dlc",
+      "note": "失落档案：进入 Animus 模拟程序，完成记忆四即解锁。Steam 版需先修复 DLC 访问。",
+      "warning": true,
+      "checkpoint": "dlc-access"
+    },
+    {
+      "id": "ACRevelations_Ach_55",
+      "phase": 4,
+      "category": "dlc",
+      "note": "失落档案：完成记忆五。Steam 版需先修复 DLC 访问。",
+      "warning": true,
+      "checkpoint": "dlc-access"
+    },
+    {
+      "id": "ACRevelations_Ach_56",
+      "phase": 4,
+      "category": "dlc",
+      "note": "失落档案：体验循环（The Loop），推进 DLC 主线剧情解锁。Steam 版需先修复 DLC 访问。",
+      "warning": true,
+      "checkpoint": "dlc-access"
+    },
+    {
+      "id": "ACRevelations_Ach_57",
+      "phase": 4,
+      "category": "dlc",
+      "note": "失落档案：找到全部 20 个解码碎片，分布在各段记忆里，靠近会有 Animus 音效提示，按攻略逐个找齐。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "ACRevelations_Ach_58",
+      "phase": 4,
+      "category": "dlc",
+      "note": "失落档案：打破循环、逃离循环，完成 DLC 最终段即解锁。Steam 版需先修复 DLC 访问。",
+      "warning": true,
+      "checkpoint": "dlc-access"
+    },
+    {
+      "id": "ACRevelations_Ach_59",
+      "phase": 4,
+      "category": "dlc",
+      "note": "失落档案：从超过 25 米高处坠落并成功站到方块上，DLC 流程中按提示完成即可。",
+      "warning": true,
+      "checkpoint": "dlc-access"
+    },
+    {
+      "id": "ACRevelations_Ach_60",
+      "phase": 4,
+      "category": "dlc",
+      "note": "失落档案：不失败地完成 Animus 测试序列，DLC 记忆中一次通过即可；失败可重来。",
+      "warning": true,
+      "checkpoint": "dlc-access"
+    },
+    {
+      "id": "ACRevelations_Ach_61",
+      "phase": 4,
+      "category": "dlc",
+      "note": "失落档案：不失败地渡过冥河（river Styx），DLC 后段一次通过即可；失败可重来。",
+      "warning": true,
+      "checkpoint": "dlc-access"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+[
+  {
+    "id": "ACH_HOPE",
+    "name": "希望",
+    "desc": "授绝望以希望。"
+  },
+  {
+    "id": "ACH_CLARITY",
+    "name": "澄净",
+    "desc": "授堕落以澄净。"
+  },
+  {
+    "id": "ACH_HEALTH",
+    "name": "疗愈",
+    "desc": "授痛苦以疗愈。"
+  },
+  {
+    "id": "ACH_DESPAIR",
+    "name": "绝望",
+    "desc": "杀死绝望。"
+  },
+  {
+    "id": "ACH_CORRUPTION",
+    "name": "堕落",
+    "desc": "杀死堕落。"
+  },
+  {
+    "id": "ACH_PAIN",
+    "name": "痛苦",
+    "desc": "杀死痛苦。"
+  },
+  {
+    "id": "ACH_ACTOFCOMPASSION",
+    "name": "怜悯之举",
+    "desc": "做出一件怜悯之举。"
+  },
+  {
+    "id": "ACH_ACTOFCOURAGE",
+    "name": "英勇之举",
+    "desc": "做出一件英勇之举。"
+  },
+  {
+    "id": "ACH_ACTOFMERCY",
+    "name": "仁慈之举",
+    "desc": "做出一件仁慈之举。"
+  },
+  {
+    "id": "ACH_PATHOFDESPAIR",
+    "name": "绝望之路",
+    "desc": "走过绝望之路。"
+  },
+  {
+    "id": "ACH_PATHOFCORRUPTION",
+    "name": "堕落之路",
+    "desc": "走过堕落之路。"
+  },
+  {
+    "id": "ACH_PATHOFPAIN",
+    "name": "痛苦之路",
+    "desc": "走过痛苦之路。"
+  },
+  {
+    "id": "ACH_REFLECTIONS",
+    "name": "自我反思",
+    "desc": "观看你的自我反思。"
+  },
+  {
+    "id": "ACH_THEIRNAMES",
+    "name": "他们的名字",
+    "desc": "找到所有标示着法军士兵身份的手链。"
+  },
+  {
+    "id": "ACH_NOONELEFTBEHIND",
+    "name": "不落一人",
+    "desc": "找到所有标示着德军士兵身份的铁牌。"
+  },
+  {
+    "id": "ACH_ADINFINITUM",
+    "name": "Ad Infinitum",
+    "desc": "你已经浴火重生。"
+  },
+  {
+    "id": "ACH_PEACE",
+    "name": "安宁",
+    "desc": "与你的家人团聚。"
+  },
+  {
+    "id": "ACH_LOST",
+    "name": "迷失",
+    "desc": "被送入精神病院。"
+  },
+  {
+    "id": "ACH_MORGENGRAUEN",
+    "name": "黎明",
+    "desc": "完成序章。"
+  },
+  {
+    "id": "ACH_JIGSAW",
+    "name": "拼图",
+    "desc": "将镜子碎片完整地拼合起来。"
+  },
+  {
+    "id": "ACH_NOTALONE",
+    "name": "并不孤单",
+    "desc": "举行一场降灵仪式。"
+  },
+  {
+    "id": "ACH_RAGE",
+    "name": "暴怒",
+    "desc": "初次遇见暴怒后存活下来。"
+  },
+  {
+    "id": "ACH_HUNGER",
+    "name": "饥饿",
+    "desc": "初次遇见饥饿后存活下来。"
+  },
+  {
+    "id": "ACH_MAYHEM",
+    "name": "骚乱",
+    "desc": "初次遇见骚乱后存活下来。"
+  },
+  {
+    "id": "ACH_AWAKEN",
+    "name": "梦醒",
+    "desc": "被怪物杀死。"
+  },
+  {
+    "id": "ACH_THESHINING",
+    "name": "闪光",
+    "desc": "打开全部的六盏探照灯。"
+  },
+  {
+    "id": "ACH_ARTCRITIC",
+    "name": "艺术评论家",
+    "desc": "查看房子里的所有画作。"
+  },
+  {
+    "id": "ACH_AWAITINGORDERS",
+    "name": "请指示",
+    "desc": "应答战地电话六次。"
+  },
+  {
+    "id": "ACH_ALLKNOWING",
+    "name": "全知者",
+    "desc": "阅读所有的信函。"
+  }
+]

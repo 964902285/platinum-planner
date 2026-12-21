@@ -1,0 +1,297 @@
+[
+  {
+    "id": "SURVIVED_THE_WAR",
+    "name": "后记：战争结束",
+    "desc": "战争的魔爪在城市肆虐了如此之久，很多人都没能挺下来。但我得以幸存，也希望还有更多的幸存者。"
+  },
+  {
+    "id": "SURVIVED_7_DAYS_NO_CASUALITIES",
+    "name": "日记：第7天",
+    "desc": "我们开始在这里避难已经有7天了。到处都蔓延着死亡。我们很幸运，得以让大家幸存至今。"
+  },
+  {
+    "id": "SURVIVED_WINTER_DAY",
+    "name": "日记：积雪",
+    "desc": "该死的积雪。城市被白雪覆盖，我们无法前行。没必要去等待除雪车了……"
+  },
+  {
+    "id": "GET_ALL_SHELTER_ITEMS",
+    "name": "日记：家徒四壁",
+    "desc": "我们已经搜刮了屋子里的每个角落。没有其他物资了。我们必须出去寻找补给。"
+  },
+  {
+    "id": "USE_RADIO_3_TIMES",
+    "name": "字条：神奇的广播",
+    "desc": "电台的作用超过预期。我们收到了新闻。能听到外界的消息，找回日常的感觉真好。"
+  },
+  {
+    "id": "CRAFT_ALCOHOL_WITH_MOONSHINE_STILL",
+    "name": "字条：黄金佳酿",
+    "desc": "我们终于成功酿造了一些私家酒。在被围攻的城市里，食物和酒的需求十分旺盛。"
+  },
+  {
+    "id": "DOUBLE_GUARD_AT_NIGHT",
+    "name": "字条：加强警备",
+    "desc": "我们必须加强警备，防止在夜晚被偷袭。两个守卫既可以警戒匪徒，也可以彼此照看。"
+  },
+  {
+    "id": "CURE_ILL_DWELLER",
+    "name": "日记：起死回生",
+    "desc": "从重病中恢复健康，多亏了神奇的药品。也或许，我们中的一些人有着强健的免疫系统。"
+  },
+  {
+    "id": "SAVE_WOUNDED_DWELLER",
+    "name": "日记：伤口愈合",
+    "desc": "我们真是幸运，严重的伤口在经过包扎后开始愈合。一定是有人给我们祈祷。"
+  },
+  {
+    "id": "CURE_DWELLER_BROKEN_STATUS",
+    "name": "日记：绝望的边缘",
+    "desc": "仅靠着善言善行，我们将一名同伴从与子弹一样致命的绝望中救了回来。"
+  },
+  {
+    "id": "BEDS_FOR_ALL_DWELLERS",
+    "name": "日记：青年旅社开业！",
+    "desc": "现在每个人都能拥有一张床……除了那个要外出搜刮物资的人。"
+  },
+  {
+    "id": "WARM_MEAL_FOR_ALL_DWELLERS",
+    "name": "日记：久违的美食",
+    "desc": "自从我们躲到这里，还是第一次让所有人都吃上一顿热烘烘的饭。但不要奢望每顿都能这样。"
+  },
+  {
+    "id": "SURVIVE_FIGHT_WITH_ARMED_ENEMY",
+    "name": "日记：第一滴血",
+    "desc": "我们的一个同胞与死亡擦肩而过。希望不再会有这样的遭遇。"
+  },
+  {
+    "id": "ACHIEVE_COMFORT_LEVEL",
+    "name": "字条：舒适家园",
+    "desc": "这个地方开始有了些家的样子。我们来布置一番，给自己一个还算舒适的环境，我们也好打起精神来。"
+  },
+  {
+    "id": "STORYITEM_FROM_5_LOCATIONS",
+    "name": "日记：生命的痕迹",
+    "desc": "每一栋我们去过的房子都有自己的故事。有时我会想，我们自己在身后留下了什么故事呢？"
+  },
+  {
+    "id": "SURVIVE_WINTER_ALL_INIT_DWELLER",
+    "name": "日记：熬过严冬",
+    "desc": "冬日已过，冰霜不在。我们都熬下来了！太好了。"
+  },
+  {
+    "id": "SURVIVE_WAR_ALL_INIT_DWELLERS",
+    "name": "后记：我们做到了！",
+    "desc": "起初我们不相信大家都能挺过来。那么多人死去，我们却还幸存着。这一定意味着什么，不是吗？"
+  },
+  {
+    "id": "VISIT_ALL_LOCATIONS_FROM_TIMELINE",
+    "name": "日记：遍寻四方",
+    "desc": "我们搜刮了街区的角角落落。物资越来越难找到了。真希望战争尽快结束。"
+  },
+  {
+    "id": "SURVIVE_BANDITS_ATTACK_ALL_INIT_DWELLERS",
+    "name": "日记：坚守阵地",
+    "desc": "那些匪徒像饿疯的狗一样闯了进来。我们每次都击退了他们。大家都幸存了。真是个奇迹。"
+  },
+  {
+    "id": "STIMULANTS_FOR_ALL_DWELLERS",
+    "name": "字条：战火中的放纵",
+    "desc": "我们第一次这样放纵自己。这让我们精神振奋。谁还在乎健康问题，反正今晚我们可能就会死。"
+  },
+  {
+    "id": "DLC_WAR_CHILD_UNLOCKED",
+    "name": "字条：帮助孩子",
+    "desc": "孩子是战争中最大的受害者。他们需要得到帮助。谢谢！"
+  },
+  {
+    "id": "DLC_WAR_CHILD_GRAFFITI_COMPLETED",
+    "name": "字条：街头艺术。",
+    "desc": "战争不会闭上人们的嘴。有时，墙上的涂鸦要胜过千言万语。"
+  },
+  {
+    "id": "THE_SCHOOL_OF_LIFE",
+    "name": "字条：生命的课堂",
+    "desc": "孩子们应该学会如何自己生存。如果有一天我们回不来了该怎么办呢？"
+  },
+  {
+    "id": "OUR_FUTURE",
+    "name": "日记：我们的未来",
+    "desc": "我们做到了！学校很快就能开学。从现在起，孩子们又能过上正常的日子了。"
+  },
+  {
+    "id": "AVOID_THE_WORST",
+    "name": "字条：对抗暴行",
+    "desc": "去袭击住着孩子的避难所……惨无人道！我们要一起去保护孩子！"
+  },
+  {
+    "id": "BETTER_DAYS",
+    "name": "字条：美好的日子",
+    "desc": "孩子们有时似乎远离着战争。这让人心生暖意。"
+  },
+  {
+    "id": "BOND_FOR_LIFE",
+    "name": "日记：新伙伴",
+    "desc": "至少孩子有了新玩伴。或许我们的日常也会增添一份新意。"
+  },
+  {
+    "id": "EVERYBODY_GOT_TO_LEARN",
+    "name": "字条：每个人都需要明白",
+    "desc": "团结的重要。这是我们应该教给孩子的第一件事。"
+  },
+  {
+    "id": "OUR_OWN_PLAYGROUND",
+    "name": "日记：我们的游乐场",
+    "desc": "真希望自己能回到童年，即使一无所有也能玩得那么尽兴。"
+  },
+  {
+    "id": "NO_MORE_TEARS",
+    "name": "字条：忘却悲伤",
+    "desc": "孩子脸上重新出现微笑，尽兴玩耍。这真是世上最美的景象。"
+  },
+  {
+    "id": "ESCAPE",
+    "name": "后记：逃离",
+    "desc": "在逃离危险后，我回头看着烈火中的城市，流下了眼泪。我希望其他想求生的人也能和我一样，逃离柏格伦。"
+  },
+  {
+    "id": "STORIES_THE_TRUTH",
+    "name": "日记：真相",
+    "desc": "我面对了心中的恶魔，了解了那个可怕夜晚的真相。"
+  },
+  {
+    "id": "STORIES_HOME_SHELLED_HOME",
+    "name": "日记：被炮轰的家园",
+    "desc": "终于回到了老公寓。或者说是回到了老公寓的残骸。"
+  },
+  {
+    "id": "STORIES_COMPASSION",
+    "name": "日记：同情心",
+    "desc": "这件连帽衫对艾米莉亚很重要，但战争改变了一切。这件衣服对那个女人的健康至关重要。甚至意味着生命。"
+  },
+  {
+    "id": "STORIES_THE_DOCTOR",
+    "name": "日记：医生",
+    "desc": "风险很大，但我不能无动于衷。我杀了那些军人，但救了医生。"
+  },
+  {
+    "id": "STORIES_MALIK_ON_DUTY",
+    "name": "字条：Malik的职责",
+    "desc": "掌握并播报所有新闻"
+  },
+  {
+    "id": "STORIES_A_LIAR",
+    "name": "日记：你是个骗子",
+    "desc": "对Malik撒谎至少两次"
+  },
+  {
+    "id": "STORIES_THRUTHFUL",
+    "name": "日记：诚实",
+    "desc": "至少向Malik讲述真相两次"
+  },
+  {
+    "id": "STORIES_HEIR",
+    "name": "后记：继承人",
+    "desc": "作为Malik的继承人完成游戏"
+  },
+  {
+    "id": "STORIES_REMORSE",
+    "name": "后记：悔意",
+    "desc": "对Malik道歉并完成游戏"
+  },
+  {
+    "id": "STORIES_BACK_HOME",
+    "name": "字条：他回来了",
+    "desc": "让Adem回到避难所"
+  },
+  {
+    "id": "STORIES_ROLL_UP_MASTER",
+    "name": "字条：卷烟大师",
+    "desc": "制作100根香烟"
+  },
+  {
+    "id": "STORIES_TITO_QUEST_DONE",
+    "name": "日记：好邻居",
+    "desc": "冬日严寒难耐。我知道蒂托过去经常帮助我的父亲。因此我决定去帮助他。"
+  },
+  {
+    "id": "STORIES_ALL_WS3_ENDINGS",
+    "name": "后记：完整结局",
+    "desc": "触发所有结局。"
+  },
+  {
+    "id": "STORIES_NO_HERITAGE_BURNED",
+    "name": "日记：门卫",
+    "desc": "佐兰实现了自己的使命。我们没有焚烧自己的文化遗产。"
+  },
+  {
+    "id": "STORIES_EVERYTHING_REINFORCED",
+    "name": "字条：加固柱子",
+    "desc": "避难所在炮轰中受损。我们决定加固所有柱子以尽可能争取更多时间。"
+  },
+  {
+    "id": "STORIES_BURNED_A_LOT",
+    "name": "字条：让世界燃尽",
+    "desc": "有些人只想看到这个世界在烈火中燃尽。"
+  },
+  {
+    "id": "STORIES_ORPHANAGE_QUEST_DONE",
+    "name": "日记：无辜的孩子们",
+    "desc": "这些孩子只有他们的养父亚当。现在他们有了在战争中存活的一线曙光。"
+  },
+  {
+    "id": "STORIES_TRUCK_FIXED",
+    "name": "字条：卡车就绪",
+    "desc": "我们终于修好了卡车。现在可以带上藏品转移到安全的场所了。"
+  },
+  {
+    "id": "STORIES_COLONEL_QUEST_DONE",
+    "name": "字条：上校",
+    "desc": "我们把画作交给了马尔科夫上校。我们的藏品应该安全了。"
+  },
+  {
+    "id": "STORIES_PASER_QUEST_DONE",
+    "name": "字条：商人",
+    "desc": "我们把诉讼文件交给了商人塔拉斯。我们的藏品应该安全了。"
+  },
+  {
+    "id": "STORIES_PITA_IN_MUSEUM",
+    "name": "日记：亲爱的鲁本",
+    "desc": "我们一起熬过了严冬，并搬到了博物馆，作为我们新的避难所。"
+  },
+  {
+    "id": "STORIES_EVERYTHING_SECURED",
+    "name": "日记：守护者",
+    "desc": "米莲娜的愿望成真。我们保护了珍贵的文化遗产。"
+  },
+  {
+    "id": "STORIES_CAR_MECHANIC_TRICKED",
+    "name": "日记：愚弄乌鸦",
+    "desc": "我们没有交出安娜的项链就得到了卡车零件。"
+  },
+  {
+    "id": "NEW_LIFE",
+    "name": "后记：新生命",
+    "desc": "利维娅在战争中幸存，在战后的和平年代生下了孩子。"
+  },
+  {
+    "id": "LASTDLC_WITNESS_SURVIVED",
+    "name": "Forget Celebrations：幸存于柏格伦",
+    "desc": "柏格伦依旧战火纷飞，但卡蒂亚找到了一条安全的出路，把灾难抛在身后。"
+  },
+  {
+    "id": "LASTDLC_TOGETHER_WE_STAND",
+    "name": "Forget Celebrations：携手逃亡",
+    "desc": "卡蒂亚选择等待第二次逃离这座城市的机会——当机会来临时，她带着伙伴一起离开了。"
+  },
+  {
+    "id": "LASTDLC_LIFES_WORK_COMPLETED",
+    "name": "Forget Celebrations：最后一章",
+    "desc": "当她珍贵的书稿资料终于到手时，卡蒂亚选择等待逃离战乱的第二次机会。"
+  },
+  {
+    "id": "LASTDLC_COMPLETED_IN_A_RUSH",
+    "name": "Forget Celebrations：速写人生",
+    "desc": "在辛苦收集到她的书稿资料后，卡蒂亚毫不犹豫地抓住了首次逃离的机会。"
+  }
+]

@@ -1,0 +1,434 @@
+{
+  "appid": "973580",
+  "name": "狙击手：幽灵战士契约",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "15-25（首遍通关 8-12 + 最高难度重打与挑战刷 7-13）",
+    "difficulty": 5,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.powerpyx.com/sniper-ghost-warrior-contracts-trophy-guide-roadmap/",
+    "updatedAt": "2026-12-18",
+    "summary": "本作是全成就最友好的一作：零不可错过成就、零在线成就、任务可无限次重玩，通关后随时回任意地区补漏。路线核心不是怕漏，而是分两块推进：先按主线把五张图各通关一次（26 个合约、收集品、赏金顺手做），再集中重打补最难的部分。五个「最高难度完成地区」成就有宽松判定——重打该地区、只用神射手难度完成任意一个最简单合约并撤离就会跳杯，不必硬啃整张图；「血之试炼」只需 30 项挑战里完成 24 项，可跳过最费时的连锁击杀和双杀。唯一要留心的是「进化」（买 57 项技能）：游戏偶尔不发挑战代币，先备份主存档，必要时开新档重买累计；「快枪手」「万事通」可用买齐后立即关游戏不保存的省钱法。特殊击杀类（一发三杀、滑索击杀、载具地雷、从天而降、一分钟内撤离、连锁击杀）各有固定地点，记好位置重打该合约即可，失败读检查点当场重来，不用重开周目。"
+  },
+  "checkpoints": [
+    {
+      "id": "deadeye-difficulty",
+      "severity": "info",
+      "name": "五个最高难度成就 · 每图只做一个合约就能跳杯",
+      "warning": "「霜狼」「收债人」「刽子手」「替身」「军阀」的描述像是要求整张图全部合约都在神射手难度完成，实际判定宽松得多——重打该地区、在高难度下完成任意一个合约并撤离即可。别一上来就硬啃整图白费时间，也别误以为难度选择开坑就锁死，任何时候都能重打地区改难度。",
+      "beforeAchievements": [
+        "SnowStorm",
+        "GoldenPort",
+        "BigBoss",
+        "BodyDouble",
+        "Ghost"
+      ],
+      "action": "首轮正常通关五张图后，逐张重打、切到最高难度，只做最短最简单的目标并撤离：阿尔泰山脉做「找到客户的间谍」、高尔察克港做「击杀列昂尼德·尼日列夫」、贝克托夫谷做「消灭萨沙·彼得罗申科」、阿拉克切夫要塞做「消灭尼基塔·扎伊采夫」、西伯利亚-7 枢纽做「获取武器系统情报」。做完即跳杯，不用再碰高难度。"
+    },
+    {
+      "id": "challenges-24",
+      "severity": "caution",
+      "name": "血之试炼 · 30 项挑战做 24 项，注意保存图标",
+      "warning": "「火之试炼」「血之试炼」要 13 / 24 项挑战，全游戏共 30 项，不必全做。挑战完成后不会立即计数，要等右侧出现三角保存图标才算数，这期间角色一死就得重来。部分挑战互斥（比如只杀主要目标 versus 用特定方式杀多名敌人），塞进同一次任务会互相打架。",
+      "beforeAchievements": [
+        "TrialByIce",
+        "TrialByFire",
+        "TrialByBlood"
+      ],
+      "action": "边推主线边顺手做挑战，看到三角保存图标再继续。优先跳过高尔察克港的「连锁击杀×5」和贝克托夫谷的「双杀×10」——耗时久又只值 1 代币。互斥挑战分两次重打该合约完成，反正任务可无限重玩，不存在永久错过。"
+    },
+    {
+      "id": "evolution-glitch",
+      "severity": "caution",
+      "name": "进化 · 挑战代币故障，先备份存档再冲 57 项技能",
+      "warning": "「进化」要求买 57 项技能，但游戏有个已知故障：完成部分挑战（多见于第三到第五章的高价值挑战）后不发挑战代币，导致代币不够、技能买不满。这不是普通缺钱，光靠反复刷同一关未必能补回来。",
+      "beforeAchievements": [
+        "Initiation",
+        "Growth",
+        "Evolution"
+      ],
+      "action": "冲「进化」前先复制备份主存档。可跳过技能菜单最右列 3 个最贵的（伪装>掠夺者、支援>侦察模块、道具>诱饵雷），省下 9 枚挑战代币。若代币仍不够，从主菜单开新档重打合约再买，技能数会跨周目累计；累计到 57 项跳杯后读回备份存档，不影响主存档进度。"
+    },
+    {
+      "id": "weapons-buy",
+      "severity": "info",
+      "name": "武器与道具 · 买齐即退不保存，省下一大笔钱",
+      "warning": "「快枪手」（7 把副武器）和「万事通」（14 种道具）只看解锁数量、不看是否使用，正常买齐要花二十多万美元和十多枚代币，很肉疼。「致命射手」（10 把狙击枪）则必须五张图都通关一次才够合约代币，没法提前速成。",
+      "beforeAchievements": [
+        "Collector",
+        "Gunsmith",
+        "Gatherer",
+        "Marksman"
+      ],
+      "action": "副武器和道具攒够钱后一次性买齐触发成就，立刻关闭游戏、不要切菜单也不要等自动保存，重进即可回退花费。狙击枪老老实实通关五图再买齐（约 68.4 万美元 + 60 合约代币），随后去高尔察克港每次只带一把枪击杀简单目标再撤离，循环十次拿「技艺精湛」。遥控狙击炮塔等真正会用到的道具别急着省钱法退掉。"
+    },
+    {
+      "id": "bounties",
+      "severity": "info",
+      "name": "九个赏金 · 每张图要进两次，杀完要搜尸确认",
+      "warning": "「暗杀者」要完成 9 个赏金，全游戏共 10 个、每图 2 个。赏金一次只刷新一个，做完必须离开区域、下次重新进图才会刷第二个；击杀目标后不靠近尸体搜刮也不会计入。",
+      "beforeAchievements": [
+        "BountyHunter",
+        "BountyExpert",
+        "BountyMaster"
+      ],
+      "action": "每张图进两次，分别做两个赏金。击杀后走到尸体旁搜刮确认，再离开区域结算。个别关卡会遇到计数显示 0/2 且不再刷新，但成就仍按实际完成数正常解锁，不必慌。高难度通关时跳过赏金，留到最低难度做更省事。"
+    },
+    {
+      "id": "special-kills",
+      "severity": "info",
+      "name": "特殊击杀 · 固定地点一次过，失败读检查点重来",
+      "warning": "一发三杀、滑索击杀、载具地雷、从天而降、一分钟内撤离、连锁击杀这些成就都不难，但条件苛刻且各有最佳地点；用错方式（比如靠爆炸间接致死）不算数。它们都能在读检查点后当场重试，失败不用重打整张图。",
+      "beforeAchievements": [
+        "TripleKill",
+        "Sniper",
+        "NoEnemyNoProblem",
+        "ZipIt",
+        "RemoteKill",
+        "ExplosiveRoadTrip",
+        "WrathFromAbove",
+        "NoTimeToWaste",
+        "ChainofCommand"
+      ],
+      "action": "逐个到固定地点处理：一发三杀去西伯利亚-7 枢纽坠毁火车区等三人头部成一线屏息爆头；500 米狙击同图对岸峡谷；滑索击杀去高尔察克港桥西滑索下方船上；载具地雷只在贝克托夫谷豪宅前 90 秒倒计时路段布雷；从天而降和一分钟内撤离也放在高尔察克港；连锁击杀要先买「灵巧手法」和「战斗意识」。失败就暂停读最近检查点，不用退出关卡。"
+    },
+    {
+      "id": "collectibles",
+      "severity": "info",
+      "name": "收集品 · 30 件里找到 14 件即可",
+      "warning": "「小小图画」「大大图画」「完整图画」要 1 / 7 / 14 件，每张图 6 件共 30 件，只需 14 件、不必全清。收集品开面罩视觉会橙色高亮，但地图上的图标也可能是探照灯，容易看走眼。",
+      "beforeAchievements": [
+        "TheLittlePicture",
+        "TheBiggerPicture",
+        "TheWholePicture"
+      ],
+      "action": "推图时开着面罩视觉扫橙色物件，每张图顺手拿两三件，五张图走完轻松过 14 件。漏了随时重打该合约补，收集进度跨任务累计。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑准备",
+      "goal": "确认零不可错过、任务无限重玩；备好一张特殊击杀地点速查表，首轮不追求高难度与全挑战。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 首轮通关五张图（主线 + 收集 + 首个赏金）",
+      "goal": "按顺序打通阿尔泰山脉→高尔察克港→贝克托夫谷→阿拉克切夫要塞→西伯利亚-7 枢纽，累计 26 个合约；顺手拿收集品、做首赏金、审问军官、开始刷挑战。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 最高难度补杯 + 刷满 24 项挑战",
+      "goal": "逐图重打、神射手难度只做一个最简单合约并撤离，拿齐五个地区高难度成就；同时把挑战做到 24 项，跳过最费时的连锁击杀与双杀。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 扫尾（技能 / 武器 / 特殊击杀 / 赏金）",
+      "goal": "备份存档后冲 57 项技能，用买齐即退法解锁副武器与道具，到固定地点完成九个特殊击杀和 9 个赏金，最后拿全部狙击枪各击杀一次。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "SnowFight",
+      "phase": 2,
+      "category": "story",
+      "note": "阿尔泰山脉地区：完成全部 5 个合约目标并撤离，剧情白送。推荐目标顺序 2→1→3→5→4。"
+    },
+    {
+      "id": "BlackHarbor",
+      "phase": 2,
+      "category": "story",
+      "note": "高尔察克港口地区：完成全部 5 个合约目标并撤离。推荐顺序 2→1→5→3→4，顺手在这里做「一夫当关」「雄鹰」「暗影」。"
+    },
+    {
+      "id": "BloodyMeeting",
+      "phase": 2,
+      "category": "story",
+      "note": "贝克托夫谷地区：完成全部 5 个合约目标并撤离。推荐顺序 1→2→3→4→5；本图可完成「工兵」的载具地雷击杀。"
+    },
+    {
+      "id": "Twins",
+      "phase": 2,
+      "category": "story",
+      "note": "阿拉克切夫要塞地区：完成全部 6 个合约目标并撤离。推荐顺序 1→2→3→5→6→4；真身与替身要靠笔记和监控区分。"
+    },
+    {
+      "id": "Assasin",
+      "phase": 2,
+      "category": "story",
+      "note": "西伯利亚-7 枢纽地区：完成全部 4 个合约目标并撤离。推荐顺序 2→1→4→3；敌人会随时间推移变得更难，动作要快。"
+    },
+    {
+      "id": "SnowStorm",
+      "phase": 3,
+      "category": "normal",
+      "note": "以最高难度完成阿尔泰山脉地区。重打本图，神射手难度下只做「找到客户的间谍」并撤离即可跳杯，不必做完全部合约。",
+      "warning": true,
+      "checkpoint": "deadeye-difficulty"
+    },
+    {
+      "id": "GoldenPort",
+      "phase": 3,
+      "category": "normal",
+      "note": "以最高难度完成高尔察克港口地区。重打本图，神射手难度下只做「击杀列昂尼德·尼日列夫」并撤离即可。",
+      "warning": true,
+      "checkpoint": "deadeye-difficulty"
+    },
+    {
+      "id": "BigBoss",
+      "phase": 3,
+      "category": "normal",
+      "note": "以最高难度完成贝克托夫谷地区。重打本图，神射手难度下只做「消灭萨沙·彼得罗申科」并撤离即可。",
+      "warning": true,
+      "checkpoint": "deadeye-difficulty"
+    },
+    {
+      "id": "BodyDouble",
+      "phase": 3,
+      "category": "normal",
+      "note": "以最高难度完成阿拉克切夫要塞地区。重打本图，神射手难度下只做「消灭尼基塔·扎伊采夫」并撤离即可。",
+      "warning": true,
+      "checkpoint": "deadeye-difficulty"
+    },
+    {
+      "id": "Ghost",
+      "phase": 3,
+      "category": "normal",
+      "note": "以最高难度完成西伯利亚-7 枢纽地区。重打本图，神射手难度下只做「获取武器系统情报」并撤离即可。",
+      "warning": true,
+      "checkpoint": "deadeye-difficulty"
+    },
+    {
+      "id": "Initiation",
+      "phase": 4,
+      "category": "normal",
+      "note": "购买首个技能。完成合约与挑战获得金钱和代币，在技能菜单任意买一项。",
+      "warning": true,
+      "checkpoint": "evolution-glitch"
+    },
+    {
+      "id": "Growth",
+      "phase": 4,
+      "category": "grind",
+      "note": "累计购买 28 项技能。技能共 60 项，边刷挑战边买，不必省着花。",
+      "warning": true,
+      "checkpoint": "evolution-glitch"
+    },
+    {
+      "id": "Evolution",
+      "phase": 4,
+      "category": "grind",
+      "note": "累计购买 57 项技能。可跳过最右列 3 个最贵的（伪装>掠夺者、支援>侦察模块、道具>诱饵雷），省 9 枚挑战代币；游戏偶尔不发挑战代币，先备份主存档，代币不够就开新档重买累计，跳杯后读回备份。",
+      "warning": true,
+      "checkpoint": "evolution-glitch"
+    },
+    {
+      "id": "Collector",
+      "phase": 4,
+      "category": "grind",
+      "note": "解锁 10 把狙击枪（含初始）。需五张图都通关一次才够合约代币，共约 68.4 万美元加 60 枚合约代币。",
+      "warning": true,
+      "checkpoint": "weapons-buy"
+    },
+    {
+      "id": "Gunsmith",
+      "phase": 4,
+      "category": "grind",
+      "note": "解锁 7 把副武器（含初始）。约 22.2 万美元加 14 枚合约代币；可一次买齐跳成就后立刻关游戏不保存，重进即回退花费。",
+      "warning": true,
+      "checkpoint": "weapons-buy"
+    },
+    {
+      "id": "Gatherer",
+      "phase": 4,
+      "category": "grind",
+      "note": "解锁 14 种道具。共 16 种，买齐最便宜的 14 种约 18.59 万美元加 2 枚挑战代币；同样可跳成就后立刻关游戏不保存省钱，但会用上的遥控狙击炮塔别退掉。",
+      "warning": true,
+      "checkpoint": "weapons-buy"
+    },
+    {
+      "id": "PrivateContractor",
+      "phase": 2,
+      "category": "story",
+      "note": "完成首个合约。阿尔泰山脉的教程合约结算后解锁，剧情白送。"
+    },
+    {
+      "id": "MilitaryContractor",
+      "phase": 2,
+      "category": "story",
+      "note": "累计完成 13 个合约。推进到第三个地区贝克托夫谷中期自然解锁。"
+    },
+    {
+      "id": "SpecOpsContractor",
+      "phase": 2,
+      "category": "story",
+      "note": "累计完成 24 个合约。全游戏共 26 个，推进到最后地区西伯利亚-7 枢纽中期解锁。"
+    },
+    {
+      "id": "TrialByIce",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成任意 1 项挑战。挑战是合约外的额外目标，完成后要等右侧出现三角保存图标才计数。",
+      "warning": true,
+      "checkpoint": "challenges-24"
+    },
+    {
+      "id": "TrialByFire",
+      "phase": 3,
+      "category": "grind",
+      "note": "累计完成 13 项挑战。30 项里只需 13 项，可分多次重打；部分挑战互斥，别塞进同一次任务。",
+      "warning": true,
+      "checkpoint": "challenges-24"
+    },
+    {
+      "id": "TrialByBlood",
+      "phase": 3,
+      "category": "grind",
+      "note": "累计完成 24 项挑战。30 项中可跳过最难的 6 项，优先跳高尔察克港「连锁击杀×5」和贝克托夫谷「双杀×10」这两个只值 1 代币的耗时项。",
+      "warning": true,
+      "checkpoint": "challenges-24"
+    },
+    {
+      "id": "BountyHunter",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成首个赏金。每张图 2 个，做完第一个要离开区域、下次进图才刷第二个；击杀后靠近尸体搜刮确认。",
+      "warning": true,
+      "checkpoint": "bounties"
+    },
+    {
+      "id": "BountyExpert",
+      "phase": 4,
+      "category": "grind",
+      "note": "累计完成 5 次赏金。每图 2 个共 10 个，做完当前赏金须离开区域再进图才刷新下一个。",
+      "warning": true,
+      "checkpoint": "bounties"
+    },
+    {
+      "id": "BountyMaster",
+      "phase": 4,
+      "category": "grind",
+      "note": "累计完成 9 次赏金。10 个里只需 9 个；个别关卡计数显示 0/2 且不再刷新，但成就仍按实际完成数解锁。",
+      "warning": true,
+      "checkpoint": "bounties"
+    },
+    {
+      "id": "Perfectionist",
+      "phase": 2,
+      "category": "story",
+      "note": "解锁全部 5 个地区。首次通关阿拉克切夫要塞后解锁最后一张图，剧情白送。"
+    },
+    {
+      "id": "TheLittlePicture",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到首件收集品。每张图 6 件，开面罩视觉后橙色高亮；地图图标也可能是探照灯，注意区分。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "TheBiggerPicture",
+      "phase": 2,
+      "category": "collectible",
+      "note": "累计找到 7 件收集品。边推主线边用面罩视觉扫，五张图任选，不必集中在一张图。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "TheWholePicture",
+      "phase": 2,
+      "category": "collectible",
+      "note": "累计找到 14 件收集品。总计 30 件只需 14 件，漏了随时重打对应合约补，进度跨任务累计。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "Marksman",
+      "phase": 4,
+      "category": "grind",
+      "note": "用全部 10 把狙击枪各击杀 1 名敌人。解锁「致命射手」后去高尔察克港，每次只带一把枪打一个简单目标再撤离，循环十次。",
+      "warning": true,
+      "checkpoint": "weapons-buy"
+    },
+    {
+      "id": "TripleKill",
+      "phase": 4,
+      "category": "normal",
+      "note": "1 发子弹击杀 3 名敌人。去西伯利亚-7 枢纽出生点南侧坠毁火车区，等三名敌人头部成一线时屏息爆头穿透；必须子弹本身击杀，爆炸或打油桶的间接致死不算，失败读检查点重来。",
+      "warning": true,
+      "checkpoint": "special-kills"
+    },
+    {
+      "id": "Sniper",
+      "phase": 4,
+      "category": "normal",
+      "note": "从 500 米外击杀 1 名敌人。西伯利亚-7 枢纽出生点向西北过桥，观察西南峡谷对岸约 500-600 米处的士兵，用大口径高倍镜狙击。",
+      "warning": true,
+      "checkpoint": "special-kills"
+    },
+    {
+      "id": "NoEnemyNoProblem",
+      "phase": 2,
+      "category": "normal",
+      "note": "单次任务击杀 80 名敌人。积极清场的话第三个地区贝克托夫谷前后自然达成；计数按整场任务累计，中途重启检查点也会保留。",
+      "warning": true,
+      "checkpoint": "special-kills"
+    },
+    {
+      "id": "ZipIt",
+      "phase": 4,
+      "category": "normal",
+      "note": "在滑索上击杀 1 名敌人。高尔察克港桥西侧滑索下方有船，等船上敌人走近，滑到其上方松开触发从天而降处决；落点太低不会触发，失败读检查点。",
+      "warning": true,
+      "checkpoint": "special-kills"
+    },
+    {
+      "id": "InterrogateMaster",
+      "phase": 2,
+      "category": "normal",
+      "note": "审问 1 名军官。军官头顶白色菱形标记，潜行到背后按键审问；阿尔泰山脉首图挑战里就有三名，顺手完成。"
+    },
+    {
+      "id": "RemoteKill",
+      "phase": 4,
+      "category": "normal",
+      "note": "用遥控狙击炮塔消灭主要目标。购买并携带遥控狙击炮塔（约 4.35 万美元加 1 挑战代币），放到目标附近标记后开火击杀即可。",
+      "warning": true,
+      "checkpoint": "special-kills"
+    },
+    {
+      "id": "ExplosiveRoadTrip",
+      "phase": 4,
+      "category": "normal",
+      "note": "主要目标在载具内时用地雷击杀。仅贝克托夫谷可稳定完成：靠近中央豪宅会触发 90 秒倒计时，在车队必经路段布下反坦克雷，等目标乘车经过时引爆，失败读检查点。",
+      "warning": true,
+      "checkpoint": "special-kills"
+    },
+    {
+      "id": "WrathFromAbove",
+      "phase": 4,
+      "category": "normal",
+      "note": "用从天而降消灭主要目标。高尔察克港的伊戈尔·塞霍夫在集装箱区活动，爬上集装箱等他走到下方，跳下触发处决。",
+      "warning": true,
+      "checkpoint": "special-kills"
+    },
+    {
+      "id": "NoTimeToWaste",
+      "phase": 4,
+      "category": "normal",
+      "note": "击杀伊戈尔·塞霍夫后 1 分钟内撤离。高尔察克港：先清掉桥上、瞭望塔和狙击手，最后在塔上狙杀塞霍夫，立刻沿清理好的路线跑向撤离点，超时读档重来。",
+      "warning": true,
+      "checkpoint": "special-kills"
+    },
+    {
+      "id": "ChainofCommand",
+      "phase": 4,
+      "category": "normal",
+      "note": "用连锁击杀消灭主要目标。先在技能菜单买「灵巧手法」和「战斗意识」（合计约 6 万美元），高尔察克港趁目标与士兵同时靠近燃烧桶，从背后处决士兵后连锁到目标。",
+      "warning": true,
+      "checkpoint": "special-kills"
+    }
+  ]
+}

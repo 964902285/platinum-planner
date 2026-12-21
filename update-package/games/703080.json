@@ -1,155 +1,386 @@
 {
   "appid": "703080",
   "name": "动物园之星",
-  "curated": false,
-  "phases": [],
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "100-120（困难难度生涯约 40 + 品牌事业经营与刷量 60-80）",
+    "difficulty": 5,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://psnprofiles.com/guide/19728-planet-zoo-trophy-guide",
+    "updatedAt": "2026-12-17",
+    "summary": "本作没有剧情分支和多结局，也没有传统意义的通关——生涯模式 12 关打完后，还能在品牌事业和沙盒里无限经营补漏，绝大多数成就都能回头拿，不用担心漏。真正要提前规划的有四件事：一是生涯难度，三个「困难」系列成就（完成生涯、银级生涯、金级生涯的困难版）要求在困难难度下把 12 关打到对应评级，关卡虽可重打，但重跑一遍 12 关极耗时，建议首遍就设为困难、每关直接冲金，普通版三档会一起跳；二是「社区」成就要联网参加限时的社区挑战，约每两周一期、每期四天，还必须手动提交任务才算数，是全作唯一卡真实时间的点；三是「全球动物园」要开满 25 座品牌动物园，但游戏同时最多保留 10 座，得删旧建新、每座花 100 保护点数，早点靠放归动物攒点数会省事；四是白化、高基因、两种大象、幼狮这类繁殖成就吃随机性和市场供应，尽量在品牌事业模式里从市场淘动物，别指望沙盒。围栏、轨道、幼崽、丰容都是纯刷量，留到最后清即可。"
+  },
+  "checkpoints": [
+    {
+      "id": "difficulty-hard",
+      "severity": "caution",
+      "name": "生涯难度 · 首遍就开困难，别用普通难度打完再回头",
+      "warning": "三个困难系列成就要求「在困难难度下把全部 12 个原版生涯关卡打到铜/银/金标准」。生涯关卡可以事后重玩改难度，但那样等于把 12 关再打一遍，代价很大。普通难度打到金只会解锁普通版三档，不会跳过困难版。",
+      "beforeAchievements": [
+        "Campaign_AllGold_Hard",
+        "Campaign_AllSilver_Hard",
+        "Campaign_AllBronze_Hard"
+      ],
+      "action": "从第一关起就把难度设为困难，每关尽量直接冲金级：困难金级会同时解锁普通金/银/铜和困难金/银/铜全部六档。困难下游客更难满足、动物压力更大，围栏和丰容要按攻略提前规划。DLC 关卡不计入这三个成就，不用碰。"
+    },
+    {
+      "id": "community",
+      "severity": "critical",
+      "name": "社区 · 唯一限时的联网成就，别指望靠游玩时长补",
+      "warning": "「社区」需要在品牌事业模式里参加社区挑战。这是限时活动，约每两周举办一期、每期只开四天左右，而且必须联网、登录账号，光完成目标还不够，要在游戏里手动提交任务才计入进度。这是全作唯一无法靠多花时间直接刷出来的成就。",
+      "beforeAchievements": [
+        "Franchise_Community"
+      ],
+      "action": "开局就去官网确认社区挑战日程，提前备好当期要求的动物或设施；活动期内进品牌事业动物园接取并完成，务必点提交。错过这一期只能等下一期，建议不要把白金牌卡在最后等这个杯。"
+    },
+    {
+      "id": "scenario-elephant",
+      "severity": "caution",
+      "name": "第 7 关 · 认养退休印度象（关卡限定）",
+      "warning": "「大象永远不会忘记」只在生涯第 7 关可解，需要在该关认养退休的印度象。错过这一关就可能拿不到，只能重打该关。",
+      "beforeAchievements": [
+        "Campaign_AdoptStoryElephant"
+      ],
+      "action": "推到第 7 关时留意认养退休印度象的提示并照做。若已跳过，从生涯关卡选择重打第 7 关补即可，不必重开新档。"
+    },
+    {
+      "id": "franchise-zoos",
+      "severity": "info",
+      "name": "品牌事业 · 25 座动物园要删旧建新，保护点数要早攒",
+      "warning": "「全球动物园」要开办 25 座品牌动物园，但游戏同时最多保留 10 座，开满后必须删掉不用的旧园才能继续开，每座还要花 100 保护点数，共需约 2500 点。每天登录给 100 点，稳定来源是放归园内出生的栖息地动物。",
+      "beforeAchievements": [
+        "Franchise_ManyFranchise",
+        "Franchise_AllContinent",
+        "Franchise_AllBiome"
+      ],
+      "action": "别太早刷这个杯，保护点数前期要用来买动物和做研究。中后期用放归栖息地动物的方式攒点，再连续删旧园、开新园凑满 25 座，顺便把每个大陆、每个生物群系各开一座一起完成。"
+    },
+    {
+      "id": "breeding-rng",
+      "severity": "info",
+      "name": "繁殖类 · 白化、高基因、两种大象、幼狮吃随机性",
+      "warning": "「幽灵」「自然选择」「房间里的大象」「生命循环」都依赖特定动物出生：白化个体、四项基因全超 90%、两种大象各生一胎、以及动物园至少 10 个物种时幼狮降生。这些靠运气和种群规模，沙盒没有开放市场，凑到合适种畜的概率很低。",
+      "beforeAchievements": [
+        "Animal_Albino",
+        "Animal_HighGenetic",
+        "Animal_DiverseBabyElephants",
+        "Animal_CircleOfLife"
+      ],
+      "action": "优先在品牌事业模式做，利用市场淘白化或高基因个体，动物放在交易中心不会老化方便囤货。高基因推荐用普通疣猪这种一雄多雌、每胎多的物种，父母四项基因尽量 80% 以上。生命循环先凑齐 10 个物种再引狮群繁殖。"
+    },
+    {
+      "id": "zoologist",
+      "severity": "info",
+      "name": "动物园学家 · 在单个非沙盒园研究完 76 种原版动物",
+      "warning": "「动物园学家」要求在一座非沙盒动物园里把原版发行的 76 种动物全部研究完，DLC 动物不算，研究进度不跨园共享。已知有个良性故障：生涯模式里跨不同园研究有时也会计入进度，但未确认，不建议依赖。",
+      "beforeAchievements": [
+        "Game_ZoopediaComplete"
+      ],
+      "action": "在品牌事业里选一座大园，建一到两座高级研究中心、配满五级兽医，逐个引进并研究 76 种原版动物。高声望物种需要大量保护点数，提前攒好预算。"
+    },
+    {
+      "id": "rebuilding",
+      "severity": "info",
+      "name": "重建 · 野放 20 只极危动物要在生涯模式刷",
+      "warning": "「重建」要求把 20 只极危动物放归野外。品牌事业模式不能放归展区动物换保护点数，所以最快的做法放在生涯模式里完成。",
+      "beforeAchievements": [
+        "Animal_ReleaseManyEndangered"
+      ],
+      "action": "在生涯模式用安的列斯鬣蜥——它是唯一的极危展区动物，好养、便宜、每年繁殖。在展区维护的最后一项设成自动管理：保留初始雌雄、后代全部放归，攒够 20 只即可。"
+    },
+    {
+      "id": "grind",
+      "severity": "info",
+      "name": "刷量项 · 幼崽、围栏、轨道、丰容、贷款",
+      "warning": "「幼崽潮」73 只幼崽、「围栏建造者」10 千米围栏、「导游」1 千米轨道、「丰富多彩」25 种丰容、「贷款者」偿还 5 万贷款都是纯累计刷量，没有错过风险，但耗时很长。",
+      "beforeAchievements": [
+        "Animal_ManyBirth",
+        "Game_BarrierLength",
+        "Game_TrackLength",
+        "Game_ManyUniqueEnrichments",
+        "Franchise_Loans"
+      ],
+      "action": "统一留到沙盒模式清，现金无限、所有动物可用，建造类刷得最快。幼崽用高繁殖率物种成批繁育；围栏和轨道一次拉够长度；贷款先借满 5 万再逐步还清。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 建号与开坑规划",
+      "goal": "创建虚拟人物放到世界地图，注册账号联网。确认三件大事：生涯首遍就开困难、关注社区挑战日程、品牌事业攒保护点数的计划。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 困难难度通关 12 个生涯关卡",
+      "goal": "从第一关起就用困难难度，每关尽量冲金，一次性拿齐普通与困难各三档评级成就。顺手完成第 7 关认养印度象、放归极危动物、首次繁育与教育评分等关卡相关成就。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 品牌事业动物园",
+      "goal": "开第一座品牌动物园，攒保护点数开满 25 座并覆盖各大陆与各生物群系；完成动物研究、动物园百科、教育评分与限时社区挑战（记得提交）。繁殖类稀有成就在这里用市场淘种畜。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 沙盒补漏与刷量收尾",
+      "goal": "用现金无限的沙盒清掉围栏、轨道、丰容、幼崽、贷款等累计项，以及员工培训、明星动物、福利栖地等剩余杂项，核对成就列表查漏补缺。"
+    }
+  ],
   "achievements": [
     {
-      "id": "Animal_Birth",
-      "phase": 0,
+      "id": "Game_Startup",
+      "phase": 1,
       "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Campaign_AnyGold",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Campaign_AnySilver",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Animal_LionBearTigerPresent",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Animal_Hero",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "创建你的虚拟人物并把他放到世界地图上，进入游戏前的第一步，白送成就。"
     },
     {
       "id": "Campaign_AnyBronze",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "在任意生涯关卡拿到铜级评价即可。困难难度打完一关就会连带解锁，无需刻意刷。"
     },
     {
-      "id": "Animal_AdoptAny",
-      "phase": 0,
+      "id": "Campaign_AnySilver",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "在任意生涯关卡拿到银级评价。按困难冲金的路线推进时会自然跳过。"
     },
     {
-      "id": "Game_StaffMaxLevel",
-      "phase": 0,
+      "id": "Campaign_AnyGold",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "在任意生涯关卡拿到金级评价。困难难度首关冲金即可一并拿到普通金级。"
     },
     {
-      "id": "Game_Startup",
-      "phase": 0,
+      "id": "Campaign_AllBronze",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "以铜级完成全部 12 个原版生涯关卡。困难难度全通时会连带解锁。"
     },
     {
-      "id": "Animal_ReleaseAny",
-      "phase": 0,
+      "id": "Campaign_AllSilver",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "以银级完成全部 12 个原版生涯关卡。困难难度冲金路线会连带解锁。"
     },
     {
-      "id": "Game_ManyUniqueEnrichments",
-      "phase": 0,
+      "id": "Campaign_AllGold",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "以金级完成全部 12 个原版生涯关卡。建议困难难度直接冲金，普通版与困难版一起拿。"
+    },
+    {
+      "id": "Campaign_AllBronze_Hard",
+      "phase": 2,
+      "category": "normal",
+      "note": "困难难度下把全部 12 个原版生涯关卡都打到铜级以上。见下方决策点，首遍就开困难最省事。",
+      "warning": true,
+      "checkpoint": "difficulty-hard"
+    },
+    {
+      "id": "Campaign_AllSilver_Hard",
+      "phase": 2,
+      "category": "normal",
+      "note": "困难难度下把全部 12 个原版生涯关卡都打到银级以上。建议一遍冲金顺带拿全。",
+      "warning": true,
+      "checkpoint": "difficulty-hard"
+    },
+    {
+      "id": "Campaign_AllGold_Hard",
+      "phase": 2,
+      "category": "normal",
+      "note": "困难难度下把全部 12 个原版生涯关卡都打到金级，是本作最难的一组生涯成就。见下方决策点。",
+      "warning": true,
+      "checkpoint": "difficulty-hard"
+    },
+    {
+      "id": "Campaign_AdoptStoryElephant",
+      "phase": 2,
+      "category": "missable",
+      "note": "生涯第 7 关认养退休的印度象。这是关卡限定事件，见下方决策点，漏了要重打该关。",
+      "warning": true,
+      "checkpoint": "scenario-elephant"
     },
     {
       "id": "Franchise_FirstFranchise",
-      "phase": 0,
+      "phase": 3,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "开办你的第一座品牌事业动物园。需要联网并登录账号，开园后即可经营。"
     },
     {
-      "id": "Animal_ManyBirth",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "Franchise_ManyFranchise",
+      "phase": 3,
+      "category": "grind",
+      "note": "累计开办 25 座品牌动物园。同时最多保留 10 座，需删旧建新、每座 100 保护点数。见下方决策点。",
+      "warning": true,
+      "checkpoint": "franchise-zoos"
     },
     {
-      "id": "Franchise_ResearchAnimalAny",
-      "phase": 0,
+      "id": "Franchise_AllContinent",
+      "phase": 3,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "在每个大陆各开一座品牌动物园。可以和开满 25 座的刷量目标一起规划，避免重复删建。"
     },
     {
-      "id": "Exhibit_AllItems",
-      "phase": 0,
+      "id": "Franchise_AllBiome",
+      "phase": 3,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "在每个生物群系各开一座品牌动物园。开新园时对照生物群系清单选址，一次凑齐。"
     },
     {
-      "id": "Franchise_ThreeKeeperRoster",
-      "phase": 0,
+      "id": "Franchise_Education",
+      "phase": 3,
       "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Animal_ManyHighWelfare",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Animal_Albino",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Game_ZoopediaComplete",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "让一座品牌动物园的教育评分达到 5 星。多聘讲解员、铺满教育设施并覆盖游客动线即可。"
     },
     {
       "id": "Franchise_Loans",
-      "phase": 0,
+      "phase": 4,
+      "category": "grind",
+      "note": "累计偿还 5 万贷款。先借满再逐步还清即可计数，沙盒模式现金无限时最省事。"
+    },
+    {
+      "id": "Franchise_Community",
+      "phase": 3,
+      "category": "online",
+      "note": "参加一次社区挑战。活动限时、需联网，完成后必须在游戏里手动提交任务才计入。见下方决策点，别拖到最后等这个杯。",
+      "warning": true,
+      "checkpoint": "community"
+    },
+    {
+      "id": "Franchise_ThreeKeeperRoster",
+      "phase": 3,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "在一座沙盒、品牌事业或挑战动物园里配至少 3 名饲养员，且每人负责不同的工作区。"
+    },
+    {
+      "id": "Franchise_ResearchAnimalAny",
+      "phase": 3,
+      "category": "normal",
+      "note": "在品牌事业模式里完成对任意一种动物的研究。建好研究中心、配兽医后挑一种动物做完即可。"
     },
     {
       "id": "Game_TrackLength",
-      "phase": 0,
+      "phase": 4,
+      "category": "grind",
+      "note": "累计建造 1 千米轨道游览设施。沙盒模式现金无限，一次拉够长度最快。"
+    },
+    {
+      "id": "Game_BarrierLength",
+      "phase": 4,
+      "category": "grind",
+      "note": "累计建造 10 千米围栏。刷量很大，建议沙盒里用便宜围栏沿地图边缘一次铺满。"
+    },
+    {
+      "id": "Game_ManyUniqueEnrichments",
+      "phase": 4,
+      "category": "grind",
+      "note": "放置 25 种不同的丰容项目。注意要种类不同而非数量，对照丰容清单逐种补齐。"
+    },
+    {
+      "id": "Game_StaffMaxLevel",
+      "phase": 4,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "把任意一名员工培训到满级。持续让其工作并升级培训设施即可。"
+    },
+    {
+      "id": "Game_ZoopediaComplete",
+      "phase": 3,
+      "category": "collectible",
+      "note": "完成动物园百科，即在一座非沙盒动物园研究完全部 76 种原版动物，DLC 动物不计。见下方决策点。",
+      "warning": true,
+      "checkpoint": "zoologist"
+    },
+    {
+      "id": "Animal_Birth",
+      "phase": 2,
+      "category": "normal",
+      "note": "在动物园里迎来第一只幼崽的诞生。任意物种繁殖一次即可，流程中自然解锁。"
+    },
+    {
+      "id": "Animal_ManyBirth",
+      "phase": 4,
+      "category": "grind",
+      "note": "累计迎来 73 只幼崽。用高繁殖率物种成批繁育，见下方决策点，留到沙盒刷最快。",
+      "warning": true,
+      "checkpoint": "grind"
+    },
+    {
+      "id": "Animal_Albino",
+      "phase": 3,
+      "category": "grind",
+      "note": "养一只白化动物。白化靠繁殖随机出现，见下方决策点，品牌事业市场更容易淘到白化种畜。",
+      "warning": true,
+      "checkpoint": "breeding-rng"
+    },
+    {
+      "id": "Animal_ReleaseAny",
+      "phase": 2,
+      "category": "normal",
+      "note": "野放你的第一只动物。选中栖地动物选择放归野外即可，生涯或品牌事业都能做。"
+    },
+    {
+      "id": "Animal_AdoptAny",
+      "phase": 2,
+      "category": "normal",
+      "note": "认养你的第一只动物。从市场或繁育中心引进任意一只动物即可。"
+    },
+    {
+      "id": "Animal_CircleOfLife",
+      "phase": 3,
+      "category": "grind",
+      "note": "在至少有 10 个物种的动物园里迎来一只幼狮降生。先凑齐物种数再引狮群繁殖，见下方决策点。",
+      "warning": true,
+      "checkpoint": "breeding-rng"
+    },
+    {
+      "id": "Animal_LionBearTigerPresent",
+      "phase": 2,
+      "category": "normal",
+      "note": "让动物园同时拥有一头狮子、一只老虎和一头熊。三只同时在园内即跳杯，之后可以分开。"
+    },
+    {
+      "id": "Animal_DiverseBabyElephants",
+      "phase": 3,
+      "category": "grind",
+      "note": "让两个不同品种的大象各在园内出生一只幼崽。需要非洲象与亚洲象分别繁育，见下方决策点。",
+      "warning": true,
+      "checkpoint": "breeding-rng"
+    },
+    {
+      "id": "Animal_HighGenetic",
+      "phase": 3,
+      "category": "grind",
+      "note": "让一只动物的四项基因组成全部超过 90%。推荐用繁殖快的疣猪配高基因种畜，见下方决策点。",
+      "warning": true,
+      "checkpoint": "breeding-rng"
+    },
+    {
+      "id": "Exhibit_AllItems",
+      "phase": 4,
+      "category": "collectible",
+      "note": "在某一个展示区里启用全部丰容项目。把该展区的丰容栏逐项开满即可。"
+    },
+    {
+      "id": "Animal_ManyHighWelfare",
+      "phase": 4,
+      "category": "normal",
+      "note": "建造一个栖地，里面有 30 只福利都超过 75% 的动物。福利靠研究、丰容和合适的围栏空间堆上去。"
+    },
+    {
+      "id": "Animal_ReleaseManyEndangered",
+      "phase": 2,
+      "category": "grind",
+      "note": "把 20 只极危动物放归野外。见下方决策点，在生涯模式用安的列斯鬣蜥设自动放归最快。",
+      "warning": true,
+      "checkpoint": "rebuilding"
+    },
+    {
+      "id": "Animal_Hero",
+      "phase": 4,
+      "category": "normal",
+      "note": "拥有一只动物评分达到 5 星级的动物。把它的福利、展示与繁育指标都拉满即可。"
     }
   ]
 }

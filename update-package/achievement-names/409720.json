@@ -1,0 +1,282 @@
+[
+  {
+    "id": "ACHIEVEMENT_141",
+    "name": "老爹的家",
+    "desc": "设法回到极乐城废墟。"
+  },
+  {
+    "id": "ACHIEVEMENT_142",
+    "name": "守护者",
+    "desc": "已在火车站抵御兰姆的进攻。"
+  },
+  {
+    "id": "ACHIEVEMENT_143",
+    "name": "辛克莱解忧公司",
+    "desc": "已在莱恩娱乐中心和辛克莱会师。"
+  },
+  {
+    "id": "ACHIEVEMENT_144",
+    "name": "已和格蕾丝对决",
+    "desc": "已在贫民窟与兰姆的亲信对决。"
+  },
+  {
+    "id": "ACHIEVEMENT_145",
+    "name": "已击败牧师",
+    "desc": "已击败牧师。"
+  },
+  {
+    "id": "ACHIEVEMENT_146",
+    "name": "新闻敏感",
+    "desc": "已发现狄俄尼索斯公园的秘密。"
+  },
+  {
+    "id": "ACHIEVEMENT_147",
+    "name": "已找到兰姆的藏身处",
+    "desc": "已进入兰姆的要塞。"
+  },
+  {
+    "id": "ACHIEVEMENT_148",
+    "name": "团聚",
+    "desc": "已与最初的小妹妹团聚。"
+  },
+  {
+    "id": "ACHIEVEMENT_149",
+    "name": "前往地上",
+    "desc": "靠著辛克莱逃生舱前往地上。"
+  },
+  {
+    "id": "ACHIEVEMENT_150",
+    "name": "逃出生天",
+    "desc": "已逃出极乐城。"
+  },
+  {
+    "id": "ACHIEVEMENT_151",
+    "name": "购买栏位",
+    "desc": "在采集者花园购买质体或模块栏位。"
+  },
+  {
+    "id": "ACHIEVEMENT_152",
+    "name": "质体栏位上限",
+    "desc": "将质体栏位数升级至上限。"
+  },
+  {
+    "id": "ACHIEVEMENT_154",
+    "name": "已升级武器",
+    "desc": "在人民力量站升级任意一种武器。"
+  },
+  {
+    "id": "ACHIEVEMENT_155",
+    "name": "已完全升级一把武器",
+    "desc": "在武器中植入第三个，也就是最后一个升级选项。"
+  },
+  {
+    "id": "ACHIEVEMENT_157",
+    "name": "远程黑客",
+    "desc": "已用破解枪远程破解一个目标。"
+  },
+  {
+    "id": "ACHIEVEMENT_158",
+    "name": "多才多艺的黑客",
+    "desc": "每种机器都至少成功破解一次"
+  },
+  {
+    "id": "ACHIEVEMENT_159",
+    "name": "破解大师",
+    "desc": "用破解枪远程破解30台机器。"
+  },
+  {
+    "id": "ACHIEVEMENT_156",
+    "name": "全武器升级",
+    "desc": "找到游戏中全部14处人民力量武器升级。"
+  },
+  {
+    "id": "ACHIEVEMENT_160",
+    "name": "首次研究",
+    "desc": "使用研究相机研究修补者。"
+  },
+  {
+    "id": "ACHIEVEMENT_161",
+    "name": "一个研究领域",
+    "desc": "将一个研究领域彻底完成。"
+  },
+  {
+    "id": "ACHIEVEMENT_162",
+    "name": "研究大师",
+    "desc": "彻底完成9种研究对象的研究。"
+  },
+  {
+    "id": "ACHIEVEMENT_163",
+    "name": "超级大老爹",
+    "desc": "已解决3只大老爹并且没有在战斗中死过。"
+  },
+  {
+    "id": "ACHIEVEMENT_164",
+    "name": "已收养小妹妹",
+    "desc": "已第一次收养新的小妹妹。"
+  },
+  {
+    "id": "ACHIEVEMENT_165",
+    "name": "采集大师",
+    "desc": "用小妹妹收集600份亚当物质。"
+  },
+  {
+    "id": "ACHIEVEMENT_166",
+    "name": "已完全升级一种质体",
+    "desc": "在采集者花园将某个质体升级到3级。"
+  },
+  {
+    "id": "ACHIEVEMENT_167",
+    "name": "全部质体",
+    "desc": "找到或购买全部11种基本质体。"
+  },
+  {
+    "id": "ACHIEVEMENT_168",
+    "name": "坚不可摧",
+    "desc": "已抵御大姐姐的攻击并且没有在战斗中死过。"
+  },
+  {
+    "id": "ACHIEVEMENT_170",
+    "name": "帅气黑客",
+    "desc": "仅用被破解的安保机器击败50名敌人。"
+  },
+  {
+    "id": "ACHIEVEMENT_171",
+    "name": "陷阱大师",
+    "desc": "仅用陷阱击败30名敌人。"
+  },
+  {
+    "id": "ACHIEVEMENT_172",
+    "name": "反击",
+    "desc": "已用敌人自己的投掷物将其击败。"
+  },
+  {
+    "id": "ACHIEVEMENT_173",
+    "name": "守护者大师",
+    "desc": "在不受伤害且无人碰到小妹妹的情况下完成一次采集。"
+  },
+  {
+    "id": "ACHIEVEMENT_174",
+    "name": "出手阔绰",
+    "desc": "在自动售货机上花费2000美元。"
+  },
+  {
+    "id": "ACHIEVEMENT_175",
+    "name": "小妹妹处理专家",
+    "desc": "采集或解救游戏中所有的小妹妹。"
+  },
+  {
+    "id": "ACHIEVEMENT_176",
+    "name": "力挽狂澜",
+    "desc": "在最高难度下通关游戏。"
+  },
+  {
+    "id": "ACHIEVEMENT_177",
+    "name": "救世主",
+    "desc": "已救出所有小妹妹，且饶了格蕾丝、斯坦利和吉尔一命。"
+  },
+  {
+    "id": "ACHIEVEMENT_178",
+    "name": "真·钢筋铁骨",
+    "desc": "通关游戏且没有使用重生舱。"
+  },
+  {
+    "id": "ACHIEVEMENT_181",
+    "name": "极乐城历史学家",
+    "desc": "找到100份音频日记。"
+  },
+  {
+    "id": "ACHIEVEMENT_193",
+    "name": "9-讽刺",
+    "desc": "向极乐城的创始人致敬。"
+  },
+  {
+    "id": "ACHIEVEMENT_203",
+    "name": "石蕊试验",
+    "desc": "在守护者试炼中获得6颗星。"
+  },
+  {
+    "id": "ACHIEVEMENT_204",
+    "name": "严峻的考验",
+    "desc": "在守护者试炼中获得18颗星。"
+  },
+  {
+    "id": "ACHIEVEMENT_205",
+    "name": "火焰试炼",
+    "desc": "在守护者试炼中获得36颗星。"
+  },
+  {
+    "id": "ACHIEVEMENT_206",
+    "name": "家庭之敌",
+    "desc": "已在所有守护者试炼中赢得A级评价"
+  },
+  {
+    "id": "ACHIEVEMENT_207",
+    "name": "守护天使",
+    "desc": "已完成所有额外守护者试炼。"
+  },
+  {
+    "id": "ACHIEVEMENT_208",
+    "name": "完美守护者",
+    "desc": "在一项守护者试炼中收集100%亚当物质"
+  },
+  {
+    "id": "ACHIEVEMENT_209",
+    "name": "换个更大的桶",
+    "desc": "在所有守护者试炼中收集50%可用的亚当物质。"
+  },
+  {
+    "id": "ACHIEVEMENT_210",
+    "name": "亚当物质瘾君子",
+    "desc": "处理密涅瓦的巢穴里所有的小妹妹"
+  },
+  {
+    "id": "ACHIEVEMENT_211",
+    "name": "镭射枪型克星",
+    "desc": "消灭一个镭射枪型大老爹"
+  },
+  {
+    "id": "ACHIEVEMENT_213",
+    "name": "收集垃圾",
+    "desc": "摧毁密涅瓦的巢穴里全部10个扫地机器人"
+  },
+  {
+    "id": "ACHIEVEMENT_214",
+    "name": "登入",
+    "desc": "已到达极乐城中心处理室"
+  },
+  {
+    "id": "ACHIEVEMENT_215",
+    "name": "获得Root权限",
+    "desc": "已到达运算核心"
+  },
+  {
+    "id": "ACHIEVEMENT_212",
+    "name": "SUDO",
+    "desc": "已从里德·沃尔手中夺取思考者的控制权"
+  },
+  {
+    "id": "ACHIEVEMENT_217",
+    "name": "最高分",
+    "desc": "在一局《喷火战机》游戏中得到9999分"
+  },
+  {
+    "id": "ACHIEVEMENT_216",
+    "name": "登出",
+    "desc": "已逃出密涅瓦的巢穴"
+  },
+  {
+    "id": "ACHIEVEMENT_1444",
+    "name": "钻头闯关",
+    "desc": "仅使用钻头、质体和破解来造成伤害的情况下通关游戏。"
+  },
+  {
+    "id": "ACHIEVEMENT_1666",
+    "name": "考古学家",
+    "desc": "在单次通关中收集所有报纸和日志。"
+  },
+  {
+    "id": "ACHIEVEMENT_1111",
+    "name": "守护天使",
+    "desc": "在保护小妹妹不受任何伤害的情况下，完成所有采集。"
+  }
+]

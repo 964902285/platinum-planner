@@ -1,0 +1,630 @@
+{
+  "appid": "1029690",
+  "name": "狙击精英5",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "20-30（首遍简单难度全收集+16可选目标约15h，第二遍拟真约8h，其余为线上/生存/刷武器）",
+    "difficulty": 5,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=2813653740",
+    "updatedAt": "2026-12-17",
+    "summary": "本作剧情无分支、无难度锁定卡死，通关后可用任务选择自由回任意关卡补漏，所以唯一真正会翻车的点是「不遗余力」——16 个可选目标必须在一遍连续流程里一口气做完，不能读旧档拼凑、也不能靠任务选择查漏补缺，漏了就得再跑一遍干净流程。稳妥路线走两遍：首遍用最低难度（简单）边推主线边拿齐 41 封信/39 份文件/24 个隐藏物品/24 个工作台/24 个死神之眼，并把每个任务的蓝色可选目标全清（这就是「不遗余力」的那遍），顺带把军衔刷到 40、做完各任务限定挑战；第二遍开拟真难度通战役拿「佼佼者」（也可逐关在任务选择里切拟真完成，注意撤离前切难度才计数）。之后用工作台 SL 大法刷手枪/副武器/步枪大师与各类击杀数，再补齐线上 3 项和生存 3 图。DLC 18 项需要拥有对应 DLC 包，不属于本体白金但 Steam 全成就要算，务必确认已购。最容易漏的是任务 9 穆勒的三种击杀方式（600m+、爆头、机瞄）和任务 6 三名狙击手近战——这些都能用任务选择回头补，不必慌。"
+  },
+  "checkpoints": [
+    {
+      "id": "optional-objectives",
+      "severity": "critical",
+      "name": "不遗余力 · 16 个可选目标必须一遍连续完成",
+      "warning": "「不遗余力」要求完成全部 16 个可选目标（8 个战役任务各 2 个蓝色目标）。目前只能在单一周目内一口气做完：无法读旧档查漏补缺，也不能靠任务选择分开补，同一个可选目标多次读档完成不算数。一旦这遍漏了任何一项，这遍就不算，必须重新跑一遍把 16 个全清。",
+      "beforeAchievements": [
+        "REWARD_13_OPTIONAL_TASK"
+      ],
+      "action": "把首遍专门留给这件事：每进一个任务先在地图上看蓝圈可选目标的位置（部分目标要先找到某个收集品才显示），当场两个都做完再推进；随时在菜单→服役记录里核对可选目标进度。全程别读档、别中途换难度，一路打到任务 9 结束一次性跳杯。"
+    },
+    {
+      "id": "mission-specific",
+      "severity": "caution",
+      "name": "任务限定挑战 · 8 个关卡的专属成就",
+      "warning": "多项成就绑在具体任务：任务2炸穆勒新车、任务4毁火车、任务6近战三名桥上狙击手、任务7每种载具各毁一辆、任务8最后一枪不用屏息、任务9穆勒的爆头/600m+/机瞄三种击杀。其中「近距离接触」可跨多次累计，其余须在该任务内当场完成。",
+      "beforeAchievements": [
+        "REWARD_9_NO_LOOSE_ENDS",
+        "REWARD_53_ITLL_BUFF_RIGHT_OUT",
+        "REWARD_56_SMOOTH_OPERATOR",
+        "REWARD_64_KNIFE_ELITE",
+        "REWARD_66_VEHICULAR_OMNICIDE",
+        "REWARD_67_NO_ASSISTANCE",
+        "REWARD_73A_FOR_YOUR_EYES_ONLY",
+        "REWARD_74_NO_SCOPE_REQUIRED"
+      ],
+      "action": "通关后用任务选择重进对应关卡补做即可，不算永久错过。任务9「你跑不过子弹」描述写 600m，实测要 1000m+ 才跳：装 16 倍镜、最低难度无子弹下坠，让穆勒上车跑到地图边缘前再开枪；可先手动存档，没跳就读档重来。任务6三名狙击手可分几次近战累计。"
+    },
+    {
+      "id": "collectibles",
+      "severity": "caution",
+      "name": "收集品 · 41 信 / 39 文件 / 24 隐藏物品 / 24 工作台 / 24 死神之眼",
+      "warning": "五类收集品分布在 8 个战役任务（任务9无收集），数量多且部分要触发才出现。全部可在通关后用任务选择回头补，捡到即时存档，死亡也不丢。",
+      "beforeAchievements": [
+        "REWARD_42_FROM_PARIS_WITH_LOVE",
+        "REWARD_43_X_FILES",
+        "REWARD_44_FRIEND_OR_FOE",
+        "REWARD_45_STONE_CARVING",
+        "REWARD_48_WORKBENCH_USER"
+      ],
+      "action": "首遍边推边照收集攻略拿，菜单→服役记录→收集品看进度。工作台顺手全开以解锁武器配件。偶尔收集品不刷新，重启该任务即可；保险箱里的用炸药或钥匙换一种方式开。漏了的用任务选择重进对应关卡补齐。"
+    },
+    {
+      "id": "authentic-difficulty",
+      "severity": "info",
+      "name": "佼佼者 · 拟真难度通关的省时做法",
+      "warning": "「佼佼者」要求整场战役在最高难度「拟真」下完成。拟真关闭 HUD、弹道真实、敌人致命，首次游玩不建议直接打。但它不是永久错过：可用任务选择逐关刷。",
+      "beforeAchievements": [
+        "REWARD_12_BEST_OF_THE_BEST"
+      ],
+      "action": "首遍低难度熟悉地图后，第二遍开拟真走主线，多用草丛潜行、消音武器和声音掩护，触发警报就读档重来。省时做法：在任务撤离点前把难度切到拟真、完成撤离，任务选择显示该关最高难度为拟真即计数，然后切回，8 关都做完即可，无需完整打一遍拟真。也可联机让朋友停在拟真撤离点带你过。"
+    },
+    {
+      "id": "weapon-mastery",
+      "severity": "info",
+      "name": "武器精通 · 用工作台 SL 反复刷，不必硬打",
+      "warning": "手枪/副武器/步枪各 6 枚大师勋章加「武器大师」是本作最肝的部分：手枪每把需 50 次暗中击杀、副武器每把 150 杀、步枪每把 100m+ 爆头 50 次。均为累计计数，无错过窗口。",
+      "beforeAchievements": [
+        "REWARD_20_MASTER_OF_PISTOLS",
+        "REWARD_21_MASTER_OF_SECONDARIES",
+        "REWARD_22_MASTER_OF_RIFLES",
+        "REWARD_23_MASTER_AT_ARMS"
+      ],
+      "action": "推荐任务6「解放」：路长、卡车多、有高塔和全部工作台。把 10-15 名敌人打晕、尸体堆到工作台旁，确保非战斗状态算暗中击杀，手动存档后杀尸体→读档→重复；每把武器金牌后换一把再存一次档。注意左轮不能装消音器，用亚音速弹且拉开距离；子弹贯穿/跳弹不算爆头，读档前后尸体姿势会相反。"
+    },
+    {
+      "id": "online-and-survival",
+      "severity": "info",
+      "name": "线上 3 项 + 生存 3 图 · 收尾再做",
+      "warning": "「敌对势力」（侵略者入侵获胜）、「大敌当前」（击败入侵猎兵）、「荣耀战场」（打一场小队 PVP）需要联机；「力求生存」要通关 3 张不同生存图各撑过 12 波。都不涉及错过，随时可补。",
+      "beforeAchievements": [
+        "REWARD_14_OPPOSING_FORCE",
+        "REWARD_15_ENEMY_AT_THE_GATES",
+        "REWARD_16_FIELDS_OF_GLORY",
+        "REWARD_83_SHOOT_FOR_THE_MOON"
+      ],
+      "action": "本体成就收尾时集中做：线上 3 项各打一场即可；生存模式选 3 张不同地图各打通全部波次，同一张重复不算。若联机匹配困难，可先放一放，不影响其余进度。"
+    },
+    {
+      "id": "dlc-packs",
+      "severity": "info",
+      "name": "DLC 18 项 · 需拥有 DLC，Steam 全成就要算",
+      "warning": "Steam 版 71 项里有 18 项来自 5 个 DLC 包（狼山 9、登陆部队 1、征服者 3、迫降 3、海怪苏醒 3）。PS 白金不要求 DLC，但 Steam 拿满 100% 必须有这些 DLC，没买就永远凑不齐。",
+      "beforeAchievements": [
+        "REWARD_DLC01_01_FUHRERIOUS_REPETITION",
+        "REWARD_DLC01_05_ALPHA",
+        "REWARD_DLC02_01_SIEGEBREAKER",
+        "REWARD_DLC03_01_IF_YOU_GO_DOWN_TO_THE_WOODS_TODAY",
+        "REWARD_DLC04_01_SHIPBREAKER"
+      ],
+      "action": "开坑前确认已购 DLC。狼山任务可反复刷：击杀希特勒 5 次（读档累计）、300m+ 击杀、只杀希特勒撤离、全程不被发现撤离、拟真完成、2 星、爆蛋等可在同一次潜行里尽量合并；其余 4 个任务包各自做「完成任务 / 2 星 / 拟真完成」三项即可。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑准备",
+      "goal": "确认已购需要的 DLC；规划两遍路线：首遍用简单难度一口气做完 16 个可选目标并全收集，第二遍拟真。备好一份收集品位置攻略。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 首遍简单难度（全收集 + 16 可选目标 + 军衔40）",
+      "goal": "低难度走完 9 关主线，边推边拿齐 41 信/39 文件/24 隐藏物品/24 工作台/24 死神之眼，每个任务两个蓝圈可选目标全清（这遍决定「不遗余力」），顺手刷到军衔 40 并做完各任务限定挑战。全程不读档、不换难度。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 拟真难度 + 武器精通 + 刷击杀",
+      "goal": "第二遍拟真通关拿「佼佼者」（或逐关切拟真撤离计数）；用任务6工作台 SL 刷手枪/副武器/步枪大师与全部累计击杀类成就；任务选择补齐穆勒三种击杀与各任务限定挑战。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 线上、生存与 DLC 收尾",
+      "goal": "打 3 项线上对战 + 3 张生存图；再做 5 个 DLC 包的 18 项（完成任务/2星/拟真、狼山希特勒系列）。全部为可随时补的项目。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "REWARD_1_MEETING_RESISTANCE",
+      "phase": 2,
+      "category": "story",
+      "note": "完成战役任务1「大西洋壁垒」即可，剧情白送，任何难度、单人/合作都算，不会错过。"
+    },
+    {
+      "id": "REWARD_2_GATHERING_INTEL",
+      "phase": 2,
+      "category": "story",
+      "note": "完成战役任务2「占领宅邸」即可，剧情白送。"
+    },
+    {
+      "id": "REWARD_3_THE_KRAKEN_AWAKES",
+      "phase": 2,
+      "category": "story",
+      "note": "完成战役任务3「间谍学院」即可，剧情白送。"
+    },
+    {
+      "id": "REWARD_4_INDUSTRIAL_ESPIONAGE",
+      "phase": 2,
+      "category": "story",
+      "note": "完成战役任务4「战争工厂」即可，剧情白送。"
+    },
+    {
+      "id": "REWARD_5_BUNKER_BUSTER",
+      "phase": 2,
+      "category": "story",
+      "note": "完成战役任务5「根西岛堡垒」即可，剧情白送。"
+    },
+    {
+      "id": "REWARD_6_BIG_GAME_HUNTER",
+      "phase": 2,
+      "category": "story",
+      "note": "完成战役任务6「解放」即可，剧情白送。"
+    },
+    {
+      "id": "REWARD_7_TARGET_AMERICA",
+      "phase": 2,
+      "category": "story",
+      "note": "完成战役任务7「秘密武器」即可，剧情白送。"
+    },
+    {
+      "id": "REWARD_8_THE_KRAKEN_SLEEPS",
+      "phase": 2,
+      "category": "story",
+      "note": "完成战役任务8「废墟残骸」即可，剧情白送。"
+    },
+    {
+      "id": "REWARD_9_NO_LOOSE_ENDS",
+      "phase": 3,
+      "category": "missable",
+      "note": "任务9「未竟之事」用步枪在远距离击杀穆勒。描述写 600m，实测需 1000m+ 才跳：装 16 倍镜、最低难度，让穆勒上车跑到地图边缘前开枪；先手动存档，没跳就读档重来。可用任务选择回头补。",
+      "warning": true,
+      "checkpoint": "mission-specific"
+    },
+    {
+      "id": "REWARD_10_CLIMBING_THE_LADDER",
+      "phase": 2,
+      "category": "normal",
+      "note": "战役军衔达到 40。每次击杀和完成目标都给 XP，正常打完一遍并在首遍刷击杀基本就能到 40；是战役等级，与线上等级无关。"
+    },
+    {
+      "id": "REWARD_11_GAME_SUBTITLE",
+      "phase": 2,
+      "category": "story",
+      "note": "完成战役任务9「未竟之事」即通关，剧情白送，任何难度都算。"
+    },
+    {
+      "id": "REWARD_12_BEST_OF_THE_BEST",
+      "phase": 3,
+      "category": "missable",
+      "note": "在最高难度「拟真」下完成整场战役。可开第二遍拟真通主线，也可在任务选择里逐关撤离前切到拟真使该关记为拟真完成。拟真关 HUD、弹道真实，多用潜行和消音，触发警报就读档重来。",
+      "warning": true,
+      "checkpoint": "authentic-difficulty"
+    },
+    {
+      "id": "REWARD_13_OPTIONAL_TASK",
+      "phase": 2,
+      "category": "missable",
+      "note": "完成全部 16 个可选目标（8 关各 2 个蓝圈目标）。必须在一遍连续流程里一口气做完，不能读档拼凑或任务选择分开补，同一目标重复读档不算。首遍专门做这件事，边打边在服役记录核对进度。",
+      "warning": true,
+      "checkpoint": "optional-objectives"
+    },
+    {
+      "id": "REWARD_14_OPPOSING_FORCE",
+      "phase": 4,
+      "category": "online",
+      "note": "在线轴心国入侵中扮演侵略者并获胜一场。联机成就，随时可补。"
+    },
+    {
+      "id": "REWARD_15_ENEMY_AT_THE_GATES",
+      "phase": 4,
+      "category": "online",
+      "note": "击败一名入侵你游戏的猎兵狙击手（防守方击杀入侵者）。联机成就。"
+    },
+    {
+      "id": "REWARD_16_FIELDS_OF_GLORY",
+      "phase": 4,
+      "category": "online",
+      "note": "完成一场小队 PVP 对战。联机成就，打一场即可。"
+    },
+    {
+      "id": "REWARD_17_JUST_A_FLESH_WOUND",
+      "phase": 3,
+      "category": "missable",
+      "note": "任意难度完成除「未竟之事」以外的任一任务，全程不使用治疗。挑一关熟悉的低难度任务，只用潜行避免受伤即可；用了治疗就重打该任务，任务选择可回头补。"
+    },
+    {
+      "id": "REWARD_18_ORGAN_GRINDER",
+      "phase": 3,
+      "category": "normal",
+      "note": "用步枪击中每一种器官（头/心/肺/肝/胃/肾等）至少一次，靠 X 光慢镜确认命中部位。多打几名敌人自然凑齐。"
+    },
+    {
+      "id": "REWARD_19_STRATEGIST",
+      "phase": 3,
+      "category": "normal",
+      "note": "驾驶坦克开炮击毁另一辆敌方载具。任务7最容易：干掉司机上坦克，对载具开枪拉仇恨等它开火击毁目标。"
+    },
+    {
+      "id": "REWARD_20_MASTER_OF_PISTOLS",
+      "phase": 3,
+      "category": "grind",
+      "note": "获得 6 枚手枪大师勋章：每把手枪/左轮各暗中击杀 50 次。用任务6工作台 SL 刷，打晕敌人堆尸后杀、读档重复。左轮不能消音，用亚音速弹并拉开距离；使敌人进入搜寻状态不算暗中击杀。",
+      "warning": true,
+      "checkpoint": "weapon-mastery"
+    },
+    {
+      "id": "REWARD_21_MASTER_OF_SECONDARIES",
+      "phase": 3,
+      "category": "grind",
+      "note": "获得 6 枚副武器大师勋章：每把冲锋枪/突击步枪各击杀 150 名敌人。任务6工作台 SL 速刷最快。",
+      "warning": true,
+      "checkpoint": "weapon-mastery"
+    },
+    {
+      "id": "REWARD_22_MASTER_OF_RIFLES",
+      "phase": 3,
+      "category": "grind",
+      "note": "获得 6 枚步枪大师勋章：每把狙击枪各在 100 米外爆头击杀 50 次。任务9起点手动存档，用高倍镜爆头右侧狙击手后读档重复。注意贯穿/跳弹不算爆头。",
+      "warning": true,
+      "checkpoint": "weapon-mastery"
+    },
+    {
+      "id": "REWARD_23_MASTER_AT_ARMS",
+      "phase": 3,
+      "category": "grind",
+      "note": "成为所有武器类别的大师：拿到手枪/副武器/步枪全部大师勋章后自动解锁。做法同上，任务6工作台一次刷齐。"
+    },
+    {
+      "id": "REWARD_24_GUNSLINGER",
+      "phase": 3,
+      "category": "grind",
+      "note": "用手枪累计击杀 150 名敌人。刷手枪大师过程中自然达成。"
+    },
+    {
+      "id": "REWARD_25_SKIRMISHER",
+      "phase": 3,
+      "category": "grind",
+      "note": "用副武器累计击杀 300 名敌人。刷副武器大师过程中自然达成。"
+    },
+    {
+      "id": "REWARD_26_SHARPSHOOTER",
+      "phase": 3,
+      "category": "grind",
+      "note": "用步枪累计击杀 350 名敌人。刷步枪大师过程中接近达成，差的可在任务6补杀。"
+    },
+    {
+      "id": "REWARD_27_THE_LONG_GAME",
+      "phase": 3,
+      "category": "grind",
+      "note": "击杀总距离累计达 100000 米。任务3或任务9速刷：最高倍镜+最低难度，远距离狙杀后读档重复；任务9让穆勒跑到 1000m 外射杀并顺带杀他周围士兵，累计最快。"
+    },
+    {
+      "id": "REWARD_28_AMBUSH_KING",
+      "phase": 3,
+      "category": "grind",
+      "note": "用陷阱（地雷）累计击杀 50 名敌人。任务1炸药炸车路线、任务6公路埋地雷等载具经过，存档—引爆—读档重复即可速刷。"
+    },
+    {
+      "id": "REWARD_29_PRECISION_IS_KEY",
+      "phase": 3,
+      "category": "grind",
+      "note": "在机瞄模式下用任意武器击杀 150 名敌人。手枪/副武器/步枪的机瞄都算，刷大师时同步推进。"
+    },
+    {
+      "id": "REWARD_30_OUT_OF_SCOPE",
+      "phase": 3,
+      "category": "grind",
+      "note": "在机瞄模式下用步枪击杀 150 名敌人。用无倍镜机瞄的步枪刷，可与「关键在于精度」同步累计。"
+    },
+    {
+      "id": "REWARD_32_RIGGED_BLOW",
+      "phase": 3,
+      "category": "grind",
+      "note": "用诡雷（booby trap）击杀 20 名士兵。与地雷陷阱类击杀一起刷，存档—引爆—读档重复。"
+    },
+    {
+      "id": "REWARD_33_MY_LITTLE_FRIEND",
+      "phase": 3,
+      "category": "grind",
+      "note": "用重型武器（火箭筒等）击杀 50 名士兵。找到重型武器后对密集敌人轰，读档重复速刷。"
+    },
+    {
+      "id": "REWARD_34_TRIPLE_KILL",
+      "phase": 3,
+      "category": "normal",
+      "note": "用一颗手榴弹击杀 3 名步行士兵。任务8开局有 3 人站一堆，扔粘性手雷一发即可。"
+    },
+    {
+      "id": "REWARD_35_LORD_OF_WAR",
+      "phase": 3,
+      "category": "grind",
+      "note": "用 20 种不同武器各完成一次击杀。捡来的武器也算，留意换枪轮盘逐步解锁的武器。"
+    },
+    {
+      "id": "REWARD_36_DIE_NUSSKNACKER_SWEET",
+      "phase": 3,
+      "category": "normal",
+      "note": "用步枪在 100 米外命中敌人睪丸（下体）。开 X 光慢镜对准要害，装高倍镜远距离打，可手动存档反复试。"
+    },
+    {
+      "id": "REWARD_37_RESOURCEFUL",
+      "phase": 3,
+      "category": "grind",
+      "note": "用捡来的敌人武器击杀 50 名士兵。多捡敌人掉落的枪射击即可累计。"
+    },
+    {
+      "id": "REWARD_38_DER_GEIST",
+      "phase": 3,
+      "category": "grind",
+      "note": "累计达成 250 次暗中击杀（未被发现、尸体制服类）。刷手枪大师的暗中击杀流程会同步推进。"
+    },
+    {
+      "id": "REWARD_39_AS_QUIET_AS_A_MOUSE",
+      "phase": 3,
+      "category": "grind",
+      "note": "利用声音掩护（发电机、枪声掩盖等）击杀 50 名敌人。在大噪音源附近开枪杀敌累计。"
+    },
+    {
+      "id": "REWARD_40_CLOSE_QUARTERS",
+      "phase": 3,
+      "category": "grind",
+      "note": "执行 100 次致命近战击倒。用打晕后近处决的方式刷，工作台 SL 流程里顺带完成。"
+    },
+    {
+      "id": "REWARD_41_SNAKE_IN_THE_GRASS",
+      "phase": 3,
+      "category": "grind",
+      "note": "在高草丛中击杀 50 名士兵。躲进草丛对靠近的敌人射击/近战累计。"
+    },
+    {
+      "id": "REWARD_42_FROM_PARIS_WITH_LOVE",
+      "phase": 2,
+      "category": "collectible",
+      "note": "收集 41 封私人信件，分布在 8 个战役任务。照收集攻略逐关拿，菜单→服役记录→收集品看进度；漏了用任务选择回头补。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "REWARD_43_X_FILES",
+      "phase": 2,
+      "category": "collectible",
+      "note": "收集 39 份机密文件，分布在 8 个战役任务。与信件一起边推边收，漏了任务选择补。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "REWARD_44_FRIEND_OR_FOE",
+      "phase": 2,
+      "category": "collectible",
+      "note": "收集 24 个隐藏物品（纪念品），分布在战役关卡中。照攻略找齐，可用任务选择补。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "REWARD_45_STONE_CARVING",
+      "phase": 2,
+      "category": "collectible",
+      "note": "击毁 24 个死神之眼（Eagle Eyed）目标。这些是可射击的石雕/标靶，照攻略逐个打掉，任务选择可补。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "REWARD_48_WORKBENCH_USER",
+      "phase": 2,
+      "category": "collectible",
+      "note": "与 24 张工作台互动。工作台解锁武器配件和技能，首遍顺手全开，刷武器大师时也要用，漏了任务选择补。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "REWARD_53_ITLL_BUFF_RIGHT_OUT",
+      "phase": 3,
+      "category": "missable",
+      "note": "任务2「占领宅邸」摧毁穆勒的闪亮新车。炸毁那辆车即可，任务选择可回头补。",
+      "warning": true,
+      "checkpoint": "mission-specific"
+    },
+    {
+      "id": "REWARD_56_SMOOTH_OPERATOR",
+      "phase": 3,
+      "category": "missable",
+      "note": "任务4「战争工厂」制造意外摧毁仓库区火车。向配重机里的人开枪即可让火车出事故，任务选择可补。",
+      "warning": true,
+      "checkpoint": "mission-specific"
+    },
+    {
+      "id": "REWARD_64_KNIFE_ELITE",
+      "phase": 3,
+      "category": "missable",
+      "note": "任务6「解放」用近战方式击倒守卫桥梁的三名狙击手。可跨多次累计：第一次杀2个，之后任务选择重进补另外的即可。",
+      "warning": true,
+      "checkpoint": "mission-specific"
+    },
+    {
+      "id": "REWARD_66_VEHICULAR_OMNICIDE",
+      "phase": 3,
+      "category": "missable",
+      "note": "任务7「秘密武器」找到并每种摧毁一辆载具：装甲车、坦克、部队卡车、摩托车、桶车、炮艇。任务选择可回头补。",
+      "warning": true,
+      "checkpoint": "mission-specific"
+    },
+    {
+      "id": "REWARD_67_NO_ASSISTANCE",
+      "phase": 3,
+      "category": "missable",
+      "note": "任务8「圣纳泽尔」最后一枪不使用屏息完成。逃离后按剧情到高楼对油罐开枪，目标很大，不用屏息也能命中；没跳就读档重来。",
+      "warning": true,
+      "checkpoint": "mission-specific"
+    },
+    {
+      "id": "REWARD_73A_FOR_YOUR_EYES_ONLY",
+      "phase": 3,
+      "category": "missable",
+      "note": "任务9爆头击杀穆勒。对头部开枪即可，可与机瞄/远距击杀尝试合并；任务选择可补。",
+      "warning": true,
+      "checkpoint": "mission-specific"
+    },
+    {
+      "id": "REWARD_74_NO_SCOPE_REQUIRED",
+      "phase": 3,
+      "category": "missable",
+      "note": "任务9在机瞄模式下用步枪击杀穆勒。装备穿甲弹对车猛射或竞速弹减少下坠精确瞄准，用无倍镜机瞄击杀，任务选择可补。",
+      "warning": true,
+      "checkpoint": "mission-specific"
+    },
+    {
+      "id": "REWARD_83_SHOOT_FOR_THE_MOON",
+      "phase": 4,
+      "category": "normal",
+      "note": "完成 3 张不同生存地图的全部波次（每图约 12 波）。必须是 3 个不同地图，重复同一张不算；随时可补。"
+    },
+    {
+      "id": "REWARD_DLC01_01_FUHRERIOUS_REPETITION",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC 狼山：击杀希特勒 5 次。可手动存档后反复击杀并读档累计，不必一局打完 5 次。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "REWARD_DLC01_02_REICH_TO_THE_POINT",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC 狼山：只击杀希特勒并撤离。清掉必要的守卫后完成目标撤离即可，可与不被发现击杀合并。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "REWARD_DLC01_03_FROM_FUHRER_AWAY",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC 狼山：在至少 300 米外击杀希特勒。开局直奔左上角湖边出生点，等希特勒到茶室确认距离 300m+ 后开枪；装亚音速弹可不触发警报。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "REWARD_DLC01_04_COVERT_ELIMINATION",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC 狼山：击杀希特勒并撤离，全程不被发现。用亚音速弹潜行，可与 300m/只杀希特勒成就合并一次完成。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "REWARD_DLC01_05_ALPHA",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC 狼山：在拟真难度下完成该任务。潜行+消音，触发警报就读档重来。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "REWARD_DLC01_06_HERR_TODAY",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC 狼山：完成该任务（任意难度）。随便打一遍即可。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "REWARD_DLC01_07_OPERATION_FOXLEY",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC 狼山：完成任务并获得 2 星评价。多完成可选目标、少惊动敌人即可拿到 2 星。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "REWARD_DLC01_08_DAS_FAMILIENJUWEL",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC 狼山：爆蛋（击打睪丸）击杀希特勒。开 X 光慢镜对准下体射击，可存档反复试。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "REWARD_DLC01_09_LAST_RESORT",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC「登陆部队」：完成该战役任务（任意难度）一次即可。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "REWARD_DLC02_01_SIEGEBREAKER",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC「征服者」：完成该战役任务（任意难度）一次即可。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "REWARD_DLC02_02_GHOST_OF_FALAISE",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC「征服者」：完成任务并获得 2 星评价。多清可选目标提高评分。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "REWARD_DLC02_02_OPERATION_OVERLORD",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC「征服者」：在拟真难度下完成该任务。可与其他徽记做法相同，潜行通过。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "REWARD_DLC03_01_IF_YOU_GO_DOWN_TO_THE_WOODS_TODAY",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC「迫降」：完成该战役任务（任意难度）一次即可。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "REWARD_DLC03_02_FIGHT_ANOTHER_DAY",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC「迫降」：完成任务并获得 2 星评价。多清可选目标。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "REWARD_DLC03_03_STROLL_IN_THE_WOODS",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC「迫降」：在拟真难度下完成该任务。潜行通过。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "REWARD_DLC04_01_SHIPBREAKER",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC「海怪苏醒」：完成该战役任务（任意难度）一次即可。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "REWARD_DLC04_02_SINK_OR_SWIM",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC「海怪苏醒」：完成任务并获得 2 星评价。多清可选目标。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "REWARD_DLC04_03_GOING_OVERBOARD",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC「海怪苏醒」：在拟真难度下完成该任务。潜行通过。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    }
+  ]
+}

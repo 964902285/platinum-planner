@@ -1,0 +1,700 @@
+{
+  "appid": "1659040",
+  "name": "HITMAN World of Assassination",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "80-150（主线各关约 40-60，精通 20 级反复刷关占大头）",
+    "difficulty": 7,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.trueachievements.com/game/HITMAN-3/dlc",
+    "updatedAt": "2026-12-17",
+    "summary": "本作是《杀手》三部曲整合版，83 个成就按关卡分布：序章与通用技巧、暗杀世界新六地（迪拜、达特穆尔、柏林、重庆、门多萨、喀尔巴阡）、扩充关卡（纽约、海文岛）、杀手2 六地与杀手1 经典六地。最大的好消息是：所有关卡都能在任务选择里随时重打，没有任何成就会永久错过，也不需要多周目——漏了就回那关再打。真正的工作量在三块：①近二十张地图要刷到精通 20 级，靠反复完成关卡与挑战升经验，纯肝；②沉默刺客评价、隐藏刺杀方式（事故、爆炸、一箭双雕等）需要按特定步骤触发，失败读检查点或重开该关即可；③揭示全区域、做完所有任务故事与挑战属于清单式收集。两个需联网的点：完成一份精选契约、在契约里超过排行榜最高分，前者随时可补，后者靠挑冷门契约刷高分。建议按关卡顺序推进，每关一次性做完主线、任务故事、隐藏击杀与全部挑战，把精通等级边打边堆高，避免日后回头重刷。"
+  },
+  "checkpoints": [
+    {
+      "id": "mastery-grind",
+      "severity": "info",
+      "name": "精通等级 · 近二十张地图刷到 20 级是最大肝点",
+      "warning": "大量成就要求某张地图达到精通 20 级（部分 DLC 地图只需 5 级）。精通靠在该关反复完成合约、挑战、任务故事升经验，等级越高所需经验越多，是全成就最耗时的部分。它只是重复劳动，不涉及任何错过。",
+      "beforeAchievements": [
+        "ACH_18",
+        "ACH_24",
+        "ACH_30",
+        "ACH_36",
+        "ACH_42",
+        "ACH_52"
+      ],
+      "action": "每关首次游玩就把任务故事、隐藏击杀、全部挑战一次性做完，经验边打边攒。差等级时反复速通该关并优先做高经验挑战；优先在已列出的精通成就对应地图上集中刷，别分散。"
+    },
+    {
+      "id": "silent-assassin",
+      "severity": "caution",
+      "name": "沉默刺客评价 · 不被发现、只杀目标、尸体不被发现",
+      "warning": "序章最终测试、纽约「笔与剑」、海文岛「罪与罚」、霍克斯湾「最后一只夜莺」，以及「完美主义者」都要求沉默刺客评价（不被发现、无目击者、尸体不被发现、非目标不杀）。条件苛刻，一次很难全做到，但每关都能随时重打补救。",
+      "beforeAchievements": [
+        "ACH_5",
+        "ACH_49",
+        "ACH_54",
+        "ACH_70",
+        "ACH_77"
+      ],
+      "action": "先熟悉关卡路线再求沉默刺客：用伪装避开守卫、事故或毒杀伪装成意外、避开摄像头、及时藏尸。失手就读检查点或重开该关重来；「完美主义者」在偶像、沙上之屋、山崩三关任一完成「只穿西装」加沉默刺客即可。"
+    },
+    {
+      "id": "secret-kills",
+      "severity": "caution",
+      "name": "隐藏刺杀 · 多步骤特定击杀需按触发条件执行",
+      "warning": "迪拜钻井模型加推下栏杆、达特穆尔从屋顶射杀私人房间的阿莱莎、柏林三人连锁事故、重庆一枪双杀、门多萨三种死法、喀尔巴阡三种武器击杀同一守卫等隐藏成就，都要在特定状态下按步骤触发，顺序错就不跳。它们都能重打该关重来，不属于永久错过。",
+      "beforeAchievements": [
+        "ACH_15",
+        "ACH_21",
+        "ACH_27",
+        "ACH_33",
+        "ACH_39",
+        "ACH_44"
+      ],
+      "action": "动手前先查该隐藏成就的具体触发顺序（先摆好道具或引目标到位，再执行致命一击），一关里备好符合要求的道具。中途失手就读检查点重试，不必重打整关；完成后当场确认成就已跳再推进。"
+    },
+    {
+      "id": "online-contracts",
+      "severity": "info",
+      "name": "联网契约 · 精选契约与排行榜分数",
+      "warning": "「新档案」需要完成一份精选契约，「顶尖高手」需要在一项契约中的得分超过排行榜最高分。这两项依赖联网和他人排行榜数据，不涉及错过，随时可做；后者挑冷门契约刷高分更省力。",
+      "beforeAchievements": [
+        "ACH_7",
+        "ACH_8"
+      ],
+      "action": "确保游戏联网并能进入契约模式。精选契约选任意一份完成即可；刷排行榜分数时挑参与人数少、记录分低的冷门契约，用高连锁、快速、无额外击杀的打法拿高分。"
+    },
+    {
+      "id": "explore-stories",
+      "severity": "info",
+      "name": "收集清单 · 揭示全区域、任务故事与全部挑战",
+      "warning": "几乎每关都有「揭示所有未探索区域」「完成本关所有任务故事」「完成本关所有挑战」这类清单成就，加上全局的 15 条捷径、10 种游戏风格。它们都是纯收集与重复劳动，随时可回关补，没有错过窗口。",
+      "beforeAchievements": [
+        "ACH_11",
+        "ACH_12",
+        "ACH_17",
+        "ACH_46",
+        "ACH_50"
+      ],
+      "action": "每关打开地图逐个揭开灰区、跟随任务故事标记做完剧情刺杀路线，再清空挑战列表。捷径在关卡里靠探索开锁，游戏风格用不同击杀方式自然累积；漏了随时任务选择回关补齐。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 序章与通用基础",
+      "goal": "完成 ICA 设施的序章训练与最终测试，拿到沉默刺客评价；做契约创建教程、升级契约第 5 关，累积通用击杀方式、捷径与游戏风格。确认游戏联网，顺手做精选契约与排行榜分数。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 暗杀世界新六地",
+      "goal": "按迪拜、达特穆尔、柏林、重庆、门多萨、喀尔巴阡顺序推进。每关一次做完主线、任务故事、隐藏击杀、揭示全区域与全部挑战，并把精通等级堆高。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 扩充关卡与杀手2 地图",
+      "goal": "纽约「笔与剑」「离职补贴」与海文岛「罪与罚」「最后手段」（含沉默刺客与百万分挑战），再走杀手2 的霍克斯湾、迈阿密、圣福耳图那、孟买、维多顿小溪、萨加尔岛及「最后一只夜莺」。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 杀手1 经典六地与收尾",
+      "goal": "完成巴黎、萨皮恩撒、马拉喀什、曼谷、科罗拉多、北海道各关及精通等级，做「完美主义者」。最后清点所有精通 20 级、挑战与隐藏击杀，回关补齐遗漏。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ACH_1",
+      "phase": 1,
+      "category": "story",
+      "note": "在序章 ICA 设施完成自由训练，剧情白送。跟着教程走完即可。"
+    },
+    {
+      "id": "ACH_2",
+      "phase": 1,
+      "category": "story",
+      "note": "完成序章的最终测试（贾斯珀·奈特关卡），剧情白送。"
+    },
+    {
+      "id": "ACH_3",
+      "phase": 1,
+      "category": "story",
+      "note": "在序章最终测试里完成任意一条任务故事，跟随任务故事标记走一遍即可。"
+    },
+    {
+      "id": "ACH_4",
+      "phase": 1,
+      "category": "normal",
+      "note": "完成契约创建教程。在契约模式里跟着引导创建并发布一份契约即可。"
+    },
+    {
+      "id": "ACH_5",
+      "phase": 1,
+      "category": "normal",
+      "note": "在不被发现的情况下完成序章最终测试，只杀贾斯珀·奈特且无人发现尸体。伪装避守卫、毒杀或事故伪装、及时藏尸；失手重开该关，见下方决策点。",
+      "warning": true,
+      "checkpoint": "silent-assassin"
+    },
+    {
+      "id": "ACH_6",
+      "phase": 1,
+      "category": "grind",
+      "note": "完成 ICA 设施中任意一组升级契约的第 5 关。升级契约逐关解锁，连续五关全通即可，重打可补。"
+    },
+    {
+      "id": "ACH_7",
+      "phase": 1,
+      "category": "online",
+      "note": "在一项契约中的得分超过排行榜最高分。需联网，挑参与人少、记录分低的冷门契约，用快速高连锁打法刷分；见下方决策点。",
+      "warning": true,
+      "checkpoint": "online-contracts"
+    },
+    {
+      "id": "ACH_8",
+      "phase": 1,
+      "category": "online",
+      "note": "完成一份精选契约。需联网进入契约模式，任选一份精选契约完成即可；见下方决策点。",
+      "warning": true,
+      "checkpoint": "online-contracts"
+    },
+    {
+      "id": "ACH_9",
+      "phase": 1,
+      "category": "normal",
+      "note": "用射弹、事故和爆炸三种方式各刺杀一次目标。分几次在任何关卡完成即可，计数跨关累计。"
+    },
+    {
+      "id": "ACH_10",
+      "phase": 1,
+      "category": "normal",
+      "note": "在不被发现的情况下刺杀一个目标。用毒、事故或伪装近距离下手，确保无目击者即可。"
+    },
+    {
+      "id": "ACH_11",
+      "phase": 1,
+      "category": "grind",
+      "note": "找到并解锁 15 条捷径。捷径散布在各关，靠探索开锁或翻越整合；随流程累积，漏了回对应关补，见下方决策点。",
+      "warning": true,
+      "checkpoint": "explore-stories"
+    },
+    {
+      "id": "ACH_12",
+      "phase": 1,
+      "category": "grind",
+      "note": "获得 10 种不同的游戏风格。用不同击杀与通关方式（事故、爆炸、毒、远程、近战等）自然累积，随流程可达成。"
+    },
+    {
+      "id": "ACH_13",
+      "phase": 2,
+      "category": "story",
+      "note": "完成迪拜关卡「世界之巅」，剧情白送。跟主线走到刺杀收尾即可。"
+    },
+    {
+      "id": "ACH_14",
+      "phase": 2,
+      "category": "collectible",
+      "note": "揭示迪拜所有未被探索的区域。打开地图逐块揭开灰区，随探索完成；见下方决策点。",
+      "warning": true,
+      "checkpoint": "explore-stories"
+    },
+    {
+      "id": "ACH_15",
+      "phase": 2,
+      "category": "normal",
+      "note": "迪拜：用英格拉姆的钻井平台模型砸死目标，把斯图维森特推下栏杆，并在空中将其击杀。按特定顺序先准备道具再执行，失手读检查点或重打该关；见下方决策点。",
+      "warning": true,
+      "checkpoint": "secret-kills"
+    },
+    {
+      "id": "ACH_16",
+      "phase": 2,
+      "category": "normal",
+      "note": "迪拜：在身穿滑翔服撤离期间让一个目标滑倒。先把目标引到指定滑索区域再撤离触发，条件没满足就重打该关。"
+    },
+    {
+      "id": "ACH_17",
+      "phase": 2,
+      "category": "story",
+      "note": "完成迪拜「世界之巅」中的所有任务故事。跟随任务故事标记逐条走完；见下方决策点。",
+      "warning": true,
+      "checkpoint": "explore-stories"
+    },
+    {
+      "id": "ACH_18",
+      "phase": 2,
+      "category": "grind",
+      "note": "达到迪拜精通等级 20。反复完成该关合约与挑战升经验，边打边堆；见下方决策点。",
+      "warning": true,
+      "checkpoint": "mastery-grind"
+    },
+    {
+      "id": "ACH_19",
+      "phase": 2,
+      "category": "story",
+      "note": "完成达特穆尔关卡「家破人亡」，剧情白送。"
+    },
+    {
+      "id": "ACH_20",
+      "phase": 2,
+      "category": "collectible",
+      "note": "揭示达特穆尔所有未被探索的区域。打开地图逐块揭开灰区即可；见下方决策点。",
+      "warning": true,
+      "checkpoint": "explore-stories"
+    },
+    {
+      "id": "ACH_21",
+      "phase": 2,
+      "category": "normal",
+      "note": "达特穆尔：从屋顶射杀位于私人房间里的阿莱莎，令她安息。先在屋顶就位、等她进入房间再开枪，顺序错就读检查点重来；见下方决策点。",
+      "warning": true,
+      "checkpoint": "secret-kills"
+    },
+    {
+      "id": "ACH_22",
+      "phase": 2,
+      "category": "normal",
+      "note": "达特穆尔：帮助艾玛击杀阿莱莎。跟随艾玛的任务故事走到她动手的环节并配合即可。"
+    },
+    {
+      "id": "ACH_23",
+      "phase": 2,
+      "category": "story",
+      "note": "完成「家破人亡」中的所有任务故事。跟随任务故事标记逐条走完；见下方决策点。",
+      "warning": true,
+      "checkpoint": "explore-stories"
+    },
+    {
+      "id": "ACH_24",
+      "phase": 2,
+      "category": "grind",
+      "note": "达到达特穆尔精通等级 20。反复完成该关合约与挑战升经验；见下方决策点。",
+      "warning": true,
+      "checkpoint": "mastery-grind"
+    },
+    {
+      "id": "ACH_25",
+      "phase": 2,
+      "category": "story",
+      "note": "完成柏林关卡「顶级掠食者」，剧情白送。"
+    },
+    {
+      "id": "ACH_26",
+      "phase": 2,
+      "category": "collectible",
+      "note": "揭示柏林所有未被探索的区域。打开地图逐块揭开灰区即可；见下方决策点。",
+      "warning": true,
+      "checkpoint": "explore-stories"
+    },
+    {
+      "id": "ACH_27",
+      "phase": 2,
+      "category": "normal",
+      "note": "柏林：让特里梅遭遇枪击事故、泰莫斯被起重机击中、蒙哥马利和班纳在俱乐部展开枪战。三人连锁事故需按各自触发条件布置，顺序错就重打该关；见下方决策点。",
+      "warning": true,
+      "checkpoint": "secret-kills"
+    },
+    {
+      "id": "ACH_28",
+      "phase": 2,
+      "category": "normal",
+      "note": "柏林：给黄鸟拍照。找到俱乐部的黄鸟后用相机拍照即可，属于隐藏小彩蛋。"
+    },
+    {
+      "id": "ACH_29",
+      "phase": 2,
+      "category": "story",
+      "note": "柏林：成为俱乐部拥有者并和 ICA 谈判。跟随对应任务故事走到接管俱乐部的结局即可。"
+    },
+    {
+      "id": "ACH_30",
+      "phase": 2,
+      "category": "grind",
+      "note": "达到柏林精通等级 20。反复完成该关合约与挑战升经验；见下方决策点。",
+      "warning": true,
+      "checkpoint": "mastery-grind"
+    },
+    {
+      "id": "ACH_31",
+      "phase": 2,
+      "category": "story",
+      "note": "完成重庆关卡「时代的终结」，剧情白送。"
+    },
+    {
+      "id": "ACH_32",
+      "phase": 2,
+      "category": "collectible",
+      "note": "揭示重庆所有未被探索的区域。打开地图逐块揭开灰区即可；见下方决策点。",
+      "warning": true,
+      "checkpoint": "explore-stories"
+    },
+    {
+      "id": "ACH_33",
+      "phase": 2,
+      "category": "normal",
+      "note": "重庆：令罗伊斯触电，在哈什坐在「放松椅」上时用一发子弹击杀两人。先布置触电机关、等哈什坐下再一枪双杀，失手读检查点重来；见下方决策点。",
+      "warning": true,
+      "checkpoint": "secret-kills"
+    },
+    {
+      "id": "ACH_34",
+      "phase": 2,
+      "category": "normal",
+      "note": "重庆：用罗伊斯的终端烧毁核心。操作终端触发烧毁即可，属于隐藏成就，失败可重打该关。"
+    },
+    {
+      "id": "ACH_35",
+      "phase": 2,
+      "category": "story",
+      "note": "完成「时代的终结」中的所有任务故事。跟随任务故事标记逐条走完；见下方决策点。",
+      "warning": true,
+      "checkpoint": "explore-stories"
+    },
+    {
+      "id": "ACH_36",
+      "phase": 2,
+      "category": "grind",
+      "note": "达到重庆精通等级 20。反复完成该关合约与挑战升经验；见下方决策点。",
+      "warning": true,
+      "checkpoint": "mastery-grind"
+    },
+    {
+      "id": "ACH_37",
+      "phase": 2,
+      "category": "story",
+      "note": "完成门多萨关卡「道别」，剧情白送。"
+    },
+    {
+      "id": "ACH_38",
+      "phase": 2,
+      "category": "collectible",
+      "note": "揭示门多萨所有未被探索的区域。打开地图逐块揭开灰区即可；见下方决策点。",
+      "warning": true,
+      "checkpoint": "explore-stories"
+    },
+    {
+      "id": "ACH_39",
+      "phase": 2,
+      "category": "normal",
+      "note": "门多萨：用葡萄压榨机消灭比达尔、用下了毒的「大骑士」葡萄酒消灭耶茨、用瓦斯消灭两人。三种死法都要完成，按各自条件布置，漏一个就重打该关；见下方决策点。",
+      "warning": true,
+      "checkpoint": "secret-kills"
+    },
+    {
+      "id": "ACH_40",
+      "phase": 2,
+      "category": "story",
+      "note": "门多萨：出席神意秘会的秘密会面。跟随隐藏任务故事走到秘密会面环节即可。"
+    },
+    {
+      "id": "ACH_41",
+      "phase": 2,
+      "category": "story",
+      "note": "完成「道别」中的所有任务故事。跟随任务故事标记逐条走完；见下方决策点。",
+      "warning": true,
+      "checkpoint": "explore-stories"
+    },
+    {
+      "id": "ACH_42",
+      "phase": 2,
+      "category": "grind",
+      "note": "达到门多萨精通等级 20。反复完成该关合约与挑战升经验；见下方决策点。",
+      "warning": true,
+      "checkpoint": "mastery-grind"
+    },
+    {
+      "id": "ACH_43",
+      "phase": 2,
+      "category": "story",
+      "note": "完成喀尔巴阡山脉关卡「不可触碰」，剧情白送。"
+    },
+    {
+      "id": "ACH_44",
+      "phase": 2,
+      "category": "normal",
+      "note": "喀尔巴阡山脉：用消音手枪、霰弹枪和冲锋枪各消灭一名守卫。分三次用对应武器击杀守卫即可，计数可累计；见下方决策点。",
+      "warning": true,
+      "checkpoint": "secret-kills"
+    },
+    {
+      "id": "ACH_45",
+      "phase": 2,
+      "category": "normal",
+      "note": "喀尔巴阡山脉：让 47 再次小睡。属于隐藏成就，按触发条件让目标相关场景达成后即可，具体可查该关隐藏成就指引。"
+    },
+    {
+      "id": "ACH_46",
+      "phase": 2,
+      "category": "grind",
+      "note": "完成「不可触碰」中的所有挑战。清空该关挑战列表，漏了可任务选择回关补；见下方决策点。",
+      "warning": true,
+      "checkpoint": "explore-stories"
+    },
+    {
+      "id": "ACH_47",
+      "phase": 2,
+      "category": "grind",
+      "note": "达到喀尔巴阡山脉精通等级 5。反复完成该关合约与挑战升经验，等级要求较低，容易达成。"
+    },
+    {
+      "id": "ACH_48",
+      "phase": 3,
+      "category": "grind",
+      "note": "在纽约「笔与剑」中获得 1000000 以上的分数。用高连锁、快速、无额外击杀的打法冲分，重复挑战可刷；见下方决策点。",
+      "warning": true,
+      "checkpoint": "mastery-grind"
+    },
+    {
+      "id": "ACH_49",
+      "phase": 3,
+      "category": "normal",
+      "note": "以沉默刺客评价完成纽约「笔与剑」。不被发现、只杀目标、藏好尸体；失手重打该关，见下方决策点。",
+      "warning": true,
+      "checkpoint": "silent-assassin"
+    },
+    {
+      "id": "ACH_50",
+      "phase": 3,
+      "category": "grind",
+      "note": "完成「笔与剑」中的所有挑战。清空该关挑战列表，漏了可回关补；见下方决策点。",
+      "warning": true,
+      "checkpoint": "explore-stories"
+    },
+    {
+      "id": "ACH_51",
+      "phase": 3,
+      "category": "story",
+      "note": "完成纽约关卡「离职补贴」，剧情白送。"
+    },
+    {
+      "id": "ACH_52",
+      "phase": 3,
+      "category": "grind",
+      "note": "达到纽约精通等级 20。反复完成该关合约与挑战升经验；见下方决策点。",
+      "warning": true,
+      "checkpoint": "mastery-grind"
+    },
+    {
+      "id": "ACH_53",
+      "phase": 3,
+      "category": "grind",
+      "note": "在海文岛「罪与罚」中获得 1000000 以上的分数。用高连锁快速打法冲分，重复挑战可刷；见下方决策点。",
+      "warning": true,
+      "checkpoint": "mastery-grind"
+    },
+    {
+      "id": "ACH_54",
+      "phase": 3,
+      "category": "normal",
+      "note": "以沉默刺客评价完成海文岛「罪与罚」。不被发现、只杀目标、藏好尸体；失手重打该关，见下方决策点。",
+      "warning": true,
+      "checkpoint": "silent-assassin"
+    },
+    {
+      "id": "ACH_55",
+      "phase": 3,
+      "category": "grind",
+      "note": "完成「罪与罚」中的所有挑战。清空该关挑战列表，漏了可回关补；见下方决策点。",
+      "warning": true,
+      "checkpoint": "explore-stories"
+    },
+    {
+      "id": "ACH_56",
+      "phase": 3,
+      "category": "story",
+      "note": "完成海文岛关卡「最后手段」，剧情白送。"
+    },
+    {
+      "id": "ACH_57",
+      "phase": 3,
+      "category": "grind",
+      "note": "达到海文岛精通等级 20。反复完成该关合约与挑战升经验；见下方决策点。",
+      "warning": true,
+      "checkpoint": "mastery-grind"
+    },
+    {
+      "id": "ACH_58",
+      "phase": 3,
+      "category": "story",
+      "note": "完成霍克斯湾关卡「夜之呼唤」，剧情白送。"
+    },
+    {
+      "id": "ACH_59",
+      "phase": 3,
+      "category": "grind",
+      "note": "达到霍克斯湾精通等级 5。反复完成该关合约与挑战升经验，等级要求较低，容易达成。"
+    },
+    {
+      "id": "ACH_60",
+      "phase": 3,
+      "category": "story",
+      "note": "完成迈阿密关卡「终点线」，剧情白送。"
+    },
+    {
+      "id": "ACH_61",
+      "phase": 3,
+      "category": "grind",
+      "note": "达到迈阿密精通等级 20。反复完成该关合约与挑战升经验；见下方决策点。",
+      "warning": true,
+      "checkpoint": "mastery-grind"
+    },
+    {
+      "id": "ACH_62",
+      "phase": 3,
+      "category": "story",
+      "note": "完成圣福耳图那关卡「三头蛇」，剧情白送。"
+    },
+    {
+      "id": "ACH_63",
+      "phase": 3,
+      "category": "grind",
+      "note": "达到圣福耳图那精通等级 20。反复完成该关合约与挑战升经验；见下方决策点。",
+      "warning": true,
+      "checkpoint": "mastery-grind"
+    },
+    {
+      "id": "ACH_64",
+      "phase": 3,
+      "category": "story",
+      "note": "完成孟买关卡「捕风捉影」，剧情白送。"
+    },
+    {
+      "id": "ACH_65",
+      "phase": 3,
+      "category": "grind",
+      "note": "达到孟买精通等级 20。反复完成该关合约与挑战升经验；见下方决策点。",
+      "warning": true,
+      "checkpoint": "mastery-grind"
+    },
+    {
+      "id": "ACH_66",
+      "phase": 3,
+      "category": "story",
+      "note": "完成维多顿小溪关卡「往生」，剧情白送。"
+    },
+    {
+      "id": "ACH_67",
+      "phase": 3,
+      "category": "grind",
+      "note": "达到维多顿小溪精通等级 20。反复完成该关合约与挑战升经验；见下方决策点。",
+      "warning": true,
+      "checkpoint": "mastery-grind"
+    },
+    {
+      "id": "ACH_68",
+      "phase": 3,
+      "category": "story",
+      "note": "完成萨加尔岛关卡「方舟会」，剧情白送。"
+    },
+    {
+      "id": "ACH_69",
+      "phase": 3,
+      "category": "grind",
+      "note": "达到萨加尔岛精通等级 20。反复完成该关合约与挑战升经验；见下方决策点。",
+      "warning": true,
+      "checkpoint": "mastery-grind"
+    },
+    {
+      "id": "ACH_70",
+      "phase": 3,
+      "category": "normal",
+      "note": "以沉默刺客评价完成「The Last Yardbird」（最后一只夜莺）。不被发现、只杀目标、藏好尸体；失手重打该关，见下方决策点。",
+      "warning": true,
+      "checkpoint": "silent-assassin"
+    },
+    {
+      "id": "ACH_71",
+      "phase": 4,
+      "category": "story",
+      "note": "完成巴黎关卡「精彩表演」，剧情白送。"
+    },
+    {
+      "id": "ACH_72",
+      "phase": 4,
+      "category": "grind",
+      "note": "达到巴黎精通等级 20。反复完成该关合约与挑战升经验；见下方决策点。",
+      "warning": true,
+      "checkpoint": "mastery-grind"
+    },
+    {
+      "id": "ACH_73",
+      "phase": 4,
+      "category": "story",
+      "note": "完成萨皮恩撒关卡「明日世界」，剧情白送。"
+    },
+    {
+      "id": "ACH_74",
+      "phase": 4,
+      "category": "grind",
+      "note": "达到萨皮恩撒精通等级 20。反复完成该关合约与挑战升经验；见下方决策点。",
+      "warning": true,
+      "checkpoint": "mastery-grind"
+    },
+    {
+      "id": "ACH_75",
+      "phase": 4,
+      "category": "story",
+      "note": "完成马拉喀什关卡「镀金笼子」，剧情白送。"
+    },
+    {
+      "id": "ACH_76",
+      "phase": 4,
+      "category": "grind",
+      "note": "达到马拉喀什精通等级 20。反复完成该关合约与挑战升经验；见下方决策点。",
+      "warning": true,
+      "checkpoint": "mastery-grind"
+    },
+    {
+      "id": "ACH_77",
+      "phase": 4,
+      "category": "normal",
+      "note": "在「偶像」「沙上之屋」或「山崩」任一关中同时完成「只穿西装」和「沉默刺客」挑战。不换装、不被发现、只杀目标并藏尸，三关任选其一即可；失手重打该关，见下方决策点。",
+      "warning": true,
+      "checkpoint": "silent-assassin"
+    },
+    {
+      "id": "ACH_78",
+      "phase": 4,
+      "category": "story",
+      "note": "完成曼谷关卡「27俱乐部」，剧情白送。"
+    },
+    {
+      "id": "ACH_79",
+      "phase": 4,
+      "category": "grind",
+      "note": "达到曼谷精通等级 20。反复完成该关合约与挑战升经验；见下方决策点。",
+      "warning": true,
+      "checkpoint": "mastery-grind"
+    },
+    {
+      "id": "ACH_80",
+      "phase": 4,
+      "category": "story",
+      "note": "完成科罗拉多关卡「自由战士」，剧情白送。"
+    },
+    {
+      "id": "ACH_81",
+      "phase": 4,
+      "category": "grind",
+      "note": "达到科罗拉多精通等级 20。反复完成该关合约与挑战升经验；见下方决策点。",
+      "warning": true,
+      "checkpoint": "mastery-grind"
+    },
+    {
+      "id": "ACH_82",
+      "phase": 4,
+      "category": "story",
+      "note": "完成北海道关卡「内脏逆位」，剧情白送。"
+    },
+    {
+      "id": "ACH_83",
+      "phase": 4,
+      "category": "grind",
+      "note": "达到北海道精通等级 20。反复完成该关合约与挑战升经验；见下方决策点。",
+      "warning": true,
+      "checkpoint": "mastery-grind"
+    }
+  ]
+}

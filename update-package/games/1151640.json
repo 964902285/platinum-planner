@@ -1,0 +1,593 @@
+{
+  "appid": "1151640",
+  "name": "地平线：零之曙光 完全版",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "60-85（本体主线加收集 40-50 + 冰尘雪野 12-15 + 极难新游戏+ 15-25）",
+    "difficulty": 4,
+    "hasNewGamePlus": true,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.powerpyx.com/horizon-zero-dawn-trophy-guide-roadmap/",
+    "updatedAt": "2026-12-17",
+    "summary": "本作是白金友好型开放世界：本体 56 个成就几乎都绑定探索与收集，没有剧情分支、没有难度限制（简单难度即可全拿），通关后开放自由探索，任何遗漏都能回头补。唯一真正要提前注意的是『所有同盟已加入』——它要求在最终任务『逼近的阴影』开始前完成 11 条指定支线，虽然打完主线还能重玩最终任务补救，但首周目顺手清掉最省事。完全版共 79 个成就，比本体多出两个新游戏+成就，建议先在普通难度本体存档上把本体收集和『冰尘雪野』扩展全部做完，再开二周目新游戏+并直接设为极难难度，一次通关同时拿下『已完成新游戏+』与『已完成超难难度』，别带着极难难度去刷扩展的狩猎场（会非常折磨）。四个狩猎场的烈日标记是唯一硬骨头，先升到 30 级、拿到近乎无敌的织物护盾装再回来刷计时挑战。『30 名人类敌人头部射击』的统计偶尔延迟，继续正常游玩就会解锁。全部收集品都能在商人处买地图标注，漏了照图补即可。"
+  },
+  "checkpoints": [
+    {
+      "id": "all-allies",
+      "severity": "caution",
+      "name": "最终任务前 · 先清完 11 条同盟支线",
+      "warning": "『所有同盟已加入』要求 11 位可选同伴全部参加最终决战。若在支线未做完时就触发最终任务『逼近的阴影』，这条会当场错过；好在该任务打完可无限重玩，不算永久锁死，但会白白多跑一趟。",
+      "beforeAchievements": [
+        "NEW_ACHIEVEMENT_4_18"
+      ],
+      "action": "推主线到『逼近的阴影』前先停手，做完叛徒的赏金到女王的棋局、片刻安宁、女儿的复仇、日与影、荣耀逝者、日石岩，以及猎人公会四连任务（含猎杀红牙兽）。对话选项不影响结果。已误触发就打完主线，再从存档重玩最终任务补。"
+    },
+    {
+      "id": "shield-weaver",
+      "severity": "info",
+      "name": "尽早拿织物护盾装",
+      "warning": "『获得了织物护盾装备』需要集齐 5 个电源，其中 4 个就在主线区域。这件装束能吸收全部伤害、近乎无敌，狩猎场计时挑战和后期战斗都靠它省力。",
+      "beforeAchievements": [
+        "NEW_ACHIEVEMENT_4_8"
+      ],
+      "action": "一边推主线一边留意电源，主线区域的 4 个顺手拿，第 5 个按攻略找。拿到后立刻装备，之后所有限时挑战都会简单很多；漏了通关后自由探索也能补齐。"
+    },
+    {
+      "id": "collectibles",
+      "severity": "info",
+      "name": "收集品 · 先买地图标注，通关后都能补",
+      "warning": "长颈兽、大坩埚核心、强盗营地、堕落区、优势系统、金属花、贝纳克族塑像、古代器皿等收集品数量多且分散，但都能在商人处买地图标出位置，通关后自由探索照样能补，不涉及永久错过。",
+      "beforeAchievements": [
+        "NEW_ACHIEVEMENT_3_25",
+        "NEW_ACHIEVEMENT_3_26",
+        "NEW_ACHIEVEMENT_3_27",
+        "NEW_ACHIEVEMENT_4_4",
+        "NEW_ACHIEVEMENT_4_5",
+        "NEW_ACHIEVEMENT_4_6",
+        "NEW_ACHIEVEMENT_4_7"
+      ],
+      "action": "每到一个区域先在商人处买齐该区收集品地图，边推主线边顺手捡。计数以实际扫描或交互为准；全部收集品通关后都能回头补，不必赶进度。"
+    },
+    {
+      "id": "hunting-grounds",
+      "severity": "info",
+      "name": "狩猎场烈日标记 · 30 级后带护盾装再刷",
+      "warning": "『所有狩猎场的全部烈日标记』要求在 5 个狩猎场共 15 项试炼里全部拿到最高评价，是本作唯一真正难的成就，计时严格。",
+      "beforeAchievements": [
+        "NEW_ACHIEVEMENT_3_28",
+        "NEW_ACHIEVEMENT_3_29"
+      ],
+      "action": "别在前期硬刷。先升到 30 级以上、拿到织物护盾装和高级紫色武器（暗影猎手弓、暗影强射弓），再回来逐项刷烈日标记。其中『控制劫掠者』需先完成坩埚 Rho 学会用长矛超控劫掠者。"
+    },
+    {
+      "id": "frozen-wilds-first",
+      "severity": "info",
+      "name": "冰尘雪野 · 在普通难度存档上做完，别塞进极难新游戏+",
+      "warning": "『冰尘雪野』扩展有二十多个成就，含狩猎场挑战、机器击杀与新收集品。极难难度下扩展狩猎场会变得极难拿金牌，官方攻略也明确不建议在极难新游戏+里做扩展。",
+      "beforeAchievements": [
+        "NEW_ACHIEVEMENT_5_1",
+        "NEW_ACHIEVEMENT_5_2",
+        "NEW_ACHIEVEMENT_5_10",
+        "NEW_ACHIEVEMENT_5_11"
+      ],
+      "action": "在本体通关后的普通难度存档上把扩展主线、支线、狩猎场以及颜料和动物小塑像等收集全部做完，再另开极难新游戏+。扩展需等级 30 以上进入，通关后等级足够会很轻松。"
+    },
+    {
+      "id": "ultra-hard-ngplus",
+      "severity": "info",
+      "name": "两个新游戏+成就 · 一次极难通关同时拿",
+      "warning": "『已完成新游戏+』与『已完成超难难度』是完全版比本体多出的成就，必须通关新游戏+才能拿。不少玩家本体通关就停手，结果漏掉这两个。",
+      "beforeAchievements": [
+        "NEW_ACHIEVEMENT_4_24",
+        "NEW_ACHIEVEMENT_4_25"
+      ],
+      "action": "本体与扩展全部做完后开新游戏+，把难度设为极难，专心跑主线通关一次，两个成就可同时解锁（前提是已在普通难度存档上完成全部收集和扩展）。继承的装备会让极难通关比想象中容易。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 本体主线（普通难度）",
+      "goal": "推主线并顺手收集 5 个电源、边做边境支线；在最终任务『逼近的阴影』前清完 11 条同盟支线，再通关。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 通关后自由探索 + 冰尘雪野扩展",
+      "goal": "从普通难度存档出发：补齐本体全部收集、升到 30 级并刷狩猎场烈日标记，完成扩展的全部主线支线、机器击杀与颜料和动物小塑像收集。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 极难难度新游戏+",
+      "goal": "继承装备，设为极难难度跑完主线一次，拿到新游戏+与极难通关两个成就，白金收尾。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "NEW_ACHIEVEMENT_3_0",
+      "phase": 3,
+      "category": "ending",
+      "note": "集齐其余全部成就后自动解锁的白金成就，通常在新游戏+极难通关那一步跳。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_1",
+      "phase": 2,
+      "category": "normal",
+      "note": "潜行状态下击倒 10 只机器。用草丛掩护配合潜行刺杀技能，流程中找个机器密集点反复潜行即可累计。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_2",
+      "phase": 2,
+      "category": "normal",
+      "note": "用上方攻击技能从高处干掉 3 个敌人。学会该技能后，从岩石或屋顶跳下攻击人类敌人即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_3",
+      "phase": 2,
+      "category": "normal",
+      "note": "战斗中从机器身上分离 10 件组件。用撕裂箭或撕裂攻击打机器的腿、背等部件，累计 10 件。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_4",
+      "phase": 2,
+      "category": "normal",
+      "note": "干掉 10 只处于燃烧状态的耐火机器或冰冻状态的耐冰机器。先用火或冰属性武器上状态，再补刀。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_5",
+      "phase": 2,
+      "category": "normal",
+      "note": "战斗中从机器身上分离 5 件重型武器（如锯齿兽的锯齿、焰炎者的喷火器）。用撕裂箭瞄准对应部件打断。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_6",
+      "phase": 2,
+      "category": "normal",
+      "note": "在 7 种不同机器上用过长矛超控技能。先完成各坩埚解锁超控，再到不同种类机器上各用一次。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_7",
+      "phase": 2,
+      "category": "normal",
+      "note": "爆头击杀 30 名人类敌人。游戏内的击杀与爆头统计偶有延迟，达到数量后没跳就继续正常游玩，通常会补解锁，不必反复重打。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_8",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到并击倒诺拉族地区全部 23 只食草者训练木偶，分布在诺拉族领地各处，看到就射倒，通关后也能回来补。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_9",
+      "phase": 2,
+      "category": "normal",
+      "note": "在可改装武器或装束上装一个武器线圈或装束织物，流程中拿到第一个改装槽时顺手装上即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_10",
+      "phase": 2,
+      "category": "normal",
+      "note": "探测类机器（如瞭望者、钨钢）每种至少干掉一只，遇到新种类就用合适的属性武器解决。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_11",
+      "phase": 2,
+      "category": "normal",
+      "note": "侦察类机器（如食草者、裂蹄、短腿兽）每种至少干掉一只，遇到新种类各杀一只即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_12",
+      "phase": 2,
+      "category": "normal",
+      "note": "战斗类机器（如锯齿兽、焰炎者、冰路兽、风暴兽等）每种至少干掉一只，按属性弱点打更易。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_13",
+      "phase": 2,
+      "category": "normal",
+      "note": "运输类机器（如长颈兽、猛犸、奶牛等）每种至少干掉一只，遇到新种类击杀即可累计。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_14",
+      "phase": 2,
+      "category": "grind",
+      "note": "玩家等级达到 10 级。主线推进加清支线自然达成。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_15",
+      "phase": 2,
+      "category": "grind",
+      "note": "玩家等级达到 25 级。正常做完主线并清理部分支线、狩猎场即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_16",
+      "phase": 2,
+      "category": "grind",
+      "note": "玩家等级达到 40 级。全收集加狩猎场烈日标记会提供大量经验，基本顺带达成。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_17",
+      "phase": 2,
+      "category": "grind",
+      "note": "玩家等级达到 50 级。若还差一点，可回头刷狩猎场烈日标记，每个给大量经验。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_18",
+      "phase": 2,
+      "category": "grind",
+      "note": "习得全部技能。技能点靠升级获得，等级上去后把三系技能全部点满即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_19",
+      "phase": 1,
+      "category": "normal",
+      "note": "爬上第一只长颈兽的头部获取信息，主线早期特定场景触发，剧情白送。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_20",
+      "phase": 1,
+      "category": "normal",
+      "note": "从强盗团伙手中夺回第一个居住地（强盗营地），清理任意一处营地即解锁。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_21",
+      "phase": 1,
+      "category": "normal",
+      "note": "到达第一个大坩埚核心并获取其中信息，主线特定场景触发。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_22",
+      "phase": 2,
+      "category": "normal",
+      "note": "在任一狩猎场的 3 项试炼里各拿到至少一个半日标记。先爬该区长颈兽点亮试炼位置再挑战。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_23",
+      "phase": 2,
+      "category": "normal",
+      "note": "在任一狩猎场的 3 项试炼里各拿到一个烈日标记（最高评价），建议带护盾装、30 级后再刷。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_24",
+      "phase": 1,
+      "category": "normal",
+      "note": "干掉一处堕落区里的所有堕落机器，遇到堕落区时清理干净即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_25",
+      "phase": 2,
+      "category": "collectible",
+      "note": "爬上全部 6 只长颈兽头部获取信息。位置在商人地图上有标注，通关后可自由补。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_26",
+      "phase": 2,
+      "category": "collectible",
+      "note": "夺回全部 6 处强盗营地。营地头目需深入营地大门才会出现，别只清外围杂兵。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_27",
+      "phase": 2,
+      "category": "collectible",
+      "note": "到达全部 4 个大坩埚的核心并获取信息，部分坩埚需按流程解锁进入。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_28",
+      "phase": 2,
+      "category": "collectible",
+      "note": "在全部狩猎场的所有试炼里各拿到至少一个半日标记，共 5 个狩猎场 15 项试炼。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_29",
+      "phase": 2,
+      "category": "collectible",
+      "note": "在全部 15 项狩猎试炼里都拿到烈日标记，本作唯一金杯级硬成就。30 级后穿护盾装、用紫色武器来刷更轻松，见下方决策点。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_30",
+      "phase": 2,
+      "category": "collectible",
+      "note": "干掉全部 11 处堕落区里的所有堕落机器。地图有标注，通关后补也无妨。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_3_31",
+      "phase": 2,
+      "category": "collectible",
+      "note": "用全息眼镜扫描遇到过的每一种机器完成分类。漏掉某种就找到该种类再扫一次。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_0",
+      "phase": 2,
+      "category": "normal",
+      "note": "找到并进入第一个优势系统数据点，属于本体收集品，位置可买地图标注。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_1",
+      "phase": 2,
+      "category": "normal",
+      "note": "发现第一朵金属花，本体收集品之一，见到就靠近交互。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_2",
+      "phase": 2,
+      "category": "normal",
+      "note": "找到第一尊贝纳克族旅行者留下的木刻塑像，本体收集品之一。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_3",
+      "phase": 2,
+      "category": "normal",
+      "note": "发现第一件古代器皿，本体收集品之一。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_4",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到并进入全部 12 个优势系统数据点。商人处买地图标注后逐个访问。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_5",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到全部 30 朵金属花。分散在地图各处，按收集地图逐个找。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_6",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到全部 6 尊贝纳克族塑像，按收集地图逐个交互。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_7",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到全部 12 件古代器皿，按收集地图逐个交互。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_8",
+      "phase": 2,
+      "category": "collectible",
+      "note": "恢复并使用织物护盾装：集齐 5 个电源（4 个在主线区域）换装。这件装束近乎无敌，尽早拿到能大幅降低后续挑战难度，见下方决策点。",
+      "warning": true,
+      "checkpoint": "shield-weaver"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_9",
+      "phase": 1,
+      "category": "story",
+      "note": "跟随罗斯特学习狩猎与战斗，新手教学剧情白送。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_10",
+      "phase": 1,
+      "category": "boss",
+      "note": "击败威胁诺拉族的锐齿兽，主线早期 BOSS 战剧情白送。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_11",
+      "phase": 1,
+      "category": "story",
+      "note": "在试炼仪式上拿到第一名，主线剧情白送。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_12",
+      "phase": 1,
+      "category": "story",
+      "note": "摧毁诺拉族山谷中的堕落力量，主线剧情白送。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_13",
+      "phase": 1,
+      "category": "story",
+      "note": "在制造者尽头了解遥远的古代，主线剧情白送。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_14",
+      "phase": 1,
+      "category": "story",
+      "note": "潜入日蚀族战斗营地摧毁其网络，主线剧情白送。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_15",
+      "phase": 1,
+      "category": "story",
+      "note": "发现零之曙光的真相，主线剧情白送。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_16",
+      "phase": 1,
+      "category": "story",
+      "note": "击败入侵者进入神山，主线剧情白送。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_17",
+      "phase": 1,
+      "category": "story",
+      "note": "探索崩塌山脉并恢复一件威力强大的武器，主线剧情白送。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_18",
+      "phase": 1,
+      "category": "missable",
+      "note": "让所有可选同盟参加最终决战：需在最终任务前做完 11 条指定支线。已打完主线也可重玩最终任务补救，见下方决策点。",
+      "warning": true,
+      "checkpoint": "all-allies"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_19",
+      "phase": 1,
+      "category": "boss",
+      "note": "终结古代战争机器的威胁，主线终盘 BOSS 战剧情白送。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_20",
+      "phase": 1,
+      "category": "story",
+      "note": "找到诺拉族军事统领并击溃金属之环的杀手，对应支线剧情成就。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_21",
+      "phase": 1,
+      "category": "story",
+      "note": "帮艾伦德调查艾尔莎下落并挫败针对子午线城的阴谋，对应支线剧情成就。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_22",
+      "phase": 1,
+      "category": "story",
+      "note": "帮乌斯德与少年国王伊塔门逃离影子卡加族，对应支线剧情成就。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_23",
+      "phase": 1,
+      "category": "story",
+      "note": "把猎人公会地位升到最高并帮塔拉娜击败巨龙兽，需完成猎人公会四连任务。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_24",
+      "phase": 3,
+      "category": "ending",
+      "note": "完成任意难度的新游戏+通关。建议与极难难度合并，一次通关同时拿这条和极难成就，见下方决策点。",
+      "warning": true,
+      "checkpoint": "ultra-hard-ngplus"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_25",
+      "phase": 3,
+      "category": "ending",
+      "note": "以极难难度完成新游戏+通关。继承装备后难度可控，和上一成就一次通关一并拿下，见下方决策点。",
+      "warning": true,
+      "checkpoint": "ultra-hard-ngplus"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_26",
+      "phase": 2,
+      "category": "dlc",
+      "note": "冰尘雪野扩展：完成萨满之路任务并找到乌瑞亚隐居所，属扩展剧情必得成就。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_27",
+      "phase": 2,
+      "category": "dlc",
+      "note": "冰尘雪野扩展：在霜像前向阿拉塔克发起挑战并获胜，完成对应任务即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_28",
+      "phase": 2,
+      "category": "dlc",
+      "note": "冰尘雪野扩展：成功突袭惊雷山，完成『火线』任务即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_29",
+      "phase": 2,
+      "category": "dlc",
+      "note": "冰尘雪野扩展：清除山中威胁，完成『冬日熔炉』任务即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_30",
+      "phase": 2,
+      "category": "dlc",
+      "note": "冰尘雪野扩展：完全排空灰水坝洪水，完成『水患』任务即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_4_31",
+      "phase": 2,
+      "category": "dlc",
+      "note": "冰尘雪野扩展：先完成支线『幸存者』，再在雪吟地狩猎场与伊克蕊再度会面并拿第一名。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_5_0",
+      "phase": 2,
+      "category": "dlc",
+      "note": "冰尘雪野扩展：从瓦尔加处拿到风暴枪、冰轨枪、锻造火焰三种武器的改进版，需完成她的三条改造委托。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_5_1",
+      "phase": 2,
+      "category": "dlc",
+      "note": "冰尘雪野扩展：完成冰尘雪野全部支线任务与零工，地图上有绿色叹号标记，照清单做完即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_5_2",
+      "phase": 2,
+      "category": "dlc",
+      "note": "冰尘雪野扩展：在裂地完成长颈兽、强盗营地与狩猎场三类活动。首领试炼建议先拿改造武器再来。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_5_3",
+      "phase": 2,
+      "category": "dlc",
+      "note": "冰尘雪野扩展：完成任务『你知我知』解锁长矛改装后，装上任意一个长矛改装器。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_5_4",
+      "phase": 2,
+      "category": "dlc",
+      "note": "冰尘雪野扩展：骑坐骑时用跳下攻击干掉 5 个敌人，挑弱小敌人打更容易达成击杀。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_5_5",
+      "phase": 2,
+      "category": "dlc",
+      "note": "冰尘雪野扩展：在 5 种不同机器上用机器修复或坐骑修复技能，各用一次即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_5_6",
+      "phase": 2,
+      "category": "dlc",
+      "note": "冰尘雪野扩展：干掉 15 只炙炎者。用冰冻结或用撕裂箭打掉背部部件引发爆炸都很快。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_5_7",
+      "phase": 2,
+      "category": "dlc",
+      "note": "冰尘雪野扩展：干掉 10 只霜爪兽。锻造火焰的榴弹模式对付它们效率高。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_5_8",
+      "phase": 2,
+      "category": "dlc",
+      "note": "冰尘雪野扩展：干掉 6 只火爪兽，是扩展里较硬的敌人。用强力弓射腹部与肩部弱点引发爆炸最快。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_5_9",
+      "phase": 2,
+      "category": "dlc",
+      "note": "冰尘雪野扩展：通过超控禁用或摧毁全部控制机塔。潜行接近逐个超控，控制一座后其余机器会短暂瘫痪，趁机移动。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_5_10",
+      "phase": 2,
+      "category": "dlc",
+      "note": "冰尘雪野扩展：找齐所有颜料。藏宝图在商人处购买，按图逐个收集，见下方决策点。",
+      "warning": true,
+      "checkpoint": "frozen-wilds-first"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_5_11",
+      "phase": 2,
+      "category": "dlc",
+      "note": "冰尘雪野扩展：找齐所有动物小塑像，同样需买藏宝图后按图收集，见下方决策点。",
+      "warning": true,
+      "checkpoint": "frozen-wilds-first"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_5_12",
+      "phase": 2,
+      "category": "dlc",
+      "note": "冰尘雪野扩展：用蓝凝晶交易一件特殊武器或装备，攒够蓝凝晶后在商人处换一次即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_5_13",
+      "phase": 2,
+      "category": "dlc",
+      "note": "冰尘雪野扩展：习得扩展的全部新技能。技能点靠升级获得，等级够了把扩展技能全部点满。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_5_14",
+      "phase": 2,
+      "category": "dlc",
+      "note": "冰尘雪野扩展：玩家等级达到 60 级。做完本体与扩展的全部收集和狩猎场，等级自然接近 60。"
+    }
+  ]
+}

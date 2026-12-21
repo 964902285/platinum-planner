@@ -1,0 +1,372 @@
+[
+  {
+    "id": "Amature_Collector",
+    "name": "Paths of the Dead",
+    "desc": "Collect 25% of the Artifacts."
+  },
+  {
+    "id": "Armorer",
+    "name": "Crowned with Living Light",
+    "desc": "Collect 50% of the Ithildin."
+  },
+  {
+    "id": "Betrayal",
+    "name": "Stinking Rebels",
+    "desc": "Brand 5 Bodyguards of a Warchief, turning them against him in combat."
+  },
+  {
+    "id": "Bow_Master",
+    "name": "The Maker's Bow",
+    "desc": "Complete all Azkâr Legend Missions."
+  },
+  {
+    "id": "Bow_Novice",
+    "name": "Legend of the Maker",
+    "desc": "Complete a Bow Mission and begin growing the legend of Azkâr."
+  },
+  {
+    "id": "Bring_It_Down",
+    "name": "Gorthaur the Cruel",
+    "desc": "Destroy the Monument Gate and topple the statue of Sauron."
+  },
+  {
+    "id": "Dagger_Master",
+    "name": "The Last Shadow",
+    "desc": "Complete all Acharn Legend Missions."
+  },
+  {
+    "id": "Dagger_Novice",
+    "name": "Legend of Shadow",
+    "desc": "Complete a Dagger Mission and begin growing the legend of Acharn."
+  },
+  {
+    "id": "Didnt_See_It_Coming",
+    "name": "Height of Despair",
+    "desc": "Use Strike From Above while at least 60 feet above your target."
+  },
+  {
+    "id": "Domination",
+    "name": "You Will Obey",
+    "desc": "Make an uruk yours."
+  },
+  {
+    "id": "Drink_Up",
+    "name": "Black Celebration",
+    "desc": "Poison a Captain at his own Feast."
+  },
+  {
+    "id": "Explorer",
+    "name": "Memories of Eregion",
+    "desc": "Activate all Forge Towers."
+  },
+  {
+    "id": "Flashback",
+    "name": "The Bright Master",
+    "desc": "Discover some of the Wraith's past."
+  },
+  {
+    "id": "Havoc",
+    "name": "The Spirit of Mordor",
+    "desc": "Start a Riot by commanding a Warchief to attack another Warchief."
+  },
+  {
+    "id": "Herbalist",
+    "name": "Scout of the Morannon",
+    "desc": "Successfully complete a Survivalist Challenge."
+  },
+  {
+    "id": "Hunter",
+    "name": "Thrill of the Hunt",
+    "desc": "Successfully complete 4 Hunting Challenges."
+  },
+  {
+    "id": "Liberation",
+    "name": "The White Rider",
+    "desc": "Liberate 30 slaves in 180 seconds while riding a caragor."
+  },
+  {
+    "id": "Lithariel",
+    "name": "Beyond Hope",
+    "desc": "Save Lithariel's life."
+  },
+  {
+    "id": "Lured",
+    "name": "Divide and Conquer",
+    "desc": "Eliminate the bodyguards of two Warchiefs, then draw them out and kill them."
+  },
+  {
+    "id": "Made_In_Mordor",
+    "name": "To Rule them All",
+    "desc": "Witness the creation of The Rings of Power."
+  },
+  {
+    "id": "Marked",
+    "name": "A New Master",
+    "desc": "Brand a Captain while in combat."
+  },
+  {
+    "id": "Master_Armorer",
+    "name": "Bearer of the Shining Lamp",
+    "desc": "Collect 100% of the Ithildin."
+  },
+  {
+    "id": "Master_Herbalist",
+    "name": "Ranger of Ithilien",
+    "desc": "Complete all Survivalist Challenges."
+  },
+  {
+    "id": "Master_Hunter",
+    "name": "Master of the Wilds",
+    "desc": "Complete all Hunting Challenges."
+  },
+  {
+    "id": "Outcast_Rescue",
+    "name": "The Free Folk",
+    "desc": "Complete an Outcast Rescue Mission."
+  },
+  {
+    "id": "Outcast_Savior",
+    "name": "Liberator",
+    "desc": "Complete all Outcast Rescue Missions."
+  },
+  {
+    "id": "Payback",
+    "name": "Repaid in Blood",
+    "desc": "Complete a Vendetta Mission."
+  },
+  {
+    "id": "Professional_Collector",
+    "name": "Shadows of the Ancient Past",
+    "desc": "Collect 100% of the Artifacts and listen to their memories."
+  },
+  {
+    "id": "Ratbag",
+    "name": "Ratbag the Great and Powerful",
+    "desc": "Get Ratbag promoted to Warchief."
+  },
+  {
+    "id": "Recruit",
+    "name": "No Power in Numbers",
+    "desc": "Help a Captain survive a Recruitment Power Struggle, and then kill him and all his new recruits."
+  },
+  {
+    "id": "Sword_Master",
+    "name": "Fire of Justice",
+    "desc": "Complete all Urfael Legend Missions."
+  },
+  {
+    "id": "Sword_Novice",
+    "name": "Legend of Vengeance",
+    "desc": "Complete a Sword Mission and begin growing the legend of Urfael."
+  },
+  {
+    "id": "The_Banishing",
+    "name": "The White Wizard",
+    "desc": "Lift Lady Marwen's curse."
+  },
+  {
+    "id": "The_Black_Hand",
+    "name": "The Hand is Severed",
+    "desc": "Kill The Black Hand."
+  },
+  {
+    "id": "The_Great_White",
+    "name": "For My Brother",
+    "desc": "Kill the Great White Graug."
+  },
+  {
+    "id": "The_Mighty_Fall",
+    "name": "Rise and Fall",
+    "desc": "After an uruk kills you to become a Captain, help him become a Warchief, then kill him."
+  },
+  {
+    "id": "The_Udun_Story",
+    "name": "The Hammer Falls",
+    "desc": "Kill The Hammer."
+  },
+  {
+    "id": "Up_In_Flames",
+    "name": "Burning Vengeance",
+    "desc": "Perform an Execution on a flaming Berserker."
+  },
+  {
+    "id": "It_Burns",
+    "name": "And it Burns, Burns, Burns",
+    "desc": "Use the Detonate ability to burn 50 uruks."
+  },
+  {
+    "id": "Freedom",
+    "name": "Unleashed",
+    "desc": "Free 5 caragors from cages."
+  },
+  {
+    "id": "Flies",
+    "name": "Fly you fools!",
+    "desc": "Make 20 uruks flee by dropping Morgai Fly nests."
+  },
+  {
+    "id": "Feeding_Time",
+    "name": "Jaws of Death",
+    "desc": "Attract caragors with bait 5 times."
+  },
+  {
+    "id": "Follow_Through",
+    "name": "Iron of Death",
+    "desc": "Issue a Death Threat, and then successfully kill the target."
+  },
+  {
+    "id": "Vulnerable",
+    "name": "A Graug's Heel",
+    "desc": "Capitalize on a Warchief's Fear."
+  },
+  {
+    "id": "Power_Vacuum",
+    "name": "Power Vacuum",
+    "desc": "Kill all 5 Warchiefs before any uruk take their place."
+  },
+  {
+    "id": "Bow_Smith",
+    "name": "Strike True",
+    "desc": "Unlock 2 Bow Rune slots."
+  },
+  {
+    "id": "Dagger_Smith",
+    "name": "Paid in Blood",
+    "desc": "Unlock 4 Dagger Rune slots."
+  },
+  {
+    "id": "Sword_Smith",
+    "name": "The Cold Light",
+    "desc": "Unlock 3 Sword Rune slots."
+  },
+  {
+    "id": "In_Command",
+    "name": "Lord and Master",
+    "desc": "Brand all 5 Warchiefs."
+  },
+  {
+    "id": "Powerful",
+    "name": "A Mighty Doom",
+    "desc": "Acquire a level 25 Rune."
+  },
+  {
+    "id": "The_Tower",
+    "name": "The Tower Crumbles",
+    "desc": "Kill The Tower."
+  },
+  {
+    "id": "A_Short_Intro",
+    "name": "A Short Introduction",
+    "desc": "Begin a new hunt with Torvin."
+  },
+  {
+    "id": "Most_Dangerous",
+    "name": "The Most Dangerous Game",
+    "desc": "Defeat all the Beastmaster Warchiefs."
+  },
+  {
+    "id": "On_The_Prowl",
+    "name": "Jaws of Shadow",
+    "desc": "Complete 25 Caragath Stealth Kills."
+  },
+  {
+    "id": "Uruk_Showers",
+    "name": "Wretched Retch",
+    "desc": "Use a Wretched Graug's Projectile Vomit on an Uruk Captain or Warchief."
+  },
+  {
+    "id": "Ghuls_Gone_Wild",
+    "name": "Ghûls Gone Wild",
+    "desc": "Kill a Graug by dispatching your Ghûls on him."
+  },
+  {
+    "id": "Rattle_The_Hive",
+    "name": "Rattle the Hive",
+    "desc": "Bait 10 Ghûl mounds."
+  },
+  {
+    "id": "OMother",
+    "name": "O Mother, Where Art Thou?",
+    "desc": "Have 20 Branded Ghûls at one time."
+  },
+  {
+    "id": "I_Had_To_Put_Him_Down",
+    "name": "I Had To Put Him Down",
+    "desc": "Kill a Caragath with an Execution."
+  },
+  {
+    "id": "Flames_Make_It_Go_Faster",
+    "name": "The Flames Make It Go Faster",
+    "desc": "Activate the Blazing Steed."
+  },
+  {
+    "id": "Nom_Nom_Nom",
+    "name": "Nom Nom Nom!",
+    "desc": "Eat a captain with a Wretched Graug."
+  },
+  {
+    "id": "Hot_Flashes",
+    "name": "Hot Flashes",
+    "desc": "Catch a Ghûl Matron on fire during the Lord of the Hunt campaign."
+  },
+  {
+    "id": "The_Collector",
+    "name": "The Collector",
+    "desc": "Have a dominated Caragath, Wretched Graug and Spitter Ghûl simultaneously."
+  },
+  {
+    "id": "Beast_Master",
+    "name": "The Hunt is my Mistress",
+    "desc": "Complete all objectives in the Test of the Wild."
+  },
+  {
+    "id": "Betrayed",
+    "name": "Betrayed",
+    "desc": "The One Ring has returned to it's Maker."
+  },
+  {
+    "id": "Scouring",
+    "name": "The Scouring of Mordor",
+    "desc": "Challenge the Dark Lord in Mordor."
+  },
+  {
+    "id": "Burning_Shadow",
+    "name": "Burning Shadow",
+    "desc": "Shadow Brand 20 Uruks."
+  },
+  {
+    "id": "Dominion",
+    "name": "Dominion",
+    "desc": "Wraith Flash Dominate 50 Uruks."
+  },
+  {
+    "id": "Battle_Forged",
+    "name": "Battle Forged",
+    "desc": "Maximize the power of the Ring by completing all of the One Ring missions."
+  },
+  {
+    "id": "Shadow_To_Shadow",
+    "name": "From Shadow to Shadow",
+    "desc": "Stealth Brand a Captain."
+  },
+  {
+    "id": "Silver_Fist",
+    "name": "The Silver Fist",
+    "desc": "Brand 20 Uruks in 60 seconds."
+  },
+  {
+    "id": "Eregion_Reforged",
+    "name": "Eregion Reforged",
+    "desc": "Build all the Forge Towers in Udun."
+  },
+  {
+    "id": "Beyond_Epic",
+    "name": "Beyond Epic",
+    "desc": "Get a Level 30 Rune in Test of the Ring."
+  },
+  {
+    "id": "Lord_Of_The_Ring",
+    "name": "Lord of the Ring",
+    "desc": "Complete all objectives in the Test of The Ring."
+  }
+]

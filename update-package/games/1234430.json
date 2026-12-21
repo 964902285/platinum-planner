@@ -1,71 +1,342 @@
 {
   "appid": "1234430",
   "name": "Ad Infinitum",
-  "curated": false,
-  "phases": [],
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "10-14（首遍主线与全收集约 7-9h，备份读档刷抉择与三结局另需 3-5h）",
+    "difficulty": 5,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": false,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3339593351",
+    "updatedAt": "2026-12-19",
+    "summary": "本作是线性恐怖剧情游戏，共序章加四章、29 个成就；没有章节选择菜单，也只有 1 个存档槽，这是全成就最大的坑。路线核心是「一次主线收集＋存档回溯刷抉择」：开坑就在每章末头目抉择前备份存档目录，第一、二、三章末尾各有善／恶抉择，善举给镜子碎片（希望、澄净、疗愈），恶选又分「杀掉」与「怜悯举动」两种，同一抉择点一次只能拿一个成就，必须读档回到抉择点重选才能凑齐。结局由三章选择组合决定：全善得拼图与安宁，全恶得 Ad Infinitum，善恶混合得迷失，读第三章末的存档就能分别解锁，不必打三遍。最容易翻车的是收集：法军手环和德军铁牌各 28 个，加上 7 幅画、6 次野战电话，很多路段越过后无法回头，又没有章节选择，漏一个往往得从头重打整局，务必按章节顺序边走边对照攻略捡，并在单向过场前确认本区已拿满。其余像饥饿／暴怒／骚乱是首次遭遇自动跳杯，梦醒只要故意被怪物杀死一次。"
+  },
+  "checkpoints": [
+    {
+      "id": "save-backup",
+      "severity": "caution",
+      "name": "整局规划 · 没有章节选择，关键抉择前先备份存档",
+      "warning": "本作只有 1 个存档槽，且没有章节选择菜单；每章末尾的善恶抉择互相排斥，一次选择只能拿到对应分支的成就。不提前备份存档就想补同一抉择的其他分支、或凑齐三种结局，就得从头重打整局。",
+      "beforeAchievements": [
+        "ACH_HOPE",
+        "ACH_CLARITY",
+        "ACH_HEALTH",
+        "ACH_DESPAIR",
+        "ACH_CORRUPTION",
+        "ACH_PAIN",
+        "ACH_ACTOFCOMPASSION",
+        "ACH_ACTOFCOURAGE",
+        "ACH_ACTOFMERCY",
+        "ACH_JIGSAW",
+        "ACH_PEACE",
+        "ACH_LOST",
+        "ACH_ADINFINITUM"
+      ],
+      "action": "先把存档目录（LOCALAPPDATA/AdInfinitum/Saved/SaveGames）复制一份留底；在每章出现「此处行为将产生后果」提示、进入头目抉择前再各备份一次。做出选择后想拿另一分支，就关闭游戏用备份覆盖当前存档回到抉择点重选，不必重打整章。"
+    },
+    {
+      "id": "dog-tags",
+      "severity": "critical",
+      "name": "狗牌收集 · 法军手环与德军铁牌各 28 个，多处不可回头",
+      "warning": "两套标识物各需 28 个：法军手环分布在第一章 8、第二章无人区 7、第三章战壕 13；德军铁牌在第一章 8、第二章 8、第三章 11、第四章 1。很多路段（如第三章第二个探照灯后的下潜区）越过后就无法回头，本作又没有章节选择，一旦漏捡且没留存档，只能从头重打整局，代价极高。",
+      "beforeAchievements": [
+        "ACH_THEIRNAMES",
+        "ACH_NOONELEFTBEHIND"
+      ],
+      "action": "按章节顺序走、边走边对照攻略捡，菜单 Objectives 标签能看当前数量；每进一个区域先把头盔旁、尸体旁的标识物扫干净，再触发会封路的剧情。走到探照灯、下井这类单向过场前，务必确认本区已经拿满。"
+    },
+    {
+      "id": "collectibles-documents",
+      "severity": "critical",
+      "name": "信件·画作·电话 · 散落各章且单向路段多",
+      "warning": "7 幅画作里有 5 幅只在第三章开头的房子区域，错过那段就没法回头；6 次野战电话分布在第二、三章，最后两次就在头目竞技场里；信件判定不透明，得尽量多看。这些都受「无法回头」路段影响，又没有章节选择，漏了往往只能重打整局。",
+      "beforeAchievements": [
+        "ACH_ALLKNOWING",
+        "ACH_ARTCRITIC",
+        "ACH_AWAITINGORDERS"
+      ],
+      "action": "每进新区域先把所有可互动的纸张、画框、电话都检查一遍：画作按 Mater Dolorosa（圣母恸像）、Him（他）、Spring Awakening（春醒）、The Garden（花园）、Self（自我）、Resurrection（复活）、无题逐一点到；电话听到铃声就接满 6 次。第三章开头的房子区域慢一点走，出来之后就不能再回去了。"
+    },
+    {
+      "id": "chapter-choices",
+      "severity": "caution",
+      "name": "三章末头目抉择 · 每次抉择都要靠读档刷齐全部分支",
+      "warning": "第一、二、三章末各有一场抉择，善举与恶选互相排斥，恶选里又分「杀掉」和「怜悯举动」两种，同一个抉择点一次只能拿一个成就。不做存档回溯的话，同一章的三个成就要打三周目才能凑齐。",
+      "beforeAchievements": [
+        "ACH_HOPE",
+        "ACH_ACTOFCOMPASSION",
+        "ACH_DESPAIR",
+        "ACH_CLARITY",
+        "ACH_ACTOFCOURAGE",
+        "ACH_CORRUPTION",
+        "ACH_HEALTH",
+        "ACH_ACTOFMERCY",
+        "ACH_PAIN"
+      ],
+      "action": "每次抉择前先备份存档：第一章三台唱片机全调绿灯＝希望，全调红灯后与树中增生互动、再与怪物互动 2 次＝怜悯之举，全调红灯后等约 1 分钟不互动＝绝望；第二章四角阀门全转向外侧＝澄净，全转向内侧后互动 2 次＝英勇之举，全转向内侧后等约 1 分钟＝堕落；第三章三个拉杆全拨向下＝疗愈，全拨向上后互动 3 次＝仁慈之举，全拨向上后只互动 1 次＝痛苦。拿完一支就读档回到抉择点换下一支。"
+    },
+    {
+      "id": "endings",
+      "severity": "caution",
+      "name": "三种结局 · 第三章末读档就能分别解锁",
+      "warning": "结局由前三章的善恶组合决定：全善得安宁，全恶得 Ad Infinitum，善恶混合得迷失；镜子拼图也要求三章全善。三种结局互相排斥，正常流程得打三遍。",
+      "beforeAchievements": [
+        "ACH_JIGSAW",
+        "ACH_PEACE",
+        "ACH_LOST",
+        "ACH_ADINFINITUM"
+      ],
+      "action": "保留第三章末抉择前的存档：先全选善走完第四章，拿拼图与安宁；读档改成全选恶，拿 Ad Infinitum；再读档做成一善一恶的混合，拿迷失。每次从第三章末重开即可，不用重打前两章。"
+    },
+    {
+      "id": "boss-survive",
+      "severity": "info",
+      "name": "首次遭遇类成就 · 剧情自动判定，梦醒要故意送死",
+      "warning": "饥饿、暴怒、骚乱分别在第一、二、三章首次遭遇对应怪物后存活即可，跟着主线走自然会跳；梦醒则相反，要故意被怪物杀死一次。",
+      "beforeAchievements": [
+        "ACH_HUNGER",
+        "ACH_RAGE",
+        "ACH_MAYHEM",
+        "ACH_AWAKEN"
+      ],
+      "action": "遭遇怪物时优先躲藏逃跑，撑过追逐段落就解锁；梦醒可在第一章废墟第一次遇到饥饿怪物时站着挨打，死后从检查点继续，不影响其他成就。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑准备与存档规划",
+      "goal": "认清没有章节选择、只有一个存档槽：把存档目录复制一份留底，并准备一份狗牌与画作位置攻略。明确走「一次主线收集＋存档回溯刷抉择」的路线，别指望通关后回头补漏。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 序章至第三章主线与全收集",
+      "goal": "跟着主线推进拿剧情与首次遭遇成就，同时按章节顺序捡齐 28 个法军手环、28 个德军铁牌、7 幅画、6 次电话与全部信件；进单向过场前先确认本区已扫干净。顺手故意被杀一次拿梦醒。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 三章末头目抉择（读档刷分支）",
+      "goal": "在每章末抉择前备份存档，用读档回退把善举、杀掉、怜悯举动三类分支成就逐个拿齐：第一章希望／绝望／怜悯之举，第二章澄净／堕落／英勇之举，第三章疗愈／痛苦／仁慈之举。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 第四章与三种结局",
+      "goal": "用第三章末的存档分三次进第四章：全善拿拼图与安宁、混合选择拿迷失、全恶拿 Ad Infinitum；同时补齐最后第 28 个德军铁牌，完成不落一人。"
+    }
+  ],
   "achievements": [
     {
-      "id": "ACH_MORGENGRAUEN",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "ACH_HOPE",
+      "phase": 3,
+      "category": "boss",
+      "note": "第一章末 Despair（绝望）抉择的善举：把竞技场三处唱片机全部调成绿灯、播放安宁音乐，回起点桌子启动控制面板，再与怪物互动，得希望与一块镜子碎片。",
+      "warning": true,
+      "checkpoint": "chapter-choices"
     },
     {
-      "id": "ACH_NOTALONE",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "ACH_CLARITY",
+      "phase": 3,
+      "category": "boss",
+      "note": "第二章末 Corruption（堕落）抉择的善举：把竞技场四角阀门全部转向外侧（管道向下弯，提示降低压力并导流），再拉中央开关、与怪物互动，得澄净与镜子碎片。",
+      "warning": true,
+      "checkpoint": "chapter-choices"
     },
     {
-      "id": "ACH_AWAKEN",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "ACH_HEALTH",
+      "phase": 3,
+      "category": "boss",
+      "note": "第三章末 Pain（痛苦）抉择的善举：三个拉杆全部拨向下，站在每根柱子旁等怪物依次撞完触发过场，即得疗愈与镜子碎片。",
+      "warning": true,
+      "checkpoint": "chapter-choices"
     },
     {
-      "id": "ACH_THESHINING",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "ACH_DESPAIR",
+      "phase": 3,
+      "category": "boss",
+      "note": "第一章末 Despair 抉择的恶选之一：三台唱片机全调红灯，启动控制面板并与树中增生互动，过场后约 1 分钟内不要碰怪物，让它自行被吸走即可。",
+      "warning": true,
+      "checkpoint": "chapter-choices"
     },
     {
-      "id": "ACH_AWAITINGORDERS",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "ACH_CORRUPTION",
+      "phase": 3,
+      "category": "boss",
+      "note": "第二章末 Corruption 抉择的恶选之一：四角阀门全转向内侧（增加气压），拉中央开关后约 1 分钟内不与怪物互动；若它与英勇之举同时解锁也属正常，没跳就按此法重试。",
+      "warning": true,
+      "checkpoint": "chapter-choices"
     },
     {
-      "id": "ACH_ARTCRITIC",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "ACH_PAIN",
+      "phase": 3,
+      "category": "boss",
+      "note": "第三章末 Pain 抉择的恶选之一：三个拉杆全拨向上，等怪物撞完三根柱子触发过场后，只与怪物互动 1 次。",
+      "warning": true,
+      "checkpoint": "chapter-choices"
     },
     {
-      "id": "ACH_ALLKNOWING",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "ACH_ACTOFCOMPASSION",
+      "phase": 3,
+      "category": "boss",
+      "note": "第一章末 Despair 抉择的恶选之二：三台唱片机全调红灯，启动控制面板后先与树中增生互动，过场后再与怪物互动 2 次。",
+      "warning": true,
+      "checkpoint": "chapter-choices"
     },
     {
-      "id": "ACH_NOONELEFTBEHIND",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "ACH_ACTOFCOURAGE",
+      "phase": 3,
+      "category": "boss",
+      "note": "第二章末 Corruption 抉择的恶选之二：四角阀门全转向内侧（增加气压），拉中央开关后与怪物互动 2 次。",
+      "warning": true,
+      "checkpoint": "chapter-choices"
+    },
+    {
+      "id": "ACH_ACTOFMERCY",
+      "phase": 3,
+      "category": "boss",
+      "note": "第三章末 Pain 抉择的恶选之二：三个拉杆全拨向上，等怪物撞完三根柱子触发过场后，与怪物互动 3 次。",
+      "warning": true,
+      "checkpoint": "chapter-choices"
+    },
+    {
+      "id": "ACH_PATHOFDESPAIR",
+      "phase": 2,
+      "category": "story",
+      "note": "进入第一章（Despair／绝望）后自动解锁，跟着主线推进即可，无需额外操作。"
+    },
+    {
+      "id": "ACH_PATHOFCORRUPTION",
+      "phase": 2,
+      "category": "story",
+      "note": "进入第二章（Corruption／堕落）后自动解锁，随剧情推进白送。"
+    },
+    {
+      "id": "ACH_PATHOFPAIN",
+      "phase": 2,
+      "category": "story",
+      "note": "进入第三章（Pain／痛苦）后自动解锁，剧情白送。"
+    },
+    {
+      "id": "ACH_REFLECTIONS",
+      "phase": 4,
+      "category": "story",
+      "note": "推进到第四章时自动解锁，只需进入终章即可。"
     },
     {
       "id": "ACH_THEIRNAMES",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "collectible",
+      "note": "集齐 28 个法军手环：第一章战壕 8、第二章无人区 7、第三章战壕 13，拾到第 28 个解锁；进度可在菜单 Objectives 标签查看。多处路段越过就无法回头，务必按顺序边走边捡。",
+      "warning": true,
+      "checkpoint": "dog-tags"
+    },
+    {
+      "id": "ACH_NOONELEFTBEHIND",
+      "phase": 4,
+      "category": "collectible",
+      "note": "集齐 28 个德军铁牌：第一章 8、第二章 8、第三章 11，第 28 个随结局获得——善终在第四章卧室床边椅子旁拾取，迷失结局在软垫室食物托盘旁，最坏结局剧情直接给予；拿到第 28 个解锁。",
+      "warning": true,
+      "checkpoint": "dog-tags"
+    },
+    {
+      "id": "ACH_ADINFINITUM",
+      "phase": 4,
+      "category": "ending",
+      "note": "最坏结局：第一、二、三章末全部选恶（第一章怜悯之举或绝望、第二章英勇之举或堕落、第三章仁慈之举或痛苦），第四章看完回到战场的循环结局即解锁。",
+      "warning": true,
+      "checkpoint": "endings"
+    },
+    {
+      "id": "ACH_PEACE",
+      "phase": 4,
+      "category": "ending",
+      "note": "善终：三章末全选善举（希望、澄净、疗愈），第四章走进拼好的镜子，看完结局回到卧室与家人团聚即解锁。",
+      "warning": true,
+      "checkpoint": "endings"
+    },
+    {
+      "id": "ACH_LOST",
+      "phase": 4,
+      "category": "ending",
+      "note": "迷失结局：三章选择善恶混合（至少一个善举、至少一个恶选），第四章结局被军官杀死、落入精神病院即解锁。",
+      "warning": true,
+      "checkpoint": "endings"
+    },
+    {
+      "id": "ACH_MORGENGRAUEN",
+      "phase": 2,
+      "category": "story",
+      "note": "完成序章（黎明）后自动解锁，剧情白送。"
+    },
+    {
+      "id": "ACH_JIGSAW",
+      "phase": 4,
+      "category": "ending",
+      "note": "在同一周目里三章末全选善举，集齐希望、澄净、疗愈三块镜子碎片，进入第四章时镜子完整拼合即解锁。",
+      "warning": true,
+      "checkpoint": "endings"
+    },
+    {
+      "id": "ACH_NOTALONE",
+      "phase": 2,
+      "category": "story",
+      "note": "第一章在放蓝色留声机的房间与留声机互动，完成那场降灵仪式序列后解锁。"
+    },
+    {
+      "id": "ACH_RAGE",
+      "phase": 2,
+      "category": "story",
+      "note": "第二章无人区第一次遭遇 Rage（暴怒）怪物后存活、摆脱追逐即解锁；跟着主线走自然会跳。"
+    },
+    {
+      "id": "ACH_HUNGER",
+      "phase": 2,
+      "category": "story",
+      "note": "第一章废墟第一次遭遇 Hunger（饥饿）怪物后存活并通过即解锁；剧情自动判定。"
+    },
+    {
+      "id": "ACH_MAYHEM",
+      "phase": 2,
+      "category": "story",
+      "note": "第三章医院段落第一次遭遇 Mayhem（骚乱），启动第二个房间的开关结束该段落后解锁。"
+    },
+    {
+      "id": "ACH_AWAKEN",
+      "phase": 2,
+      "category": "missable",
+      "note": "故意被怪物杀死一次：最早在第一章废墟第一次遇到饥饿怪物时站着不动挨打即可，前三章多处怪物都能补，死后从检查点继续不影响其他成就。",
+      "warning": true,
+      "checkpoint": "boss-survive"
+    },
+    {
+      "id": "ACH_THESHINING",
+      "phase": 2,
+      "category": "story",
+      "note": "第三章 Pain（痛苦）路段沿主路依次点亮全部 6 盏探照灯，走对路线就会自动解锁。"
+    },
+    {
+      "id": "ACH_ARTCRITIC",
+      "phase": 2,
+      "category": "collectible",
+      "note": "检查房子里的 7 幅画：Mater Dolorosa（第一章下楼后左首房间右墙）、Him（连接入口大厅与花园的下层走廊）、Spring Awakening 与 The Garden（第三章蓝门房间）、Self 与 Resurrection（第三章花园下层长椅区）、无题（第三章阁楼卧室床左侧）。后 5 幅只在第三章开头区域，错过无法回头。",
+      "warning": true,
+      "checkpoint": "collectibles-documents"
+    },
+    {
+      "id": "ACH_AWAITINGORDERS",
+      "phase": 2,
+      "category": "missable",
+      "note": "累计接听 6 次野战电话：第二章战壕 1、第二章 Corruption 抉择场 1、第三章医院 2、第三章战壕 1、第三章 Pain 抉择场 1；第三章开头几通电话可能不计数，听到铃声顺手都接。",
+      "warning": true,
+      "checkpoint": "collectibles-documents"
+    },
+    {
+      "id": "ACH_ALLKNOWING",
+      "phase": 2,
+      "category": "collectible",
+      "note": "阅读所有信件：描述与实际条件略有出入，不必逐个检查全部物件，但保险起见把信函、笔记、文件、图纸、照片都看一遍，通常在第三章医院中段解锁。",
+      "warning": true,
+      "checkpoint": "collectibles-documents"
     }
   ]
 }

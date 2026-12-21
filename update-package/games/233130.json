@@ -1,0 +1,690 @@
+{
+  "appid": "233130",
+  "name": "影子武士",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "60-90（三周目：简单攒升级 → EX 疯狂拿 Tier4 与全收集 → 英雄模式；Heroic 反复重试最耗时）",
+    "difficulty": 8,
+    "hasNewGamePlus": true,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=561553348",
+    "updatedAt": "2026-12-16",
+    "summary": "92 个成就，最值钱的一条机制是「Tier 叠加」：所有带 Tier 1-4 的成就（通关、三个 Boss、限时杀敌、一击多杀、杀精英怪）在 Insane 难度达成一次就一次点亮四档，不需要四个难度各打一遍。所以理论最少只要 2 次通关——Insane 一次拿满全部 Tier，英雄难度一次拿 No Ordinary Wang。但 Heroic 不能存档、每章死亡从头再来、且不继承任何升级，硬打极痛苦，主流稳妥打法是 3 遍：首周目简单/正常攒装备技能 → 二周目 EX 模式（继承升级）选疯狂难度，顺势刷满累计击杀、106 个秘密、饼干与黑兔、全升级 → 最后单独打英雄模式。没有永久错过点：有关卡选择，收集进度跨周目累计，漏了回头补即可，所以真正的门槛是「重复劳动 + Heroic Challenge」，不是不可逆决策。几个最耗时的点提前知道：2500 杀、1000 环境伤害杀、1000 破坏物都是跨周目累计数，别在第一遍刻意清图；Raiden/Demolished 可在第 3 章开头用电扇与油桶定点刷；Cookie Monster 和 Alice In Shadowland 靠存档→拾取/击杀→读档反复刷。中文成就名是机翻，「Anarchist」其实是杀双斧将军、「Spell Breaker」是杀会复活怪的萨满、「Nervine」是杀冲锋的狂暴者，别被名字误导。"
+  },
+  "checkpoints": [
+    {
+      "id": "heroic-run",
+      "severity": "caution",
+      "name": "No Ordinary Wang · 英雄难度通关",
+      "warning": "全游戏最难成就，且规则最狠：英雄难度每章不能存档、死亡从头再来、不继承任何技能/能力/武器升级，EX 模式也不能选英雄——必须单独开一局从零打完 17 章。它不是「漏了就没了」，失败可以重打章节，但每次尝试的代价是一整章甚至一整周目，所以规划价值极高。第 16 章最后庭院战（小怪 + 牛头 + 萨满 + 狂暴者同场）公认最难。",
+      "beforeAchievements": [
+        "GAME_FINISHED_HEROIC"
+      ],
+      "action": "先把前三周的升级路线规划好再进英雄模式：能力优先冲击波，再恢复的守扇，恢复与保护点满、冲击波右系点满（全局只能点满两项能力、一项到 4 级）；技能优先诸天切割者、回血、杀敌复活（冷却一分钟，配火箭弹极强）；武器主用十字弓配保护 + 武士刀配回血，冲锋枪对付自爆群，火箭弹留给第 16 章。第 16 章先跑位用火箭弹秒萨满（否则无限复活），再清小怪、杀将军，最后处理狂暴者。最重要的一条：下楼梯时千万别冲刺（会先翻滚，容易滚下台阶摔死）。死了就重打该章，多试几次。"
+    },
+    {
+      "id": "tier-stacking",
+      "severity": "info",
+      "name": "Tier 1-4 叠加 · 一次疯狂顶四遍",
+      "warning": "带 Tier 1-4 的成就共 40 个（通关 4、三个 Boss 各 4、限时杀敌 3 系列各 4、一击多杀 3 系列各 4、杀精英怪 3 系列各 4），它们是叠加的：在 Insane 难度达成一次，会同时点亮该成就的 Tier 1/2/3/4 四档。中文指南明确写「解锁疯狂难度的成就可直接解锁低难度的」。不知道这条的人会傻傻按四个难度各打一遍，白费几十小时。注意 Heroic 的 No Ordinary Wang 是唯一例外，不与任何 Tier 叠加。",
+      "beforeAchievements": [
+        "GAME_FINISHED_tier0",
+        "GAME_FINISHED_tier1",
+        "GAME_FINISHED_tier2",
+        "GAME_FINISHED_tier3"
+      ],
+      "action": "所有 Tier 类成就统一留到二周目 EX 模式、选 Insane（疯狂）难度一次性完成——此时已继承一周目的升级，打起来轻松很多。首周目不必刻意刷 Tier，随便选简单/正常通关即可，低档成就会在二周目被自动点亮。唯一要单独安排的是 No Ordinary Wang，它只能靠英雄模式那一局拿。"
+    },
+    {
+      "id": "secrets-cookies",
+      "severity": "info",
+      "name": "隐藏收集 · 106 秘密 / 饼干 / 黑兔",
+      "warning": "三类隐藏收集都不难但费时间：Mr. Jones 要找齐全作 106 个秘密（雕像与血池，第 5 章另有 1 个 Ki 水晶；第 6、11、15、17 章没有秘密）；Cookie Monster 要找齐所有幸运饼干，饼干文本是随机抽取的，满地图去找不同的饼干效率极低；Alice In Shadowland 要杀 10 只黑化兔子，每杀 5 只普通兔才生成 1 只黑兔，等于要杀约 50 只。这三项进度都跨周目累计，不存在永久错过。",
+      "beforeAchievements": [
+        "COOKIES",
+        "KILL_COUNT_TYPE_evil_rabbit",
+        "SECRETS_2"
+      ],
+      "action": "秘密照社区那篇近 400 张图的指南边打边收，漏的通关后用章节选择回对应章补；若进度卡在 97-99%，删掉本地存档重收早期秘密通常能触发。饼干：找到任意一块后在其旁边存档，拾取→读档→再拾取反复刷，约 10-50 次弹出，第 8 章过场房附近有三个集中刷点。黑兔：找到成对的兔子存档，杀掉→读档→再杀反复刷，流程里见到兔子顺手杀也行。"
+    },
+    {
+      "id": "upgrades",
+      "severity": "info",
+      "name": "全升级类 · 需二周目资源才够",
+      "warning": "The Power!（全能力）、Sensei（全技能）、One Man Army（全武器升级）三项买齐需要大量 Karma、金钱与 Ki 水晶，首周目资源通常不够。能力机制比较特殊：全局只能点满两项能力、另一项到 4 级，所以想「全能力升级」要看清是哪个计数口径，别把 Karma 浪费在无所谓的能力上。",
+      "beforeAchievements": [
+        "ALL_UPGRADES_BOUGHT_powers_1",
+        "ALL_UPGRADES_BOUGHT_skills_1",
+        "ALL_UPGRADES_BOUGHT_weapons_1"
+      ],
+      "action": "二周目 EX 模式继承了一周目的钱与升级，这时再买齐最省事。武器优先十字弓（蓄力、粘性炸弹、钉墙）与武士刀（特殊攻击、斩首），冲锋枪对付后期自爆群；技能优先诸天切割者、回血、杀敌复活；能力优先冲击波、恢复、保护三系。Detonator 要先买十字弓第一个升级，Nailed 要买第二个蓄力升级，Aviator 要升级「潮流」，Sleepyhead 要升级「冲击波」——这些特殊击杀成就也要等相应升级到手才能刷。"
+    },
+    {
+      "id": "combat-grind",
+      "severity": "info",
+      "name": "累计刷子与特殊击杀 · 定点刷法",
+      "warning": "2500 杀、环境伤害 1000、破坏物 1000 都是跨周目累计数，一遍通关远不够；Demolished（环境爆炸杀 100）、Raiden（电死 100）打完三周目也可能没满。另有一批成就的判定容易做错：Merciful 要先点燃再换别的武器杀，喷火器直接烧死不算；Defused 要在母虫恶魔自爆前击杀；Headache 的恶魔头颅靠斩首杀将军必掉。这些都是「费时 + 判定细节」，不涉及错过。",
+      "beforeAchievements": [
+        "KILL_COUNT_2",
+        "KILL_BY_ENV_COUNT_2",
+        "DESTRO_COUNT_2",
+        "VIOLENCE_detonated",
+        "VIOLENCE_mother_kill",
+        "VIOLENCE_burning_kill",
+        "VIOLENCE_explosion_kill",
+        "VIOLENCE_electricity_kill"
+      ],
+      "action": "Raiden 与 Demolished 去第 3 章开头（简单难度）定点刷：存档后上楼回头打电扇，等敌人聚过来一次电死数个，再读档重复；同一带用油桶炸可顺带刷环境伤害与爆炸击杀，约 25 分钟能出数百次击杀。破坏物沿途见啥砍啥，跨周目自然满 1000。Merciful 先用喷火器点燃再切武士刀/手枪补刀。Defused 看到母虫膨胀就立刻打。限时杀敌（Enraged/Furious/Berserk）在第 8 章白色集装箱引怪后跳上去用火箭弹，站地面容易把自己炸死；一击多杀（Bloodbath/Slaughterhouse/Hell On Earth）在第 16 章独木桥先用虎啸击晕聚怪，等站成一堆再火箭筒一发带走。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "首周目 · 主线与攒资源",
+      "goal": "简单或正常难度推完 17 章，顺手做沿途击杀/破坏/秘密起步，把 Karma 和 Ki 水晶攒起来为二周目铺路；Tier 类成就不必刻意做，会被二周目叠加点亮。"
+    },
+    {
+      "id": 2,
+      "name": "二周目 EX 疯狂 · Tier4 与全收集",
+      "goal": "继承升级开 EX 模式选疯狂难度，一次点亮所有 Tier4；同时刷满累计击杀、106 秘密、饼干与黑兔、全升级，把除英雄模式外的成就全部解决。"
+    },
+    {
+      "id": 3,
+      "name": "英雄模式 · No Ordinary Wang",
+      "goal": "从零开始打英雄难度，不能存档、不继承升级，通关拿全游戏最难成就，随后自动解锁全成就白金。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "GAME_FINISHED_tier0",
+      "phase": 1,
+      "category": "story",
+      "note": "Shadow Warrior (Tier 1)：简单难度通关。首周目随便打通即可，且 Insane 通关会叠加点亮本成就，不必为低难度再打一遍。",
+      "warning": true,
+      "checkpoint": "tier-stacking"
+    },
+    {
+      "id": "GAME_FINISHED_tier1",
+      "phase": 1,
+      "category": "story",
+      "note": "Shadow Warrior (Tier 2)：正常难度通关。会被 Insane 通关叠加点亮。",
+      "warning": true,
+      "checkpoint": "tier-stacking"
+    },
+    {
+      "id": "GAME_FINISHED_tier2",
+      "phase": 2,
+      "category": "story",
+      "note": "Shadow Warrior (Tier 3)：困难难度通关。Insane 通关会一并点亮，通常不用单独打。",
+      "warning": true,
+      "checkpoint": "tier-stacking"
+    },
+    {
+      "id": "GAME_FINISHED_tier3",
+      "phase": 2,
+      "category": "story",
+      "note": "Shadow Warrior (Tier 4)：疯狂难度通关，一次点亮四档通关成就。建议二周目 EX 模式继承升级后再打。",
+      "warning": true,
+      "checkpoint": "tier-stacking"
+    },
+    {
+      "id": "GAME_FINISHED_HEROIC",
+      "phase": 3,
+      "category": "story",
+      "note": "No Ordinary Wang：英雄难度通关，全游戏最难成就。不能存档、每章死亡从头再来、不继承任何升级，EX 模式也不能选英雄，必须单独从零打完。提前规划能力/技能/武器（见英雄模式决策点），第 16 章庭院战最难，下楼梯千万别冲刺。",
+      "warning": true,
+      "checkpoint": "heroic-run"
+    },
+    {
+      "id": "BOSS_gozu_tier0",
+      "phase": 1,
+      "category": "story",
+      "note": "Matador (Tier 1)：简单难度打败第一个 Boss 牛头 Gozu。剧情必得；高难度击败会叠加点亮四档。"
+    },
+    {
+      "id": "BOSS_gozu_tier1",
+      "phase": 2,
+      "category": "story",
+      "note": "Matador (Tier 2)：正常难度击败 Gozu。Insane 下击败会叠加点亮。"
+    },
+    {
+      "id": "BOSS_gozu_tier2",
+      "phase": 2,
+      "category": "story",
+      "note": "Matador (Tier 3)：困难难度击败 Gozu。Insane 下击败会叠加点亮。"
+    },
+    {
+      "id": "BOSS_gozu_tier3",
+      "phase": 2,
+      "category": "story",
+      "note": "Matador (Tier 4)：疯狂难度击败 Gozu，一次点亮四档。"
+    },
+    {
+      "id": "BOSS_mezu_tier0",
+      "phase": 1,
+      "category": "story",
+      "note": "Horse Whisperer (Tier 1)：简单难度打败第二个 Boss 梅祖 Mezu。剧情必得；高难度击败会叠加点亮四档。"
+    },
+    {
+      "id": "BOSS_mezu_tier1",
+      "phase": 2,
+      "category": "story",
+      "note": "Horse Whisperer (Tier 2)：正常难度击败 Mezu。Insane 下击败会叠加点亮。"
+    },
+    {
+      "id": "BOSS_mezu_tier2",
+      "phase": 2,
+      "category": "story",
+      "note": "Horse Whisperer (Tier 3)：困难难度击败 Mezu。Insane 下击败会叠加点亮。"
+    },
+    {
+      "id": "BOSS_mezu_tier3",
+      "phase": 2,
+      "category": "story",
+      "note": "Horse Whisperer (Tier 4)：疯狂难度击败 Mezu，一次点亮四档。"
+    },
+    {
+      "id": "BOSS_xing_tier0",
+      "phase": 1,
+      "category": "story",
+      "note": "Head Hunter (Tier 1)：简单难度打败最终 Boss 星 Xing（第 17 章）。剧情必得；高难度击败会叠加点亮四档。"
+    },
+    {
+      "id": "BOSS_xing_tier1",
+      "phase": 2,
+      "category": "story",
+      "note": "Head Hunter (Tier 2)：正常难度击败 Xing。Insane 下击败会叠加点亮。"
+    },
+    {
+      "id": "BOSS_xing_tier2",
+      "phase": 2,
+      "category": "story",
+      "note": "Head Hunter (Tier 3)：困难难度击败 Xing。Insane 下击败会叠加点亮。"
+    },
+    {
+      "id": "BOSS_xing_tier3",
+      "phase": 2,
+      "category": "story",
+      "note": "Head Hunter (Tier 4)：疯狂难度击败 Xing，一次点亮四档。"
+    },
+    {
+      "id": "KILL_COUNT_0",
+      "phase": 1,
+      "category": "normal",
+      "note": "Tiny Grasshopper：击杀 100 个敌人。随手推进即可，首周目中期达成。"
+    },
+    {
+      "id": "KILL_COUNT_1",
+      "phase": 1,
+      "category": "normal",
+      "note": "Crying Assassin：击杀 500 个敌人。跨周目累计，首周目通常接近，二周目刷怪时补满。"
+    },
+    {
+      "id": "KILL_COUNT_2",
+      "phase": 2,
+      "category": "grind",
+      "note": "Cold Blooded Killer：击杀 2500 个敌人。全作最耗时刷子之一，跨周目计数；二周目挑怪密集关卡定点刷，别在第一遍为它刻意清图。",
+      "warning": true,
+      "checkpoint": "combat-grind"
+    },
+    {
+      "id": "KILL_BY_ENV_COUNT_0",
+      "phase": 1,
+      "category": "normal",
+      "note": "Firestarter：用环境伤害杀死 20 个敌人（油桶、发电机、街机等爆炸物）。"
+    },
+    {
+      "id": "KILL_BY_ENV_COUNT_1",
+      "phase": 2,
+      "category": "normal",
+      "note": "Agent Of Mayhem：环境伤害杀死 150 个敌人。刷 Raiden/Demolished 时会顺带推进。"
+    },
+    {
+      "id": "KILL_BY_ENV_COUNT_2",
+      "phase": 2,
+      "category": "grind",
+      "note": "Demolition Man：环境伤害杀死 1000 个敌人，很耗时。第 3 章开头简单难度用电扇与油桶定点刷，可与 Raiden 一起做。",
+      "warning": true,
+      "checkpoint": "combat-grind"
+    },
+    {
+      "id": "ALL_UPGRADES_BOUGHT_powers_0",
+      "phase": 1,
+      "category": "normal",
+      "note": "The Touch!：获得 5 项能力升级。首周目正常推进即可。"
+    },
+    {
+      "id": "ALL_UPGRADES_BOUGHT_powers_1",
+      "phase": 2,
+      "category": "normal",
+      "note": "The Power!：获得所有能力升级。全局只能点满两项能力、另一项到 4 级，需要二周目 EX 的 Karma/Ki 才够，别把资源浪费在无所谓的能力上。",
+      "warning": true,
+      "checkpoint": "upgrades"
+    },
+    {
+      "id": "ALL_UPGRADES_BOUGHT_skills_0",
+      "phase": 1,
+      "category": "normal",
+      "note": "Senpai：学会 10 项技能。首周目中期自然达成。"
+    },
+    {
+      "id": "ALL_UPGRADES_BOUGHT_skills_1",
+      "phase": 2,
+      "category": "normal",
+      "note": "Sensei：学会所有技能。需二周目资源；优先诸天切割者、回血、杀敌复活（冷却一分钟，配火箭弹极强）。",
+      "warning": true,
+      "checkpoint": "upgrades"
+    },
+    {
+      "id": "ALL_UPGRADES_BOUGHT_weapons_0",
+      "phase": 1,
+      "category": "normal",
+      "note": "Armed And Dangerous：购买 5 项武器升级。首周目逐步购买即可。"
+    },
+    {
+      "id": "ALL_UPGRADES_BOUGHT_weapons_1",
+      "phase": 2,
+      "category": "normal",
+      "note": "One Man Army：购买所有武器升级，二周目即可全部解锁。十字弓与武士刀优先，冲锋枪对付自爆群。",
+      "warning": true,
+      "checkpoint": "upgrades"
+    },
+    {
+      "id": "DESTRO_COUNT_0",
+      "phase": 1,
+      "category": "normal",
+      "note": "Pot Breaker：破坏 50 个可破坏物。沿途砍家具、箱子即可。"
+    },
+    {
+      "id": "DESTRO_COUNT_1",
+      "phase": 1,
+      "category": "normal",
+      "note": "Party Crasher：破坏 250 个可破坏物。首周目顺手砍基本够。"
+    },
+    {
+      "id": "DESTRO_COUNT_2",
+      "phase": 2,
+      "category": "grind",
+      "note": "Hoodlum：破坏 1000 个可破坏物，跨周目累计。游戏里绝大多数摆设都能砍，二周目刷怪时补齐。",
+      "warning": true,
+      "checkpoint": "combat-grind"
+    },
+    {
+      "id": "SECRETS_0",
+      "phase": 1,
+      "category": "collectible",
+      "note": "Digger：找到 5 个秘密（雕像、血池等）。全作共 106 个，第 6/11/15/17 章没有秘密。"
+    },
+    {
+      "id": "SECRETS_1",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Treasure Raider：找到 25 个秘密。照社区图文秘密指南边打边收。"
+    },
+    {
+      "id": "SECRETS_2",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Mr. Jones：找齐全部 106 个秘密。进度跨周目累计，漏了用章节选择回去补；卡在 97-99% 是已知追踪 bug，删本地存档重收早期秘密可触发。",
+      "warning": true,
+      "checkpoint": "secrets-cookies"
+    },
+    {
+      "id": "KILL_IN_TIME__5_10_tier0",
+      "phase": 2,
+      "category": "normal",
+      "note": "Enraged (Tier 1)：简单难度 10 秒内杀 5 敌。Insane 达成会叠加点亮四档，统一二周目刷；刷点在第 8 章白色集装箱，引怪后跳上去用火箭弹，站地面容易炸死自己。"
+    },
+    {
+      "id": "KILL_IN_TIME__5_10_tier1",
+      "phase": 2,
+      "category": "normal",
+      "note": "Enraged (Tier 2)：正常难度 10 秒内杀 5 敌。Insane 达成会叠加点亮。"
+    },
+    {
+      "id": "KILL_IN_TIME__5_10_tier2",
+      "phase": 2,
+      "category": "normal",
+      "note": "Enraged (Tier 3)：困难难度 10 秒内杀 5 敌。Insane 达成会叠加点亮。"
+    },
+    {
+      "id": "KILL_IN_TIME__5_10_tier3",
+      "phase": 2,
+      "category": "normal",
+      "note": "Enraged (Tier 4)：疯狂难度 10 秒内杀 5 敌，一次点亮四档。第 8 章集装箱跳上去用火箭弹刷。"
+    },
+    {
+      "id": "KILL_IN_TIME__10_15_tier0",
+      "phase": 2,
+      "category": "normal",
+      "note": "Furious (Tier 1)：简单难度 15 秒内杀 10 敌。Insane 达成叠加四档；刷点在第 8 章集装箱，跳上去用火箭弹。"
+    },
+    {
+      "id": "KILL_IN_TIME__10_15_tier1",
+      "phase": 2,
+      "category": "normal",
+      "note": "Furious (Tier 2)：正常难度 15 秒内杀 10 敌。Insane 达成叠加点亮。"
+    },
+    {
+      "id": "KILL_IN_TIME__10_15_tier2",
+      "phase": 2,
+      "category": "normal",
+      "note": "Furious (Tier 3)：困难难度 15 秒内杀 10 敌。Insane 达成叠加点亮。"
+    },
+    {
+      "id": "KILL_IN_TIME__10_15_tier3",
+      "phase": 2,
+      "category": "normal",
+      "note": "Furious (Tier 4)：疯狂难度 15 秒内杀 10 敌，一次点亮四档。"
+    },
+    {
+      "id": "KILL_IN_TIME__15_20_tier0",
+      "phase": 2,
+      "category": "normal",
+      "note": "Berserk (Tier 1)：简单难度 20 秒内杀 15 敌。Insane 达成叠加四档；刷点在第 8 章集装箱。"
+    },
+    {
+      "id": "KILL_IN_TIME__15_20_tier1",
+      "phase": 2,
+      "category": "normal",
+      "note": "Berserk (Tier 2)：正常难度 20 秒内杀 15 敌。Insane 达成叠加点亮。"
+    },
+    {
+      "id": "KILL_IN_TIME__15_20_tier2",
+      "phase": 2,
+      "category": "normal",
+      "note": "Berserk (Tier 3)：困难难度 20 秒内杀 15 敌。Insane 达成叠加点亮。"
+    },
+    {
+      "id": "KILL_IN_TIME__15_20_tier3",
+      "phase": 2,
+      "category": "normal",
+      "note": "Berserk (Tier 4)：疯狂难度 20 秒内杀 15 敌，一次点亮四档。"
+    },
+    {
+      "id": "KILL_IN_TIME__3_0_tier0",
+      "phase": 2,
+      "category": "normal",
+      "note": "Bloodbath (Tier 1)：简单难度一击杀 3 敌。Insane 达成叠加四档；刷点在第 16 章独木桥，先用虎啸击晕聚怪，等站成一堆再火箭筒一发带走。"
+    },
+    {
+      "id": "KILL_IN_TIME__3_0_tier1",
+      "phase": 2,
+      "category": "normal",
+      "note": "Bloodbath (Tier 2)：正常难度一击杀 3 敌。Insane 达成叠加点亮。"
+    },
+    {
+      "id": "KILL_IN_TIME__3_0_tier2",
+      "phase": 2,
+      "category": "normal",
+      "note": "Bloodbath (Tier 3)：困难难度一击杀 3 敌。Insane 达成叠加点亮。"
+    },
+    {
+      "id": "KILL_IN_TIME__3_0_tier3",
+      "phase": 2,
+      "category": "normal",
+      "note": "Bloodbath (Tier 4)：疯狂难度一击杀 3 敌，一次点亮四档。"
+    },
+    {
+      "id": "KILL_IN_TIME__6_0_tier0",
+      "phase": 2,
+      "category": "normal",
+      "note": "Slaughterhouse (Tier 1)：简单难度一击杀 6 敌。Insane 达成叠加四档；第 16 章独木桥聚怪后火箭筒。"
+    },
+    {
+      "id": "KILL_IN_TIME__6_0_tier1",
+      "phase": 2,
+      "category": "normal",
+      "note": "Slaughterhouse (Tier 2)：正常难度一击杀 6 敌。Insane 达成叠加点亮。"
+    },
+    {
+      "id": "KILL_IN_TIME__6_0_tier2",
+      "phase": 2,
+      "category": "normal",
+      "note": "Slaughterhouse (Tier 3)：困难难度一击杀 6 敌。Insane 达成叠加点亮。"
+    },
+    {
+      "id": "KILL_IN_TIME__6_0_tier3",
+      "phase": 2,
+      "category": "normal",
+      "note": "Slaughterhouse (Tier 4)：疯狂难度一击杀 6 敌，一次点亮四档。"
+    },
+    {
+      "id": "KILL_IN_TIME__10_0_tier0",
+      "phase": 2,
+      "category": "normal",
+      "note": "Hell On Earth (Tier 1)：简单难度一击杀 10 敌。Insane 达成叠加四档；第 16 章独木桥聚怪后火箭筒。"
+    },
+    {
+      "id": "KILL_IN_TIME__10_0_tier1",
+      "phase": 2,
+      "category": "normal",
+      "note": "Hell On Earth (Tier 2)：正常难度一击杀 10 敌。Insane 达成叠加点亮。"
+    },
+    {
+      "id": "KILL_IN_TIME__10_0_tier2",
+      "phase": 2,
+      "category": "normal",
+      "note": "Hell On Earth (Tier 3)：困难难度一击杀 10 敌。Insane 达成叠加点亮。"
+    },
+    {
+      "id": "KILL_IN_TIME__10_0_tier3",
+      "phase": 2,
+      "category": "normal",
+      "note": "Hell On Earth (Tier 4)：疯狂难度一击杀 10 敌，一次点亮四档。"
+    },
+    {
+      "id": "KILL_IN_TIME_shaman_1_999999_tier0",
+      "phase": 2,
+      "category": "normal",
+      "note": "Spell Breaker (Tier 1)：简单难度杀死一个萨满（会召唤骷髅、复活怪的精英怪）。Insane 达成叠加四档。"
+    },
+    {
+      "id": "KILL_IN_TIME_shaman_1_999999_tier1",
+      "phase": 2,
+      "category": "normal",
+      "note": "Spell Breaker (Tier 2)：正常难度杀死萨满。Insane 达成叠加点亮。"
+    },
+    {
+      "id": "KILL_IN_TIME_shaman_1_999999_tier2",
+      "phase": 2,
+      "category": "normal",
+      "note": "Spell Breaker (Tier 3)：困难难度杀死萨满。Insane 达成叠加点亮。"
+    },
+    {
+      "id": "KILL_IN_TIME_shaman_1_999999_tier3",
+      "phase": 2,
+      "category": "normal",
+      "note": "Spell Breaker (Tier 4)：疯狂难度杀死萨满，一次点亮四档。"
+    },
+    {
+      "id": "KILL_IN_TIME_berserker_1_999999_tier0",
+      "phase": 2,
+      "category": "normal",
+      "note": "Nervine (Tier 1)：简单难度杀死一个狂暴者（会冲锋的精英怪）。它减伤极高，只能打背上红色区域：先引它撞墙/撞树眩晕，诸天切割者蓄力，绕到背后跳起打红区下半部几次。Insane 达成叠加四档。"
+    },
+    {
+      "id": "KILL_IN_TIME_berserker_1_999999_tier1",
+      "phase": 2,
+      "category": "normal",
+      "note": "Nervine (Tier 2)：正常难度杀死狂暴者。Insane 达成叠加点亮。"
+    },
+    {
+      "id": "KILL_IN_TIME_berserker_1_999999_tier2",
+      "phase": 2,
+      "category": "normal",
+      "note": "Nervine (Tier 3)：困难难度杀死狂暴者。Insane 达成叠加点亮。"
+    },
+    {
+      "id": "KILL_IN_TIME_berserker_1_999999_tier3",
+      "phase": 2,
+      "category": "normal",
+      "note": "Nervine (Tier 4)：疯狂难度杀死狂暴者，一次点亮四档。打法见狂暴者说明（引撞墙→绕背打红区）。"
+    },
+    {
+      "id": "KILL_IN_TIME_warlord_1_999999_tier0",
+      "phase": 2,
+      "category": "normal",
+      "note": "Anarchist (Tier 1)：简单难度杀死一个 Warlord——其实是游戏里拿两把斧头的将军精英怪，别被成就名误导。Insane 达成叠加四档。"
+    },
+    {
+      "id": "KILL_IN_TIME_warlord_1_999999_tier1",
+      "phase": 2,
+      "category": "normal",
+      "note": "Anarchist (Tier 2)：正常难度杀死将军精英。Insane 达成叠加点亮。"
+    },
+    {
+      "id": "KILL_IN_TIME_warlord_1_999999_tier2",
+      "phase": 2,
+      "category": "normal",
+      "note": "Anarchist (Tier 3)：困难难度杀死将军精英。Insane 达成叠加点亮。"
+    },
+    {
+      "id": "KILL_IN_TIME_warlord_1_999999_tier3",
+      "phase": 2,
+      "category": "normal",
+      "note": "Anarchist (Tier 4)：疯狂难度杀死将军精英，一次点亮四档。"
+    },
+    {
+      "id": "KILL_COUNT_TYPE_evil_rabbit",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Alice In Shadowland（隐藏）：杀 10 只黑化兔子。每杀 5 只普通兔生成 1 只黑兔，约需杀 50 只。找到成对兔子→存档→杀→读档反复刷最快，流程里见到也顺手杀。",
+      "warning": true,
+      "checkpoint": "secrets-cookies"
+    },
+    {
+      "id": "COOKIES",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Cookie Monster（隐藏）：找齐所有幸运饼干。饼干文本随机，找到一块后存档→拾取→读档→再拾取反复刷约 10-50 次即弹出，第 8 章过场房附近有三个集中刷点；进度跨周目累计。",
+      "warning": true,
+      "checkpoint": "secrets-cookies"
+    },
+    {
+      "id": "VIOLENCE_detonated",
+      "phase": 2,
+      "category": "normal",
+      "note": "Detonator：用粘性炸弹杀死 75 个敌人。需先买十字弓第一个升级，二周目买齐后专刷。",
+      "warning": true,
+      "checkpoint": "combat-grind"
+    },
+    {
+      "id": "VIOLENCE_cut",
+      "phase": 1,
+      "category": "normal",
+      "note": "Shredder：肢解 500 个敌人。用武士刀砍，正常游戏推进即可解锁。"
+    },
+    {
+      "id": "VIOLENCE_heart_attack",
+      "phase": 2,
+      "category": "normal",
+      "note": "Heart Attack：用恶魔之心杀死 50 个敌人。杀狂化恶魔有几率掉落恶魔之心，在怪堆里使用可直接清场。"
+    },
+    {
+      "id": "VIOLENCE_mother_kill",
+      "phase": 2,
+      "category": "normal",
+      "note": "Defused：在 100 个母虫恶魔自爆前击杀它。看到母虫膨胀就立刻打，别等它炸开。",
+      "warning": true,
+      "checkpoint": "combat-grind"
+    },
+    {
+      "id": "VIOLENCE_burning_died",
+      "phase": 2,
+      "category": "normal",
+      "note": "Toasted：烧死 100 个敌人。拿到喷火器后到怪密集处刷。"
+    },
+    {
+      "id": "VIOLENCE_head_attack",
+      "phase": 2,
+      "category": "normal",
+      "note": "Headache：用恶魔头颅杀死 50 个敌人。杀将军有几率掉头颅，斩首击杀必掉。"
+    },
+    {
+      "id": "VIOLENCE_combo_kill",
+      "phase": 1,
+      "category": "normal",
+      "note": "Specialist：用武士刀特殊攻击杀死 100 个敌人。流程必得。"
+    },
+    {
+      "id": "VIOLENCE_rage_kill",
+      "phase": 2,
+      "category": "normal",
+      "note": "Tranquillizer：杀死 50 个狂化（黑化）的敌人。流程中见到就杀，不够就用存档读档反复刷。"
+    },
+    {
+      "id": "VIOLENCE_chained",
+      "phase": 1,
+      "category": "normal",
+      "note": "Massacre：获得 200 次屠杀奖励。每场战斗都有奖励，流程必得。"
+    },
+    {
+      "id": "VIOLENCE_crawling_kill",
+      "phase": 2,
+      "category": "normal",
+      "note": "Merciless：杀死 50 个趴地爬行的恶魔。后期怪多的地方刷。"
+    },
+    {
+      "id": "VIOLENCE_bolt_pinned",
+      "phase": 2,
+      "category": "normal",
+      "note": "Nailed：用十字弓把 50 个敌人钉到墙上。需先买十字弓第二个蓄力升级。"
+    },
+    {
+      "id": "VIOLENCE_levitated_kill",
+      "phase": 2,
+      "category": "normal",
+      "note": "Aviator：杀死 50 个困在水牢陷阱里的敌人。需升级能力「潮流」把敌人困住再杀。"
+    },
+    {
+      "id": "VIOLENCE_shocked_kill",
+      "phase": 2,
+      "category": "normal",
+      "note": "Sleepyhead：杀死 50 个被击晕的敌人。需升级能力「冲击波」（虎啸）击晕后再补刀。"
+    },
+    {
+      "id": "VIOLENCE_explosion_kill",
+      "phase": 2,
+      "category": "normal",
+      "note": "Demolished：用环境爆炸物炸死 100 个敌人。第 3 章开头简单难度刷油桶，可与 Raiden、环境伤害一起做。",
+      "warning": true,
+      "checkpoint": "combat-grind"
+    },
+    {
+      "id": "VIOLENCE_electricity_kill",
+      "phase": 2,
+      "category": "normal",
+      "note": "Raiden：电死 100 个敌人。第 3 章开头存档，上楼回头打电扇，等敌人聚过来一次电死数个，读档重复。",
+      "warning": true,
+      "checkpoint": "combat-grind"
+    },
+    {
+      "id": "VIOLENCE_head",
+      "phase": 1,
+      "category": "normal",
+      "note": "Beheaded：斩首 50 个敌人。武士刀蓄力攻击头部即可。"
+    },
+    {
+      "id": "VIOLENCE_burning_kill",
+      "phase": 2,
+      "category": "normal",
+      "note": "Merciful：杀死 50 个着火的敌人。先用喷火器点燃，再换别的武器补刀——喷火器直接烧死不算（那算 Toasted）。",
+      "warning": true,
+      "checkpoint": "combat-grind"
+    },
+    {
+      "id": "VIOLENCE_head_shot",
+      "phase": 1,
+      "category": "normal",
+      "note": "Headshot：爆头杀死 50 个敌人。流程自然达成。"
+    },
+    {
+      "id": "ALL",
+      "phase": 3,
+      "category": "normal",
+      "note": "Achievement Whore：解锁其余 91 个成就后自动获得。英雄模式通关是最后一块拼图。"
+    }
+  ]
+}

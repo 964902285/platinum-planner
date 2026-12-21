@@ -1,554 +1,700 @@
 {
   "appid": "239140",
-  "name": "239140",
-  "curated": false,
-  "phases": [],
+  "name": "Dying Light",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "80-110（本体剧情 20-25 + 本体补漏与刷子项 40-60 + 波扎克挑战 4-5 + 信徒 DLC 12-15 + 地狱突袭 15-25，含联机组队等待）",
+    "difficulty": 8,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3238835228",
+    "updatedAt": "2026-12-17",
+    "summary": "全成就共 78 项（本体 50 + 跑酷热 3 + 波扎克 5 + 信徒 10 + 地狱突袭 10）。本体没有 NG+（二周目继承），但通关后开放自由探索，绝大多数成就都能回头补，所以最少只需通关本体主线一遍。真正要提前留意的只有几处：救莱斯帮手里的幸存者、以及用弓箭爆头莱斯帮，最好在主线终章前做完，否则通关后他们很少出现，得跑去信徒 DLC 的祭坛事件里刷；跑酷挑战建议直接夜间一遍过，白天做完还得再跑一遍；联机成就（本体 4 项 + 波扎克的「同生共死」）绕不开队友，这是 2015 年的老游戏、匹配人少，开坑前先约好人。波扎克挑战至少进三次（通关拿弓、用波札克弓杀 10 只疫魔拿电箭、31 分钟内通关拿爆炸箭），「同生共死」要 2-4 人且有概率不跳杯，按攻略避开触发 BUG 的条件。地狱突袭是最肝的一段：开局第一层在拿到第一块碎片前先死 3 次、升到地狱等级 10、噩梦难度通关、30 分钟内通关、剩 1 命且 0 医疗包通关，都要分别安排。整体属于「收集 + 刷数 + 联机」型白金，难点在肝度和组队，不在操作。"
+  },
+  "checkpoints": [
+    {
+      "id": "coop-planning",
+      "severity": "info",
+      "name": "联机成就 · 开坑前先约齐队友",
+      "warning": "本体 4 项联机成就加波扎克 DLC 的「同生共死」无法单人完成，其中「多元之爱」要求与同样 3 个队友在同一局里完成 5 个任务。这是 2015 年的老游戏，公开匹配人少，临时找人很容易卡住。这类成就任何时候都能补，不会永久错过，属于组队规划而非致命点。",
+      "beforeAchievements": [
+        "ACH_16",
+        "ACH_17",
+        "ACH_46",
+        "ACH_47",
+        "ACH_55"
+      ],
+      "action": "开坑前在社区或好友里约好固定队友，网络环境差的用加速器。「多元之爱」直接反复刷同一个可重复任务（例如乌龟玩偶任务）最快；「幸运 7 号」要赢下 7 场对抗，连输只计入参与数，别搞混。所有联机项都可以放到最后集中做，但队友要提前定。"
+    },
+    {
+      "id": "rais-men",
+      "severity": "caution",
+      "name": "莱斯帮 · 终章前救幸存者、弓箭爆头",
+      "warning": "「狼子野心」要求从莱斯帮手里救 15 名幸存者，「罗宾汉学说」要求用弓箭爆头击杀 10 名莱斯帮。主线通关后地图上的莱斯帮会大幅减少，如果拖到后期才做就很折磨。两项都能补救，不必重开周目。",
+      "beforeAchievements": [
+        "ACH_13",
+        "ACH_58"
+      ],
+      "action": "看到地图上蓝色喇叭（幸存者求救）加红色箭头（莱斯帮）的事件就出手，终章前尽量凑够 15 人。若已通关：去信徒 DLC 解锁祭坛后在祭坛附近刷绑架事件（那里的随机事件必是有人被抓），或用「从任务开始」回到 Siblings 关卡反复读门口那 3 名莱斯帮。爆头必须是一箭致命才算数。"
+    },
+    {
+      "id": "collectibles",
+      "severity": "info",
+      "name": "收集品 · 通关后集中清理，隔离区计数有坑",
+      "warning": "「记录在案」的全部文件、「非法入侵」的全部隔离区、「履险如夷」的全部安全区、「沙中黄金」的 5 个 GRE 箱子都绑定地图点位，通关后可自由探索慢慢补。注意隔离区进度显示 8 个但实际要完成 10 个，其中两个后加的 DLC 隔离区不计入成就，容易白跑。",
+      "beforeAchievements": [
+        "ACH_19",
+        "ACH_20",
+        "ACH_45",
+        "ACH_53"
+      ],
+      "action": "照收集品点位攻略边推边拿最省事；漏了通关后再清。隔离区按贫民窟 6 个 + 旧城区 4 个的清单核对，别被界面上的 8 骗到。文件类和箱子在跑图时顺手做，GRE 箱子只在隔离区里出现。"
+    },
+    {
+      "id": "parkour-night",
+      "severity": "info",
+      "name": "跑酷挑战 · 直接夜间一遍过",
+      "warning": "「可以跑的男孩」要完成全部跑酷热挑战，「GD 跑酷指引」要在夜间再完成一遍。若白天先做完，夜里还得整组重跑；另外挑战途中用勾爪会立刻判定失败。这是省时技巧，不涉及永久错过。",
+      "beforeAchievements": [
+        "ACH_51",
+        "ACH_52"
+      ],
+      "action": "把两组挑战都放到夜里做，一次通关同时解锁两项。进挑战前把勾爪收起来，先照视频熟悉难度高的路线再跑；失败就重开该挑战，不用管本体进度。"
+    },
+    {
+      "id": "night-chase",
+      "severity": "info",
+      "name": "夜间机制 · 夜魔、追击与灯光陷阱",
+      "warning": "「把嘴张开」「炫目光芒」要杀或致盲夜魔，「舞会之夜」要在 2 级以上的夜幕追击下幸存，「醍醐灌顶」的灯光陷阱只在夜间生效，「自由落体」要求夜间从罪之桥跳进水里。这些都是夜间限定机制，白天做了不算。",
+      "beforeAchievements": [
+        "ACH_27",
+        "ACH_33",
+        "ACH_36",
+        "ACH_37",
+        "ACH_50"
+      ],
+      "action": "攒一个晚上集中处理：夜里先在安全屋待机引夜魔，用紫外线手电或信号弹致盲再砍，顺手把追击等级拉到 2 级以上后躲进安全区；路过罪之桥时跳一次水；灯光陷阱用鞭炮把僵尸引进去再启动。没成功就等下一晚，随时可重试。"
+    },
+    {
+      "id": "bozak-grind",
+      "severity": "info",
+      "name": "波扎克挑战 · 至少进三次，拿弓再刷箭",
+      "warning": "波扎克 5 项成就分属不同条件：通关拿波札克弓、用弓杀 10 只疫魔学电箭、31 分钟内通关学爆炸箭，再加上要联机的「同生共死」。一次通关拿不齐，需要重复进本。这是流程规划与耗时说明，没有错过风险。",
+      "beforeAchievements": [
+        "ACH_54",
+        "ACH_56",
+        "ACH_57"
+      ],
+      "action": "第一遍正常通关拿「搞定波扎克」和波札克弓；第二遍用弓射杀 10 只绿色快速疫魔学电箭；第三遍单人 31 分钟内通关学爆炸箭。弓箭类击杀不用打完整场，但要在同一局内凑够 10 只，跳提示后就能退出。"
+    },
+    {
+      "id": "together-till-end",
+      "severity": "caution",
+      "name": "波扎克 · 同生共死有跳杯 BUG",
+      "warning": "「同生共死」要 2-4 人联机通关波扎克并在最后的互相残杀中活到最后。这个成就有已知的触发 BUG：Host 有时拿不到，丢掉任何一次机会也容易不跳。它可反复重来，不算永久错过，但一次成功通关可能白费。",
+      "beforeAchievements": [
+        "ACH_55"
+      ],
+      "action": "让需要成就的玩家不要当 Host；尽量两人组队并在 28 分钟内完成，每一关都别超时（包括杀绿皮的奖励关），别丢掉任何一条命。没跳就换个身份或重进一局再试，必要时卸下波扎克 DLC 重装。"
+    },
+    {
+      "id": "following-race",
+      "severity": "caution",
+      "name": "信徒 DLC · 比拉尔竞速必须第一名",
+      "warning": "「没那么难，对吧？」要求赢得比拉尔的竞速，必须拿第一，没拿到就得重开挑战。好消息是只需重启该挑战，不用重开整个 DLC，属于可低成本重打的项。",
+      "beforeAchievements": [
+        "ACH_63"
+      ],
+      "action": "主线接到比拉尔的竞速支线后认真跑第一；如果觉得拿不到名次，直接暂停游戏选择重新开始挑战，别硬跑完浪费时间。其他信徒 DLC 成就按剧情推进即可，结局选择任意选项都会跳「决定吧」。"
+    },
+    {
+      "id": "following-exploration",
+      "severity": "info",
+      "name": "信徒 DLC · 载具与阵营的刷子项",
+      "warning": "「我等你很久了」要把无名者阵营升到最终等级，「你知道，那不过是些数字罢了」要驾驶等级 12，「天空恐惧症？」要撞毁 50 个稻草人，「我不喜欢没脑子的东西」要用载具杀 500 只丧尸，「手出汗了？」要用车撞死粉碎者。都是耗时型，没有错过窗口。",
+      "beforeAchievements": [
+        "ACH_61",
+        "ACH_62",
+        "ACH_66",
+        "ACH_67",
+        "ACH_68",
+        "ACH_70"
+      ],
+      "action": "把车升满级并装上电击和火焰伤害，先在开阔农田找稻草人撞，再开车碾丧尸凑 500；粉碎者先用武器打残、最后用车尾刀。无名者等级靠推进故事和做任务，驾驶等级靠开车和撞人一起涨。全部可在通关后的信徒地图继续刷。"
+    },
+    {
+      "id": "hellraid-first-floor",
+      "severity": "caution",
+      "name": "地狱突袭 · 第一层先死三次再拿碎片",
+      "warning": "「万事开头难」要求在找到第一块地狱封印碎片之前，于第一层死亡 3 次。一旦先捡了碎片本轮就不算数，必须重开一轮地狱突袭。重开一轮只要十几分钟，属于可重打。",
+      "beforeAchievements": [
+        "ACH_70"
+      ],
+      "action": "进本第一层先故意死 3 次（跳崖或被怪打死都行），跳成就后再正常找碎片和推进。别一进门就顺手捡碎片。"
+    },
+    {
+      "id": "hellraid-grind",
+      "severity": "info",
+      "name": "地狱突袭 · 地狱等级与三条特殊通关",
+      "warning": "「被巴尔拉黑」要地狱等级 10，「通读」要收齐 10 张笔记，「快如地狱」要 30 分钟内通关，「醒醒！」要噩梦难度通关，「虽亡不死」要剩 1 命且 0 医疗包通关。彼此条件冲突，要分开安排多轮，纯属耗时与规划。",
+      "beforeAchievements": [
+        "ACH_72",
+        "ACH_73",
+        "ACH_76",
+        "ACH_78"
+      ],
+      "action": "先一路刷到地狱等级 10，领赏金任务杀 666 个敌人拿无限弹药散弹枪， nightmare 通关会轻松很多。10 张笔记照点位攻略收。速通一轮照 15 分钟路线跑，30 分钟内绰绰有余。最后做 1 命 0 药：进门前把治疗药水全丢掉，靠火盆或罐子自残把命数压到 1 再收尾。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 本体主线（一周目）",
+      "goal": "按顺序推完 9 段主线剧情成就，路上顺手做首次制作、首次击杀，并在终章前尽量救满莱斯帮手里的幸存者。任何难度通关即可，剧情成就不会错过。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 本体自由探索补漏",
+      "goal": "通关后开放自由探索，集中清理收集品、隔离区、安全区、跑酷挑战、等级与刷数成就，安排一晚处理夜魔和追击，并约队友做 4 项联机成就。莱斯帮相关成就优先在这里补完。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 波扎克挑战 DLC",
+      "goal": "至少进三次：通关拿波札克弓、用弓杀 10 只疫魔学电箭、31 分钟内通关学爆炸箭。另约 2-4 人做「同生共死」，注意避开跳杯 BUG。弓箭爆头莱斯帮也可趁有弓时完成。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 信徒 DLC",
+      "goal": "推进剧情拿流程成就，结局选项任意都会跳「决定吧」。比拉尔竞速要拿第一，输了重开挑战。载具击杀、稻草人、无名者与驾驶等级在开放地图里慢慢刷。"
+    },
+    {
+      "id": 5,
+      "name": "阶段五 · 地狱突袭 DLC",
+      "goal": "开局第一层先死 3 次再拿碎片，随后按清单收 10 张笔记、把碎片插进竞技场、踢敌人进岩浆、刷骷髅坠落击杀。单独安排速通、噩梦和 1 命 0 药三轮，并把地狱等级刷到 10。"
+    }
+  ],
   "achievements": [
     {
       "id": "ACH_1",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "吊车飞行：开场剧情从吊车上跳下时自动解锁，流程必得。"
     },
     {
       "id": "ACH_2",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "我左还是你左？：主线中与赖斯碰面时自动解锁，流程必得。"
     },
     {
       "id": "ACH_3",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "逃出生天：主线「手足」任务里从竞技场逃出时解锁，流程必得。"
     },
     {
       "id": "ACH_4",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "观光游览：主线推进到抵达旧城区时解锁，流程必得。"
     },
     {
       "id": "ACH_5",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "扮鬼脸：主线炸掉广播塔、向外界证明还活着时解锁，流程必得。"
     },
     {
       "id": "ACH_6",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "对症下药：主线解决掉塔希尔时解锁，流程必得。"
     },
     {
       "id": "ACH_7",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "现在你可以进来了：主线后段找到卡姆登时解锁，流程必得。"
     },
     {
       "id": "ACH_8",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "头晕目眩：主线中启动扩音器时解锁，流程必得。"
     },
     {
       "id": "ACH_9",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "苦乐参半：完成本体主线即解锁。任何难度通关都算，通关后仍可自由探索。"
     },
     {
       "id": "ACH_10",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "完整故事：完成本体所有支线任务。支线在地图上显示为感叹号，通关后仍可继续做，照清单清完即可。"
     },
     {
       "id": "ACH_11",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "灾后重建：累计获得 15 个补给包。多刷隔离区，并留意地图上随机出现的蓝色空投标记，跑图时顺手捡。"
     },
     {
       "id": "ACH_12",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "同舟共济：从丧尸手里救出 15 名幸存者。看到地图上的幸存者求救事件就过去清掉丧尸并按互动键救人，累计计数。"
     },
     {
       "id": "ACH_13",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "missable",
+      "note": "狼子野心：从莱斯帮手里救出 15 名幸存者。蓝色喇叭加红色箭头就是目标事件，终章前尽量做完；通关后莱斯帮变少，可去信徒 DLC 的祭坛事件里补。详见下方决策点。",
+      "warning": true,
+      "checkpoint": "rais-men"
     },
     {
       "id": "ACH_14",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "逃亡者狩猎：抓住 5 只逃亡者。这是夜里乱窜的荧光僵尸，夜间出门多留意，追上后按互动键制服，累计 5 只。"
     },
     {
       "id": "ACH_15",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "collectible",
+      "note": "能跑能打：完成 15 项敏捷或力量挑战。挑战在地图上是三个星形的标记，贫民窟和旧城区都有，白天夜里做都算，照点位跑完 15 项。"
     },
     {
       "id": "ACH_16",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "online",
+      "note": "幸运 7 号：赢得 7 场合作对抗赛。必须赢，连输只计入参与数不算胜场。约固定队友集中刷，详见下方决策点。",
+      "warning": true,
+      "checkpoint": "coop-planning"
     },
     {
       "id": "ACH_17",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "online",
+      "note": "哈兰竞技：参与 10 场合作对抗赛，输赢都算。和上面的胜场成就一起刷，先凑参与数再冲胜场，省时间。",
+      "warning": true,
+      "checkpoint": "coop-planning"
     },
     {
       "id": "ACH_18",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "grind",
+      "note": "贸易公司：累计卖出价值 10000 美元的装备和物品。打怪掉落的武器全拿去卖，后期装备单价高，刷起来很快。"
     },
     {
       "id": "ACH_19",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "collectible",
+      "note": "非法入侵：完成全部隔离区。进度显示 8 个但实际要完成 10 个，界面数字骗人；贫民窟 6 个加旧城区 4 个，后加的两个 DLC 隔离区不计入。详见下方决策点。",
+      "warning": true,
+      "checkpoint": "collectibles"
     },
     {
       "id": "ACH_20",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "collectible",
+      "note": "履险如夷：占领所有安全区。看到地图上未点亮的安全区就过去清掉周围丧尸、合上电闸解锁，跑图时顺手做。"
     },
     {
       "id": "ACH_21",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "grind",
+      "note": "长跑冠军：移动或冲刺累计 42195 米（一个全程马拉松的距离）。全程少传送、多跑动自然解锁，差一点就在两片区之间来回跑。"
     },
     {
       "id": "ACH_22",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "grind",
+      "note": "珠穆朗玛：在不同物体上累计攀爬 8848 米。多走屋顶、反复爬墙即可，勾爪不计入攀爬距离。平时跑酷时顺手累积。"
     },
     {
       "id": "ACH_23",
-      "phase": 0,
+      "phase": 1,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "非要这样吗？：完成首次感染者击杀。开局第一只丧尸就能解锁，流程必得。"
     },
     {
       "id": "ACH_24",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "不如跳舞：用电击陷阱同时电到 5 个敌人。找电线杆旁有开关的位置，先扔鞭炮把僵尸引到积水处，凑够 5 只再开电。"
     },
     {
       "id": "ACH_25",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "触不可及：连续击杀 20 个敌人且不受伤。用弓枪远程或隐身状态打最稳；一旦受伤就中断，找落单的怪堆重试，不必连续通关。"
     },
     {
       "id": "ACH_26",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "grind",
+      "note": "哈兰传统：把 100 个敌人踢下房顶或悬崖。贫民窟大桥和旧城区屋顶怪多，先用伪装靠近再踢；掉进水里或没拿到经验不算，要确保摔死。"
     },
     {
       "id": "ACH_27",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "把嘴张开：杀死 1 只夜魔。夜魔只在夜里出现，先备好高伤武器，用紫外线手电或信号弹致盲后猛攻，挑普通夜魔下手更容易。"
     },
     {
       "id": "ACH_28",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "保持安静：让一只尖叫者安静下来。主线后期会遇到，靠近按互动键勒住即可；错过了就夜里在屋顶再找一只。"
     },
     {
       "id": "ACH_29",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "烧烤：把一只燃烧中的丧尸钉在尖刺上。找有钉刺的位置，先扔鞭炮引怪、再丢燃烧瓶点燃，趁它没烧死前踹到尖刺上；部分路灯下就有钉刺。"
     },
     {
       "id": "ACH_30",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "grind",
+      "note": "你追我赶：用投掷类武器击杀 50 个敌人。前期有了飞刀就能开始刷，近距离瞄准普通僵尸的头一刀一个；莱斯帮会格挡飞刀，别打他们。"
     },
     {
       "id": "ACH_31",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "grind",
+      "note": "哈兰射击队：用射击类武器击杀 50 个敌人。弓和枪都算，做「触不可及」时顺手就能完成大半，剩下的用弓补。"
     },
     {
       "id": "ACH_32",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "电气时代！：用电击陷阱捕捉 25 个敌人。是「不如跳舞」的累计版，多找几处电击陷阱反复引怪触发，累积到 25 个即可。"
     },
     {
       "id": "ACH_33",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "炫目光芒：用照明弹或手电致盲 25 只夜魔。夜里故意引夜魔追，近距离用手电照脸或扔信号弹，累计 25 次；蓝甲夜魔较硬，优先挑普通夜魔。"
     },
     {
       "id": "ACH_34",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "grind",
+      "note": "鹰击长空：用震地重击或下落攻击消灭 25 个敌人。点出对应技能后，从高处跳下砸向僵尸，或跳到敌人头顶按重击，屋顶区域刷得最快。"
     },
     {
       "id": "ACH_35",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "grind",
+      "note": "柔道大师：用抓技扔出 50 个敌人。面对敌人时按移动键加抓技键发动，把敌人摔出去，累计 50 次；跑图时顺手做。"
     },
     {
       "id": "ACH_36",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "舞会之夜：在 2 级以上的夜幕追击下幸存。夜里故意引夜魔追，等追击等级升到 2 以上再躲进安全区，读条完成即解锁。详见下方决策点。",
+      "warning": true,
+      "checkpoint": "night-chase"
     },
     {
       "id": "ACH_37",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "醍醐灌顶：在灯光陷阱里致盲 25 个敌人。灯光陷阱只在夜间生效，先用鞭炮把僵尸引到陷阱范围再启动，累计 25 次。"
     },
     {
       "id": "ACH_38",
-      "phase": 0,
+      "phase": 1,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "工匠学徒：完成首次物品制作。开局随便做一个锁匠工具或任意道具就会解锁，流程必得。"
     },
     {
       "id": "ACH_39",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "grind",
+      "note": "工匠大师：使用图纸至少 100 次。最省事的是在安全屋用图纸批量制作锁匠工具，任何图纸都计数，做满 100 次即可。"
     },
     {
       "id": "ACH_40",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "芝麻开门：完成 10 次成功开锁。地图上的上锁箱子和门见到就开，累计 10 次成功即可，跑图时自然解锁。"
     },
     {
       "id": "ACH_41",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "grind",
+      "note": "名人凯尔：幸存者等级达到 12。做支线、救人、交补给、熬过夜晚都能涨，正常玩到通关前后就能达成。"
     },
     {
       "id": "ACH_42",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "grind",
+      "note": "哈兰传奇：幸存者等级达到 18。比 12 级肝不少，多刷空投补给、支线和挑战；到信徒 DLC 里做任务升级更快。"
     },
     {
       "id": "ACH_43",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "grind",
+      "note": "身轻如燕：敏捷熟练度达到 10 级。多跑酷、跳屋顶、做敏捷挑战自然增长，平时赶路别传送就能攒出来。"
     },
     {
       "id": "ACH_44",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "grind",
+      "note": "身强体壮：力量熟练度达到 10 级。多用近战击杀和把敌人踢下楼就能涨，和「哈兰传统」一起刷效率最高。"
     },
     {
       "id": "ACH_45",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "collectible",
+      "note": "记录在案：找齐所有文本文件收集品。通关后可自由探索慢慢找，照点位攻略逐个核对，部分藏在隔离区内部。详见下方决策点。",
+      "warning": true,
+      "checkpoint": "collectibles"
     },
     {
       "id": "ACH_46",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "online",
+      "note": "坚实后盾：在组队模式中完成 1 个任务。让队友带一局即可，主线或支线任务都算，和「多元之爱」一起规划队友。"
     },
     {
       "id": "ACH_47",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "online",
+      "note": "多元之爱：与相同的 3 名队友在同一局组队模式里完成 5 个任务。全成就里组队条件最苛刻的一项，固定 3 人反复刷同一个可重复任务最快。详见下方决策点。",
+      "warning": true,
+      "checkpoint": "coop-planning"
     },
     {
       "id": "ACH_48",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "意大利水管工：用扳手以跳起接下落攻击的方式杀死一名敌人。前期先留一把满耐久扳手进仓库，学会 Vault 和 Drop Attack 后，拿扳手跳到僵尸头顶按 Walt 键接下落攻击即可。",
+      "warning": true
     },
     {
       "id": "ACH_49",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "加百利之剑：给一把剑或克帕什弯刀附火焰效果。这两种武器后期能买到，拿到火焰属性图纸后制作并附到对应武器上即可。"
     },
     {
       "id": "ACH_50",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "自由落体：夜间从罪之桥（贫民窟）跳进水里。等天黑后到桥上直接往下跳，可与夜魔、追击成就安排在同一晚。详见下方决策点。",
+      "warning": true,
+      "checkpoint": "night-chase"
     },
     {
       "id": "ACH_51",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "collectible",
+      "note": "可以跑的男孩：完成全部跑酷热挑战（贫民窟和旧城区各 5 项）。进挑战前把勾爪收起来，否则立刻失败；建议直接夜间做，见下方决策点。",
+      "warning": true,
+      "checkpoint": "parkour-night"
     },
     {
       "id": "ACH_52",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "collectible",
+      "note": "GD 跑酷指引：在夜间完成全部跑酷热挑战。和上一项一起做，夜里通关一遍就能同时解锁两项，不用白天夜里各跑一次。",
+      "warning": true,
+      "checkpoint": "parkour-night"
     },
     {
       "id": "ACH_53",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "collectible",
+      "note": "沙中黄金：在隔离区里开启 5 个 GRE 箱子。GRE 箱子只在隔离区内部出现，清隔离区时顺手开，累计 5 个即可。",
+      "warning": true,
+      "checkpoint": "collectibles"
     },
     {
       "id": "ACH_54",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 3,
+      "category": "dlc",
+      "note": "搞定波扎克：完成波扎克挑战 20 波。通关后会拿到波札克弓，是后面几项箭类成就的前提，先打这一遍。"
     },
     {
       "id": "ACH_55",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 3,
+      "category": "dlc",
+      "note": "同生共死：成为最后活着的人。需 2-4 人联机通关波扎克，并在最后的自相残杀中获胜。有跳杯 BUG，需要成就的人别当 Host、别丢任何一条命。详见下方决策点。",
+      "warning": true,
+      "checkpoint": "together-till-end"
     },
     {
       "id": "ACH_56",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 3,
+      "category": "dlc",
+      "note": "电流轻语：学会打造电击箭。拿到波札克弓后，在同一局波扎克挑战中用弓击杀 10 只绿色快速疫魔，跳提示即解锁，不用打完整场。",
+      "warning": true,
+      "checkpoint": "bozak-grind"
     },
     {
       "id": "ACH_57",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 3,
+      "category": "dlc",
+      "note": "爆炸的玩意儿：学会打造爆炸箭。单人模式在 31 分钟内完成波扎克挑战即可解锁，照速通路线跑并不难。",
+      "warning": true,
+      "checkpoint": "bozak-grind"
     },
     {
       "id": "ACH_58",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 3,
+      "category": "dlc",
+      "note": "罗宾汉学说：用弓箭爆头击杀 10 名莱斯帮成员。必须是爆头且这一箭就是致命一击，打中头但最后被别的攻击杀死不算；拿到波札克弓后会简单很多，通关后莱斯帮变少可去信徒 DLC 祭坛事件里刷。详见下方决策点。",
+      "warning": true,
+      "checkpoint": "rais-men"
     },
     {
       "id": "ACH_59",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 4,
+      "category": "dlc",
+      "note": "怕湿吗？：闯入郊外。开始信徒 DLC 剧情、从悬崖跳下进入乡野时自动解锁，流程必得。"
     },
     {
       "id": "ACH_60",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 4,
+      "category": "dlc",
+      "note": "你喜欢他，不是吗？：会会老朋友。推进信徒 DLC 主线到灯塔任务、与老朋友重逢时解锁，流程必得。"
     },
     {
       "id": "ACH_61",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 4,
+      "category": "dlc",
+      "note": "我等你很久了：成为一名无名人士。把无名者阵营等级通过故事和任务刷到最终一级即可，通关后仍可继续做阵营任务。",
+      "warning": true,
+      "checkpoint": "following-exploration"
     },
     {
       "id": "ACH_62",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 4,
+      "category": "dlc",
+      "note": "手出汗了？：用车杀死一名粉碎者。先把车升满并装电击和火焰伤害，用武器把扔石头的粉碎者打残，最后开车撞击收尾。详见下方决策点。",
+      "warning": true,
+      "checkpoint": "following-exploration"
     },
     {
       "id": "ACH_63",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 4,
+      "category": "dlc",
+      "note": "没那么难，对吧？：赢得比拉尔的竞速，必须拿第一。没拿到就暂停选择重启挑战，不用重开整个 DLC。详见下方决策点。",
+      "warning": true,
+      "checkpoint": "following-race"
     },
     {
       "id": "ACH_64",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 4,
+      "category": "dlc",
+      "note": "如果你捡起了另一个呢？：在信徒 DLC 结局做出选择即可，任意选项都会跳成就，不存在必须选某一个的互斥问题。"
     },
     {
       "id": "ACH_65",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 4,
+      "category": "dlc",
+      "note": "我能感觉到你的存在：见证信徒的聚会。推进信徒 DLC 主线到第一次集会剧情时自动解锁，流程必得。"
     },
     {
       "id": "ACH_66",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 4,
+      "category": "dlc",
+      "note": "你知道，那不过是些数字罢了，是吧？：达成驾驶等级 12。开车多跑、撞人和撞丧尸都会涨经验，和载具击杀成就一起刷。",
+      "warning": true,
+      "checkpoint": "following-exploration"
     },
     {
       "id": "ACH_67",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 4,
+      "category": "dlc",
+      "note": "天空恐惧症？有意思……：摧毁 50 个稻草人。到乡野的开阔农田里找稻草人，开车撞或用武器打都算，累计 50 个。",
+      "warning": true,
+      "checkpoint": "following-exploration"
     },
     {
       "id": "ACH_68",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 4,
+      "category": "dlc",
+      "note": "我不喜欢没脑子的东西：用载具杀死 500 个丧尸。把车升满后开着到处碾，跑图时顺手累积，500 个数量大但不是难事。",
+      "warning": true,
+      "checkpoint": "following-exploration"
     },
     {
       "id": "ACH_70",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 5,
+      "category": "dlc",
+      "note": "万事开头难：在拿到第一块地狱封印碎片之前，于第一层死亡 3 次。先死够再捡碎片，否则要重开一轮地狱突袭。详见下方决策点。",
+      "warning": true,
+      "checkpoint": "hellraid-first-floor"
     },
     {
       "id": "ACH_71",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 5,
+      "category": "dlc",
+      "note": "丢根骨头给我：用坠落伤害击杀 50 个骷髅兵。地狱突袭深层有很多深渊，用抓钩把骷髅兵拽下去摔死，累计 50 个。"
     },
     {
       "id": "ACH_72",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 5,
+      "category": "dlc",
+      "note": "虽亡不死：在剩 1 条命、0 个医疗包的状态下完成地狱突袭。进门前把治疗药水全丢掉，靠火盆或罐子自残把命数压到 1 再收尾，详情见下方决策点。",
+      "warning": true,
+      "checkpoint": "hellraid-grind"
     },
     {
       "id": "ACH_73",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 5,
+      "category": "dlc",
+      "note": "被巴尔拉黑：达到地狱突袭等级 10。反复刷地狱突袭升等级，到 10 级后还能领赏金任务杀 666 个敌人拿无限弹药散弹枪。",
+      "warning": true,
+      "checkpoint": "hellraid-grind"
     },
     {
       "id": "ACH_74",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 5,
+      "category": "dlc",
+      "note": "地狱封印就是把钥匙：把地狱封印碎片插进竞技场。推进到地狱突袭最终层、集齐碎片后插进竞技场即解锁，流程必得。"
     },
     {
       "id": "ACH_75",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 5,
+      "category": "dlc",
+      "note": "该报税了：一次打穿地宫获得超过 3000 枚钱币。边走边摸尸体和搜刮箱子，进最后一道门前有一堆箱子能再补约 1000，注意自己计数。"
     },
     {
       "id": "ACH_76",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 5,
+      "category": "dlc",
+      "note": "醒醒！：完成噩梦难度的地狱突袭。先刷到地狱等级 10、拿无限弹药散弹枪并囤好药水和武器，再打噩梦难度会轻松很多。详情见下方决策点。",
+      "warning": true,
+      "checkpoint": "hellraid-grind"
     },
     {
       "id": "ACH_77",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 5,
+      "category": "dlc",
+      "note": "通读：收集全部 10 个笔记。地狱突袭各层里找齐 10 张笔记，照点位攻略逐个收集即可，不用通关也能慢慢找。"
     },
     {
       "id": "ACH_78",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 5,
+      "category": "dlc",
+      "note": "快如地狱：在 30 分钟内完成地狱突袭。照社区约 15 分钟的速通路线跑，不必完美，留够余量就能在 30 分钟内通关。详情见下方决策点。",
+      "warning": true,
+      "checkpoint": "hellraid-grind"
     },
     {
       "id": "ACH_79",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 5,
+      "category": "dlc",
+      "note": "进入熔岩：把敌人踢进熔岩。深入地狱突袭后每层底部会出现岩浆，把敌人踢进去即可，遇到就顺手做一次。"
     }
   ]
 }

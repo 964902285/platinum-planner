@@ -1,0 +1,247 @@
+[
+  {
+    "id": "eTrophy_ID_Chapter1Clear",
+    "name": "HIT AND RUN",
+    "desc": "Clear \"HIT AND RUN.\""
+  },
+  {
+    "id": "eTrophy_ID_Chapter2Clear",
+    "name": "YEARN FOR REFUGE",
+    "desc": "Clear \"YEARN FOR REFUGE.\""
+  },
+  {
+    "id": "eTrophy_ID_Chapter3Clear",
+    "name": "BAD GROUND",
+    "desc": "Clear \"BAD GROUND.\""
+  },
+  {
+    "id": "eTrophy_ID_Chapter4Clear",
+    "name": "REFUSE AND RESIST",
+    "desc": "Clear \"REFUSE AND RESIST.\""
+  },
+  {
+    "id": "eTrophy_ID_Chapter5Clear",
+    "name": "INTELLIGENT ARTIFICE",
+    "desc": "Clear \"INTELLIGENT ARTIFICE.\""
+  },
+  {
+    "id": "eTrophy_ID_Chapter6Clear",
+    "name": "DENYING DESTINY",
+    "desc": "Clear \"DENYING DESTINY.\""
+  },
+  {
+    "id": "eTrophy_ID_MinigameSwimClear",
+    "name": "Seek and Destroy",
+    "desc": "Clear the swimming stage."
+  },
+  {
+    "id": "eTrophy_ID_MinigameSliderClear",
+    "name": "Water Slider",
+    "desc": "Clear the giant slide."
+  },
+  {
+    "id": "eTrophy_ID_MinigameBikeChaseClear",
+    "name": "Aquatic Chase",
+    "desc": "Clear the jet ski chase."
+  },
+  {
+    "id": "eTrophy_ID_MinigameTruckChaseClear",
+    "name": "Runaway Truck",
+    "desc": "Clear the truck chase."
+  },
+  {
+    "id": "eTrophy_ID_AllMember",
+    "name": "All Members",
+    "desc": "Add each teammate to the party at least once."
+  },
+  {
+    "id": "eTrophy_ID_SecretTime",
+    "name": "A Private Moment",
+    "desc": "See the love scene with Faye."
+  },
+  {
+    "id": "eTrophy_ID_RescueBBO",
+    "name": "Big Bo Rescue",
+    "desc": "Save Big Bo from the Cerberus."
+  },
+  {
+    "id": "eTrophy_ID_Comrade",
+    "name": "Comrades in Arms",
+    "desc": "Earn Big Bo's loyalty in \"DENYING DESTINY.\""
+  },
+  {
+    "id": "eTrophy_ID_Jumper",
+    "name": "Jumper",
+    "desc": "Get onto the Grand Lancer's head."
+  },
+  {
+    "id": "eTrophy_ID_SpiderKiller",
+    "name": "Spider Killer",
+    "desc": "Destroy all of the Spider's legs."
+  },
+  {
+    "id": "eTrophy_ID_Hacker",
+    "name": "Hacker",
+    "desc": "Destroy all enemies with the mobile gun battery."
+  },
+  {
+    "id": "eTrophy_ID_Jackpot",
+    "name": "Jackpot",
+    "desc": "Hit the jackpot on a vending machine."
+  },
+  {
+    "id": "eTrophy_ID_DropshipKiller",
+    "name": "Transport Takedown",
+    "desc": "Destroy the Iron Whale's four engines."
+  },
+  {
+    "id": "eTrophy_ID_SmashMaster",
+    "name": "Smash Master",
+    "desc": "Get 50 smash bonuses in Campaign."
+  },
+  {
+    "id": "eTrophy_ID_MultiKillMaster",
+    "name": "Multi-Kill Master",
+    "desc": "Get 50 multi-kill bonuses in Campaign."
+  },
+  {
+    "id": "eTrophy_ID_HeadshotMaster",
+    "name": "Headshot Master",
+    "desc": "Get 50 headshot bonuses in Campaign."
+  },
+  {
+    "id": "eTrophy_ID_OneshotMaster",
+    "name": "One-Shot Master",
+    "desc": "Get 50 one-shot bonuses in Campaign."
+  },
+  {
+    "id": "eTrophy_ID_Medic",
+    "name": "Lifesaver",
+    "desc": "Use first-aid kits to revive teammates 10 times."
+  },
+  {
+    "id": "eTrophy_ID_Friendship",
+    "name": "A Friend Indeed",
+    "desc": "Purchase nanomachines for a teammate."
+  },
+  {
+    "id": "eTrophy_ID_AllVendor",
+    "name": "Shop Master",
+    "desc": "Access all shopping terminals."
+  },
+  {
+    "id": "eTrophy_ID_Waster",
+    "name": "Spendthrift",
+    "desc": "Spend 10,000 credits at vending machines."
+  },
+  {
+    "id": "eTrophy_ID_AssaultShooterKiller",
+    "name": "Assault Shooter Killer",
+    "desc": "Destroy 100 Assault Shooters in Campaign."
+  },
+  {
+    "id": "eTrophy_ID_Tactician",
+    "name": "Tactician",
+    "desc": "Get enemies to kill each other 50 times."
+  },
+  {
+    "id": "eTrophy_ID_Remodeling",
+    "name": "Weapon Crafter",
+    "desc": "Upgrade a weapon."
+  },
+  {
+    "id": "eTrophy_ID_RemodelingMania",
+    "name": "Craftsman",
+    "desc": "Fully upgrade one weapon category."
+  },
+  {
+    "id": "eTrophy_ID_TrustMax_BigBo",
+    "name": "Big Bo: Max Trust",
+    "desc": "Earn maximum trust with Big Bo."
+  },
+  {
+    "id": "eTrophy_ID_TrustMax_Faye",
+    "name": "Faye: Max Trust",
+    "desc": "Earn maximum trust with Faye."
+  },
+  {
+    "id": "eTrophy_ID_TrustMax_Charlie",
+    "name": "Charlie: Max Trust",
+    "desc": "Earn maximum trust with Charlie."
+  },
+  {
+    "id": "eTrophy_ID_TrustMax_Rachel",
+    "name": "Rachael: Max Trust",
+    "desc": "Earn maximum trust with Rachael."
+  },
+  {
+    "id": "eTrophy_ID_TrustMax_Cain",
+    "name": "Cain: Max Trust",
+    "desc": "Earn maximum trust with Cain."
+  },
+  {
+    "id": "eTrophy_ID_TrustMax_Shindo",
+    "name": "Shindo: Max Trust",
+    "desc": "Earn maximum trust with Shindo."
+  },
+  {
+    "id": "eTrophy_ID_DataCollector",
+    "name": "Data Collector",
+    "desc": "Collect 20 SECURITY-COM in Campaign."
+  },
+  {
+    "id": "eTrophy_ID_AllData",
+    "name": "Data Retrieval Complete",
+    "desc": "Collect all SECURITY-COM in Campaign."
+  },
+  {
+    "id": "eTrophy_ID_AllSkill",
+    "name": "Skill Master",
+    "desc": "Get all nanomachines within 1 playthrough in Campaign."
+  },
+  {
+    "id": "eTrophy_ID_HardClear",
+    "name": "Rust Crew",
+    "desc": "Clear all chapters on SURVIVOR Mode."
+  },
+  {
+    "id": "eTrophy_ID_VeryHardClear",
+    "name": "Survivor",
+    "desc": "Clear all chapters on NO MERCY Mode."
+  },
+  {
+    "id": "eTrophy_ID_Netgame_FirstVictory",
+    "name": "First Victory",
+    "desc": "Win an online vs. match with any rule set."
+  },
+  {
+    "id": "eTrophy_ID_Netgame_CoopStageClear",
+    "name": "Still Alive",
+    "desc": "Clear a stage in INVASION mode."
+  },
+  {
+    "id": "eTrophy_ID_Netgame_CoopAllStageClear",
+    "name": "Resistance Hero",
+    "desc": "Clear all stages in INVASION mode."
+  },
+  {
+    "id": "eTrophy_ID_Netgame_AllModeVictory",
+    "name": "Battlemaster",
+    "desc": "Win an Online vs. match with all rule sets."
+  },
+  {
+    "id": "eTrophy_ID_Netgame_Veteran",
+    "name": "Veteran Soldier",
+    "desc": "Reach level 50 Online."
+  },
+  {
+    "id": "eTrophy_ID_Netgame_AllChallengeClear",
+    "name": "Challenge Master",
+    "desc": "Clear all Online mode challenges."
+  },
+  {
+    "id": "eTrophy_ID_MinigameVanChaseClear",
+    "name": "Fugitive",
+    "desc": "Clear the car chase."
+  }
+]

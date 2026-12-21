@@ -1,0 +1,534 @@
+{
+  "appid": "238010",
+  "name": "Deus Ex: Human Revolution - Director's Cut",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "40-65（首遍全收集 25-30 + 二遍无警报速通 12-18，含大量读档重试）",
+    "difficulty": 8,
+    "hasNewGamePlus": true,
+    "freeExplorationAfterEnding": false,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=753514227",
+    "updatedAt": "2026-12-18",
+    "summary": "本作 59 项成就里真正难缠的是几条贯穿全程的「大条件」：最高难度 Give Me Deus Ex 且从不改难度（Legend）、全程不杀人（Pacifist）、全程无警报（Foxiest）、读齐 29 本经验书（Doctorate）以及体验四种结局（Deus Ex Machina）。这些条件从创建角色那一刻就开始算，事后补不回来，因此稳妥做法是走两遍：第一遍锁最高难度、走不杀路线，边推主线边做全支线、说服挑战、29 本书和一次性区域的收集，终局存档切四结局；第二遍只走主线、不收集，专门拿偶尔会不弹出的无警报成就。最关键的三件事：创建新游戏就选对难度（选错整周目作废）、每次制服后检查尸体是「zzz」不是骷髅（误杀立刻读档）、进 Panchaea 前先找 Taggart 与 Sarif 各对话两次（否则四结局凑不齐）。另外 Omega Ranch 与 Panchaea 只能进一次，Missing Link 章节的 Factory Zero 要求不用强化不用武器，都建议进之前先手动存档。导演剪辑版已内置 Missing Link 的 10 项成就，无需另买 DLC。"
+  },
+  "checkpoints": [
+    {
+      "id": "legend-difficulty",
+      "severity": "critical",
+      "name": "开坑决策 · 最高难度一旦选错整周目作废",
+      "warning": "「Legend」要求以最难的设置 Give Me Deus Ex 通关且全程从不更改难度。难度只在创建新游戏时可选，中途改过一次就永久作废——用低难度开局等于这一周目彻底拿不到它，只能重开。",
+      "beforeAchievements": [
+        "LEGEND"
+      ],
+      "action": "创建新游戏时直接选 Give Me Deus Ex，整个周目都别碰难度设置。把这一遍当主周目，顺带推进不杀通关、无警报通关和全收集，省得再跑第三遍。"
+    },
+    {
+      "id": "pacifist-no-kill",
+      "severity": "caution",
+      "name": "全程不杀 · 从序章就开始算",
+      "warning": "「Pacifist」从序章尚未改造时就算起，任何一次击杀都会让它作废，而且游戏不会立刻提示。导演剪辑版里 Pieter Burke 被算作普通敌人，杀死他同样破坏成就。",
+      "beforeAchievements": [
+        "PACIFIST",
+        "KEVORKIAN_COMPLEX",
+        "TAKEDOWN_BURKE"
+      ],
+      "action": "用麻醉枪或徒手非致命制服，每次放倒后查看尸体图标是「zzz」还是骷髅，是骷髅就立刻读档重来。多存手动档、至少两个轮换。答应垂死之人最后请求那次不算击杀。"
+    },
+    {
+      "id": "foxiest-no-alarm",
+      "severity": "caution",
+      "name": "全程无警报 · 单独留一遍干净主线",
+      "warning": "「Foxiest of the Hounds」要求全程不触发警报，破解失败或被摄像头发现都可能引来警报，剧情与 BOSS 的强制警报不算。有玩家反馈此成就偶尔不弹出，读档也不一定能补救。",
+      "beforeAchievements": [
+        "FOXIEST_OF_THE_HOUND"
+      ],
+      "action": "这一遍只走主线、少碰支线，多利用通风管与掩体绕开守卫，破解前存档、失败就读档。若通关后没弹出，重开一个只走主线的干净周目专拿它，别把收集塞进同一遍。"
+    },
+    {
+      "id": "all-endings",
+      "severity": "caution",
+      "name": "四结局 · 终局存档后读档切换",
+      "warning": "「Deus Ex Machina」要体验全部四种结局，一次通关只能选一个。萨里夫与塔格特两种结局要先在 Panchaea 找到这两人各对话两次才会解锁，漏了就凑不齐。",
+      "beforeAchievements": [
+        "DEUS_EX_MACHINA",
+        "THE_FINAL_COUNTDOWN"
+      ],
+      "action": "进 Panchaea 后先找 David Sarif（负四层）和 William Taggart（环形区二层）各对话两次，再到最终选择处手动存档；四个选项各选一次，每次读档回到选择点，不必打四次最终 BOSS。"
+    },
+    {
+      "id": "missable-collectibles",
+      "severity": "caution",
+      "name": "一次性收集 · 29 本书与序章隐藏物",
+      "warning": "Omega Ranch 与 Panchaea 都只能进一次，里面的经验书读漏了本周目就补不回；「Doctorate」要求同一周目读满 29 本，Missing Link 的橙色书不计入。序章 Megan 办公室的六样隐藏物、机库密电同样是离开就没机会。",
+      "beforeAchievements": [
+        "DOCTORATE",
+        "OLD_SCHOOL",
+        "HANGAR18"
+      ],
+      "action": "进 Omega Ranch、Panchaea 之前先照清单把里面的书全部读完；序章开场先点遍 Megan 办公室六样物品再跟她走；坐火箭去 Panchaea 前在机库挪箱子进墙洞读密电。拿不准就先存档再试。"
+    },
+    {
+      "id": "factory-zero",
+      "severity": "caution",
+      "name": "Missing Link · 无强化无武器通关",
+      "warning": "「Factory Zero」要求整个 Missing Link 章节不用 Praxis 点、不开枪、不扔爆炸物或地雷。武器收起时按开火键也算使用，键盘默认左键既破解又开火，极容易误触作废。",
+      "beforeAchievements": [
+        "FACTORY_ZERO",
+        "REVISIT_MY_POD"
+      ],
+      "action": "进 Missing Link 前手动存档，把开火键改到不常用键位；这一段只徒手制服、不分配点数、不扔任何爆炸物，连收起武器时都别按开火。做完读档回到进章节前，再用正常强化玩法把这段其他成就补齐。"
+    },
+    {
+      "id": "burke-takedown",
+      "severity": "caution",
+      "name": "Burke · 只能制服不能杀",
+      "warning": "「Apex Predator」要在不被发现的情况下制服 Burke；导演剪辑版里杀死他会让不杀通关一起作废，属于双输。",
+      "beforeAchievements": [
+        "TAKEDOWN_BURKE"
+      ],
+      "action": "先从潜行路线绕到他办公室上方，从屋顶破口落到他背后直接徒手制服；失手被发现或误杀就读档重来。"
+    },
+    {
+      "id": "dialogue-challenges",
+      "severity": "info",
+      "name": "说服挑战 · 存档重试即可",
+      "warning": "多项对话挑战成就靠点数判定，第一轮选项固定、之后随机，一次没过不代表拿不到。",
+      "beforeAchievements": [
+        "UNFORSEEN_CONSEQUENCE",
+        "THE_DESK_JOB",
+        "YES_BOSS",
+        "DARKER_SHADES",
+        "THE_THROWDOWN",
+        "THE_LAST_STRAW",
+        "THE_FINAL_COUNTDOWN",
+        "LADIES_MAN"
+      ],
+      "action": "每个关键对话前先手动存档，选错就读档换选项重试；「Ladies Man」需要先在社交强化投入 2 点，拿完成就读档把点数省回来。"
+    },
+    {
+      "id": "stat-grinds",
+      "severity": "info",
+      "name": "计数成就 · 必须在同一周目内刷满",
+      "warning": "50 次制服、50 次破解、击晕 100 敌人都要求在同一周目累计，拆到两个周目不合并计算。",
+      "beforeAchievements": [
+        "OPPORTUNIST",
+        "HAX0R1",
+        "CONSCIOUSNESS_IS_OVERRATED"
+      ],
+      "action": "刻意留在一个主周目推进：全程优先制服、把看到的终端摄像头都黑一遍、能用麻醉就别用致命，一周目下来自然接近满额；差一点就在安全区域来回刷守卫与终端补齐。"
+    },
+    {
+      "id": "two-playthroughs",
+      "severity": "info",
+      "name": "路线规划 · 稳妥走两遍",
+      "warning": "把最高难度、不杀、无警报、全收集、四结局全塞进同一遍几乎无法兼顾；社区普遍建议分成两遍，比反复读档更省时间。",
+      "beforeAchievements": [
+        "LEGEND",
+        "FOXIEST_OF_THE_HOUND",
+        "DOCTORATE"
+      ],
+      "action": "第一遍选最高难度走不杀路线，边走边做全收集、全支线、说服挑战与 29 本书，终局存档切四结局；第二遍只走主线、不收集，专门补无警报通关。技术好的玩家可用大量存档把两遍压成一遍。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑决策与序章",
+      "goal": "新建游戏就锁定最高难度 Give Me Deus Ex，全程不改；序章先点遍 Megan 办公室六样隐藏物，了解不杀与无警报规则，顺手拿到首次制服、首次破解与首次升级类白送成就。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 主线全流程与 Missing Link",
+      "goal": "一遍走完底特律、上海、新加坡主线：不杀通关，边走边做全支线、说服挑战、29 本经验书与各类收集；Missing Link 章节先存档，按「无强化无武器」做完 Factory Zero 再读档补其他项。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · Panchaea 终局与四结局",
+      "goal": "进 Panchaea 前在机库读密电，到环形区先找 Taggart 与 Sarif 各对话两次解锁隐藏结局；在最终选择处存档，逐个选完四种结局，通关后完整看完制作人员名单。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 结算与补漏",
+      "goal": "确认 Legend、Pacifist、Foxiest、50 制服、50 破解、击晕 100 等跨全程成就全部弹出；Foxiest 没跳就开一个只走主线的干净周目专补，不必重做收集。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "FIRST_TAKEDOWN",
+      "phase": 1,
+      "category": "normal",
+      "note": "首次徒手制服敌人，序章教学就会触发；平民不算数，别对路边普通市民下手。"
+    },
+    {
+      "id": "OPPORTUNIST",
+      "phase": 4,
+      "category": "grind",
+      "note": "同一周目内累计制服 50 名敌人（平民不计）。沿路不放过任何守卫，潜行推进时自然刷满；不能拆到两个周目，见下方决策点。"
+    },
+    {
+      "id": "FIRST_HACK",
+      "phase": 1,
+      "category": "normal",
+      "note": "第一次成功破解任意终端或设备，序章附近就有大量可黑对象，属于白送成就。"
+    },
+    {
+      "id": "HAX0R1",
+      "phase": 4,
+      "category": "grind",
+      "note": "同一周目内成功破解至少 50 台设备。终端、摄像头、炮塔、自动贩卖机都算，边走边黑即可，必须留在同一周目完成。"
+    },
+    {
+      "id": "TRANSHUMANISM",
+      "phase": 1,
+      "category": "normal",
+      "note": "把任意一项强化升到最高级。前期攒够 Praxis 点后优先点满一条，例如隐形或黑客线。"
+    },
+    {
+      "id": "CONSCIOUSNESS_IS_OVERRATED",
+      "phase": 4,
+      "category": "grind",
+      "note": "同一周目内打晕 100 名敌人。麻醉枪或徒手非致命制服都算，主线潜行推进自然凑够，别跨周目分摊。"
+    },
+    {
+      "id": "UP_THE_ANTE",
+      "phase": 1,
+      "category": "normal",
+      "note": "第一次升级任意武器，在武器改装台消耗一次升级即可，早期就能拿到。"
+    },
+    {
+      "id": "TROOPER",
+      "phase": 4,
+      "category": "ending",
+      "note": "以任意难度通关游戏，结局动画结束即解锁，纯剧情白送。"
+    },
+    {
+      "id": "LEGEND",
+      "phase": 4,
+      "category": "missable",
+      "note": "以最高难度 Give Me Deus Ex 通关且全程从不更改难度。难度只在创建新游戏时选，中途改过一次就作废，只能重开一周目，见下方决策点。",
+      "warning": true,
+      "checkpoint": "legend-difficulty"
+    },
+    {
+      "id": "DEUS_EX_MACHINA",
+      "phase": 3,
+      "category": "ending",
+      "note": "体验全部四种结局。在最终选择界面前手动存档，逐个选项各选一次并读档切换；萨里夫与塔格特两种结局要先在 Panchaea 找到这两人各对话两次才会出现，见下方决策点。",
+      "warning": true,
+      "checkpoint": "all-endings"
+    },
+    {
+      "id": "PACIFIST",
+      "phase": 4,
+      "category": "missable",
+      "note": "全程不让任何人因你而死（BOSS 战不算）。每次制服后查看尸体是「zzz」还是骷髅图标，出现骷髅立刻读档；导演剪辑版里 Pieter Burke 算普通敌人，绝不能杀死他，见下方决策点。",
+      "warning": true,
+      "checkpoint": "pacifist-no-kill"
+    },
+    {
+      "id": "FOXIEST_OF_THE_HOUND",
+      "phase": 4,
+      "category": "missable",
+      "note": "全程不触发任何警报（小地图敌人集体变红那种）。剧情与 BOSS 的强制警报不算，破解失败会引来警报所以别冒险；有玩家反馈该成就偶尔不弹出，建议留一个只走主线的干净周目专门拿它，见下方决策点。",
+      "warning": true,
+      "checkpoint": "foxiest-no-alarm"
+    },
+    {
+      "id": "DOCTORATE",
+      "phase": 2,
+      "category": "collectible",
+      "note": "同一周目内读完全部 29 本加经验的电子书。Omega Ranch 与 Panchaea 都只能去一次，进去前务必把里面的书读完；Missing Link 章节的橙色书不计入，见下方决策点。",
+      "warning": true,
+      "checkpoint": "missable-collectibles"
+    },
+    {
+      "id": "LESSER_EVIL",
+      "phase": 2,
+      "category": "normal",
+      "note": "支线「Carella 先生的风流事」，追到对方后按自己的判断了结此事即可，分支不影响跳杯。"
+    },
+    {
+      "id": "MOTHERLY_TIES",
+      "phase": 2,
+      "category": "normal",
+      "note": "支线「悲伤的母亲」，找到相关线索后回去安抚那位母亲即可完成。"
+    },
+    {
+      "id": "CLOAK_AND_DAGGERS",
+      "phase": 2,
+      "category": "normal",
+      "note": "支线「影子中的男人」，把这条暗杀相关的委托推进到底即可。"
+    },
+    {
+      "id": "SMASH_THE_STATE",
+      "phase": 2,
+      "category": "normal",
+      "note": "支线帮 Nicholas 警官处理帮派垃圾，跟随任务指引清掉目标即可。"
+    },
+    {
+      "id": "ACQUAINTANCES_FORGOTTEN",
+      "phase": 2,
+      "category": "normal",
+      "note": "跟随 Pritchard 的线索调查真相，把对应的调查支线做完即可。"
+    },
+    {
+      "id": "BAR_TAB",
+      "phase": 2,
+      "category": "normal",
+      "note": "支线帮 Hive 酒保结清一笔酒账，按任务找齐线索即可。"
+    },
+    {
+      "id": "ROTTEN_BUSINESS",
+      "phase": 2,
+      "category": "normal",
+      "note": "支线帮一位风尘女子清理门户，完成她的委托即可。"
+    },
+    {
+      "id": "PAYBACK",
+      "phase": 2,
+      "category": "normal",
+      "note": "支线「上海正义」，一路追查并对责任人执行正义即可，任务指引会标出目标。"
+    },
+    {
+      "id": "CORPORATE_WARFARE",
+      "phase": 2,
+      "category": "normal",
+      "note": "支线「企业战争」，以保护客户利益的方式完成那次非敌意收购，跟随任务推进即可。"
+    },
+    {
+      "id": "TALION_AD",
+      "phase": 2,
+      "category": "normal",
+      "note": "深入城市丛林面对那位「战士祭司」，把这一段支线打完即可。"
+    },
+    {
+      "id": "GUN_NUT",
+      "phase": 1,
+      "category": "normal",
+      "note": "把任意一把武器升到全满，和「Up the Ante!」用同一把武器即可同时推进。"
+    },
+    {
+      "id": "THE_BULL",
+      "phase": 2,
+      "category": "boss",
+      "note": "击败 Barrett，主线 BOSS 白送，不会错过。"
+    },
+    {
+      "id": "THE_MANTIS",
+      "phase": 2,
+      "category": "boss",
+      "note": "击败 Yelena Federova，主线 BOSS 白送，不会错过。"
+    },
+    {
+      "id": "THE_SNAKE",
+      "phase": 2,
+      "category": "boss",
+      "note": "击败 Jaron Namir，主线 BOSS 白送，不会错过。"
+    },
+    {
+      "id": "THE_END",
+      "phase": 3,
+      "category": "boss",
+      "note": "击败最终 BOSS 赵云茹并摧毁 Hyron 计划，剧情自动解锁。"
+    },
+    {
+      "id": "OLD_SCHOOL",
+      "phase": 1,
+      "category": "collectible",
+      "note": "序章开场动画结束后先别急着跟 Megan 离开办公室，把沙发文件、约会礼物、桌上的书、照片、电子报纸和电脑邮件六样全点一遍；错过只能从序章重来，见下方决策点。",
+      "warning": true,
+      "checkpoint": "missable-collectibles"
+    },
+    {
+      "id": "UNFORSEEN_CONSEQUENCE",
+      "phase": 2,
+      "category": "normal",
+      "note": "对 Zeke Sanders 的说服挑战，选「Empathize（共情）」类选项让他放人质；对话前存档，没成功就读档重试。"
+    },
+    {
+      "id": "THE_DESK_JOB",
+      "phase": 2,
+      "category": "normal",
+      "note": "对 Wayne Haas 的说服挑战，选「Plead（恳求）」类选项混进停尸房；没过就读档重试。"
+    },
+    {
+      "id": "YES_BOSS",
+      "phase": 2,
+      "category": "normal",
+      "note": "和老板 David Sarif 的说服挑战，选「Refocus（聚焦）」类选项赢下争论；没过就读档重试。"
+    },
+    {
+      "id": "DARKER_SHADES",
+      "phase": 2,
+      "category": "normal",
+      "note": "说服健谈的酒保让你见 Tong Si Hung，选对话挑战里的正确倾向；没过就读档重试。"
+    },
+    {
+      "id": "THE_THROWDOWN",
+      "phase": 2,
+      "category": "normal",
+      "note": "说服政客 Bill Taggart 当众说出真相，走对话挑战成功分支；没过就读档重试。"
+    },
+    {
+      "id": "THE_LAST_STRAW",
+      "phase": 2,
+      "category": "normal",
+      "note": "说服 Sandoval 医生放弃自杀，选对话挑战的成功倾向；没过就读档重试。"
+    },
+    {
+      "id": "THE_FINAL_COUNTDOWN",
+      "phase": 3,
+      "category": "normal",
+      "note": "在 Panchaea 说服 Hugh Darrow 交出密码，先在天花板炮塔前存档，对话里连选几次「Extrapolate（推演）」直到弹出，见下方决策点。",
+      "warning": true,
+      "checkpoint": "all-endings"
+    },
+    {
+      "id": "THE_D_PROJECT",
+      "phase": 3,
+      "category": "ending",
+      "note": "通关后不要跳过制作人员名单，完整看完直到片尾彩蛋出现即可，别按跳过键。"
+    },
+    {
+      "id": "GOOD_SOUL",
+      "phase": 2,
+      "category": "normal",
+      "note": "在对应剧情里设法保住 Faridah Malik 的命，按任务要求完成救援即可。"
+    },
+    {
+      "id": "HANGAR18",
+      "phase": 3,
+      "category": "collectible",
+      "note": "乘火箭前往 Panchaea 之前，在机库从楼梯底部左转再左转，挪开挡路的箱子钻进墙洞，破解里面的高级电脑读邮件；这个场景离开后就不会再回来，见下方决策点。",
+      "warning": true,
+      "checkpoint": "missable-collectibles"
+    },
+    {
+      "id": "SENTIMENTAL_VALUE",
+      "phase": 2,
+      "category": "normal",
+      "note": "在 Megan 相关剧情里选择把她的手链留给自己，而不是交出去。"
+    },
+    {
+      "id": "THE_TAKE",
+      "phase": 2,
+      "category": "normal",
+      "note": "在奥马利相关支线里选择收下他的血钱并放他走，想拿这个就别选另一条。"
+    },
+    {
+      "id": "GUARDIAN_ANGEL",
+      "phase": 2,
+      "category": "normal",
+      "note": "在 Jaya 相关支线里替她全额还清债务即可。"
+    },
+    {
+      "id": "LUCKY_GUESS",
+      "phase": 2,
+      "category": "normal",
+      "note": "在 Jacob 的炸弹支线里识破他设的简单密码，按提示输入正确密码即可。"
+    },
+    {
+      "id": "KEVORKIAN_COMPLEX",
+      "phase": 2,
+      "category": "normal",
+      "note": "答应那位垂死之人最后的请求帮他了结；这次死亡不计入不杀通关，不会破坏 Pacifist。"
+    },
+    {
+      "id": "THE_FALL",
+      "phase": 2,
+      "category": "normal",
+      "note": "在 Diamond Chan 支线里把他送上那趟「终身之旅」，按任务分支处理即可。"
+    },
+    {
+      "id": "ACE_ATTORNEY",
+      "phase": 2,
+      "category": "normal",
+      "note": "在 Lee Hong 相关剧情里把证据做扎实，成功指控他即可（成就显示为 Super Sleuth）。"
+    },
+    {
+      "id": "LADIES_MAN",
+      "phase": 2,
+      "category": "normal",
+      "note": "说服 Mengyao 说出 Hyron 计划的秘密。这条需要先在社交强化上投入 2 点，建议对话前存档，拿完成就再读档把点数省回来。"
+    },
+    {
+      "id": "BALLS",
+      "phase": 2,
+      "category": "collectible",
+      "note": "隐藏成就，与场景中特定的球形物件互动即可触发；流程里多留意可调查的装饰物。"
+    },
+    {
+      "id": "GHOST",
+      "phase": 2,
+      "category": "normal",
+      "note": "在不惊动任何敌人的情况下通过一整片敌对区域；区域结算时出现 GHOST 加分就说明拿到了。"
+    },
+    {
+      "id": "FACTORY_ZERO",
+      "phase": 2,
+      "category": "missable",
+      "note": "Missing Link 章节里不分配任何 Praxis 点、不开枪、不用爆炸物或地雷通关。武器收起时按开火键也算使用，键盘默认左键既破解又开火，极容易误触作废，见下方决策点。",
+      "warning": true,
+      "checkpoint": "factory-zero"
+    },
+    {
+      "id": "BACK_ON_TRACK",
+      "phase": 2,
+      "category": "story",
+      "note": "完成 Missing Link 主线并逃离 Rifleman Bank Station，与武器商人 Quinn 交谈后自动解锁，剧情向白送。"
+    },
+    {
+      "id": "FIX_LIFE_POD",
+      "phase": 2,
+      "category": "normal",
+      "note": "Missing Link 里给一个受损的平衡舱换上电源救下里面的人，跟随场景提示操作即可。"
+    },
+    {
+      "id": "REVISIT_MY_POD",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Missing Link 里回到当初被 Belltower 发现并关押的地点，在带梯子通往甲板的货舱里叠箱子上去即可。",
+      "warning": true,
+      "checkpoint": "factory-zero"
+    },
+    {
+      "id": "RIFLEMEN_BANK_STATION",
+      "phase": 2,
+      "category": "story",
+      "note": "Missing Link 开场从船上脱身，剧情自动解锁。"
+    },
+    {
+      "id": "USE_ALL_SMART_PUCKS",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Missing Link 里找齐三个数据存储装置（Panchaea 蓝、Australia 红、Moon Base Omega 绿），再放回海底实验室的全息桌阅读即可。"
+    },
+    {
+      "id": "SAVE_EVERYONE_PRISON",
+      "phase": 2,
+      "category": "normal",
+      "note": "Missing Link 支线里同时救下 Kavanagh 博士和全部囚犯，按任务要求两侧都照顾到。"
+    },
+    {
+      "id": "QUINN_SECRET_ROOM",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Missing Link 的「漫漫长路回家」任务里，在 Quinn 的商店挪开桌子边的箱子找到隐藏开关，打开他的秘藏即可。"
+    },
+    {
+      "id": "TAKEDOWN_BURKE",
+      "phase": 2,
+      "category": "missable",
+      "note": "在不被发现的情况下对 Burke 执行一次徒手制服。导演剪辑版里打死他会让不杀通关一起作废，务必用制服，见下方决策点。",
+      "warning": true,
+      "checkpoint": "burke-takedown"
+    },
+    {
+      "id": "BULLSHIT_BULLSHITER",
+      "phase": 2,
+      "category": "normal",
+      "note": "离开车站前与 Quinn 交谈时开启 CASIE 社交强化的额外对话选项，无论选哪一种都会失败并弹出这个隐藏成就，需要先在社交强化上加点。"
+    }
+  ]
+}

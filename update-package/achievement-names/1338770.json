@@ -1,0 +1,217 @@
+[
+  {
+    "id": "NewToy",
+    "name": "新玩具",
+    "desc": "解锁1把武器"
+  },
+  {
+    "id": "FullArsenal",
+    "name": "全副武装",
+    "desc": "解锁全部的狙击步枪"
+  },
+  {
+    "id": "BetterSafeThanSorry",
+    "name": "有备无患",
+    "desc": "解锁全部的副武器"
+  },
+  {
+    "id": "SmallAndLethal",
+    "name": "小而致命",
+    "desc": "解锁全部的备用武器"
+  },
+  {
+    "id": "FirstPayday",
+    "name": "第一个发薪日",
+    "desc": "购买你的第一个技能"
+  },
+  {
+    "id": "FullPotential",
+    "name": "全部潜力",
+    "desc": "购买54个技能"
+  },
+  {
+    "id": "FindersKeepers",
+    "name": "先到先得",
+    "desc": "找到你的首件收集品"
+  },
+  {
+    "id": "Hoarder",
+    "name": "囤积者",
+    "desc": "找到全部可收集物品"
+  },
+  {
+    "id": "Mirage",
+    "name": "幻景",
+    "desc": "完成辛达省"
+  },
+  {
+    "id": "DesertStorm",
+    "name": "沙漠风暴",
+    "desc": "在最高难度下，单次游戏完成“辛达省”"
+  },
+  {
+    "id": "TaketheNerdDown",
+    "name": "干掉那个呆子",
+    "desc": "完成库玛尔山"
+  },
+  {
+    "id": "TheGunTool",
+    "name": "枪是最好的侵入工具",
+    "desc": "在最高难度下，单次游戏完成“库玛尔山”"
+  },
+  {
+    "id": "ConvictFreed",
+    "name": "罪犯获释",
+    "desc": "完成泰吉高地"
+  },
+  {
+    "id": "GenuineProfessional",
+    "name": "真正的专家",
+    "desc": "在最高难度下，单次游戏完成“泰吉高地”"
+  },
+  {
+    "id": "Castling",
+    "name": "王车易位",
+    "desc": "完成拉希达堡垒"
+  },
+  {
+    "id": "KingofTheCastle",
+    "name": "城堡之王",
+    "desc": "在最高难度下，单次游戏完成“拉希达堡垒”"
+  },
+  {
+    "id": "MeetingCancelled",
+    "name": "会议取消",
+    "desc": "完成马拉德旱谷"
+  },
+  {
+    "id": "DeadlyEfficient",
+    "name": "极度有效",
+    "desc": "在最高难度下，单次游戏完成“马拉德旱谷”"
+  },
+  {
+    "id": "EmployeeOfTheYear",
+    "name": "年度最佳员工",
+    "desc": "完成所有任务契约"
+  },
+  {
+    "id": "Sunroof",
+    "name": "遮阳篷顶",
+    "desc": "在安特万·扎尔萨还在车里时将其击杀"
+  },
+  {
+    "id": "SnipingTheSniper",
+    "name": "对狙",
+    "desc": "当罗纳德·佩恩成为狙击手时将其击杀"
+  },
+  {
+    "id": "PatienceIsKey",
+    "name": "耐心是关键",
+    "desc": "当诺维科夫检查损坏的天线时将其击杀"
+  },
+  {
+    "id": "Check",
+    "name": "将军",
+    "desc": "在不被侦测到的情况下逃离服务器机房埋伏"
+  },
+  {
+    "id": "Caravan",
+    "name": "沙漠商队",
+    "desc": "在油田契约中击杀增援波次中的所有敌人"
+  },
+  {
+    "id": "Karma",
+    "name": "因果报应",
+    "desc": "带领囚犯逃往安全地点而不触发警报"
+  },
+  {
+    "id": "LethalBusiness",
+    "name": "致命交易",
+    "desc": "使两个目标逃跑，并在逃脱前将其击杀"
+  },
+  {
+    "id": "LongLiveTheQueen",
+    "name": "女王万岁",
+    "desc": "取回安全芯片而不杀死毕比"
+  },
+  {
+    "id": "FatalAccuracy",
+    "name": "致命的准确性",
+    "desc": "爆头击毙车里的泰吉·塔希尔"
+  },
+  {
+    "id": "Discreet",
+    "name": "谨言慎行",
+    "desc": "击毙目标和其他可疑对象而不触发警报"
+  },
+  {
+    "id": "SingleShotKiller",
+    "name": "单枪杀手",
+    "desc": "警报触发时，只用一发子弹命中身体击杀所有可疑对象"
+  },
+  {
+    "id": "FullHouse",
+    "name": "满堂红",
+    "desc": "在一次任务中击杀每种敌人至少1名"
+  },
+  {
+    "id": "ThriftyShooter",
+    "name": "节俭射手",
+    "desc": "用1发子弹击杀2名敌人"
+  },
+  {
+    "id": "LockStockAndBarrel",
+    "name": "全套装备",
+    "desc": "利用爆炸一次击杀2名敌人"
+  },
+  {
+    "id": "TurretOperator",
+    "name": "炮台操作员",
+    "desc": "在一次任务中，使用哨戒炮台击杀5名敌人"
+  },
+  {
+    "id": "Spectre",
+    "name": "鬼怪",
+    "desc": "距离一名敌人2米之内保持10秒不被发现"
+  },
+  {
+    "id": "Venom",
+    "name": "毒液",
+    "desc": "使用无人机毒枪击杀任意契约目标"
+  },
+  {
+    "id": "OneTrickPony",
+    "name": "一招鲜",
+    "desc": "只使用狙击步枪完成一个契约"
+  },
+  {
+    "id": "HorseshoesAndGrenades",
+    "name": "蹄铁与手雷",
+    "desc": "用手雷击杀2名敌人"
+  },
+  {
+    "id": "QuickAndDiscreet",
+    "name": "迅速而谨慎",
+    "desc": "在1分钟内击杀5名敌人，而不触发警报"
+  },
+  {
+    "id": "LookButDontTouch",
+    "name": "只许看，不许摸",
+    "desc": "在一个区域内无伤完成所有契约"
+  },
+  {
+    "id": "OneShotOneKill",
+    "name": "一枪一命",
+    "desc": "完成契约，且每枪都击杀敌人"
+  },
+  {
+    "id": "SteelLungs",
+    "name": "钢肺",
+    "desc": "使用耐力强化剂屏息时，击杀5名敌人"
+  },
+  {
+    "id": "DistanceDoesntMatter",
+    "name": "距离不是问题",
+    "desc": "在1300米或更远的距离击中目标"
+  }
+]

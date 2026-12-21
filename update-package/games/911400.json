@@ -1,0 +1,625 @@
+{
+  "appid": "911400",
+  "name": "刺客信条3：高清重制版",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "50-70（本体主线约 15-20 + 解放篇约 6-8 + 暴君华盛顿王 DLC 约 8-12 + 收集与挑战约 20-30）",
+    "difficulty": 5,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.powerpyx.com/assassins-creed-3-remastered-trophy-guide-roadmap/",
+    "updatedAt": "2026-12-17",
+    "summary": "这份高清重制版实际打包了三块内容：康纳的本体主线、艾芙琳的解放篇、暴君华盛顿王 DLC，三部分合起来才凑齐 84 项。好消息是官方明确无永久错过项、最少一周目、通关后本体保持自由探索且可用 Animus 序列选择（DNA 追踪器）重玩任何任务，漏了随时回头补。真正要动脑的只有两处：一是解放篇的假结局与真结局互斥，在最终抉择前备份存档，先领一个结局再读档换选另一个即可，别打两遍；二是「非凡之人」在原版曾有无法跳杯的故障，稳妥做法是把其它单人成就全拿完、备份存档后再去做。另外千万别开 Animus 数据篡改（作弊），一旦启用本作成就会被禁用。战斗与收集挑战量大但都能重玩补，按本体→解放篇→DLC→自由探索收尾的顺序走最省事。"
+  },
+  "checkpoints": [
+    {
+      "id": "cheat-disable",
+      "severity": "info",
+      "name": "开坑禁令 · 别开 Animus 数据篡改",
+      "warning": "本作启用 Animus 数据篡改（即游戏内作弊/训练修改）会禁用成就解锁，一旦开启，之后达成的条件可能不再跳杯。",
+      "beforeAchievements": [],
+      "action": "全程保持数据篡改关闭，不用任何修改器。若已误开，关闭后重进游戏再继续推进。"
+    },
+    {
+      "id": "two-endings",
+      "severity": "caution",
+      "name": "解放篇 · 真假结局互斥，备份存档一次拿全",
+      "warning": "解放篇（艾芙琳的故事）结局要选是否杀死市民 E：放过走假结局「完成艾芙琳的故事」，全杀走真结局「真相」。一周目正常只能触发一个，直接二周目重打很费时。",
+      "beforeAchievements": [
+        "AC3Remaster_Ach_6",
+        "AC3Remaster_Ach_7"
+      ],
+      "action": "在结局最终抉择前手动备份存档：先选一边跳一个结局成就，读回备份再选另一边跳第二个；已通关错过其中一个的，用 Animus 序列选择重玩解放篇最终序列补另一个即可，不必重打整个游戏。"
+    },
+    {
+      "id": "extraordinary-man",
+      "severity": "caution",
+      "name": "非凡之人 · 建议最后做并备份存档",
+      "warning": "「非凡之人」要求完成凡人的百科全书。PS3 原版中该项曾被确认有无法跳杯的故障，高清重制版虽未证实，但稳妥起见不宜过早触发。",
+      "beforeAchievements": [
+        "AC3Remaster_Ach_48"
+      ],
+      "action": "把其它单人成就全部拿到后，先备份存档，再去做百科全书的居民扫描收集；若没跳杯，读回备份或重启游戏重试，别让这一项拖住整体进度。"
+    },
+    {
+      "id": "dlc-tyranny",
+      "severity": "info",
+      "name": "暴君华盛顿王 DLC · 三章必须全做且各自 100%",
+      "warning": "暴君华盛顿王 DLC 分恶名、背叛、赎罪三章，白金/全成就要求三章都打到 100% 同步，还有击败华盛顿、阿诺德、普特南等专属成就，顺序累积、不能跳过。",
+      "beforeAchievements": [
+        "AC3Remaster_Ach_75",
+        "AC3Remaster_Ach_80",
+        "AC3Remaster_Ach_84"
+      ],
+      "action": "按恶名→背叛→赎罪的顺序依次通关并把每章同步率刷到 100%（后一章的同步率以前一章为基础）；三章的 100% 同步分别对应「开拓者」「新茶党」「如果我办得到」。"
+    },
+    {
+      "id": "collectibles",
+      "severity": "caution",
+      "name": "大收集 · 日记页 / 怀表 / 年鉴 / 形象 / 进度追踪",
+      "warning": "收藏家、一只表怎么够、随风飘荡、形象收藏家、完全攻略者等成就要求集齐多类收集品，数量大且跨本体与解放篇，容易漏。",
+      "beforeAchievements": [
+        "AC3Remaster_Ach_10",
+        "AC3Remaster_Ach_23",
+        "AC3Remaster_Ach_62",
+        "AC3Remaster_Ach_63"
+      ],
+      "action": "照收集地图分区清理，边推主线边顺手做；通关后仍在自由探索，漏的直接回对应区域补。进度追踪类（多工处理/完全攻略者）按清单逐项打勾即可。"
+    },
+    {
+      "id": "sync-100",
+      "severity": "caution",
+      "name": "100% 同步 · 任务可重玩，漏目标当场重来",
+      "warning": "「完美主义者」「完成所有任务的限制条件」要求主要任务（含部分序列）达到 100% 同步，可选目标多、一次很难全做到。",
+      "beforeAchievements": [
+        "AC3Remaster_Ach_8",
+        "AC3Remaster_Ach_47"
+      ],
+      "action": "每个任务先看清可选目标清单再打，漏了目标优先用「重载检查点」当场重来，别选「重启记忆」整段重打；通关后还能用 Animus 序列选择重进任意任务补同步。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑准备",
+      "goal": "确认走一周目路线，全程关闭 Animus 数据篡改。了解本作含本体、解放篇、暴君华盛顿王 DLC 三块内容，备好收集地图。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 本体主线（康纳）",
+      "goal": "推进现代线（体育馆/摩天大楼/Abstergo/神殿）与序列 1-12，剧情成就自动解锁，通关后触发后记「结尾」。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 解放篇（艾芙琳）与真假结局",
+      "goal": "完成解放篇序列 1、2、4、6、8；在最终抉择前备份存档，一次拿全假结局与真结局两个成就。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 暴君华盛顿王 DLC",
+      "goal": "按恶名→背叛→赎罪顺序通关三章并各自刷到 100% 同步，击败华盛顿、阿诺德、普特南等专属目标。"
+    },
+    {
+      "id": 5,
+      "name": "阶段五 · 自由探索收尾",
+      "goal": "补全收集品、家园、海军、俱乐部与各战斗挑战，达成主要任务 100% 同步，最后处理「非凡之人」并核对全部 84 项。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "AC3Remaster_Ach_1",
+      "phase": 3,
+      "category": "story",
+      "note": "完成解放篇（艾芙琳的故事）序列 1，随该篇剧情自动解锁。"
+    },
+    {
+      "id": "AC3Remaster_Ach_2",
+      "phase": 3,
+      "category": "story",
+      "note": "完成解放篇序列 2，随剧情自动解锁。"
+    },
+    {
+      "id": "AC3Remaster_Ach_3",
+      "phase": 3,
+      "category": "story",
+      "note": "完成解放篇序列 4，随剧情自动解锁。"
+    },
+    {
+      "id": "AC3Remaster_Ach_4",
+      "phase": 3,
+      "category": "story",
+      "note": "完成解放篇序列 6，随剧情自动解锁。"
+    },
+    {
+      "id": "AC3Remaster_Ach_5",
+      "phase": 3,
+      "category": "story",
+      "note": "完成解放篇序列 8，随剧情自动解锁。"
+    },
+    {
+      "id": "AC3Remaster_Ach_6",
+      "phase": 3,
+      "category": "ending",
+      "note": "通关解放篇并放过市民 E 触发假结局。与真结局互斥，需备份存档切换，见「真假结局」决策点。",
+      "warning": true,
+      "checkpoint": "two-endings"
+    },
+    {
+      "id": "AC3Remaster_Ach_7",
+      "phase": 3,
+      "category": "ending",
+      "note": "在解放篇结局杀死全部市民 E 见证真结局。与假结局互斥，读回结局前备份重选即可，见「真假结局」决策点。",
+      "warning": true,
+      "checkpoint": "two-endings"
+    },
+    {
+      "id": "AC3Remaster_Ach_8",
+      "phase": 5,
+      "category": "normal",
+      "note": "在所有序列达到 100% 同步（含本体与解放篇）。漏目标用重载检查点补，见「100% 同步」决策点。",
+      "warning": true,
+      "checkpoint": "sync-100"
+    },
+    {
+      "id": "AC3Remaster_Ach_9",
+      "phase": 5,
+      "category": "normal",
+      "note": "累计用 10 次人肉盾牌阻挡射击或射击线。抓敌兵开枪时抓其当盾，累计 10 次。"
+    },
+    {
+      "id": "AC3Remaster_Ach_10",
+      "phase": 5,
+      "category": "collectible",
+      "note": "收集全部日记页、鳄鱼蛋、玛雅雕像和蘑菇（解放篇收集）。照收集地图分区清，见「大收集」决策点。"
+    },
+    {
+      "id": "AC3Remaster_Ach_11",
+      "phase": 5,
+      "category": "collectible",
+      "note": "收集每种特殊形象（Persona）对应的收藏品。解放篇里按形象分类逐项拿齐，见「大收集」决策点。"
+    },
+    {
+      "id": "AC3Remaster_Ach_12",
+      "phase": 5,
+      "category": "normal",
+      "note": "15 秒内仅用甘蔗砍刀杀死 5 名守卫，不使用自动连杀。找守卫密集处，切甘蔗砍刀快速连斩。"
+    },
+    {
+      "id": "AC3Remaster_Ach_13",
+      "phase": 5,
+      "category": "normal",
+      "note": "活过 10 次动物袭击。在野外故意触发狼、熊等动物袭击并生还，累计 10 次。"
+    },
+    {
+      "id": "AC3Remaster_Ach_14",
+      "phase": 5,
+      "category": "normal",
+      "note": "买到船只上限 8 艘。在码头反复买船直到拥有 8 艘。"
+    },
+    {
+      "id": "AC3Remaster_Ach_15",
+      "phase": 5,
+      "category": "normal",
+      "note": "在林间不落地连续跑过 10 根树枝。找树木密集处走树梢路线，保持不落地跨越 10 根。"
+    },
+    {
+      "id": "AC3Remaster_Ach_16",
+      "phase": 5,
+      "category": "normal",
+      "note": "用毒镖杀死一名敌人。吹箭装上毒镖射中敌人即可。"
+    },
+    {
+      "id": "AC3Remaster_Ach_17",
+      "phase": 5,
+      "category": "normal",
+      "note": "完成所有形象（Persona）相关的支线任务。把解放篇各形象专属支线全做完。"
+    },
+    {
+      "id": "AC3Remaster_Ach_18",
+      "phase": 5,
+      "category": "normal",
+      "note": "用阳伞枪杀死 25 名敌人。装备阳伞枪累计击杀 25 人。"
+    },
+    {
+      "id": "AC3Remaster_Ach_19",
+      "phase": 5,
+      "category": "normal",
+      "note": "购买第一间更衣房。在解放篇的更衣房界面买下第一间即可。"
+    },
+    {
+      "id": "AC3Remaster_Ach_20",
+      "phase": 5,
+      "category": "collectible",
+      "note": "买下每一间更衣房。把更衣房列表里全部房间买齐，见「大收集」决策点。"
+    },
+    {
+      "id": "AC3Remaster_Ach_21",
+      "phase": 5,
+      "category": "grind",
+      "note": "累计偷窃 5000 埃居。在人群里对路人反复扒窃，凑满金额即可。"
+    },
+    {
+      "id": "AC3Remaster_Ach_22",
+      "phase": 5,
+      "category": "normal",
+      "note": "用鞭子施展 10 次掠食者处决杀法。用鞭类武器从高处或掩体做掠食者击杀，累计 10 次。"
+    },
+    {
+      "id": "AC3Remaster_Ach_23",
+      "phase": 5,
+      "category": "collectible",
+      "note": "收集所有怀表。照收集地图找齐全部怀表，见「大收集」决策点。"
+    },
+    {
+      "id": "AC3Remaster_Ach_24",
+      "phase": 5,
+      "category": "normal",
+      "note": "用狂暴毒药迫使一名敌人杀死另外 5 名敌人。给敌人下狂暴毒后引其进入敌群，凑够 5 个被误杀目标。"
+    },
+    {
+      "id": "AC3Remaster_Ach_25",
+      "phase": 5,
+      "category": "collectible",
+      "note": "同步所有俯视点（鸟瞰点）。每区爬到最高点做同步，漏了通关后回对应区域补，见「大收集」决策点。"
+    },
+    {
+      "id": "AC3Remaster_Ach_26",
+      "phase": 5,
+      "category": "normal",
+      "note": "完成所有商业对手任务。在解放篇地图上找商业对手任务标记，逐条做完。"
+    },
+    {
+      "id": "AC3Remaster_Ach_27",
+      "phase": 5,
+      "category": "normal",
+      "note": "完成所有船员任务。找船员任务发布点，把系列任务全做完。"
+    },
+    {
+      "id": "AC3Remaster_Ach_28",
+      "phase": 5,
+      "category": "normal",
+      "note": "完成所有河口传染病任务。清掉河口地区标为该系列的支线任务。"
+    },
+    {
+      "id": "AC3Remaster_Ach_29",
+      "phase": 5,
+      "category": "normal",
+      "note": "完成所有解放奴隶任务。把解放奴隶系列的支线任务全做完。"
+    },
+    {
+      "id": "AC3Remaster_Ach_30",
+      "phase": 5,
+      "category": "normal",
+      "note": "开启鹰眼视觉，在树上用吹箭从高处杀死 1 名敌人。爬上树开启鹰眼，吹箭射杀下方敌人。"
+    },
+    {
+      "id": "AC3Remaster_Ach_31",
+      "phase": 2,
+      "category": "story",
+      "note": "再次进入 Animus，随本体现代线剧情自动解锁。"
+    },
+    {
+      "id": "AC3Remaster_Ach_32",
+      "phase": 2,
+      "category": "story",
+      "note": "完成现代线「体育馆」章节，剧情自动解锁。"
+    },
+    {
+      "id": "AC3Remaster_Ach_33",
+      "phase": 2,
+      "category": "story",
+      "note": "完成现代线「摩天大楼」章节，剧情自动解锁。"
+    },
+    {
+      "id": "AC3Remaster_Ach_34",
+      "phase": 2,
+      "category": "story",
+      "note": "完成现代线「Abstergo」章节，剧情自动解锁。"
+    },
+    {
+      "id": "AC3Remaster_Ach_35",
+      "phase": 2,
+      "category": "ending",
+      "note": "打开神殿之门并得知戴斯蒙的命运，本体现代线结局自动解锁。"
+    },
+    {
+      "id": "AC3Remaster_Ach_36",
+      "phase": 2,
+      "category": "story",
+      "note": "完成本体序列 1 和 2，随康纳主线自动解锁。"
+    },
+    {
+      "id": "AC3Remaster_Ach_37",
+      "phase": 2,
+      "category": "story",
+      "note": "完成本体序列 3，随主线自动解锁。"
+    },
+    {
+      "id": "AC3Remaster_Ach_38",
+      "phase": 2,
+      "category": "story",
+      "note": "完成本体序列 4，随主线自动解锁。"
+    },
+    {
+      "id": "AC3Remaster_Ach_39",
+      "phase": 2,
+      "category": "story",
+      "note": "完成本体序列 5，随主线自动解锁。"
+    },
+    {
+      "id": "AC3Remaster_Ach_40",
+      "phase": 2,
+      "category": "story",
+      "note": "完成本体序列 6，随主线自动解锁。"
+    },
+    {
+      "id": "AC3Remaster_Ach_41",
+      "phase": 2,
+      "category": "story",
+      "note": "完成本体序列 7，随主线自动解锁。"
+    },
+    {
+      "id": "AC3Remaster_Ach_42",
+      "phase": 2,
+      "category": "story",
+      "note": "完成本体序列 8，随主线自动解锁。"
+    },
+    {
+      "id": "AC3Remaster_Ach_43",
+      "phase": 2,
+      "category": "story",
+      "note": "完成本体序列 9，随主线自动解锁。"
+    },
+    {
+      "id": "AC3Remaster_Ach_44",
+      "phase": 2,
+      "category": "story",
+      "note": "完成本体序列 10，随主线自动解锁。"
+    },
+    {
+      "id": "AC3Remaster_Ach_45",
+      "phase": 2,
+      "category": "story",
+      "note": "完成本体序列 11，随主线自动解锁。"
+    },
+    {
+      "id": "AC3Remaster_Ach_46",
+      "phase": 2,
+      "category": "story",
+      "note": "完成本体序列 12，本体主线通关自动解锁。"
+    },
+    {
+      "id": "AC3Remaster_Ach_47",
+      "phase": 5,
+      "category": "normal",
+      "note": "100% 完成所有主要任务的任务限制（可选目标）。漏目标优先重载检查点补，见「100% 同步」决策点。",
+      "warning": true,
+      "checkpoint": "sync-100"
+    },
+    {
+      "id": "AC3Remaster_Ach_48",
+      "phase": 5,
+      "category": "collectible",
+      "note": "完成凡人的百科全书。建议其它单人成就拿完并备份存档后再做，防故障漏跳，见「非凡之人」决策点。",
+      "warning": true,
+      "checkpoint": "extraordinary-man"
+    },
+    {
+      "id": "AC3Remaster_Ach_49",
+      "phase": 5,
+      "category": "normal",
+      "note": "打造富兰克林的一项发明用来装饰庄园。在家园制作对应发明并摆放即可。"
+    },
+    {
+      "id": "AC3Remaster_Ach_50",
+      "phase": 5,
+      "category": "normal",
+      "note": "招募任意一名工匠并让其在家园安顿下来。完成工匠招募支线即可，系列成就「完全收藏」的一部分。"
+    },
+    {
+      "id": "AC3Remaster_Ach_51",
+      "phase": 5,
+      "category": "collectible",
+      "note": "找齐所有能定居在家园中的角色。把可招募角色逐一招募回庄园，见「大收集」决策点。"
+    },
+    {
+      "id": "AC3Remaster_Ach_52",
+      "phase": 5,
+      "category": "normal",
+      "note": "在家园各赢一场迂棋、莫里斯棋和滚球比赛。找到家园里下棋的 NPC 分别赢一局。"
+    },
+    {
+      "id": "AC3Remaster_Ach_53",
+      "phase": 5,
+      "category": "normal",
+      "note": "探索渥寇特堡。前往并探索该堡垒地点即可解锁。"
+    },
+    {
+      "id": "AC3Remaster_Ach_54",
+      "phase": 5,
+      "category": "normal",
+      "note": "揭露橡树岛的谜团。按地图提示做完橡树岛相关谜团任务。"
+    },
+    {
+      "id": "AC3Remaster_Ach_55",
+      "phase": 5,
+      "category": "normal",
+      "note": "搭乘天鹰号完成所有海军任务。在海上把天鹰号海军任务系列全做完。"
+    },
+    {
+      "id": "AC3Remaster_Ach_56",
+      "phase": 5,
+      "category": "normal",
+      "note": "完成全部 12 个私掠者契约。在港口接私掠者契约，累计做满 12 个。"
+    },
+    {
+      "id": "AC3Remaster_Ach_57",
+      "phase": 5,
+      "category": "normal",
+      "note": "升级天鹰号。在船坞用资源把天鹰号的改装项目买齐。"
+    },
+    {
+      "id": "AC3Remaster_Ach_58",
+      "phase": 5,
+      "category": "normal",
+      "note": "被邀请加入一个俱乐部。完成对应条件收到波士顿或纽约俱乐部的入会邀请。"
+    },
+    {
+      "id": "AC3Remaster_Ach_59",
+      "phase": 5,
+      "category": "normal",
+      "note": "完成任一俱乐部的所有挑战。加入俱乐部后把该俱乐部的挑战清单全做完。"
+    },
+    {
+      "id": "AC3Remaster_Ach_60",
+      "phase": 5,
+      "category": "normal",
+      "note": "解放波士顿或纽约的所有地区。把其中一座城市的所有控制区域全解放。"
+    },
+    {
+      "id": "AC3Remaster_Ach_61",
+      "phase": 5,
+      "category": "normal",
+      "note": "派遣护送队到波士顿、纽约和开拓地。在家园界面把三条护送队路线各派一次。"
+    },
+    {
+      "id": "AC3Remaster_Ach_62",
+      "phase": 5,
+      "category": "collectible",
+      "note": "取回富兰克林年鉴中的每一页纸。照收集地图把年鉴散页找齐，见「大收集」决策点。"
+    },
+    {
+      "id": "AC3Remaster_Ach_63",
+      "phase": 5,
+      "category": "collectible",
+      "note": "完成进度追踪系统中的所有条目。把进度追踪清单逐项打满，见「大收集」决策点。"
+    },
+    {
+      "id": "AC3Remaster_Ach_64",
+      "phase": 5,
+      "category": "normal",
+      "note": "完成进度追踪系统中 50% 的条目。推进中自然达成，是「完全攻略者」的一半进度。"
+    },
+    {
+      "id": "AC3Remaster_Ach_65",
+      "phase": 5,
+      "category": "normal",
+      "note": "用火枪使出双重暗杀。装备火枪，同时锁定两名敌人完成双杀。"
+    },
+    {
+      "id": "AC3Remaster_Ach_66",
+      "phase": 5,
+      "category": "normal",
+      "note": "用单发火炮射击杀死 15 名守卫。在大炮或船上找到火炮，一炮炸死 15 名守卫（可分次累计）。"
+    },
+    {
+      "id": "AC3Remaster_Ach_67",
+      "phase": 5,
+      "category": "normal",
+      "note": "用绳镖吊死 5 名敌人。装备绳镖从高处或树上的绞刑点吊杀敌人，累计 5 人。"
+    },
+    {
+      "id": "AC3Remaster_Ach_68",
+      "phase": 5,
+      "category": "normal",
+      "note": "搜刮一个护送队但不杀死任何守卫。潜行接近护送队，只偷取物资全程不杀守卫。"
+    },
+    {
+      "id": "AC3Remaster_Ach_69",
+      "phase": 5,
+      "category": "normal",
+      "note": "用 5 次人肉盾牌阻挡射击线的开火。抓敌兵当盾挡住火枪瞄准线，累计 5 次。"
+    },
+    {
+      "id": "AC3Remaster_Ach_70",
+      "phase": 5,
+      "category": "grind",
+      "note": "变成完全恶名昭彰，并在恶名下降前杀死 10 名猎师。先把恶名刷满，趁猎师来追时击杀 10 人。"
+    },
+    {
+      "id": "AC3Remaster_Ach_71",
+      "phase": 5,
+      "category": "normal",
+      "note": "让一名训练生达到刺客等级。在家园训练生系统里把一名学徒培养到最高级。"
+    },
+    {
+      "id": "AC3Remaster_Ach_72",
+      "phase": 5,
+      "category": "normal",
+      "note": "在所有的杂货店交易未受损的毛皮。把猎到的完好毛皮拿去各杂货店各卖一次。"
+    },
+    {
+      "id": "AC3Remaster_Ach_73",
+      "phase": 5,
+      "category": "normal",
+      "note": "亲眼目击一只掠食动物杀死一名敌人。引诱狼、熊等攻击敌兵，旁观其击杀即可。"
+    },
+    {
+      "id": "AC3Remaster_Ach_74",
+      "phase": 2,
+      "category": "ending",
+      "note": "通关本体、看完开发团队名单后，完成解锁的三段后记任务，随剧情自动解锁。"
+    },
+    {
+      "id": "AC3Remaster_Ach_75",
+      "phase": 4,
+      "category": "dlc",
+      "note": "收到意料之外的礼物（暴君华盛顿王：恶名篇）。该 DLC 恶名章剧情相关，随流程触发，见「暴君华盛顿王 DLC」决策点。"
+    },
+    {
+      "id": "AC3Remaster_Ach_76",
+      "phase": 4,
+      "category": "dlc",
+      "note": "使用狼披风杀害 25 名敌人（恶名篇）。装备狼披风后累计击杀 25 人，见「暴君华盛顿王 DLC」决策点。"
+    },
+    {
+      "id": "AC3Remaster_Ach_77",
+      "phase": 4,
+      "category": "dlc",
+      "note": "在开拓地达成 100% 同步率（恶名篇）。把恶名章开拓地同步刷满，见「暴君华盛顿王 DLC」决策点。"
+    },
+    {
+      "id": "AC3Remaster_Ach_78",
+      "phase": 4,
+      "category": "boss",
+      "note": "击败班奈迪·阿诺（恶名篇）。恶名章最终任务击败阿诺德，见「暴君华盛顿王 DLC」决策点。"
+    },
+    {
+      "id": "AC3Remaster_Ach_79",
+      "phase": 4,
+      "category": "dlc",
+      "note": "使用鹰式飞翔超过 1 公里（背叛篇）。用该 DLC 的鹰式飞行能力累计飞满 1 公里，见「暴君华盛顿王 DLC」决策点。"
+    },
+    {
+      "id": "AC3Remaster_Ach_80",
+      "phase": 4,
+      "category": "dlc",
+      "note": "在波士顿达成 100% 同步率（背叛篇）。把背叛章波士顿同步刷满，见「暴君华盛顿王 DLC」决策点。"
+    },
+    {
+      "id": "AC3Remaster_Ach_81",
+      "phase": 4,
+      "category": "boss",
+      "note": "击败普特南（背叛篇）。背叛章最终任务击败普特南，见「暴君华盛顿王 DLC」决策点。"
+    },
+    {
+      "id": "AC3Remaster_Ach_82",
+      "phase": 4,
+      "category": "dlc",
+      "note": "使用熊威杀害 125 名敌人（赎罪篇）。用该 DLC 的熊威能力累计击杀 125 人，见「暴君华盛顿王 DLC」决策点。"
+    },
+    {
+      "id": "AC3Remaster_Ach_83",
+      "phase": 4,
+      "category": "dlc",
+      "note": "在纽约达成 100% 同步率（赎罪篇）。把赎罪章纽约同步刷满，见「暴君华盛顿王 DLC」决策点。"
+    },
+    {
+      "id": "AC3Remaster_Ach_84",
+      "phase": 4,
+      "category": "boss",
+      "note": "击败乔治·华盛顿（赎罪篇）。赎罪章最终任务击败华盛顿，见「暴君华盛顿王 DLC」决策点。"
+    }
+  ]
+}

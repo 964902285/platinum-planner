@@ -1,0 +1,497 @@
+[
+  {
+    "id": "DecipherAMonolith",
+    "name": "过去的宝藏",
+    "desc": "破解 1 座独石碑"
+  },
+  {
+    "id": "DrCroft",
+    "name": "劳拉博士",
+    "desc": "完成所有古文物收藏"
+  },
+  {
+    "id": "SteleHunter",
+    "name": "祭坛猎人",
+    "desc": "在主游戏中完成 3 个古墓挑战"
+  },
+  {
+    "id": "TombRaider",
+    "name": "古墓丽影",
+    "desc": "完成主游戏的所有古墓挑战"
+  },
+  {
+    "id": "MudMonster",
+    "name": "帽子戏法",
+    "desc": "发动巨蛇之怒 3 次"
+  },
+  {
+    "id": "LikeAShadow",
+    "name": "如影随形",
+    "desc": "暗杀 25 名敌人"
+  },
+  {
+    "id": "ToTheNines",
+    "name": "精心打扮",
+    "desc": "修复并装备 1 套传奇装束"
+  },
+  {
+    "id": "MakeshiftArsenal",
+    "name": "临时兵工厂",
+    "desc": "完全升级 1 件武器"
+  },
+  {
+    "id": "UpToTheChallenge",
+    "name": "迎接挑战",
+    "desc": "完成 5 个挑战"
+  },
+  {
+    "id": "ThreadTheNeedle",
+    "name": "穿针引线",
+    "desc": "修复 5 件传奇装束碎片"
+  },
+  {
+    "id": "HelpThyNeighbor",
+    "name": "邻里和睦",
+    "desc": "完成 1 个支线任务"
+  },
+  {
+    "id": "GoodSamaritan",
+    "name": "活雷锋",
+    "desc": "完成 8 个非主线任务"
+  },
+  {
+    "id": "SupriseAirAttack",
+    "name": "突袭！",
+    "desc": "执行 5 次猎鹰之爪击杀"
+  },
+  {
+    "id": "FirstSteps",
+    "name": "第一步",
+    "desc": "购买 1 个技能"
+  },
+  {
+    "id": "Specialized",
+    "name": "专精",
+    "desc": "获得 1 个类别下的所有技能"
+  },
+  {
+    "id": "TreasureHunter",
+    "name": "寻宝者",
+    "desc": "在主游戏中找到并打开所有的征服者宝箱"
+  },
+  {
+    "id": "AskingPrice",
+    "name": "询价",
+    "desc": "与商人交易 1 件物品"
+  },
+  {
+    "id": "TurnTables",
+    "name": "扭转局势",
+    "desc": "杀掉 5 个在搜寻劳拉的敌人"
+  },
+  {
+    "id": "LookThere",
+    "name": "看那边！",
+    "desc": "杀掉 3 个转移注意力的敌人"
+  },
+  {
+    "id": "Teamkill",
+    "name": "友军击杀",
+    "desc": "利用友军击杀消灭 5 名敌人"
+  },
+  {
+    "id": "PlayingWithFire",
+    "name": "玩火",
+    "desc": "同时点燃 2 名敌人"
+  },
+  {
+    "id": "Gunslinger",
+    "name": "快枪手",
+    "desc": "用手枪在 3 秒内进行 3 次爆头击杀"
+  },
+  {
+    "id": "LastKnownPosition",
+    "name": "最后方位",
+    "desc": "甩掉敌人 10 次"
+  },
+  {
+    "id": "BeastOfLegend",
+    "name": "传说中的猛兽",
+    "desc": "击败纳瓦尔"
+  },
+  {
+    "id": "SixthSense",
+    "name": "第六感",
+    "desc": "在感知有效期间内猎杀 10 个敌人"
+  },
+  {
+    "id": "InTheMoment",
+    "name": "此时此刻",
+    "desc": "在专注药效期间击杀 10 个敌人"
+  },
+  {
+    "id": "MadeToEndure",
+    "name": "坚韧不屈",
+    "desc": "在坚忍不拔期间击杀 10 个敌人"
+  },
+  {
+    "id": "ComoTeLlama",
+    "name": "羊驼之友",
+    "desc": "抚摸 5 只羊驼"
+  },
+  {
+    "id": "UnderwaterArcheologist",
+    "name": "水下考古学家",
+    "desc": "收集 5 个水下古文物"
+  },
+  {
+    "id": "SeasonedClimber",
+    "name": "新高峰",
+    "desc": "用找到的边沿攀爬装备完成石壁攀爬"
+  },
+  {
+    "id": "FirstBlood",
+    "name": "刀剑无情",
+    "desc": "完全升级匕首"
+  },
+  {
+    "id": "BugCollection",
+    "name": "动物学家",
+    "desc": "收集 20 只小动物"
+  },
+  {
+    "id": "LegendaryHunter",
+    "name": "传奇猎人",
+    "desc": "狩猎 5 只稀有动物"
+  },
+  {
+    "id": "UntoldRiches",
+    "name": "无尽财富",
+    "desc": "收集 40 份黄金矿石"
+  },
+  {
+    "id": "Marksman",
+    "name": "神射手",
+    "desc": "用弓箭完成 20 次爆头"
+  },
+  {
+    "id": "camouflage",
+    "name": "第一滴血",
+    "desc": "从泥墙边暗杀 1 名敌人"
+  },
+  {
+    "id": "UnwantedTenants",
+    "name": "不速之客",
+    "desc": "剿灭库阿克雅库外的土匪"
+  },
+  {
+    "id": "PrisonBreak",
+    "name": "越狱风云",
+    "desc": "从异教徒手中解救哈坎"
+  },
+  {
+    "id": "HeartsAndMinds",
+    "name": "全心全意",
+    "desc": "取回曼科的项链"
+  },
+  {
+    "id": "OnTheGo",
+    "name": "忙个不停",
+    "desc": "制作特殊弹药 50 次"
+  },
+  {
+    "id": "PointofInterest",
+    "name": "值得注意",
+    "desc": "从村民处获知 5 处有意思的地点"
+  },
+  {
+    "id": "Thanksgiving",
+    "name": "感恩节",
+    "desc": "用闪光弹射杀 1 只火鸡"
+  },
+  {
+    "id": "BetterEquipped",
+    "name": "更好的装备",
+    "desc": "获得 3 件装备。"
+  },
+  {
+    "id": "PathOfTheStars",
+    "name": "星辰之路",
+    "desc": "破解星辰之路"
+  },
+  {
+    "id": "CrimsonBlade",
+    "name": "亡灵节",
+    "desc": "拿走月亮神庙的匕首"
+  },
+  {
+    "id": "RecipeForDisaster",
+    "name": "灾难配方",
+    "desc": "从洪水中生还"
+  },
+  {
+    "id": "SurvivalInstincts",
+    "name": "生存本能",
+    "desc": "击败美洲豹女王"
+  },
+  {
+    "id": "FireOflife",
+    "name": "生命之火",
+    "desc": "进入生命神庙的内室"
+  },
+  {
+    "id": "TheHiddenCity",
+    "name": "隐秘之城",
+    "desc": "找到帕依提提"
+  },
+  {
+    "id": "TheUnderworld",
+    "name": "地下世界",
+    "desc": "逃出灰岩坑"
+  },
+  {
+    "id": "FamilyTies",
+    "name": "亲情",
+    "desc": "从监狱释放乌努拉图"
+  },
+  {
+    "id": "HeartOfTheSerpent",
+    "name": "巨蛇之心",
+    "desc": "寻找圣胡安教会"
+  },
+  {
+    "id": "TheChosenOne",
+    "name": "天选之人",
+    "desc": "找到伊希切尔的银盒子"
+  },
+  {
+    "id": "BackToPaititi",
+    "name": "重头开始",
+    "desc": "回到帕依提提"
+  },
+  {
+    "id": "QueenOfTheDamned",
+    "name": "被诅咒的皇后",
+    "desc": "结交一个不太可能的盟友"
+  },
+  {
+    "id": "TheLesserEvil",
+    "name": "非比寻常的冒险",
+    "desc": "完成主线故事情节"
+  },
+  {
+    "id": "QuiteTheAdventure",
+    "name": "手到擒来",
+    "desc": "以手到擒来难度完成 “Shadow of the Tomb Raider”"
+  },
+  {
+    "id": "IAmLaraCroft",
+    "name": "成长之路",
+    "desc": "以成长之路难度完成 “Shadow of the Tomb Raider”"
+  },
+  {
+    "id": "OneWithTheJungle",
+    "name": "雨林求生",
+    "desc": "以雨林求生难度完成 “Shadow of the Tomb Raider”"
+  },
+  {
+    "id": "Archeologist",
+    "name": "考古学家",
+    "desc": "完成 1 个古文物收藏"
+  },
+  {
+    "id": "RestingPlaces",
+    "name": "长眠之地",
+    "desc": "在主游戏中揭开 3 座墓穴的秘密"
+  },
+  {
+    "id": "ApexPredator",
+    "name": "走火入魔",
+    "desc": "以走火入魔难度完成 “Shadow of the Tomb Raider”"
+  },
+  {
+    "id": "Completionist",
+    "name": "完成者",
+    "desc": "到达 100% 完成进度"
+  },
+  {
+    "id": "EchoesOfTheFast",
+    "name": "极速回音",
+    "desc": "在命运锻造古墓挑战中进行计时挑战，并获得铜奖、银奖或金奖"
+  },
+  {
+    "id": "BleedingEdge",
+    "name": "血边战士",
+    "desc": "获得掷弹兵技能，同时装备“暴徒 3-80 - 鬼影”武器和“布罗肯 - 鬼影装束”"
+  },
+  {
+    "id": "DestinysTrialed",
+    "name": "命运试炼通过",
+    "desc": "完成命运锻炉古墓挑战"
+  },
+  {
+    "id": "EchoesOfTheFurious",
+    "name": "怒火回音",
+    "desc": "在命运锻炉古墓挑战中进行得分挑战，并获得铜奖、银奖或金奖"
+  },
+  {
+    "id": "HeirBorn",
+    "name": "后嗣降临",
+    "desc": "完成过往回音支线任务并发现艾比的血脉起源"
+  },
+  {
+    "id": "GoWithTheFlow",
+    "name": "随波逐流",
+    "desc": "完成纪元开创者支线任务"
+  },
+  {
+    "id": "ThatWasABreeze",
+    "name": "轻松完成",
+    "desc": "完成乌拉坎之路古墓挑战"
+  },
+  {
+    "id": "FloatLikeAButterfly",
+    "name": "步似蝴蝶",
+    "desc": "在乌拉坎之路古墓挑战中进行计时挑战，并获得铜奖、银奖或金奖"
+  },
+  {
+    "id": "StingLikeABee",
+    "name": "拳如蜂蜇",
+    "desc": "在乌拉坎之路古墓挑战中进行得分挑战，并获得铜奖、银奖或金奖"
+  },
+  {
+    "id": "EyesOfTheStorm",
+    "name": "风暴之眼",
+    "desc": "获得千里眼技能，同时装备“誓约之弓 - 永恒守护”和“辛奇·奇卡战袍 - 荣誉卫士”"
+  },
+  {
+    "id": "Harmony",
+    "name": "心如止水",
+    "desc": "完成恐惧之路支线任务"
+  },
+  {
+    "id": "MonkeyDo",
+    "name": "有样学样",
+    "desc": "完成猴神音律古墓挑战"
+  },
+  {
+    "id": "HowlLong",
+    "name": "仰天长啸",
+    "desc": "在猴神音律古墓挑战中进行计时挑战，并获得铜奖、银奖或金奖"
+  },
+  {
+    "id": "OrganGrinder",
+    "name": "街头艺人",
+    "desc": "在猴神音律古墓挑战中进行得分挑战，并获得铜奖、银奖或金奖"
+  },
+  {
+    "id": "CreatureComforts",
+    "name": "痛并快乐着",
+    "desc": "获得苍白气息技能，同时装备“惊魂之斧 - 九阴白骨”和“女皇之肤 - 羽翼巨蛇”"
+  },
+  {
+    "id": "HeAintHeavy",
+    "name": "兄弟情",
+    "desc": "完成巨龙与王子支线任务"
+  },
+  {
+    "id": "MushroomWithAView",
+    "name": "蘑菇主义",
+    "desc": "完成第六封印古墓挑战"
+  },
+  {
+    "id": "GoCart",
+    "name": "疯狂购物车",
+    "desc": "在第六封印古墓挑战中进行计时挑战，并获得铜奖、银奖或金奖"
+  },
+  {
+    "id": "Cannonized",
+    "name": "册封",
+    "desc": "在第六封印古墓挑战中进行得分挑战，并获得铜奖、银奖或金奖"
+  },
+  {
+    "id": "DressedForSuccess",
+    "name": "衣锦还乡",
+    "desc": "获得猛禽之眼技能，同时装备“沉默钉刺 - 毒蝎”和“猎杀者 - 精锐”"
+  },
+  {
+    "id": "WholeWorldBlind",
+    "name": "众人皆醉",
+    "desc": "完成双墓支线任务"
+  },
+  {
+    "id": "HydroPower",
+    "name": "水力发电",
+    "desc": "完成弑神试炼古墓挑战"
+  },
+  {
+    "id": "Rapids",
+    "name": "激流勇进",
+    "desc": "在弑神试炼古墓挑战中进行计时挑战，并获得铜奖、银奖或金奖"
+  },
+  {
+    "id": "GoFish",
+    "name": "临渊羡鱼",
+    "desc": "在弑神试炼古墓挑战中进行得分挑战，并获得铜奖、银奖或金奖"
+  },
+  {
+    "id": "SpoiledForChoice",
+    "name": "花多眼乱",
+    "desc": "获得神之馈赠技能，装备“巨蛇之弓 - 弑神者”和“龙鳞 - 史诗”"
+  },
+  {
+    "id": "LeapingLizards",
+    "name": "跳跃的蜥蜴",
+    "desc": "完成愤怒之神支线任务"
+  },
+  {
+    "id": "CaimanConquered",
+    "name": "征服凯门鳄",
+    "desc": "完成兹帕纳的渴求古墓挑战"
+  },
+  {
+    "id": "ZipIt",
+    "name": "闭嘴",
+    "desc": "在兹帕纳的渴求古墓挑战中进行计时挑战，并获得铜奖、银奖或金奖"
+  },
+  {
+    "id": "OffshoreCount",
+    "name": "离岸统计",
+    "desc": "在兹帕纳的渴求古墓挑战中进行得分挑战，并获得铜奖、银奖或金奖"
+  },
+  {
+    "id": "ReadyToRumble",
+    "name": "蠢蠢欲动",
+    "desc": "获得火山喷发技能，同时装备“秘语灾劫 - 瘟疫”和“爬虫皮革 - 利维坦”"
+  },
+  {
+    "id": "ChelGame",
+    "name": "切尔的游戏",
+    "desc": "在守护之母古墓挑战中进行计时挑战，并获得铜奖、银奖或金奖"
+  },
+  {
+    "id": "ChelAttack",
+    "name": "进击的查克",
+    "desc": "在守护之母古墓挑战中进行得分挑战，并获得铜奖、银奖或金奖"
+  },
+  {
+    "id": "PutHerselfTogether",
+    "name": "完璧归赵",
+    "desc": "完成守护之母古墓挑战"
+  },
+  {
+    "id": "MoonlightSonata",
+    "name": "月光奏鸣曲",
+    "desc": "完成永恒赏赐支线任务"
+  },
+  {
+    "id": "MoonlitKnight",
+    "name": "月光骑士",
+    "desc": "获得魔法之触技能，同时装备“银色之击 - 月光”和“午夜守望者 - 先知”"
+  },
+  {
+    "id": "AllDLCMissionsComplete",
+    "name": "老油条",
+    "desc": "完成全部 7 个可下载内容任务并获得剃发战士长袍"
+  }
+]

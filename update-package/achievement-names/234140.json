@@ -1,0 +1,247 @@
+[
+  {
+    "id": "TRP_THE_FERAL_MAN",
+    "name": "Everything Lost Again",
+    "desc": "Complete Act 01"
+  },
+  {
+    "id": "TRP_WASTELAND_OF_OPPORTUNITIES",
+    "name": "Wasteland of Opportunities",
+    "desc": "Complete Act 02"
+  },
+  {
+    "id": "TRP_THE_SIEGE",
+    "name": "Digging a Deeper Hole",
+    "desc": "Complete Act 03"
+  },
+  {
+    "id": "TRP_THE_BIG_CHIEF",
+    "name": "Power in the Machine",
+    "desc": "Complete Act 04"
+  },
+  {
+    "id": "TRP_PAINT_MY_NAME_WITH_BLOOD",
+    "name": "Downward Spiral Reawakening",
+    "desc": "Complete Act 05"
+  },
+  {
+    "id": "TRP_SLIGHT_DISTRACTION",
+    "name": "Slight Distraction",
+    "desc": "Complete the Dinki-Di Wasteland Mission"
+  },
+  {
+    "id": "TRP_STOP_AND_SMELL_THE_ROSES",
+    "name": "Stop and Smell the Roses",
+    "desc": "Complete all Wasteland Missions"
+  },
+  {
+    "id": "TRP_GOLDEN_BOY",
+    "name": "Golden Boy",
+    "desc": "Reach a new legend rank"
+  },
+  {
+    "id": "TRP_ROAD_WARRIOR",
+    "name": "Road Warrior",
+    "desc": "Reach Road Warrior legend rank"
+  },
+  {
+    "id": "TRP_THE_QUICK_DRIVER",
+    "name": "The Quick Driver",
+    "desc": "Complete a Time Bomb Death Run"
+  },
+  {
+    "id": "TRP_THE_SMART_DRIVER",
+    "name": "The Smart Driver",
+    "desc": "Complete a Scatter Death Run"
+  },
+  {
+    "id": "TRP_THE_SKILLED_DRIVER",
+    "name": "The Skilled Driver",
+    "desc": "Complete a Barrel Bash Death Run"
+  },
+  {
+    "id": "TRP_RUNNING_WILD",
+    "name": "Running Wild",
+    "desc": "Complete at least one race at every Death Run Location"
+  },
+  {
+    "id": "TRP_THE_SAINT",
+    "name": "The Saint",
+    "desc": "Complete a Death Run in an Archangel"
+  },
+  {
+    "id": "TRP_THE_GUARDIAN",
+    "name": "The Guardian",
+    "desc": "Successfully complete a Death Run with every Archangel"
+  },
+  {
+    "id": "TRP_THE_MESSENGER",
+    "name": "The Messenger",
+    "desc": "Complete a Death Run in legendary time with every Archangel"
+  },
+  {
+    "id": "TRP_THE_FALLEN",
+    "name": "The Exiled",
+    "desc": "Defeat an enemy vehicle with every Archangel"
+  },
+  {
+    "id": "TRP_START_OF_SOMETHING_GOOD",
+    "name": "Start of Something Good",
+    "desc": "Clear all threat in Jeet's territory"
+  },
+  {
+    "id": "TRP_KEEP_THE_GOOD_WORK",
+    "name": "Keep Up the Good Work",
+    "desc": "Clear all threat in Gutgash's territory"
+  },
+  {
+    "id": "TRP_SPREADING_THE_WORD",
+    "name": "Spreading the Word",
+    "desc": "Clear all threat in Pink Eye's territory"
+  },
+  {
+    "id": "TRP_JEET_THRIVES",
+    "name": "Jeet Thrives",
+    "desc": "Reduce threat to 0 in the Balefire Flatland region around Jeet's Stronghold"
+  },
+  {
+    "id": "TRP_GUTGASH_THRIVES",
+    "name": "Gutgash Thrives",
+    "desc": "Reduce threat to 0 in the Parch Moon region around Gutgash's Stronghold"
+  },
+  {
+    "id": "TRP_PINK_EYE_THRIVES",
+    "name": "Pink Eye Thrives",
+    "desc": "Reduce threat to 0 in the Knit Sack region around Pink Eye's Stronghold"
+  },
+  {
+    "id": "TRP_DADDY_WANTS_A_NEW_GRILL",
+    "name": "Daddy Wants a New Grill",
+    "desc": "Collect all hood ornaments"
+  },
+  {
+    "id": "TRP_A_THOUSAND_WORDS",
+    "name": "A Thousand Words",
+    "desc": "Collect all History Relics"
+  },
+  {
+    "id": "TRP_QUENCH_THEIR_THIRST",
+    "name": "Quench Their Thirst",
+    "desc": "Give water to a wanderer"
+  },
+  {
+    "id": "TRP_FRESH_AIR",
+    "name": "Fresh Air",
+    "desc": "Drive the Magnum Opus off a Wasteland jump"
+  },
+  {
+    "id": "TRP_MAXIMUM_AIR",
+    "name": "Maximum Air",
+    "desc": "Be airborne in a vehicle for 4 seconds or more and land without dying"
+  },
+  {
+    "id": "TRP_DOING_JEET_A_BIG_FAVOR",
+    "name": "Doing Jeet a Big Favor",
+    "desc": "Build two projects in Jeet's Stronghold"
+  },
+  {
+    "id": "TRP_DOING_GUTGASH_A_BIG_FAVOR",
+    "name": "Doing Gutgash a Big Favor",
+    "desc": "Build two projects in Gutgash's Stronghold"
+  },
+  {
+    "id": "TRP_DOING_PINK_EYE_A_BIG_FAVOR",
+    "name": "Doing Pink Eye a Big Favor",
+    "desc": "Build two projects in Pink Eye's Stronghold"
+  },
+  {
+    "id": "TRP_THE_CONTRUCTIONIST",
+    "name": "The Constructionist",
+    "desc": "Build all projects in all strongholds"
+  },
+  {
+    "id": "TRP_JUST_REWARDS",
+    "name": "Just Rewards",
+    "desc": "Have 5,000 scrap in your inventory"
+  },
+  {
+    "id": "TRP_SCRAP_COLLECTOR",
+    "name": "Scrap Collector",
+    "desc": "Have 10,000 scrap in your inventory"
+  },
+  {
+    "id": "TRP_DONT_STOP_ME_NOW",
+    "name": "On the Road to Nowhere",
+    "desc": "Travel 1300 car lengths in a vehicle"
+  },
+  {
+    "id": "TRP_THE_BIGGER_THEY_ARE",
+    "name": "The Bigger they are…",
+    "desc": "Take down a Top Dog camp"
+  },
+  {
+    "id": "TRP_RAZING_LEGEND",
+    "name": "Razing Legend",
+    "desc": "Take down all Scrotus camps"
+  },
+  {
+    "id": "TRP_WASTELAND_CHEF",
+    "name": "Wasteland Chef",
+    "desc": "Eat a meal of maggots"
+  },
+  {
+    "id": "TRP_UP_UP_AND_AWAY",
+    "name": "Up, Up and Away",
+    "desc": "Fly the balloon at every Vantage Outpost"
+  },
+  {
+    "id": "TRP_BOMB_SPECIALIST",
+    "name": "Bomb Specialist",
+    "desc": "Clear all minefields"
+  },
+  {
+    "id": "TRP_NO_BRAINER",
+    "name": "No Brainer",
+    "desc": "Destroy all scarecrows"
+  },
+  {
+    "id": "TRP_SNIPER_SUPPRESSOR",
+    "name": "Sniper Suppressor",
+    "desc": "Take out all Scrotus snipers"
+  },
+  {
+    "id": "TRP_RUST_IS_THE_NEW_BLACK",
+    "name": "Rust is the New Black",
+    "desc": "Collect all body colors"
+  },
+  {
+    "id": "TRP_BLOCKHEAD",
+    "name": "Blockhead",
+    "desc": "Own the best V6 and V8 Engines"
+  },
+  {
+    "id": "TRP_LOOKED_EVERYWHERE",
+    "name": "Looked Everywhere",
+    "desc": "Loot all Scavenging Locations"
+  },
+  {
+    "id": "TRP_EXPLOSIONS_ARE_NOT_ENOUGH",
+    "name": "Explosions Are Not Enough",
+    "desc": "Complete all optional objectives in all camps"
+  },
+  {
+    "id": "TRP_MAXIMUM",
+    "name": "Maximum",
+    "desc": "Fully upgrade Max"
+  },
+  {
+    "id": "TRP_UP_TO_THE_TASK",
+    "name": "Up to the Task",
+    "desc": "Complete all non-repeating challenges"
+  },
+  {
+    "id": "TRP_SOLE_OF_A_MAN",
+    "name": "Just Walk Away",
+    "desc": "Travel 650 car lengths on foot"
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "id": "Level_Cinema",
+    "name": "阴暗都市",
+    "desc": "重返人生"
+  },
+  {
+    "id": "Level_PA1",
+    "name": "谁怕格林？",
+    "desc": "查看是否一场意外"
+  },
+  {
+    "id": "Level_DA1",
+    "name": "房客",
+    "desc": "找到其中的联系"
+  },
+  {
+    "id": "Level_Icarus",
+    "name": "我如伊卡洛斯",
+    "desc": "发现真相"
+  },
+  {
+    "id": "Level_SmallTalk",
+    "name": "灵魂大搜索",
+    "desc": "互相了解彼此"
+  },
+  {
+    "id": "Level_DASynchro",
+    "name": "战栗黑洞",
+    "desc": "不要陷入疯狂"
+  },
+  {
+    "id": "Level_PA2",
+    "name": "夜深血红",
+    "desc": "回到一切开始的地方"
+  },
+  {
+    "id": "Level_LibertySlums",
+    "name": "魔屋",
+    "desc": "找到萨拉在哪"
+  },
+  {
+    "id": "Level_SaraBasement",
+    "name": "阶梯下的黑暗",
+    "desc": "继续调查线索"
+  },
+  {
+    "id": "Level_Train",
+    "name": "詹世浮生",
+    "desc": "寻找看不见的线索"
+  },
+  {
+    "id": "Level_CentralPark",
+    "name": "简闺惊变",
+    "desc": "在凶手之前找到玿玛"
+  },
+  {
+    "id": "Level_IslandFinal",
+    "name": "与火同行",
+    "desc": "寻找慰藉……或不这么做"
+  },
+  {
+    "id": "Ending_Anguish",
+    "name": "痛苦",
+    "desc": "回到黑暗"
+  },
+  {
+    "id": "Ending_EndOfDeadlyDreams",
+    "name": "噩梦终结",
+    "desc": "寻找安宁"
+  },
+  {
+    "id": "Epilogue_OneMissedCall",
+    "name": "鬼来电",
+    "desc": "听取萨拉的录音"
+  },
+  {
+    "id": "Cinema_RestlessHands",
+    "name": "无息之手",
+    "desc": "与车里所有物品互动"
+  },
+  {
+    "id": "PA1_ScentOfMistery",
+    "name": "神秘的气味",
+    "desc": "向萨拉描述巧克力的气味"
+  },
+  {
+    "id": "PA1_Firestarter",
+    "name": "凶火",
+    "desc": "烧掉文件"
+  },
+  {
+    "id": "PA1_ColdCase",
+    "name": "铁证悬案",
+    "desc": "留下文件"
+  },
+  {
+    "id": "DA1_TheGame",
+    "name": "心理游戏",
+    "desc": "在脱污游戏中胜利"
+  },
+  {
+    "id": "DA1_OldBastard",
+    "name": "无耻之徒",
+    "desc": "听取老大的信息"
+  },
+  {
+    "id": "SmallTalk_OldFashioned",
+    "name": "老土帽",
+    "desc": "喝掉从伊卡洛斯上拿到的苏格兰威士忌"
+  },
+  {
+    "id": "DA2_YouveGotMail",
+    "name": "电子情书",
+    "desc": "捕获电台消息"
+  },
+  {
+    "id": "DA2_RayOfLight",
+    "name": "光芒万丈",
+    "desc": "把树救下"
+  },
+  {
+    "id": "SaraBasement_ChickenOfJustice",
+    "name": "“正义雄鸡侠”",
+    "desc": "解开谜题"
+  },
+  {
+    "id": "SaraBasement_NothingButTheTruth",
+    "name": "真相至上",
+    "desc": "完成调查板所有内容"
+  }
+]

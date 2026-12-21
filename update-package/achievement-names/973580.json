@@ -1,0 +1,202 @@
+[
+  {
+    "id": "SnowFight",
+    "name": "雪暴",
+    "desc": "完成阿尔泰山脉地区"
+  },
+  {
+    "id": "BlackHarbor",
+    "name": "黑金",
+    "desc": "完成高尔察克港口地区"
+  },
+  {
+    "id": "BloodyMeeting",
+    "name": "西西里黑手党",
+    "desc": "完成贝克托夫谷地区"
+  },
+  {
+    "id": "Twins",
+    "name": "先斩后奏",
+    "desc": "完成阿拉克切夫要塞地区"
+  },
+  {
+    "id": "Assasin",
+    "name": "最后倒数",
+    "desc": "完成西伯利亚-7枢纽地区"
+  },
+  {
+    "id": "SnowStorm",
+    "name": "霜狼",
+    "desc": "以最高难度完成阿尔泰山脉地区"
+  },
+  {
+    "id": "GoldenPort",
+    "name": "收债人",
+    "desc": "以最高难度完成高尔察克港口地区 "
+  },
+  {
+    "id": "BigBoss",
+    "name": "刽子手",
+    "desc": "以最高难度完成贝克托夫谷地区"
+  },
+  {
+    "id": "BodyDouble",
+    "name": "替身",
+    "desc": "以最高难度完成阿拉克切夫要塞地区"
+  },
+  {
+    "id": "Ghost",
+    "name": "军阀",
+    "desc": "以最高难度完成西伯利亚-7枢纽地区"
+  },
+  {
+    "id": "Initiation",
+    "name": "新人",
+    "desc": "解锁首项研发"
+  },
+  {
+    "id": "Growth",
+    "name": "成长",
+    "desc": "解锁28项研发"
+  },
+  {
+    "id": "Evolution",
+    "name": "进化",
+    "desc": "解锁57项研发"
+  },
+  {
+    "id": "Collector",
+    "name": "致命射手",
+    "desc": "解锁10把狙击步枪"
+  },
+  {
+    "id": "Gunsmith",
+    "name": "快枪手",
+    "desc": "解锁7把手枪"
+  },
+  {
+    "id": "Gatherer",
+    "name": "万事通",
+    "desc": "解锁14种工具"
+  },
+  {
+    "id": "PrivateContractor",
+    "name": "独立合约人",
+    "desc": "完成首项合约"
+  },
+  {
+    "id": "MilitaryContractor",
+    "name": "军事合约人",
+    "desc": "完成13项合约"
+  },
+  {
+    "id": "SpecOpsContractor",
+    "name": "特种部队合约人",
+    "desc": "完成24项合约"
+  },
+  {
+    "id": "TrialByIce",
+    "name": "冰之试炼",
+    "desc": "完成首项挑战"
+  },
+  {
+    "id": "TrialByFire",
+    "name": "火之试炼",
+    "desc": "完成13项挑战"
+  },
+  {
+    "id": "TrialByBlood",
+    "name": "血之试炼",
+    "desc": "完成24项挑战"
+  },
+  {
+    "id": "BountyHunter",
+    "name": "雇佣兵",
+    "desc": "完成首次赏金"
+  },
+  {
+    "id": "BountyExpert",
+    "name": "猎头者",
+    "desc": "完成5次赏金"
+  },
+  {
+    "id": "BountyMaster",
+    "name": "暗杀者",
+    "desc": "完成9次赏金"
+  },
+  {
+    "id": "Perfectionist",
+    "name": "领航者",
+    "desc": " 解锁5个区域 "
+  },
+  {
+    "id": "TheLittlePicture",
+    "name": "小小图画",
+    "desc": "找到首件收集品"
+  },
+  {
+    "id": "TheBiggerPicture",
+    "name": "大大图画",
+    "desc": "找到7件收集品"
+  },
+  {
+    "id": "TheWholePicture",
+    "name": "完整图画",
+    "desc": "找到14件收集品"
+  },
+  {
+    "id": "Marksman",
+    "name": "狙击能手",
+    "desc": "使用每把狙击步枪各完成击杀 "
+  },
+  {
+    "id": "TripleKill",
+    "name": "一石三鸟",
+    "desc": "使用1发子弹击毙3名敌人"
+  },
+  {
+    "id": "Sniper",
+    "name": "狙击手",
+    "desc": "从500米外击杀1名敌人。"
+  },
+  {
+    "id": "NoEnemyNoProblem",
+    "name": "一夫当关",
+    "desc": "在单次任务中击杀80名敌人"
+  },
+  {
+    "id": "ZipIt",
+    "name": "跑酷达人",
+    "desc": "在滑索上击杀1名敌人"
+  },
+  {
+    "id": "InterrogateMaster",
+    "name": "审问官",
+    "desc": "审问一名军官"
+  },
+  {
+    "id": "RemoteKill",
+    "name": "器械行家",
+    "desc": "利用遥控狙击炮台消灭主要目标"
+  },
+  {
+    "id": "ExplosiveRoadTrip",
+    "name": "工兵",
+    "desc": "主要目标在载具中时利用地雷将其消灭"
+  },
+  {
+    "id": "WrathFromAbove",
+    "name": "雄鹰",
+    "desc": "通过死从天降消灭主要目标"
+  },
+  {
+    "id": "NoTimeToWaste",
+    "name": "杀手",
+    "desc": "在击杀伊戈尔·塞霍夫后 1 分钟内撤离"
+  },
+  {
+    "id": "ChainofCommand",
+    "name": "暗影",
+    "desc": "通过连锁击杀消灭主要目标"
+  }
+]

@@ -1,176 +1,545 @@
 {
   "appid": "552520",
   "name": "Far Cry® 5",
-  "curated": false,
-  "phases": [],
-  "achievements": [
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "55-80（本体一周目约 25-35 + 三款 DLC 与杂项收集约 25-40 + 声名狼藉二周目约 5-10）",
+    "difficulty": 5,
+    "hasNewGamePlus": true,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.powerpyx.com/far-cry-5-trophy-guide-roadmap/",
+    "updatedAt": "2026-12-17",
+    "summary": "本作全成就没有真正永久错过的项目：主线结束后会被放回最终任务之前，可继续自由探索，哨所全解放后还能在菜单重置刷敌人。路线核心是「一周目本体 + 一个声名狼藉难度的二周目」：本体结尾必须在约瑟夫面前选「抵抗」而不是「走开」，选错重打最后一关即可；通关后主菜单进新游戏+，用「声名狼藉」难度再打一遍并同样选「抵抗」，才能拿到 FC5_Ach_72。最容易翻车的是两类：一是不少击杀/互动类成就在解放区域后敌人刷新会变少，建议前期顺手做（拾荒者、聊天 50 人、破坏邪教财产、曳引机撞人等），后期再补就得重置哨所；二是「出手阔绰」要求在汽车商店累计花 5 万，别把钱都买武器，路上就把钱投进车库。三款 DLC（越战、火星、丧尸）内容独立、无错过点，其中丧尸的 5000 击杀与七张地图全金牌最耗时间。"
+  },
+  "checkpoints": [
     {
-      "id": "FC5_Ach_34",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "two-playthroughs",
+      "severity": "info",
+      "name": "开坑规划 · 本体一周目 + 声名狼藉二周目",
+      "warning": "FC5_Ach_72 要求在新游戏+的「声名狼藉」难度下通关，这只能在打通本体后从主菜单开启，因此最少要打两遍。它有好友捷径：若有人停在最终任务前，可让他开房带你重打最后一关，两人都能跳杯，不必自己重跑全程。",
+      "beforeAchievements": [
+        "FC5_Ach_72"
+      ],
+      "action": "第一遍正常推本体并把收集、杂项、三大 DLC 做完；第二遍通关后选主菜单「新游戏+」→「声名狼藉」难度，结局务必选「抵抗」。想省时间就找一位已到最后一关的好友组队重打该关。"
     },
     {
+      "id": "resist-ending",
+      "severity": "caution",
+      "name": "结局选择 · 必须选「抵抗」，别选「走开」",
+      "warning": "FC5_Ach_6 与二周目的 FC5_Ach_72 都要求最终面对约瑟夫时选「抵抗」结局；选「走开」不会跳杯。好消息是结局可以重打最终任务补救，不是永久错过。",
+      "beforeAchievements": [
+        "FC5_Ach_6",
+        "FC5_Ach_72"
+      ],
+      "action": "最终任务到选择界面时明确点「抵抗」（会进入最终 BOSS 战）。一周目若选错，回到最终任务重打一次即可；二周目选错同样重打这一关，不必从头再来。"
+    },
+    {
+      "id": "early-enemy-actions",
+      "severity": "info",
+      "name": "敌人相关成就 · 解放区域前顺手做，后期靠重置哨所",
+      "warning": "「辗带跑」「为土地施肥」「机会上门」「亲近又私密」「爆炸惊喜」「致命的沉默」等都依赖敌人刷新。某个区域被解放后敌人会明显变少，硬拖到最后反而要反复重置哨所。",
+      "beforeAchievements": [
+        "FC5_Ach_38",
+        "FC5_Ach_39",
+        "FC5_Ach_41",
+        "FC5_Ach_48",
+        "FC5_Ach_49",
+        "FC5_Ach_51"
+      ],
+      "action": "每到一个新区域，趁敌人多先把撞人、石头引开、近战处决、破坏载具炸死敌人这几项刷一刷；「为土地施肥」去费丝区域「诺兰钓具店」哨所开曳引机。已解放全部哨所后，可在暂停菜单的「哨所大师」里重置指定哨所再刷。"
+    },
+    {
+      "id": "big-spender",
+      "severity": "info",
+      "name": "车库大额消费 · 5 万元别拿去买武器",
+      "warning": "FC5_Ach_35 要求在汽车商店累计消费 5 万美元。钱花在枪和衣服上不计入，若后期才想起就得专门回去刷钱买车。",
+      "beforeAchievements": [
+        "FC5_Ach_35"
+      ],
+      "action": "主线途中赚到的钱优先在车库买车、改装，顺带完成「车库满盈」；服装成就只需 1000 元，单独留一小笔即可。"
+    },
+    {
+      "id": "arcade-coop",
+      "severity": "info",
+      "name": "游乐场与合作 · 需要联网或好友，随时可补",
+      "warning": "FC5_Ach_24 至 FC5_Ach_28 是游乐场模式成就（其中「游乐场猎人」「游乐场竞争者」要多人地图），FC5_Ach_46 需要和好友完成 3 场任务。这些都和主线独立、不会错过，但需要联网或约人。",
+      "beforeAchievements": [
+        "FC5_Ach_24",
+        "FC5_Ach_25",
+        "FC5_Ach_26",
+        "FC5_Ach_27",
+        "FC5_Ach_28",
+        "FC5_Ach_46"
+      ],
+      "action": "推到有 3 个支线或藏匿点时顺手邀请好友做掉「相处融洽」；游乐场成就集中一个晚上刷完，升到 20 级、玩 5 次英雄模式、多人地图杀 100 人、完成或赢下 10 张精选地图。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 本体主线（一周目，结尾选「抵抗」）",
+      "goal": "按任意顺序解放四个区域，拿齐剧情白送的成就；顺手完成 3 处藏匿点、3 个支线、尼克飞机、每区一次尼克森特技。结尾面对约瑟夫时选「抵抗」拿到 FC5_Ach_6。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 本体杂项、收集与游乐场（自由探索补齐）",
+      "goal": "和 50 位居民对话、做完打猎钓鱼挑战、每种收集品各拿一个、拿齐 4 支钓竿；在敌人变少前刷完撞人/处决/引开/炸车类成就。车库消费满 5 万，游乐场与合作成就集中刷完。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 越战 DLC《黑暗时刻》",
+      "goal": "完整通关 DLC 剧情，再用「动作片」和「生存」两种模式各通关一次，释放 3 名战俘、空袭杀 25 人，共 6 个成就。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 火星 DLC《火星迷航》与丧尸 DLC《丧尸出没》",
+      "goal": "火星 DLC 通关并买 12 把武器、收集字条、打蟹后；丧尸 DLC 打完 7 个电影点子并全拿金牌、累计杀 5000 只丧尸，这是全游戏最肝的一段。"
+    },
+    {
+      "id": 5,
+      "name": "阶段五 · 新游戏+「声名狼藉」难度（二周目）",
+      "goal": "从主菜单开新游戏+，选「声名狼藉」难度重打本体，结尾再次选「抵抗」，解锁 FC5_Ach_72；可找好友在最终任务处组队代刷。"
+    }
+  ],
+  "achievements": [
+    {
       "id": "FC5_Ach_1",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "开场序章：解放道齐的岛即可，剧情白送，仅限单人战役。"
     },
     {
       "id": "FC5_Ach_2",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "在约翰区域的「告解」任务中抵抗值达到 3 级，剧情自动被评为「愤怒」之罪。"
     },
     {
       "id": "FC5_Ach_3",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "约翰区域解放后会随机接到金·莱的来电，到莱恩父子机场（Rye & Sons Aviation）接「特别快递」支线并护送婴儿完成。"
     },
     {
       "id": "FC5_Ach_4",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "雅各布区域完成主线「世界是软弱的」通过第一次试炼，剧情白送。"
     },
     {
       "id": "FC5_Ach_5",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "FC5_Ach_7",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "FC5_Ach_8",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "FC5_Ach_9",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "FC5_Ach_10",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "FC5_Ach_12",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "FC5_Ach_14",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "FC5_Ach_48",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "FC5_Ach_36",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "FC5_Ach_33",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "费丝区域完成主线「极乐」（第二段梦境）时发现极乐，剧情白送。"
     },
     {
       "id": "FC5_Ach_6",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "ending",
+      "note": "结局在约瑟夫面前必须选「抵抗」而不是「走开」，通关后解锁；选错可重打最后一关，见「结局选择」决策点。",
+      "warning": true,
+      "checkpoint": "resist-ending"
+    },
+    {
+      "id": "FC5_Ach_7",
+      "phase": 1,
+      "category": "story",
+      "note": "完成约翰区域主线「仁慈的质量」救出哈德森郡警，剧情白送。"
+    },
+    {
+      "id": "FC5_Ach_8",
+      "phase": 1,
+      "category": "story",
+      "note": "费丝区域完成主线「无知即极乐」（第三段梦境）从极乐中救出法警。"
+    },
+    {
+      "id": "FC5_Ach_9",
+      "phase": 1,
+      "category": "story",
+      "note": "费丝区域主线「信仰之道」解放后救出怀特侯斯警长。"
+    },
+    {
+      "id": "FC5_Ach_10",
+      "phase": 1,
+      "category": "story",
+      "note": "雅各布区域主线「战争伤亡」解放后救出普瑞特郡警。"
     },
     {
       "id": "FC5_Ach_11",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "约翰区域「帕克实验室」旁找被困的外星人爱好者赖瑞，关掉 3 台发电机后完成他的支线。"
     },
     {
-      "id": "FC5_Ach_50",
-      "phase": 0,
+      "id": "FC5_Ach_12",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "与希望郡 50 位不同居民交谈；沿路见到头顶有标记的人就按互动，进度会累计，不必一次做完。"
     },
     {
-      "id": "FC5_Ach_47",
-      "phase": 0,
+      "id": "FC5_Ach_13",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "完成全部打猎与钓鱼挑战（各类动物、鱼类任务），挑战菜单可查进度。"
     },
     {
-      "id": "FC5_Ach_38",
-      "phase": 0,
+      "id": "FC5_Ach_14",
+      "phase": 1,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "累计解放 5 个被伊甸之门控制的地点，推进主线时自然达成。"
     },
     {
-      "id": "FC5_Ach_18",
-      "phase": 0,
+      "id": "FC5_Ach_15",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "按线索完成 3 处预备者藏匿点（地图上绿色菱形），与 NPC 对话或读纸条会标记位置。"
     },
     {
-      "id": "FC5_Ach_43",
-      "phase": 0,
+      "id": "FC5_Ach_16",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "完成 3 个希望郡支线任务；预备者藏匿点也计入，主线途中很容易达成。"
     },
     {
       "id": "FC5_Ach_17",
-      "phase": 0,
+      "phase": 2,
+      "category": "collectible",
+      "note": "四个区域各完成一次「克拉奇·尼克森特技」挑战，特技点在地图上有标记。"
+    },
+    {
+      "id": "FC5_Ach_18",
+      "phase": 2,
+      "category": "collectible",
+      "note": "每种收集品各拿一个：娜丁漫画、温德尔打火机、乔治棒球卡、戴夫摇头娃娃、威弟唱片、雪柔酒桶；先向对应委托人买地图。"
+    },
+    {
+      "id": "FC5_Ach_19",
+      "phase": 1,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "在尼克机场开着飞机飞一圈即可，主线「空袭」之后会解锁飞机。"
+    },
+    {
+      "id": "FC5_Ach_20",
+      "phase": 2,
+      "category": "normal",
+      "note": "在每个区域各破坏一处邪教财产（如水塔、雕像），地图上有专门图标。"
+    },
+    {
+      "id": "FC5_Ach_21",
+      "phase": 2,
+      "category": "normal",
+      "note": "找到并破坏邪教净水站的抽水马达，靠近后互动或用炸药即可。"
+    },
+    {
+      "id": "FC5_Ach_22",
+      "phase": 1,
+      "category": "story",
+      "note": "费丝区域主线「嘿，小猫咪」引诱桃桃回家，剧情白送。"
+    },
+    {
+      "id": "FC5_Ach_23",
+      "phase": 1,
+      "category": "story",
+      "note": "任一区域抵抗值达到 4 级（雅各布 1 万 / 费丝和约翰 1.3 万）即可激怒一名预示者。"
+    },
+    {
+      "id": "FC5_Ach_24",
+      "phase": 2,
+      "category": "online",
+      "note": "游乐场模式升到 20 级；做其他游乐场成就时自然达成，约 90 分钟。"
+    },
+    {
+      "id": "FC5_Ach_25",
+      "phase": 2,
+      "category": "online",
+      "note": "游玩「游乐场英雄」模式 5 次，单人反复进入即可。"
+    },
+    {
+      "id": "FC5_Ach_26",
+      "phase": 2,
+      "category": "online",
+      "note": "在游乐场多人地图累计击杀 100 名敌人。"
+    },
+    {
+      "id": "FC5_Ach_27",
+      "phase": 2,
+      "category": "online",
+      "note": "在单机或合作中成功完成 10 张精选游乐场地图。"
+    },
+    {
+      "id": "FC5_Ach_28",
+      "phase": 2,
+      "category": "online",
+      "note": "在多人游乐场的 10 张精选地图中取得胜利。"
+    },
+    {
+      "id": "FC5_Ach_29",
+      "phase": 2,
+      "category": "normal",
+      "note": "招募赫克后把他设为跟随，一起摧毁 15 辆载具；在车库反复刷车最快。"
+    },
+    {
+      "id": "FC5_Ach_30",
+      "phase": 2,
+      "category": "collectible",
+      "note": "取得全部 4 支钓竿，来自各区域的钓鱼挑战奖励。"
+    },
+    {
+      "id": "FC5_Ach_31",
+      "phase": 2,
+      "category": "normal",
+      "note": "在武器商店给一把武器装满所有可用配件。"
+    },
+    {
+      "id": "FC5_Ach_32",
+      "phase": 2,
+      "category": "normal",
+      "note": "用弓箭或步枪在 150 米以外爆头击杀邪教徒；用高倍镜在开阔地找目标。"
+    },
+    {
+      "id": "FC5_Ach_33",
+      "phase": 2,
+      "category": "normal",
+      "note": "累计制作 25 个配方（针剂、投掷物等），用捡来的材料连续制作即可。"
+    },
+    {
+      "id": "FC5_Ach_34",
+      "phase": 2,
+      "category": "normal",
+      "note": "在服装店累计花 1000 元购买衣服。"
+    },
+    {
+      "id": "FC5_Ach_35",
+      "phase": 2,
+      "category": "grind",
+      "note": "在汽车商店累计花 5 万美元；主线途中就把钱投进车库，别都买枪，见「车库大额消费」决策点。",
+      "warning": true,
+      "checkpoint": "big-spender"
+    },
+    {
+      "id": "FC5_Ach_36",
+      "phase": 2,
+      "category": "normal",
+      "note": "购买 3 辆载具停放进车库，可与上一项一起做。"
+    },
+    {
+      "id": "FC5_Ach_37",
+      "phase": 2,
+      "category": "normal",
+      "note": "驾驶空中载具时用机炮摧毁 10 架飞机；在机库刷一架固定翼飞机，原地扫射后再刷新的飞机，重复 10 次。"
+    },
+    {
+      "id": "FC5_Ach_38",
+      "phase": 2,
+      "category": "normal",
+      "note": "开车撞死 20 名敌人；冲进哨所撞完再引援兵，两个哨所就够。"
     },
     {
       "id": "FC5_Ach_39",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "驾驶曳引机撞死 5 名敌人；费丝区域「诺兰钓具店」哨所里有曳引机，可在哨所大师里重置。"
+    },
+    {
+      "id": "FC5_Ach_40",
+      "phase": 2,
+      "category": "normal",
+      "note": "从飞机投弹一次炸毁或瘫痪 4 辆载具；把 4 辆车停在水上飞机旁再投弹。"
+    },
+    {
+      "id": "FC5_Ach_41",
+      "phase": 2,
+      "category": "normal",
+      "note": "用石头或罐子分散 15 名敌人注意力；不要反复引同一个敌人，等他复位再计。"
+    },
+    {
+      "id": "FC5_Ach_42",
+      "phase": 2,
+      "category": "normal",
+      "note": "开车或探身车外时累计击杀 25 名敌人。"
+    },
+    {
+      "id": "FC5_Ach_43",
+      "phase": 2,
+      "category": "normal",
+      "note": "出售 20 条鱼换取现金。"
+    },
+    {
+      "id": "FC5_Ach_44",
+      "phase": 2,
+      "category": "normal",
+      "note": "徒手把一头公牛打到死；荷兰谷牧场找黑牛，可先扎狂暴针。"
+    },
+    {
+      "id": "FC5_Ach_45",
+      "phase": 2,
+      "category": "normal",
+      "note": "只用近战武器杀死一头野牛。"
+    },
+    {
+      "id": "FC5_Ach_46",
+      "phase": 2,
+      "category": "online",
+      "note": "与好友完成 3 场任务；预备者藏匿点也算任务，可提前约人一起做。"
+    },
+    {
+      "id": "FC5_Ach_47",
+      "phase": 2,
+      "category": "normal",
+      "note": "用飞鼠装累计飞行 5000 米；解锁飞鼠装特长后从高处反复滑翔。"
+    },
+    {
+      "id": "FC5_Ach_48",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成 25 次近战处决击杀；潜行到敌人背后按处决键即可。"
+    },
+    {
+      "id": "FC5_Ach_49",
+      "phase": 2,
+      "category": "normal",
+      "note": "先买「破坏者」特长，破坏 5 辆车并让敌人靠近时被炸死；敌人必须在车旁才计数。"
+    },
+    {
+      "id": "FC5_Ach_50",
+      "phase": 2,
+      "category": "grind",
+      "note": "购买全部 50 个特长中的 25 个；做完全部挑战与藏匿点基本够点。"
+    },
+    {
+      "id": "FC5_Ach_51",
+      "phase": 2,
+      "category": "normal",
+      "note": "在拥有 4 个生存直觉标记时完成 25 次潜行击杀。"
+    },
+    {
+      "id": "FC5_Ach_52",
+      "phase": 3,
+      "category": "dlc",
+      "note": "越战 DLC《黑暗时刻》：以「动作片」模式通关整个 DLC。"
+    },
+    {
+      "id": "FC5_Ach_53",
+      "phase": 3,
+      "category": "dlc",
+      "note": "越战 DLC《黑暗时刻》：完成整个 DLC 剧情（主办人）。"
+    },
+    {
+      "id": "FC5_Ach_54",
+      "phase": 3,
+      "category": "dlc",
+      "note": "越战 DLC《黑暗时刻》：以「生存」模式通关整个 DLC。"
+    },
+    {
+      "id": "FC5_Ach_55",
+      "phase": 3,
+      "category": "dlc",
+      "note": "越战 DLC《黑暗时刻》：释放 3 名美军战俘。"
+    },
+    {
+      "id": "FC5_Ach_56",
+      "phase": 3,
+      "category": "dlc",
+      "note": "越战 DLC《黑暗时刻》：用空袭累计击杀 25 名敌人。"
+    },
+    {
+      "id": "FC5_Ach_57",
+      "phase": 3,
+      "category": "dlc",
+      "note": "越战 DLC《黑暗时刻》：在直升机坠毁处取回装备，开场剧情白送。"
+    },
+    {
+      "id": "FC5_Ach_58",
+      "phase": 4,
+      "category": "dlc",
+      "note": "火星 DLC《火星迷航》：用动力手套对蛛形怪做 10 次处决。"
+    },
+    {
+      "id": "FC5_Ach_59",
+      "phase": 4,
+      "category": "dlc",
+      "note": "火星 DLC《火星迷航》：购买 12 把武器。"
+    },
+    {
+      "id": "FC5_Ach_60",
+      "phase": 4,
+      "category": "dlc",
+      "note": "火星 DLC《火星迷航》：收集赖瑞的全部字条（主办人）。"
+    },
+    {
+      "id": "FC5_Ach_61",
+      "phase": 4,
+      "category": "dlc",
+      "note": "火星 DLC《火星迷航》：完成整个 DLC 剧情（主办人）。"
+    },
+    {
+      "id": "FC5_Ach_62",
+      "phase": 4,
+      "category": "dlc",
+      "note": "火星 DLC《火星迷航》：用蟹佬命中 10 只蛛形怪。"
+    },
+    {
+      "id": "FC5_Ach_63",
+      "phase": 4,
+      "category": "dlc",
+      "note": "火星 DLC《火星迷航》：杀光所有蟹后（主办人）。"
+    },
+    {
+      "id": "FC5_Ach_64",
+      "phase": 4,
+      "category": "dlc",
+      "note": "火星 DLC《火星迷航》：重启控制中心天线顶端的终端机。"
+    },
+    {
+      "id": "FC5_Ach_65",
+      "phase": 4,
+      "category": "dlc",
+      "note": "丧尸 DLC《丧尸出没》：在「恐怖田野」用曳引机撞死 10 只丧尸。"
+    },
+    {
+      "id": "FC5_Ach_66",
+      "phase": 4,
+      "category": "dlc",
+      "note": "丧尸 DLC《丧尸出没》：在「着火桥梁」中想办法提前逃离桥梁。"
+    },
+    {
+      "id": "FC5_Ach_67",
+      "phase": 4,
+      "category": "dlc",
+      "note": "丧尸 DLC《丧尸出没》：在「杀手氛围」中杀死血腥之龙。"
+    },
+    {
+      "id": "FC5_Ach_68",
+      "phase": 4,
+      "category": "dlc",
+      "note": "丧尸 DLC《丧尸出没》：在「亡者实验室」摧毁所有丧尸蜂窝。"
+    },
+    {
+      "id": "FC5_Ach_69",
+      "phase": 4,
+      "category": "dlc",
+      "note": "丧尸 DLC《丧尸出没》：体验全部 7 个电影点子。"
+    },
+    {
+      "id": "FC5_Ach_70",
+      "phase": 4,
+      "category": "grind",
+      "note": "丧尸 DLC《丧尸出没》：累计杀死 5000 只丧尸，任意模式都能刷，最耗时间。"
+    },
+    {
+      "id": "FC5_Ach_71",
+      "phase": 4,
+      "category": "grind",
+      "note": "丧尸 DLC《丧尸出没》：7 个电影点子全部取得金牌。"
+    },
+    {
+      "id": "FC5_Ach_72",
+      "phase": 5,
+      "category": "dlc",
+      "note": "通关后从主菜单进「新游戏+」，选「声名狼藉」难度并在结局选「抵抗」通关；不能选「走开」，见「结局选择」决策点。",
+      "warning": true,
+      "checkpoint": "resist-ending"
     }
   ]
 }

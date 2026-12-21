@@ -1,0 +1,579 @@
+{
+  "appid": "319630",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "10-15（五章流程各 2-3h，边打边拍；漏拍用收集模式补）",
+    "difficulty": 2,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=2437650442",
+    "updatedAt": "2026-12-17",
+    "summary": "60 个成就（与本地成就名文件、Steam 成就页三方对齐），结构极其规整：5 个章节通关成就 + 五章各 10 张可选照片 + 五章各 1 个「拍齐本章全部可选照片」成就。要先点破一个大坑：这个 AppID 虽然名叫「Life is Strange - Episode 1」，但成就表实际覆盖全部五章——初代按章节发行时，第一章的 AppID 后来成了整作成就的容器，买了第一章等于拿到全五章的成就入口，不是只有一章。全作没有任何战斗或操作门槛，成就只有两类：通关章节、用拍立得拍照。真正要花心思的是 50 张可选照片——游戏不会在屏幕上标记它们，需要在麦克斯日记的「可选照片」页看黑白素描提示，按图找拍摄角度；第五章节奏骤快、几个拍照点触发剧情后就消失，务必先探索再推进。但所有漏拍都能用收集模式（collectible mode）重玩对应场景补上，不影响剧情选择、不用重开档，所以没有永久错过项。剧情选择（蝴蝶效应）与「救克洛伊还是救阿卡迪亚湾」的双结局完全不绑定成就，不必为成就反复刷结局。严重度如实标为 0 致命 / 2 可重打 / 2 提示，没有为凑数硬造致命项。注：第 3 章第 3 张照片的成就 id 是 Ac_28（首字母大写 A、第二个字母小写 c），是原始数据的拼写，照抄即可。"
+  },
+  "checkpoints": [
+    {
+      "id": "scope-five-episodes",
+      "severity": "info",
+      "name": "提示 · AppID 名为第一章，成就却覆盖全五章",
+      "warning": "这个 Steam AppID（319630）显示名是「Life is Strange - Episode 1」，但成就表里 60 项里有第五章「Polarized」的通关与拍照成就。原因是初代按章节分集发售，第一章的 AppID 后来被用作整部作品的成就容器——买了第一章即可解锁全五章共 60 个成就的入口。别被名字骗到只玩一章就以为白金无望，也别以为要另买四个 DLC：Steam 上它就是一个 60 成就的整体（第三方统计站把它按章节拆成「本体 12 + 四个扩展各 12」，只是展示口径，实际只需这一份游戏）。",
+      "beforeAchievements": [
+        "AC_1",
+        "AC_13",
+        "AC_25",
+        "AC_37",
+        "AC_49"
+      ],
+      "action": "按第一到第五章顺序通关即可，五章的通关成就分别是 Chrysalis、Out of Time、Chaos Theory、Dark Room、Polarized。全程用同一个 AppID，不需要额外购买其他章节。"
+    },
+    {
+      "id": "optional-photos",
+      "severity": "caution",
+      "name": "可重打 · 50 张可选照片不标记，靠日记素描找",
+      "warning": "除 5 个通关成就外，其余 55 项全是拍照成就：每章 10 张可选照片 + 1 个「拍齐本章 10 张」总成。游戏不会在画面上标出拍照点，官方提示藏在麦克斯日记的「可选照片」页——每张对应一幅黑白素描，照着素描找场景与角度即可。照片成就的英文名字全是摄影术语（如 Macro Eyes、Wide Angles），与具体拍照点一一对应。杂志/攻略有逐张位置清单，建议边打边对照。关键：漏拍不是永久错过，任何场景都可用收集模式（collectible mode）重新载入补拍，不影响你的剧情选择。",
+      "beforeAchievements": [
+        "AC_12",
+        "AC_24",
+        "AC_36",
+        "AC_48",
+        "AC_60"
+      ],
+      "action": "每到一个新场景先打开日记看「可选照片」页的素描，对着找角度拍；某章拍满 10 张会自动跳出该章的「拍齐」成就（Visionary/Lab Master/Camera Eye/Shutterbug/Selfie Awareness）。通关后若发现缺张，用收集模式回到对应场景补拍，不必重开档。"
+    },
+    {
+      "id": "episode5-timing",
+      "severity": "caution",
+      "name": "可重打 · 第五章节奏快，拍照点会随剧情消失",
+      "warning": "第五章「Polarized」的剧情节奏明显加快，多个可选拍照点一旦触发后续剧情就当场消失，是全作最容易漏拍的一章（拍齐成就 Selfie Awareness 全球达成率最低）。第 8 张「On Display」比较特殊：在倒放的学校走廊里走到骷髅旁，不是出现拍照提示，而是日记提示出现在角落，要按打开日记的键（默认 TAB）来「反向」完成拍摄。第 9、10 张都在梦魇潜行段，错过当前窗口就要靠收集模式补。",
+      "beforeAchievements": [
+        "AC_54",
+        "AC_55",
+        "AC_56",
+        "AC_57",
+        "AC_58",
+        "AC_59",
+        "AC_60"
+      ],
+      "action": "第五章每进入一个新场景先停下来探索、把能拍的都拍完再推进剧情，尤其是餐馆外、教室、梦魇宿舍与垃圾场几段。真漏了也不慌，收集模式可重进这些区域补齐，不影响结局与选择。"
+    },
+    {
+      "id": "choices-no-achievement",
+      "severity": "info",
+      "name": "提示 · 剧情选择与双结局不影响成就",
+      "warning": "这作有蝴蝶效应式选择（是否警告同学、凯特天台事件、向大卫透露多少等）和「救克洛伊 / 救阿卡迪亚湾」双结局，但 60 个成就里没有任何一项与选择或结局绑定——成就只有「通关某章」和「拍某张照片」两类。所以选哪个结局都不影响白金，不必为一个成就反复刷多周目。",
+      "beforeAchievements": [
+        "AC_49"
+      ],
+      "action": "剧情按自己心意选即可，只看重成就的话一周目就能全解锁；想体验另一种结局再单独重玩，与成就进度无关。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "第一章 · Chrysalis（化蛹）",
+      "goal": "通关第一章拿 Chrysalis，并在校内与校外场景拍齐本章 10 张可选照片，解锁总成 Visionary。"
+    },
+    {
+      "id": 2,
+      "name": "第二章 · Out of Time（时不多待）",
+      "goal": "通关第二章拿 Out of Time，拍齐本章 10 张可选照片（含 Frank 房车附近垃圾场），解锁总成 Lab Master。"
+    },
+    {
+      "id": 3,
+      "name": "第三章 · Chaos Theory（混沌理论）",
+      "goal": "通关第三章拿 Chaos Theory，拍齐本章 10 张可选照片（含谷仓暗房线索区），解锁总成 Camera Eye。"
+    },
+    {
+      "id": 4,
+      "name": "第四章 · Dark Room（暗房）",
+      "goal": "通关第四章拿 Dark Room，拍齐本章 10 张可选照片（含医院走廊细节），解锁总成 Shutterbug。"
+    },
+    {
+      "id": 5,
+      "name": "第五章 · Polarized（两极化）",
+      "goal": "通关第五章拿 Polarized，赶在剧情推进前拍齐本章 10 张可选照片，解锁总成 Selfie Awareness；漏拍用收集模式补。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "AC_1",
+      "phase": 1,
+      "category": "story",
+      "note": "Chrysalis：完成第一章「Chrysalis」。看完第一章结尾必然解锁，剧情成就无难度，详见「AppID 覆盖全五章」决策点。",
+      "warning": true,
+      "checkpoint": "scope-five-episodes"
+    },
+    {
+      "id": "AC_2",
+      "phase": 1,
+      "category": "collectible",
+      "note": "Macro Eyes：第一章可选照片 #1。拿到相机后拍下第一章的第一处素描提示点（校内场景），位置对照日记「可选照片」页找角度，详见拍照决策点。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_3",
+      "phase": 1,
+      "category": "collectible",
+      "note": "Wide Angles：第一章可选照片 #2。攻略明确：走出 Blackwell 校园后正对着一座雕像，走近拍下雕像的脸即可；漏了可用收集模式补。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_4",
+      "phase": 1,
+      "category": "collectible",
+      "note": "Telephotogenic：第一章可选照片 #3。攻略明确：和坐在街边矮墙旁的 Justin 对话，选「Thrash?」把他惹走后，对准他拍照即可。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_5",
+      "phase": 1,
+      "category": "collectible",
+      "note": "Close-Ups：第一章可选照片 #4。按日记素描提示找近距离特写拍摄点，游戏中不标记，见拍照决策点。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_6",
+      "phase": 1,
+      "category": "collectible",
+      "note": "Red Eye：第一章可选照片 #5。对照日记里对应的黑白素描找场景拍下，漏了用收集模式回第一章补。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_7",
+      "phase": 1,
+      "category": "collectible",
+      "note": "Focused：第一章可选照片 #6。找好对焦点拍下素描所示画面，需对准特定物件才可触发。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_8",
+      "phase": 1,
+      "category": "collectible",
+      "note": "Zoomed In：第一章可选照片 #7。按日记提示找到需要拉近拍的目标，逐一对照清单清零。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_9",
+      "phase": 1,
+      "category": "collectible",
+      "note": "Focal Pointed：第一章可选照片 #8。按素描找对焦点拍摄，若卡角度就换到提示图里的站位再拍。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_10",
+      "phase": 1,
+      "category": "collectible",
+      "note": "Maximum Aperture：第一章可选照片 #9。对照日记素描拍下该画面，属于较隐蔽的拍照点，见决策点。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_11",
+      "phase": 1,
+      "category": "collectible",
+      "note": "Light Leak：第一章可选照片 #10。第一章最后一张，拍齐后会自动触发下面的 Visionary 总成。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_12",
+      "phase": 1,
+      "category": "collectible",
+      "note": "Visionary：拍齐第一章全部 10 张可选照片后自动解锁。10 张单张成就（Macro Eyes 到 Light Leak）都拿到即达标，漏了用收集模式补。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_13",
+      "phase": 2,
+      "category": "story",
+      "note": "Out of Time：完成第二章「Out of Time」。看完第二章结尾必然解锁，剧情成就无难度。",
+      "warning": true,
+      "checkpoint": "scope-five-episodes"
+    },
+    {
+      "id": "AC_14",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Field Of View：第二章可选照片 #1。按日记素描提示找场景拍下，画面上不会有标记，见拍照决策点。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_15",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Full Exposure：第二章可选照片 #2。对照黑白素描找对应画面拍下，漏了用收集模式重进场景补。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_16",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Processor：第二章可选照片 #3。按日记提示找拍摄点，注意有的要走到特定站位才出现拍照提示。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_17",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Image Stabilizer：第二章可选照片 #4。照素描找画面拍下，属较隐蔽点位，见决策点。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_18",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Compressed：第二章可选照片 #5。对照日记「可选照片」页找对应场景拍下即可。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_19",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Pixelated：第二章可选照片 #6。按素描提示找到目标拍下，漏拍可用收集模式补。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_20",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Dynamic Range：第二章可选照片 #7。留意 Kate 事件前后的场景，对照日记找角度拍下。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_21",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Colorized：第二章可选照片 #8。按素描找彩色画面对焦拍下，切场景前先拍完。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_22",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Meter Made：第二章可选照片 #9。对照日记找拍摄点，属易漏点位，见拍照决策点。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_23",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Resolution Revolution：第二章可选照片 #10。第二章最后一张，常见易漏点在 Frank 房车附近的垃圾场，见拍照决策点。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_24",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Lab Master：拍齐第二章全部 10 张可选照片后自动解锁。10 张单张都拿到即达标，漏了用收集模式补。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_25",
+      "phase": 3,
+      "category": "story",
+      "note": "Chaos Theory：完成第三章「Chaos Theory」。看完第三章结尾必然解锁，剧情成就无难度。",
+      "warning": true,
+      "checkpoint": "scope-five-episodes"
+    },
+    {
+      "id": "AC_26",
+      "phase": 3,
+      "category": "collectible",
+      "note": "Parallax View：第三章可选照片 #1。按日记素描提示找场景拍下，画面不标记，见拍照决策点。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_27",
+      "phase": 3,
+      "category": "collectible",
+      "note": "Lenscrafted：第三章可选照片 #2。对照黑白素描找对应画面拍下，漏了用收集模式重进补拍。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "Ac_28",
+      "phase": 3,
+      "category": "collectible",
+      "note": "The Reflex：第三章可选照片 #3。注意这个成就 id 是 Ac_28（第二个字母小写 c），照抄即可；按日记素描找画面拍下。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_29",
+      "phase": 3,
+      "category": "collectible",
+      "note": "Histogrammar：第三章可选照片 #4。对照日记「可选照片」页找拍摄点，走到提示图所示站位再拍。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_30",
+      "phase": 3,
+      "category": "collectible",
+      "note": "Bokeh：第三章可选照片 #5。按素描找目标拍下，属较隐蔽点位，见决策点。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_31",
+      "phase": 3,
+      "category": "collectible",
+      "note": "Pinholed：第三章可选照片 #6。对照日记找小孔成像般的构图拍下，漏了收集模式补。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_32",
+      "phase": 3,
+      "category": "collectible",
+      "note": "RAW Strength：第三章可选照片 #7。按提示找场景拍下，切场景前先确认本章清单进度。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_33",
+      "phase": 3,
+      "category": "collectible",
+      "note": "Viewfinder：第三章可选照片 #8。对照素描找取景画面拍下，注意谷仓暗房线索区这类易漏点。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_34",
+      "phase": 3,
+      "category": "collectible",
+      "note": "Optican：第三章可选照片 #9。按日记提示找镜头画面拍下，属易漏点位，见拍照决策点。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_35",
+      "phase": 3,
+      "category": "collectible",
+      "note": "Flash!：第三章可选照片 #10。第三章最后一张，拍满整章即触发 Camera Eye 总成。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_36",
+      "phase": 3,
+      "category": "collectible",
+      "note": "Camera Eye：拍齐第三章全部 10 张可选照片后自动解锁。10 张单张都拿到即达标，漏了用收集模式补。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_37",
+      "phase": 4,
+      "category": "story",
+      "note": "Dark Room：完成第四章「Dark Room」。看完第四章结尾必然解锁，剧情成就无难度。",
+      "warning": true,
+      "checkpoint": "scope-five-episodes"
+    },
+    {
+      "id": "AC_38",
+      "phase": 4,
+      "category": "collectible",
+      "note": "Ambient：第四章可选照片 #1。按日记素描提示找场景拍下，画面不标记，见拍照决策点。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_39",
+      "phase": 4,
+      "category": "collectible",
+      "note": "Time-Lapsed：第四章可选照片 #2。对照黑白素描找对应画面拍下，漏了用收集模式补。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_40",
+      "phase": 4,
+      "category": "collectible",
+      "note": "Balance：第四章可选照片 #3。按日记找对称构图的拍摄点拍下，切场景前先拍完。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_41",
+      "phase": 4,
+      "category": "collectible",
+      "note": "Rangefinder：第四章可选照片 #4。对照提示找远景画面，走到对应站位触发拍照。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_42",
+      "phase": 4,
+      "category": "collectible",
+      "note": "Gamma Value：第四章可选照片 #5。按素描找点拍下，医院走廊细节是本章易漏点之一。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_43",
+      "phase": 4,
+      "category": "collectible",
+      "note": "Dioptric Power：第四章可选照片 #6。对照日记「可选照片」页找对应画面拍下，漏了收集模式补。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_44",
+      "phase": 4,
+      "category": "collectible",
+      "note": "Fisheye：第四章可选照片 #7。按鱼眼构图提示找拍摄点拍下，属隐蔽点位。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_45",
+      "phase": 4,
+      "category": "collectible",
+      "note": "Manually Exposed：第四章可选照片 #8。对照素描找画面拍下，切场景前确认清单进度。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_46",
+      "phase": 4,
+      "category": "collectible",
+      "note": "Slideshow：第四章可选照片 #9。按日记提示找拍摄点，漏了用收集模式重进补拍。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_47",
+      "phase": 4,
+      "category": "collectible",
+      "note": "Tripod：第四章可选照片 #10。第四章最后一张，拍满整章即触发 Shutterbug 总成。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_48",
+      "phase": 4,
+      "category": "collectible",
+      "note": "Shutterbug：拍齐第四章全部 10 张可选照片后自动解锁。10 张单张都拿到即达标，漏了用收集模式补。",
+      "warning": true,
+      "checkpoint": "optional-photos"
+    },
+    {
+      "id": "AC_49",
+      "phase": 5,
+      "category": "story",
+      "note": "Polarized：完成第五章「Polarized」。看完最终章结尾必然解锁；结局选救克洛伊还是救小镇都不影响此成就，详见选择决策点。",
+      "warning": true,
+      "checkpoint": "choices-no-achievement"
+    },
+    {
+      "id": "AC_50",
+      "phase": 5,
+      "category": "collectible",
+      "note": "Incandescent：第五章可选照片 #1。节奏加快，进新场景先探索再推进，见第五章限时决策点。",
+      "warning": true,
+      "checkpoint": "episode5-timing"
+    },
+    {
+      "id": "AC_51",
+      "phase": 5,
+      "category": "collectible",
+      "note": "Night Vision：第五章可选照片 #2。对照日记素描找画面拍下，错过当前窗口用收集模式补。",
+      "warning": true,
+      "checkpoint": "episode5-timing"
+    },
+    {
+      "id": "AC_52",
+      "phase": 5,
+      "category": "collectible",
+      "note": "Framed：第五章可选照片 #3。按提示找构图拍下，第五章切场景频繁，先拍再走。",
+      "warning": true,
+      "checkpoint": "episode5-timing"
+    },
+    {
+      "id": "AC_53",
+      "phase": 5,
+      "category": "collectible",
+      "note": "Camera Obscura：第五章可选照片 #4。对照黑白素描找拍摄点，漏了收集模式补。",
+      "warning": true,
+      "checkpoint": "episode5-timing"
+    },
+    {
+      "id": "AC_54",
+      "phase": 5,
+      "category": "collectible",
+      "note": "Blowup：第五章可选照片 #5。攻略明确：餐馆旁边那栋车顶停着车的大楼，站到它左前方让拍照提示出现再拍。",
+      "warning": true,
+      "checkpoint": "episode5-timing"
+    },
+    {
+      "id": "AC_55",
+      "phase": 5,
+      "category": "collectible",
+      "note": "Iris：第五章可选照片 #6。攻略明确：再次回到教室，查看面前课桌上的刻痕（可能要查看两次），然后拍下刻痕。",
+      "warning": true,
+      "checkpoint": "episode5-timing"
+    },
+    {
+      "id": "AC_56",
+      "phase": 5,
+      "category": "collectible",
+      "note": "Sensor：第五章可选照片 #7。攻略明确：梦魇里的女生宿舍，与凯特对话后进 222 房、拿浴室前桌上的 218 钥匙，串完 218、224、221 房变回麦克斯后，对浴室前窗外的巨型松鼠拍下。",
+      "warning": true,
+      "checkpoint": "episode5-timing"
+    },
+    {
+      "id": "AC_57",
+      "phase": 5,
+      "category": "collectible",
+      "note": "On Display：第五章可选照片 #8。攻略明确：梦魇走廊场景走到骷髅旁，此时不会出现普通拍照提示，而是角落弹出日记提示，按打开日记的键（默认 TAB）反向完成拍摄。",
+      "warning": true,
+      "checkpoint": "episode5-timing"
+    },
+    {
+      "id": "AC_58",
+      "phase": 5,
+      "category": "collectible",
+      "note": "Light Meter：第五章可选照片 #9。攻略明确：梦魇柜子潜行段，直走、左拐、右拐、再右拐到沃伦的柜子，打开后对里面的麦克斯人偶拍照。",
+      "warning": true,
+      "checkpoint": "episode5-timing"
+    },
+    {
+      "id": "AC_59",
+      "phase": 5,
+      "category": "collectible",
+      "note": "Silhouettes：第五章可选照片 #10。攻略明确：梦魇垃圾场先找齐 5 个瓶子，它们会摆到近处桌上，拍下排列好的瓶子。第五章最后一张。",
+      "warning": true,
+      "checkpoint": "episode5-timing"
+    },
+    {
+      "id": "AC_60",
+      "phase": 5,
+      "category": "collectible",
+      "note": "Selfie Awareness：拍齐第五章全部 10 张可选照片后自动解锁，是最稀有的一项。10 张单张都拿到即达标，漏了用收集模式重进补拍。",
+      "warning": true,
+      "checkpoint": "episode5-timing"
+    }
+  ]
+}

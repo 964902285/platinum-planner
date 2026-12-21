@@ -1,0 +1,67 @@
+[
+  {
+    "id": "droppod",
+    "name": "扎入海底",
+    "desc": "找到吊舱"
+  },
+  {
+    "id": "snowfox",
+    "name": "如履薄冰",
+    "desc": "开动一台雪狐号"
+  },
+  {
+    "id": "seatruck",
+    "name": "发车了",
+    "desc": "制造一辆海蛟号"
+  },
+  {
+    "id": "jukebox",
+    "name": "点歌侠",
+    "desc": "建造一台自动点唱机"
+  },
+  {
+    "id": "coldsuit",
+    "name": "御寒保暖",
+    "desc": "制作一套防寒服"
+  },
+  {
+    "id": "spypengling",
+    "name": "间谍小企鹅",
+    "desc": "制作一只间谍企鹅"
+  },
+  {
+    "id": "bridge",
+    "name": "紧急维修",
+    "desc": "修复断桥"
+  },
+  {
+    "id": "alan",
+    "name": "异星生物学",
+    "desc": "接触一个拥有智慧的外星生物"
+  },
+  {
+    "id": "frolo",
+    "name": "找到解药",
+    "desc": "消灭卡拉细菌\n"
+  },
+  {
+    "id": "marg",
+    "name": "另有其人",
+    "desc": "找到玛格丽特的小窝"
+  },
+  {
+    "id": "radiotower",
+    "name": "地下电台",
+    "desc": "禁用阿尔特拉的通讯设备"
+  },
+  {
+    "id": "body",
+    "name": "灵魂出窍",
+    "desc": "建造一具外星躯体"
+  },
+  {
+    "id": "ending",
+    "name": "走向未知",
+    "desc": "离开4546B"
+  }
+]

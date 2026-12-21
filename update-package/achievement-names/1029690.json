@@ -1,0 +1,357 @@
+[
+  {
+    "id": "REWARD_1_MEETING_RESISTANCE",
+    "name": "与抵抗军碰面",
+    "desc": "削弱大西洋壁垒，并与蓝蝰会合。"
+  },
+  {
+    "id": "REWARD_2_GATHERING_INTEL",
+    "name": "猜疑无误",
+    "desc": "突袭贝伦加城堡和穆勒的办公室。"
+  },
+  {
+    "id": "REWARD_3_THE_KRAKEN_AWAKES",
+    "name": "海怪苏醒",
+    "desc": "潜入博蒙特圣丹尼斯，揭露海怪行动。"
+  },
+  {
+    "id": "REWARD_4_INDUSTRIAL_ESPIONAGE",
+    "name": "破碎时刻",
+    "desc": "摧毁位于马特沙克的海怪行动生产设施。"
+  },
+  {
+    "id": "REWARD_5_BUNKER_BUSTER",
+    "name": "变更水道",
+    "desc": "摧毁藏在根西岛堡垒的隐形U型潜艇原型。"
+  },
+  {
+    "id": "REWARD_6_BIG_GAME_HUNTER",
+    "name": "夺回战",
+    "desc": "解放德斯庞茨瑟多夫，打通盟军的运输路线。"
+  },
+  {
+    "id": "REWARD_7_TARGET_AMERICA",
+    "name": "目标美国",
+    "desc": "摧毁V2火箭弹发射场，揭露海怪行动的目标。"
+  },
+  {
+    "id": "REWARD_8_THE_KRAKEN_SLEEPS",
+    "name": "海怪沉眠",
+    "desc": "阻止海怪行动，击沉其致命舰队。"
+  },
+  {
+    "id": "REWARD_9_NO_LOOSE_ENDS",
+    "name": "你跑不过子弹",
+    "desc": "使用步枪在至少600米外击杀穆勒。"
+  },
+  {
+    "id": "REWARD_10_CLIMBING_THE_LADDER",
+    "name": "决战天梯",
+    "desc": "达到军衔40"
+  },
+  {
+    "id": "REWARD_11_GAME_SUBTITLE",
+    "name": "自由",
+    "desc": "完成战役"
+  },
+  {
+    "id": "REWARD_12_BEST_OF_THE_BEST",
+    "name": "佼佼者",
+    "desc": "在拟真难度下完成整场战役"
+  },
+  {
+    "id": "REWARD_13_OPTIONAL_TASK",
+    "name": "不遗余力",
+    "desc": "完成16个可选目标。"
+  },
+  {
+    "id": "REWARD_14_OPPOSING_FORCE",
+    "name": "敌对势力",
+    "desc": "以侵略者角色在一次轴心国入侵中获胜。"
+  },
+  {
+    "id": "REWARD_15_ENEMY_AT_THE_GATES",
+    "name": "大敌当前",
+    "desc": "击败入侵的猎兵狙击手"
+  },
+  {
+    "id": "REWARD_16_FIELDS_OF_GLORY",
+    "name": "荣耀战场",
+    "desc": "进行一场小队PVP比赛"
+  },
+  {
+    "id": "REWARD_17_JUST_A_FLESH_WOUND",
+    "name": "皮肉伤罢了",
+    "desc": "以任意难度完成除“未竟之事”以外的任意一个任务，且过程中不进行治疗。"
+  },
+  {
+    "id": "REWARD_18_ORGAN_GRINDER",
+    "name": "器官粉碎者",
+    "desc": "使用步枪击中每种器官至少一次"
+  },
+  {
+    "id": "REWARD_19_STRATEGIST",
+    "name": "战略家",
+    "desc": "用坦克开炮击毁另一辆敌方载具"
+  },
+  {
+    "id": "REWARD_20_MASTER_OF_PISTOLS",
+    "name": "手枪大师",
+    "desc": "获得六个手枪相关的大师勋章。"
+  },
+  {
+    "id": "REWARD_21_MASTER_OF_SECONDARIES",
+    "name": "副武器大师",
+    "desc": "获得六个副武器相关的大师勋章。"
+  },
+  {
+    "id": "REWARD_22_MASTER_OF_RIFLES",
+    "name": "步枪大师",
+    "desc": "获得六个步枪相关的大师勋章。"
+  },
+  {
+    "id": "REWARD_23_MASTER_AT_ARMS",
+    "name": "武器大师",
+    "desc": "成为所有武器的大师"
+  },
+  {
+    "id": "REWARD_24_GUNSLINGER",
+    "name": "枪手",
+    "desc": "使用手枪击杀150名敌人"
+  },
+  {
+    "id": "REWARD_25_SKIRMISHER",
+    "name": "散兵",
+    "desc": "使用副武器击杀300名敌人"
+  },
+  {
+    "id": "REWARD_26_SHARPSHOOTER",
+    "name": "神枪手",
+    "desc": "使用步枪击杀350名敌人"
+  },
+  {
+    "id": "REWARD_27_THE_LONG_GAME",
+    "name": "远程杀手",
+    "desc": "击杀总距离达到100000米。"
+  },
+  {
+    "id": "REWARD_28_AMBUSH_KING",
+    "name": "点燃欧洲",
+    "desc": "使用陷阱击杀50名敌人"
+  },
+  {
+    "id": "REWARD_29_PRECISION_IS_KEY",
+    "name": "关键在于精度",
+    "desc": "在机瞄模式下使用任意武器击杀150名敌人"
+  },
+  {
+    "id": "REWARD_30_OUT_OF_SCOPE",
+    "name": "舍弃瞄准镜",
+    "desc": "在机瞄模式下使用步枪击杀150名敌人"
+  },
+  {
+    "id": "REWARD_32_RIGGED_BLOW",
+    "name": "爆炸手脚",
+    "desc": "使用诡雷击杀20名士兵"
+  },
+  {
+    "id": "REWARD_33_MY_LITTLE_FRIEND",
+    "name": "向我的小朋友问声好",
+    "desc": "使用重型武器击杀50名士兵"
+  },
+  {
+    "id": "REWARD_34_TRIPLE_KILL",
+    "name": "高效爆破",
+    "desc": "使用一颗手榴弹击杀3名步行的士兵"
+  },
+  {
+    "id": "REWARD_35_LORD_OF_WAR",
+    "name": "战争领主",
+    "desc": "使用20种不同的武器进行击杀"
+  },
+  {
+    "id": "REWARD_36_DIE_NUSSKNACKER_SWEET",
+    "name": "不给糖就捣“蛋”！",
+    "desc": "使用步枪在至少100米外命中敌人的睪丸"
+  },
+  {
+    "id": "REWARD_37_RESOURCEFUL",
+    "name": "资源丰富",
+    "desc": "使用捡来的武器击杀50名敌方士兵"
+  },
+  {
+    "id": "REWARD_38_DER_GEIST",
+    "name": "鬼影战士",
+    "desc": "达成250次暗中击杀"
+  },
+  {
+    "id": "REWARD_39_AS_QUIET_AS_A_MOUSE",
+    "name": "悄然无声",
+    "desc": "利用声音掩护击杀50名敌人"
+  },
+  {
+    "id": "REWARD_40_CLOSE_QUARTERS",
+    "name": "近距离交锋",
+    "desc": "执行100次致命击倒。"
+  },
+  {
+    "id": "REWARD_41_SNAKE_IN_THE_GRASS",
+    "name": "草中隐患",
+    "desc": "在高草丛里击杀50名士兵"
+  },
+  {
+    "id": "REWARD_42_FROM_PARIS_WITH_LOVE",
+    "name": "巴黎谍影",
+    "desc": "收集41封私人信件"
+  },
+  {
+    "id": "REWARD_43_X_FILES",
+    "name": "阅后即焚",
+    "desc": "收集39份机密文件"
+  },
+  {
+    "id": "REWARD_44_FRIEND_OR_FOE",
+    "name": "纪念品猎人",
+    "desc": "收集24个隐藏物品"
+  },
+  {
+    "id": "REWARD_45_STONE_CARVING",
+    "name": "鹰眼",
+    "desc": "击毁24个死神之眼目标。"
+  },
+  {
+    "id": "REWARD_48_WORKBENCH_USER",
+    "name": "修补匠",
+    "desc": "与24张工作台互动。"
+  },
+  {
+    "id": "REWARD_53_ITLL_BUFF_RIGHT_OUT",
+    "name": "旧的不去，新的不来",
+    "desc": "摧毁穆勒的闪亮新车"
+  },
+  {
+    "id": "REWARD_56_SMOOTH_OPERATOR",
+    "name": "火车骚动",
+    "desc": "在马特沙克制造意外，摧毁仓库区的火车"
+  },
+  {
+    "id": "REWARD_64_KNIFE_ELITE",
+    "name": "近距离接触",
+    "desc": "使用近战方式击倒守卫桥梁的三名狙击手"
+  },
+  {
+    "id": "REWARD_66_VEHICULAR_OMNICIDE",
+    "name": "路怒症",
+    "desc": "在“秘密武器”任务中找到所有类型的载具，并且每种各摧毁一辆。"
+  },
+  {
+    "id": "REWARD_67_NO_ASSISTANCE",
+    "name": "请勿屏息以待",
+    "desc": "在“圣纳泽尔”完成最后一枪，但不使用屏息。"
+  },
+  {
+    "id": "REWARD_73A_FOR_YOUR_EYES_ONLY",
+    "name": "行动首级",
+    "desc": "爆头击杀穆勒。"
+  },
+  {
+    "id": "REWARD_74_NO_SCOPE_REQUIRED",
+    "name": "枪随心动",
+    "desc": "在机瞄模式下使用步枪击杀穆勒"
+  },
+  {
+    "id": "REWARD_83_SHOOT_FOR_THE_MOON",
+    "name": "力求生存",
+    "desc": "完成三个生存任务"
+  },
+  {
+    "id": "REWARD_DLC01_01_FUHRERIOUS_REPETITION",
+    "name": "分“首”再见",
+    "desc": "狼山 - 击杀希特勒5次。"
+  },
+  {
+    "id": "REWARD_DLC01_02_REICH_TO_THE_POINT",
+    "name": "斩“首”行动",
+    "desc": "狼山 - 只击杀希特勒并撤离。"
+  },
+  {
+    "id": "REWARD_DLC01_03_FROM_FUHRER_AWAY",
+    "name": "“远”首击杀",
+    "desc": "狼山 - 在至少300米外击杀希特勒。"
+  },
+  {
+    "id": "REWARD_DLC01_04_COVERT_ELIMINATION",
+    "name": "秘密斩“首”",
+    "desc": "狼山 - 击杀希特勒并撤离，且全程不被发现。"
+  },
+  {
+    "id": "REWARD_DLC01_05_ALPHA",
+    "name": "阿尔法",
+    "desc": "狼山 - 在拟真难度下完成该任务。"
+  },
+  {
+    "id": "REWARD_DLC01_06_HERR_TODAY",
+    "name": "“首”到擒来",
+    "desc": "狼山 - 完成该任务。"
+  },
+  {
+    "id": "REWARD_DLC01_07_OPERATION_FOXLEY",
+    "name": "福斯利行动",
+    "desc": "狼山 - 完成任务并获得2星评价。"
+  },
+  {
+    "id": "REWARD_DLC01_08_DAS_FAMILIENJUWEL",
+    "name": "爆蛋精英",
+    "desc": "狼山 - 爆蛋击杀希特勒。"
+  },
+  {
+    "id": "REWARD_DLC01_09_LAST_RESORT",
+    "name": "最后手段",
+    "desc": "完成战役任务 - 登陆部队"
+  },
+  {
+    "id": "REWARD_DLC02_01_SIEGEBREAKER",
+    "name": "破城者",
+    "desc": "完成战役任务 - 征服者。"
+  },
+  {
+    "id": "REWARD_DLC02_02_GHOST_OF_FALAISE",
+    "name": "法莱斯幽灵",
+    "desc": "征服者 - 完成任务并获得2星评价。"
+  },
+  {
+    "id": "REWARD_DLC02_02_OPERATION_OVERLORD",
+    "name": "霸王行动",
+    "desc": "征服者 - 在拟真难度下完成该任务。"
+  },
+  {
+    "id": "REWARD_DLC03_01_IF_YOU_GO_DOWN_TO_THE_WOODS_TODAY",
+    "name": "绿野迷踪",
+    "desc": "完成战役任务 - 迫降"
+  },
+  {
+    "id": "REWARD_DLC03_02_FIGHT_ANOTHER_DAY",
+    "name": "来日再战",
+    "desc": "迫降 - 完成任务并获得2星评价。"
+  },
+  {
+    "id": "REWARD_DLC03_03_STROLL_IN_THE_WOODS",
+    "name": "林中漫步",
+    "desc": "迫降 - 在拟真难度下完成该任务。"
+  },
+  {
+    "id": "REWARD_DLC04_01_SHIPBREAKER",
+    "name": "碎舰师",
+    "desc": "完成战役任务 - 海怪苏醒。"
+  },
+  {
+    "id": "REWARD_DLC04_02_SINK_OR_SWIM",
+    "name": "在此一举",
+    "desc": "海怪苏醒 - 完成任务并获得2星评价。"
+  },
+  {
+    "id": "REWARD_DLC04_03_GOING_OVERBOARD",
+    "name": "“攻沉”身退",
+    "desc": "海怪苏醒 - 在拟真难度下完成该任务。"
+  }
+]

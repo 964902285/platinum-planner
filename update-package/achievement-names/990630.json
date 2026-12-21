@@ -1,0 +1,112 @@
+[
+  {
+    "id": "01_WakeUpRoomComplete",
+    "name": "一段旅程开始了",
+    "desc": "踏入夹缝中的地方……"
+  },
+  {
+    "id": "02_ForestCampfireLit",
+    "name": "一个小余烬",
+    "desc": "它曾经是篝火……"
+  },
+  {
+    "id": "03_ForestCampfireComplete",
+    "name": "第一个篝火",
+    "desc": "森林篝火闪烁着重生了……"
+  },
+  {
+    "id": "04_MarshCampfireLit",
+    "name": "烟与雾",
+    "desc": "在盘旋的雾中，篝火变成了灰烬……"
+  },
+  {
+    "id": "05_MarshCampfireComplete",
+    "name": "沼泽篝火",
+    "desc": "余烬人挤在微弱的篝火旁……"
+  },
+  {
+    "id": "06_CaveCampfireLit",
+    "name": "复燃的死灰",
+    "desc": "在一个阴暗的洞穴里，温暖的承诺……"
+  },
+  {
+    "id": "07_CaveCampfireComplete",
+    "name": "洞穴篝火",
+    "desc": "黑暗中的一束不起眼的火焰…"
+  },
+  {
+    "id": "08_ReunitedWithRed",
+    "name": "重逢",
+    "desc": "他们的路不像你的路这么顺利。"
+  },
+  {
+    "id": "09_GameFinished",
+    "name": "一段旅程告终",
+    "desc": "找到回家的路……"
+  },
+  {
+    "id": "10_HopesCollected01",
+    "name": "绝望者：一",
+    "desc": "那些流连得太久的人……"
+  },
+  {
+    "id": "11_HopesCollected05",
+    "name": "绝望者：五",
+    "desc": "其他人在路上迷失……"
+  },
+  {
+    "id": "12_HopesCollected10",
+    "name": "绝望者：十",
+    "desc": "悲伤的阴影悬而未决……"
+  },
+  {
+    "id": "13_HopesCollected15",
+    "name": "绝望者：十五",
+    "desc": "余烬人迷失在黑暗中……"
+  },
+  {
+    "id": "14_HopesCollectedAll",
+    "name": "被抛弃的人",
+    "desc": "还有其他需要帮助的人，如果你希望找到他们的话……"
+  },
+  {
+    "id": "15_FishermanAwakened",
+    "name": "渔翁的觉醒",
+    "desc": "一个垂头丧气的渔夫在睡着……"
+  },
+  {
+    "id": "16_FishermanFixedNet",
+    "name": "赔偿",
+    "desc": "一个被撕碎的网……"
+  },
+  {
+    "id": "17_FrogFed",
+    "name": "一片池塘的吞食",
+    "desc": "贪婪的两栖动物伸出舌头……"
+  },
+  {
+    "id": "18_CookAwakened",
+    "name": "厨师的觉醒",
+    "desc": "激起潜在的饥饿……"
+  },
+  {
+    "id": "19_PigSatiated",
+    "name": "馋嘴猪一样的咽喉",
+    "desc": "喂我！"
+  },
+  {
+    "id": "20_BoatBuilderAwakened",
+    "name": "建筑工的觉醒",
+    "desc": "重新点亮昏暗的导航光……"
+  },
+  {
+    "id": "21_BoatBuilderBoat",
+    "name": "重建",
+    "desc": "心爱的东西被毁……"
+  },
+  {
+    "id": "22_SnakeBeaconLit",
+    "name": "一条蛇的召唤",
+    "desc": "我们都被光吸引。"
+  }
+]

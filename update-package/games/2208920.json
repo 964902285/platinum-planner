@@ -1,0 +1,684 @@
+{
+  "appid": "2208920",
+  "name": "刺客信条：英灵殿",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "150-200（本体 100% 约 80-100 + 四大 DLC 约 50-80 + 二周目约 30）",
+    "difficulty": 7,
+    "hasNewGamePlus": true,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.powerpyx.com/assassins-creed-valhalla-trophy-guide-roadmap/",
+    "updatedAt": "2026-12-17",
+    "summary": "先看清楚一个容易踩的坑：本体白金只要一周目、也不需要二周目，但 Steam 全 94 项里有两条是二周目（New Game+）专属——「复苏轮回」要在二周目里通关主线，「伊瓦地的继承者」要把神圣品质装备升满，所以全成就实际最少两周目。当前版本没有永久错过项、剧情选择也不影响任何成就，可放心按喜好选；通关后能自由探索所有地区补收集，但任务不能重玩，所以绑定任务的内容要当场做。全成就最难的是海量收集与四大 DLC：本体约 782 个收集点里只要一个出故障就可能卡住 100% 完成度，务必每到一个地区先手动存档、任务之间也存，出故障读档或快速旅行切图多能解决。四大 DLC（德鲁伊之怒、围攻巴黎、末日曙光、遗忘传说）各自独立、顺序不限，建议主线后集中清。整体肝度远大于操作难度，耐心按区清理即可。"
+  },
+  "checkpoints": [
+    {
+      "id": "ng-plus",
+      "severity": "info",
+      "name": "开坑规划 · 全成就必须打二周目，别被「本体一周目白金」误导",
+      "warning": "很多攻略说本作一周目就能白金、不需要 New Game+，那说的是本体白金；Steam 全部 94 项里有两条是二周目专属：「复苏轮回」要在二周目中完成主线、「伊瓦地的继承者」要把神圣品质装备升满（神圣品质只在二周目出现），漏掉这两条就凑不齐全成就。",
+      "beforeAchievements": [
+        "ACValhalla_Ach_93",
+        "ACValhalla_Ach_94"
+      ],
+      "action": "按两周目规划：第一周目推完本体主线并把四大 DLC 一起清掉；通关后开二周目（New Game+），继承装备与能力，专注重跑主线拿「复苏轮回」，路上把神圣品质装备升满拿「伊瓦地的继承者」。二周目材料够、节奏快，约 30 小时。"
+    },
+    {
+      "id": "collectibles-save",
+      "severity": "caution",
+      "name": "收集品故障 · 每区手动存档，别让一个坏点卡住 100%",
+      "warning": "本体约 782 个财富、神秘传说、文物收集点里只要有一个出故障（任务 NPC 消失、过场不触发），就可能让「完美主义万岁」等 100% 完成类成就无法达成。这是本作最出了名的坑，攻略作者称其为从业以来故障最多的游戏。",
+      "beforeAchievements": [
+        "ACValhalla_Ach_24",
+        "ACValhalla_Ach_92",
+        "ACValhalla_Ach_72",
+        "ACValhalla_Ach_61",
+        "ACValhalla_Ach_82"
+      ],
+      "action": "每到一个新地区结盟后立刻手动存档，任务与神秘传说之间也存一份。遇到收集点卡住，先快速旅行到别的地图、切换角色性别，或读回进入该区前的手动存档重试；多数故障这样能绕过。边推主线边把各地区做到 100%，别攒到最后。"
+    },
+    {
+      "id": "no-replay",
+      "severity": "caution",
+      "name": "任务不可重玩 · 一次性内容当场做",
+      "warning": "本作通关后可自由探索、能回所有地区补收集，但任务本身不能重玩。虽然有故障补救空间，但绑定任务的一次性谜题、世界事件若当时漏做，事后没法靠重进任务补。",
+      "beforeAchievements": [
+        "ACValhalla_Ach_15",
+        "ACValhalla_Ach_22",
+        "ACValhalla_Ach_46"
+      ],
+      "action": "接到任务或碰到立石谜题、世界事件、视频碎片时当场完成，别想着通关后再回来重玩。真遇到因故障没跳的，读回任务开始前的手动存档重做一次即可。"
+    },
+    {
+      "id": "dlc-plan",
+      "severity": "info",
+      "name": "四大 DLC · 独立可任意顺序，别漏了免费内容",
+      "warning": "德鲁伊之怒、围攻巴黎、末日曙光、遗忘传说四部 DLC 各有 9 项成就，彼此独立、顺序不限；二周目（New Game+）是免费追加内容。漏买或漏进某一部会直接少一整组成就。",
+      "beforeAchievements": [
+        "ACValhalla_Ach_52",
+        "ACValhalla_Ach_62",
+        "ACValhalla_Ach_74",
+        "ACValhalla_Ach_90"
+      ],
+      "action": "开打前确认四部 DLC 都已安装：德鲁伊之怒在爱尔兰、围攻巴黎在法兰克、末日曙光在瓦特阿尔海姆、遗忘传说从隐藏真相进入。建议本体主线后按这个顺序集中清，每部都把主线、领土任务与专属收集做完。"
+    },
+    {
+      "id": "mastery",
+      "severity": "info",
+      "name": "特长挑战金牌 · 纯耗时，越早顺手做越省事",
+      "warning": "「金光闪闪」「正牌大师」「特长全能」要求在特长挑战里拿到首枚、第一部分全部、以及全部可得的金牌，项目多且重复，是最耗时的几项之一，但不涉及错过，随时能补。",
+      "beforeAchievements": [
+        "ACValhalla_Ach_60",
+        "ACValhalla_Ach_61",
+        "ACValhalla_Ach_82"
+      ],
+      "action": "在居民地的特长挑战菜单逐项查看金牌条件，边推进边顺手刷；集中补时按射箭、格斗、潜行等分类一项项打，先看条件再练可少走弯路。不涉及永久错过，放最后慢慢清也行。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑准备",
+      "goal": "确认两周目路线与四部 DLC 齐备。养成每进新区、每个任务前手动存档的习惯，备好各地区 100% 收集清单。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 本体主线（序幕至英格兰臣服）",
+      "goal": "推进序幕与各郡任务线：剑桥郡、伦敦、东盎格利亚、肯特、苏塞克斯、温彻斯特、汉姆顿郡，同步完成阿斯加德与约顿海姆、预言任务线，剧情成就自动解锁。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 本体 100% 与挑战",
+      "goal": "补齐各地区财富、神秘传说、文物与领土任务，做立石与叠石谜题、藏宝、钓鱼、斗句、诸侯王之女、陨落者之墓、特长挑战金牌、居民地升到 6 级等全部本体成就。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 四大 DLC",
+      "goal": "依次完成德鲁伊之怒、围攻巴黎、末日曙光、遗忘传说四部 DLC 的主线与专属收集、挑战成就，共约 36 项。"
+    },
+    {
+      "id": 5,
+      "name": "阶段五 · 二周目 New Game+ 与白金",
+      "goal": "开二周目通关主线拿「复苏轮回」，把神圣品质装备升满拿「伊瓦地的继承者」，最后核对 Steam 全部 94 项是否齐。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ACValhalla_Ach_1",
+      "phase": 2,
+      "category": "story",
+      "note": "完成序幕，随剧情自动解锁。"
+    },
+    {
+      "id": "ACValhalla_Ach_2",
+      "phase": 2,
+      "category": "story",
+      "note": "离开挪威前往英格兰，序幕结尾自动解锁。"
+    },
+    {
+      "id": "ACValhalla_Ach_3",
+      "phase": 2,
+      "category": "story",
+      "note": "完成剑桥郡（格兰特布里奇郡）任务线，剧情自动解锁。"
+    },
+    {
+      "id": "ACValhalla_Ach_4",
+      "phase": 2,
+      "category": "story",
+      "note": "完成伦敦（卢登）任务线，剧情自动解锁。"
+    },
+    {
+      "id": "ACValhalla_Ach_5",
+      "phase": 2,
+      "category": "story",
+      "note": "完成东盎格利亚任务线，剧情自动解锁。"
+    },
+    {
+      "id": "ACValhalla_Ach_6",
+      "phase": 2,
+      "category": "story",
+      "note": "完成肯特任务线，剧情自动解锁。"
+    },
+    {
+      "id": "ACValhalla_Ach_7",
+      "phase": 2,
+      "category": "story",
+      "note": "完成苏塞克斯任务线，剧情自动解锁。"
+    },
+    {
+      "id": "ACValhalla_Ach_8",
+      "phase": 2,
+      "category": "story",
+      "note": "完成温彻斯特（温切斯特）任务线，剧情自动解锁。"
+    },
+    {
+      "id": "ACValhalla_Ach_9",
+      "phase": 2,
+      "category": "story",
+      "note": "先在居民地建好先知小屋，再完成阿斯加德与约顿海姆两地的全部章节任务。"
+    },
+    {
+      "id": "ACValhalla_Ach_10",
+      "phase": 2,
+      "category": "story",
+      "note": "完成温彻斯特任务线并返回挪威后触发的「预言」任务线，做完自动解锁。"
+    },
+    {
+      "id": "ACValhalla_Ach_11",
+      "phase": 2,
+      "category": "story",
+      "note": "完成汉姆顿郡任务线，本体主线通关时自动解锁。"
+    },
+    {
+      "id": "ACValhalla_Ach_12",
+      "phase": 3,
+      "category": "story",
+      "note": "消灭上古维序者教团的全部目标。随剧情推进会逐步解锁目标名单，按线索逐个清除即可。"
+    },
+    {
+      "id": "ACValhalla_Ach_13",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成在英格兰的第一次劫掠。地图上红双斧标记的劫掠点，进去把黄色标记的财富箱拿齐即算完成。"
+    },
+    {
+      "id": "ACValhalla_Ach_14",
+      "phase": 3,
+      "category": "normal",
+      "note": "创造一名维京雇佣兵。按居民地的相关建造与招募流程完成一次即可。"
+    },
+    {
+      "id": "ACValhalla_Ach_15",
+      "phase": 3,
+      "category": "normal",
+      "note": "完成一道立石谜题。地图上立石谜题标记处，按周围石块的提示摆好符文即可。"
+    },
+    {
+      "id": "ACValhalla_Ach_16",
+      "phase": 3,
+      "category": "normal",
+      "note": "完成 3 次叠石挑战。找到叠石挑战点，把石头按平衡要求堆叠成功，累计 3 次。"
+    },
+    {
+      "id": "ACValhalla_Ach_17",
+      "phase": 3,
+      "category": "collectible",
+      "note": "收集 5 个藏宝奖励（仅主游戏）。按藏宝图指引挖出 5 处宝藏即可，通关后可回各地区补。"
+    },
+    {
+      "id": "ACValhalla_Ach_18",
+      "phase": 3,
+      "category": "normal",
+      "note": "骑坐骑在雪地上持续滑行 150 米。找一片平缓雪坡，直线冲满距离别急转弯。"
+    },
+    {
+      "id": "ACValhalla_Ach_19",
+      "phase": 3,
+      "category": "boss",
+      "note": "击败一名李尔王之女。三位李尔王之女分散在英格兰各地，按地图标记找到并击败任意一位即可。"
+    },
+    {
+      "id": "ACValhalla_Ach_20",
+      "phase": 3,
+      "category": "normal",
+      "note": "骑在马上暗杀一名敌人。骑马靠近未察觉的敌人时按暗杀键即可。"
+    },
+    {
+      "id": "ACValhalla_Ach_21",
+      "phase": 3,
+      "category": "normal",
+      "note": "在不引发战斗的情况下连续暗杀 10 名敌人。找守卫间距大的营地，逐个潜行暗杀，被发现就重来。"
+    },
+    {
+      "id": "ACValhalla_Ach_22",
+      "phase": 3,
+      "category": "normal",
+      "note": "完成 10 场世界事件。地图上随机出现的世界事件标记，上前触发并完成，累计 10 场。"
+    },
+    {
+      "id": "ACValhalla_Ach_23",
+      "phase": 3,
+      "category": "normal",
+      "note": "在战斗中处于着火状态时，不打破盾牌杀死 3 名高难度士兵。先点火让角色带火，再用不破盾的攻击击杀目标。"
+    },
+    {
+      "id": "ACValhalla_Ach_24",
+      "phase": 3,
+      "category": "collectible",
+      "note": "完成所有领土任务（各地区 100% 相关成就）。逐区把领土任务与收集清完；注意每个新区先手动存档，防故障卡进度，见「收集品故障」决策点。",
+      "warning": true,
+      "checkpoint": "collectibles-save"
+    },
+    {
+      "id": "ACValhalla_Ach_25",
+      "phase": 3,
+      "category": "normal",
+      "note": "驾驶长船在 2 分钟内撞毁 5 艘船（仅主游戏）。找船只密集的水域，连续冲撞 5 艘，注意计时。"
+    },
+    {
+      "id": "ACValhalla_Ach_26",
+      "phase": 3,
+      "category": "grind",
+      "note": "角色强度达到 280。随主线、DLC 推进与装备升级自然成长，全成就过程中基本会自动达成。"
+    },
+    {
+      "id": "ACValhalla_Ach_27",
+      "phase": 3,
+      "category": "normal",
+      "note": "奔跑穿过 30 个可破坏物体。找木栅栏、草垛密集处一路冲过去，累计撞碎 30 个。"
+    },
+    {
+      "id": "ACValhalla_Ach_28",
+      "phase": 2,
+      "category": "normal",
+      "note": "居民地达到 3 级。持续完成劫掠、建设与居民地任务积累升级资源，中期自然达成。"
+    },
+    {
+      "id": "ACValhalla_Ach_29",
+      "phase": 3,
+      "category": "normal",
+      "note": "居民地达到 6 级（满级）。把四大建筑与所有装饰位升满、做完居民地任务，是 100% 流程的一部分。"
+    },
+    {
+      "id": "ACValhalla_Ach_30",
+      "phase": 3,
+      "category": "story",
+      "note": "抵达文兰。跟随文兰相关的剧情指引乘船前往新大陆即可。"
+    },
+    {
+      "id": "ACValhalla_Ach_31",
+      "phase": 3,
+      "category": "collectible",
+      "note": "在居民地的每个装饰位都放置一件物品（仅主游戏）。把居民地所有装饰槽摆满，缺的用收集与购买补齐。"
+    },
+    {
+      "id": "ACValhalla_Ach_32",
+      "phase": 3,
+      "category": "normal",
+      "note": "在不信任区里融入一群僧侣、近距离混过卫兵。换上僧侣类伪装，混在人群中不触发警觉地通过卫兵。"
+    },
+    {
+      "id": "ACValhalla_Ach_33",
+      "phase": 3,
+      "category": "normal",
+      "note": "同时装备 8 项能力。在能力菜单把 8 个能力槽都装上能力即可。"
+    },
+    {
+      "id": "ACValhalla_Ach_34",
+      "phase": 3,
+      "category": "normal",
+      "note": "将一件装备提升到满级。选定常用武器，用材料一路强化到等级上限。"
+    },
+    {
+      "id": "ACValhalla_Ach_35",
+      "phase": 3,
+      "category": "normal",
+      "note": "被毁灭者或侍卫扔出 30 米远。故意激怒会用投掷的敌人，让其把你抛出足够距离。"
+    },
+    {
+      "id": "ACValhalla_Ach_36",
+      "phase": 3,
+      "category": "normal",
+      "note": "在居民地中释放一只萤火虫。夜晚到居民地找到萤火虫互动放出即可。"
+    },
+    {
+      "id": "ACValhalla_Ach_37",
+      "phase": 3,
+      "category": "collectible",
+      "note": "完成所有罗马收藏家挑战。找到散落各地的罗马收藏家挑战点逐项完成。"
+    },
+    {
+      "id": "ACValhalla_Ach_38",
+      "phase": 3,
+      "category": "collectible",
+      "note": "打败所有命运之戏玩家。在各地酒馆找到玩命运之戏的对手并全部击败。"
+    },
+    {
+      "id": "ACValhalla_Ach_39",
+      "phase": 3,
+      "category": "collectible",
+      "note": "用钓鱼绳钓起每一种类型的鱼。各地水域的鱼种不同，按鱼类清单逐种钓齐。"
+    },
+    {
+      "id": "ACValhalla_Ach_40",
+      "phase": 3,
+      "category": "normal",
+      "note": "首次花费特长点数。在特长菜单给任一特长投入一点即可。"
+    },
+    {
+      "id": "ACValhalla_Ach_41",
+      "phase": 3,
+      "category": "collectible",
+      "note": "点燃哈德良长城上所有未点燃的火盆。沿长城分段找到火盆逐个点燃。"
+    },
+    {
+      "id": "ACValhalla_Ach_42",
+      "phase": 3,
+      "category": "collectible",
+      "note": "完成所有斗句。在各地找斗句对手，把全部斗句对决赢下来。"
+    },
+    {
+      "id": "ACValhalla_Ach_43",
+      "phase": 3,
+      "category": "collectible",
+      "note": "把誓约胜利之剑从石中拔出。按地图提示找到石中剑地点互动拔出。"
+    },
+    {
+      "id": "ACValhalla_Ach_44",
+      "phase": 3,
+      "category": "normal",
+      "note": "首次完成一次 Animus（阿尼穆斯）进程异常。在世界里找到异常的阿尼穆斯伪影互动一次即可。"
+    },
+    {
+      "id": "ACValhalla_Ach_45",
+      "phase": 3,
+      "category": "grind",
+      "note": "与坐骑一起游泳累计 3 公里。骑坐骑渡水，累计游满距离，可分多次完成。"
+    },
+    {
+      "id": "ACValhalla_Ach_46",
+      "phase": 3,
+      "category": "collectible",
+      "note": "收集所有视频碎片并观看隐藏真相视频。碎片绑定一些一次性任务，接到就当场做完，见「任务不可重玩」决策点。"
+    },
+    {
+      "id": "ACValhalla_Ach_47",
+      "phase": 3,
+      "category": "collectible",
+      "note": "击败所有动物领袖（仅主游戏）。按地图标记找到并击败英格兰各地的动物领袖。"
+    },
+    {
+      "id": "ACValhalla_Ach_48",
+      "phase": 3,
+      "category": "collectible",
+      "note": "摧毁 10 个诅咒标记（仅主游戏）。找到诅咒区域里的标记逐个摧毁，累计 10 个。"
+    },
+    {
+      "id": "ACValhalla_Ach_49",
+      "phase": 3,
+      "category": "collectible",
+      "note": "获得索尔的头盔。按神话收藏线索找到并拿到索尔头盔。"
+    },
+    {
+      "id": "ACValhalla_Ach_50",
+      "phase": 3,
+      "category": "normal",
+      "note": "使用妙尔尼尔（雷神之锤）。拿到该武器后用它击杀敌人一次即可。"
+    },
+    {
+      "id": "ACValhalla_Ach_51",
+      "phase": 4,
+      "category": "dlc",
+      "note": "完成德鲁伊之怒 DLC 中爱尔兰的所有领土任务。进入爱尔兰后逐区清任务与收集。"
+    },
+    {
+      "id": "ACValhalla_Ach_52",
+      "phase": 4,
+      "category": "story",
+      "note": "完成德鲁伊之怒剧情战役。随该 DLC 主线通关自动解锁，见「四大 DLC」决策点。"
+    },
+    {
+      "id": "ACValhalla_Ach_53",
+      "phase": 4,
+      "category": "collectible",
+      "note": "为迪尔德丽收集全部琥珀碎片（德鲁伊之怒）。按该 DLC 支线指引找齐所有琥珀碎片。"
+    },
+    {
+      "id": "ACValhalla_Ach_54",
+      "phase": 4,
+      "category": "dlc",
+      "note": "完成一项莫里甘的试炼（德鲁伊之怒）。找到试炼地点并完成对应的挑战任务。"
+    },
+    {
+      "id": "ACValhalla_Ach_55",
+      "phase": 4,
+      "category": "dlc",
+      "note": "都柏林声望达到最高等级（德鲁伊之怒）。做完都柏林地区的任务与声望活动升到满级。"
+    },
+    {
+      "id": "ACValhalla_Ach_56",
+      "phase": 4,
+      "category": "dlc",
+      "note": "杀死爱尔兰唯一的一条蛇（德鲁伊之怒）。找到那条特殊巨蛇并将其击败。"
+    },
+    {
+      "id": "ACValhalla_Ach_57",
+      "phase": 4,
+      "category": "dlc",
+      "note": "完成 10 个皇家命令（德鲁伊之怒）。在都柏林接皇家命令任务，累计完成 10 个。"
+    },
+    {
+      "id": "ACValhalla_Ach_58",
+      "phase": 4,
+      "category": "dlc",
+      "note": "双手各装备一把镰刀（德鲁伊之怒）。取得两把镰刀后分别装到主副武器位。"
+    },
+    {
+      "id": "ACValhalla_Ach_59",
+      "phase": 4,
+      "category": "collectible",
+      "note": "找到全套都柏林勇士护甲套装（德鲁伊之怒）。按该 DLC 收集指引集齐整套五件护甲。"
+    },
+    {
+      "id": "ACValhalla_Ach_60",
+      "phase": 3,
+      "category": "normal",
+      "note": "在特长挑战（第一部分）中拿到首枚金牌。任一挑战项目达成金牌条件即可，见「特长挑战金牌」决策点。"
+    },
+    {
+      "id": "ACValhalla_Ach_61",
+      "phase": 3,
+      "category": "grind",
+      "note": "在特长挑战（第一部分）中拿到所有可得的金牌。逐项刷满第一部分全部金牌，见「特长挑战金牌」决策点。",
+      "warning": true,
+      "checkpoint": "mastery"
+    },
+    {
+      "id": "ACValhalla_Ach_62",
+      "phase": 4,
+      "category": "story",
+      "note": "完成围攻巴黎剧情（围攻巴黎 DLC）。随该 DLC 主线通关自动解锁，见「四大 DLC」决策点。"
+    },
+    {
+      "id": "ACValhalla_Ach_63",
+      "phase": 4,
+      "category": "dlc",
+      "note": "完成法兰克的所有领土任务（围攻巴黎）。进入法兰克地区后逐区清任务与收集。"
+    },
+    {
+      "id": "ACValhalla_Ach_64",
+      "phase": 4,
+      "category": "boss",
+      "note": "击败全部三名法兰克贵族（围攻巴黎）。按该 DLC 指引找到三位贵族首领并逐个击败。"
+    },
+    {
+      "id": "ACValhalla_Ach_65",
+      "phase": 4,
+      "category": "dlc",
+      "note": "在反抗军任务中达到最大恶名（围攻巴黎）。持续做反抗军任务把恶名刷到上限。"
+    },
+    {
+      "id": "ACValhalla_Ach_66",
+      "phase": 4,
+      "category": "dlc",
+      "note": "进入法兰克的刺客据点（围攻巴黎）。找到并进入该 DLC 的刺客据点地点。"
+    },
+    {
+      "id": "ACValhalla_Ach_67",
+      "phase": 4,
+      "category": "boss",
+      "note": "击败野牛之魂头目（围攻巴黎）。按该 DLC 指引找到野牛之魂并击败。"
+    },
+    {
+      "id": "ACValhalla_Ach_68",
+      "phase": 4,
+      "category": "dlc",
+      "note": "穿全套死神护甲时用镰刃杀死一名敌人（围攻巴黎）。先集齐死神护甲并装上镰刃，再击杀敌人。"
+    },
+    {
+      "id": "ACValhalla_Ach_69",
+      "phase": 4,
+      "category": "collectible",
+      "note": "抚摸埃夫勒的每只小猫（围攻巴黎）。在该 DLC 的埃夫勒地区找到所有小猫逐一抚摸。"
+    },
+    {
+      "id": "ACValhalla_Ach_70",
+      "phase": 4,
+      "category": "dlc",
+      "note": "完成 10 个反抗军任务（围攻巴黎）。累计做完 10 个反抗军任务即可。"
+    },
+    {
+      "id": "ACValhalla_Ach_71",
+      "phase": 3,
+      "category": "normal",
+      "note": "完成一处陨落者之墓。找到任意一处陨落者之墓并通关。"
+    },
+    {
+      "id": "ACValhalla_Ach_72",
+      "phase": 3,
+      "category": "collectible",
+      "note": "完成三处陨落者之墓。找出并通关三处不同的陨落者之墓。"
+    },
+    {
+      "id": "ACValhalla_Ach_73",
+      "phase": 4,
+      "category": "dlc",
+      "note": "完成瓦特阿尔海姆的所有领土任务（末日曙光）。进入该 DLC 地图后逐区清任务与收集。"
+    },
+    {
+      "id": "ACValhalla_Ach_74",
+      "phase": 4,
+      "category": "story",
+      "note": "完成末日曙光剧情战役。随该 DLC 主线通关自动解锁，见「四大 DLC」决策点。"
+    },
+    {
+      "id": "ACValhalla_Ach_75",
+      "phase": 4,
+      "category": "dlc",
+      "note": "将夺魄护腕提升到满级（末日曙光）。取得该装备后用材料强化到等级上限。"
+    },
+    {
+      "id": "ACValhalla_Ach_76",
+      "phase": 4,
+      "category": "dlc",
+      "note": "向卡拉讲述传说并使用至少四种炫耀（末日曙光）。在据点找到卡拉，讲述传说时穿插四种不同炫耀动作。"
+    },
+    {
+      "id": "ACValhalla_Ach_77",
+      "phase": 4,
+      "category": "dlc",
+      "note": "用戟杀死 30 名敌人（末日曙光）。装备戟类武器累计击杀 30 人。"
+    },
+    {
+      "id": "ACValhalla_Ach_78",
+      "phase": 4,
+      "category": "collectible",
+      "note": "发现所有避难所（末日曙光）。按该 DLC 地图把全部避难所位置找出并激活。"
+    },
+    {
+      "id": "ACValhalla_Ach_79",
+      "phase": 4,
+      "category": "dlc",
+      "note": "净化赫瑞德玛诅咒护甲（末日曙光）。按该 DLC 支线找到诅咒护甲并完成净化流程。"
+    },
+    {
+      "id": "ACValhalla_Ach_80",
+      "phase": 4,
+      "category": "dlc",
+      "note": "在不被察觉的情况下传送暗杀两名敌人然后飞走（末日曙光）。用该 DLC 的传送能力连续暗杀两人后迅速脱离、别被发现。"
+    },
+    {
+      "id": "ACValhalla_Ach_81",
+      "phase": 4,
+      "category": "dlc",
+      "note": "抵达穆斯贝尔海姆巨石（末日曙光）。按该 DLC 指引走到穆斯贝尔海姆的巨石地点。"
+    },
+    {
+      "id": "ACValhalla_Ach_82",
+      "phase": 4,
+      "category": "grind",
+      "note": "在特长挑战中获得所有可得的金牌。把全部特长挑战项目的金牌刷齐，见「特长挑战金牌」决策点。",
+      "warning": true,
+      "checkpoint": "mastery"
+    },
+    {
+      "id": "ACValhalla_Ach_83",
+      "phase": 4,
+      "category": "boss",
+      "note": "装备尸鬼负担神装击败海拉（遗忘传说）。先取得尸鬼负担神装并穿上，再挑战海拉并取胜。"
+    },
+    {
+      "id": "ACValhalla_Ach_84",
+      "phase": 4,
+      "category": "dlc",
+      "note": "让卡兹塔德、多克兰和尼德海姆的死者团聚（遗忘传说）。在该 DLC 三个区域分别完成对应的死者团聚事件。"
+    },
+    {
+      "id": "ACValhalla_Ach_85",
+      "phase": 4,
+      "category": "boss",
+      "note": "不使用麋鹿圣坛击败尼德霍格（遗忘传说）。挑战尼德霍格时全程不借麋鹿圣坛增益并取胜。"
+    },
+    {
+      "id": "ACValhalla_Ach_86",
+      "phase": 4,
+      "category": "dlc",
+      "note": "完成多克兰的所有遭遇（遗忘传说）。进入多克兰后把该地区全部遭遇事件做完。"
+    },
+    {
+      "id": "ACValhalla_Ach_87",
+      "phase": 4,
+      "category": "dlc",
+      "note": "用提尔猛踢能力把 10 个敌人踢下高处（遗忘传说）。装备提尔猛踢，把敌人从悬崖边踢落，累计 10 人。"
+    },
+    {
+      "id": "ACValhalla_Ach_88",
+      "phase": 4,
+      "category": "dlc",
+      "note": "找到海拉的家臣（遗忘传说）。在该 DLC 地图里找到并接触海拉的家臣。"
+    },
+    {
+      "id": "ACValhalla_Ach_89",
+      "phase": 4,
+      "category": "dlc",
+      "note": "把纳尔的所有恩惠各购买至少一次（遗忘传说）。找到商人纳尔，将其恩惠列表里每一项都买过一遍。"
+    },
+    {
+      "id": "ACValhalla_Ach_90",
+      "phase": 4,
+      "category": "boss",
+      "note": "击败尼福尔海姆之主海拉（遗忘传说）。完成该 DLC 主线最终决战击败海拉。"
+    },
+    {
+      "id": "ACValhalla_Ach_91",
+      "phase": 4,
+      "category": "story",
+      "note": "首次回到奥丁的营地（遗忘传说）。随该 DLC 剧情进入奥丁营地时自动解锁，见「四大 DLC」决策点。"
+    },
+    {
+      "id": "ACValhalla_Ach_92",
+      "phase": 3,
+      "category": "collectible",
+      "note": "完成所有陨落者之墓。把英格兰各地全部陨落者之墓通关，注意每处先存档防故障，见「收集品故障」决策点。",
+      "warning": true,
+      "checkpoint": "collectibles-save"
+    },
+    {
+      "id": "ACValhalla_Ach_93",
+      "phase": 5,
+      "category": "story",
+      "note": "在二周目（New Game+）中完成主线剧情。必须用 New Game+ 存档重跑主线，一周目无法解锁，见「开坑规划」决策点。",
+      "warning": true,
+      "checkpoint": "ng-plus"
+    },
+    {
+      "id": "ACValhalla_Ach_94",
+      "phase": 5,
+      "category": "grind",
+      "note": "将任意一件神圣品质装备升到满级。神圣品质装备只在二周目出现，进 New Game+ 后拿一件升满即可，见「开坑规划」决策点。",
+      "warning": true,
+      "checkpoint": "ng-plus"
+    }
+  ]
+}

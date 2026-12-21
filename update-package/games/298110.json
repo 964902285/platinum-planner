@@ -1,0 +1,459 @@
+{
+  "appid": "298110",
+  "name": "Far Cry® 4",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "25-35（本体一周目约 20-25 + 雪人谷 DLC 约 5，联机成就另计）",
+    "difficulty": 4,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.xboxachievements.com/game/far-cry-4/guide/",
+    "updatedAt": "2026-12-17",
+    "summary": "本作是系列里最友好的白金之一：一周目本体 + 一周目雪人谷 DLC 即可，主线打完能继续自由探索，哨所还能重置刷敌人，所以没有任何真正错过的成就，难度选择与成就无关。真正要提前规划的只有四类：一是 2 个合作成就（赫尔克解放哨所、副驾驶载具处决）和 2 个在线成就（基拉特之战、地图浏览器），需要队友或联网但随时能补；二是「全副武装」要学完全部技能，技能点靠做支线、挑战补，别一路只推主线；三是「上位者」「射手」等依赖敌人的击杀成就，若把哨所全解放了就进菜单重置哨所再刷；四是雪人谷是独立短战役，通关后仍可自由补，5 只雪人一次打不满就分几次打。收集类只需达到指定数量（30 张海报、15 个面具、10 封信、10 个嘛呢轮），在商店买地区地图、解放钟塔后会显示位置，不必全收集。路线最省心的打法就是一周目边推边清支线与收集，通关后补齐杂项，再去 DLC。"
+  },
+  "checkpoints": [
+    {
+      "id": "coop-online",
+      "severity": "info",
+      "name": "联机与合作 · 4 项需要队友或联网，随时可补",
+      "warning": "FarCry4_Ach_21、FarCry4_Ach_23 是合作限定（用赫尔克解放哨所、副驾驶施展载具处决），FarCry4_Ach_51、FarCry4_Ach_52 是在线限定（基拉特之战每种模式各完成一场、地图浏览器玩一张最高评价地图）。它们都不会错过，但需要联网或约人。",
+      "beforeAchievements": [
+        "FarCry4_Ach_21",
+        "FarCry4_Ach_23",
+        "FarCry4_Ach_51",
+        "FarCry4_Ach_52"
+      ],
+      "action": "推主线时留意合作任务，约队友一起做掉赫尔克解放哨所和副驾驶处决（需先学载具处决技能）；在线两在主菜单「编年史」里的基拉特之战与地图浏览器完成，公开比赛人多，通关后再补也来得及。"
+    },
+    {
+      "id": "outpost-reset",
+      "severity": "info",
+      "name": "敌人相关成就 · 哨所可重置，不必一周目硬做完",
+      "warning": "「象骑士」「四人齐杀」「迫击炮 30 杀」「火焰 50 杀」「驾车射杀 25 人」「撞死 25 人」等都依赖敌人或载具刷新。若把哨所全部解放导致敌人变少，其实可以在菜单里重置哨所重新刷，不属于错过。",
+      "beforeAchievements": [
+        "FarCry4_Ach_37",
+        "FarCry4_Ach_38",
+        "FarCry4_Ach_41",
+        "FarCry4_Ach_45",
+        "FarCry4_Ach_46",
+        "FarCry4_Ach_49"
+      ],
+      "action": "推主线时顺手在哨所附近刷击杀类成就，效率最高；若后期发现某项差得太多，把所有哨所解放后在菜单里重置指定哨所，敌人会重新刷新，再刷即可。"
+    },
+    {
+      "id": "skill-points",
+      "severity": "info",
+      "name": "技能点 · 全副武装要学完全部技能",
+      "warning": "FarCry4_Ach_32 要求学完全部技能，光靠主线经验不够。技能点需要靠完成支线、猎杀任务、解放哨所与钟塔等活动积累，属于典型的重复劳动大户，越早规划越省时间。",
+      "beforeAchievements": [
+        "FarCry4_Ach_31",
+        "FarCry4_Ach_32"
+      ],
+      "action": "每解放一个哨所就把周边支线（猎杀、刺杀、营救、拆弹、竞速）清一遍，顺带积累业力并买技能；通关后发现点数不够就继续做支线或重置哨所刷经验，技能一旦学会永久保留。"
+    },
+    {
+      "id": "valley-of-yetis",
+      "severity": "info",
+      "name": "雪人谷 DLC · 独立短战役，通关后仍可回头",
+      "warning": "雪人谷是独立战役，从主菜单「编年史」进入，约 5 小时，没有可错过成就；通关后能继续自由探索，「雪人大师」要求的 5 只雪人一次打不满可以分几次打。",
+      "beforeAchievements": [
+        "FarCry4_Ach_54",
+        "FarCry4_Ach_55",
+        "FarCry4_Ach_56",
+        "FarCry4_Ach_57",
+        "FarCry4_Ach_58",
+        "FarCry4_Ach_59",
+        "FarCry4_Ach_60"
+      ],
+      "action": "先占中继站、守过第一晚，之后自由做中继站升级任务直到「建筑大师」；主线通关后继续在地图里找雪人，累计击杀 5 只即可，不必强求一次完成。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 本体主线（一周目）",
+      "goal": "加入金色之路，按剧情依次处置德普勒、努尔、尤玛和帕甘·明，解锁 6 个剧情成就；沿途解放哨所与钟塔，开启地图和支线。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 本体支线、收集、联机与竞技场（自由探索补齐）",
+      "goal": "完成各类支线任务、竞技场 5 级、6 项打猎与三项收集品达标；补齐击杀类成就，学完全部技能；约人做 2 个合作成就、联网做 2 个在线成就。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 雪人谷 DLC（Valley of the Yetis）",
+      "goal": "从编年史进入，占中继站、守第一晚、做完全部中继站升级任务、通关战役并累计击杀 5 只雪人，共 7 个成就。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "FarCry4_Ach_1",
+      "phase": 1,
+      "category": "story",
+      "note": "加入金色之路，开场剧情白送。"
+    },
+    {
+      "id": "FarCry4_Ach_2",
+      "phase": 1,
+      "category": "ending",
+      "note": "完成德普勒命运的抉择，主线剧情白送，选哪边都解锁。"
+    },
+    {
+      "id": "FarCry4_Ach_3",
+      "phase": 1,
+      "category": "story",
+      "note": "进入香格里拉，主线剧情白送。"
+    },
+    {
+      "id": "FarCry4_Ach_5",
+      "phase": 1,
+      "category": "ending",
+      "note": "完成努尔命运的抉择，主线剧情白送。"
+    },
+    {
+      "id": "FarCry4_Ach_7",
+      "phase": 1,
+      "category": "ending",
+      "note": "完成尤玛命运的抉择，主线剧情白送。"
+    },
+    {
+      "id": "FarCry4_Ach_8",
+      "phase": 1,
+      "category": "ending",
+      "note": "完成帕甘·明的命运抉择，通关剧情白送。"
+    },
+    {
+      "id": "FarCry4_Ach_9",
+      "phase": 2,
+      "category": "normal",
+      "note": "解放 12 个哨所，推进主线时自然达成。"
+    },
+    {
+      "id": "FarCry4_Ach_10",
+      "phase": 2,
+      "category": "normal",
+      "note": "解放地图上全部哨所。"
+    },
+    {
+      "id": "FarCry4_Ach_11",
+      "phase": 2,
+      "category": "normal",
+      "note": "在不触发警报的情况下解放任意一个哨所；先潜入关掉警报再动手。"
+    },
+    {
+      "id": "FarCry4_Ach_12",
+      "phase": 2,
+      "category": "normal",
+      "note": "解放 8 座钟塔，爬到塔顶破坏广播喇叭即可；钟塔能揭开地图迷雾。"
+    },
+    {
+      "id": "FarCry4_Ach_13",
+      "phase": 2,
+      "category": "normal",
+      "note": "征服 2 座堡垒，建议先做完对应的德普勒刺杀任务削弱守备。"
+    },
+    {
+      "id": "FarCry4_Ach_14",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成任意 6 个打猎任务（补给 / 控制 / 生存三类）。"
+    },
+    {
+      "id": "FarCry4_Ach_15",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成 3 个刺杀或「以眼还眼」任务；后者不怕触发警报，更快。"
+    },
+    {
+      "id": "FarCry4_Ach_16",
+      "phase": 2,
+      "category": "normal",
+      "note": "在人质营救任务中累计救出 15 名人质，每个任务至少留 1 人活着。"
+    },
+    {
+      "id": "FarCry4_Ach_17",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成 3 个「基拉特电影：竞速」或「生存」活动。"
+    },
+    {
+      "id": "FarCry4_Ach_18",
+      "phase": 2,
+      "category": "normal",
+      "note": "击退 3 次哨所反攻；传送到已解放哨所时经常触发。"
+    },
+    {
+      "id": "FarCry4_Ach_19",
+      "phase": 2,
+      "category": "normal",
+      "note": "劫持 3 辆皇家货运卡车并开回已解放的哨所。"
+    },
+    {
+      "id": "FarCry4_Ach_20",
+      "phase": 2,
+      "category": "normal",
+      "note": "歼灭 3 支帕甘之怒车队，建议在前方堵车后用手雷停住头车。"
+    },
+    {
+      "id": "FarCry4_Ach_21",
+      "phase": 2,
+      "category": "online",
+      "note": "合作模式中用赫尔克解放 1 个哨所，需要另一名玩家。",
+      "warning": true,
+      "checkpoint": "coop-online"
+    },
+    {
+      "id": "FarCry4_Ach_22",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成 3 个拆弹任务；潜入拆弹，被发现会进入倒计时。"
+    },
+    {
+      "id": "FarCry4_Ach_23",
+      "phase": 2,
+      "category": "online",
+      "note": "合作模式由队友开车，你坐副驾驶对敌方车辆施展一次载具处决，需先学载具处决技能。",
+      "warning": true,
+      "checkpoint": "coop-online"
+    },
+    {
+      "id": "FarCry4_Ach_24",
+      "phase": 2,
+      "category": "normal",
+      "note": "给加勒家购买 3 件装修物品；完成「瑜伽与雷吉」首个任务后屋外会出现家具商人。"
+    },
+    {
+      "id": "FarCry4_Ach_25",
+      "phase": 2,
+      "category": "collectible",
+      "note": "摧毁或摘下 15 个雅龙江面具；地图只给大致范围，需在附近仔细搜寻。"
+    },
+    {
+      "id": "FarCry4_Ach_26",
+      "phase": 2,
+      "category": "collectible",
+      "note": "撕下 30 张政治宣传海报，高处的可用燃烧弹烧掉。"
+    },
+    {
+      "id": "FarCry4_Ach_27",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到 10 封遗失信件，两大区域各有 10 封。"
+    },
+    {
+      "id": "FarCry4_Ach_28",
+      "phase": 2,
+      "category": "collectible",
+      "note": "转动 10 个嘛呢转轮。"
+    },
+    {
+      "id": "FarCry4_Ach_29",
+      "phase": 2,
+      "category": "collectible",
+      "note": "完成 3 个「基拉特时装周」任务。"
+    },
+    {
+      "id": "FarCry4_Ach_30",
+      "phase": 2,
+      "category": "collectible",
+      "note": "阅读 10 张纸条或笔记。"
+    },
+    {
+      "id": "FarCry4_Ach_31",
+      "phase": 2,
+      "category": "normal",
+      "note": "学会 10 项技能。"
+    },
+    {
+      "id": "FarCry4_Ach_32",
+      "phase": 2,
+      "category": "grind",
+      "note": "学完全部技能；靠支线和挑战补技能点，见「技能点」决策点。",
+      "warning": true,
+      "checkpoint": "skill-points"
+    },
+    {
+      "id": "FarCry4_Ach_33",
+      "phase": 2,
+      "category": "normal",
+      "note": "为装备制作 5 个升级。"
+    },
+    {
+      "id": "FarCry4_Ach_34",
+      "phase": 2,
+      "category": "normal",
+      "note": "制作 15 支注射器。"
+    },
+    {
+      "id": "FarCry4_Ach_35",
+      "phase": 2,
+      "category": "normal",
+      "note": "在贸易站累计消费 50 万卢比。"
+    },
+    {
+      "id": "FarCry4_Ach_36",
+      "phase": 2,
+      "category": "normal",
+      "note": "为同一把武器买齐所有配件和涂装。"
+    },
+    {
+      "id": "FarCry4_Ach_37",
+      "phase": 2,
+      "category": "normal",
+      "note": "用大象撞死 30 名敌人，见「哨所重置」决策点。",
+      "warning": true,
+      "checkpoint": "outpost-reset"
+    },
+    {
+      "id": "FarCry4_Ach_38",
+      "phase": 2,
+      "category": "normal",
+      "note": "一次爆炸同时炸死 4 名敌人。"
+    },
+    {
+      "id": "FarCry4_Ach_39",
+      "phase": 2,
+      "category": "normal",
+      "note": "用石头分散 15 名敌人的注意力。"
+    },
+    {
+      "id": "FarCry4_Ach_40",
+      "phase": 2,
+      "category": "normal",
+      "note": "用相机标记 25 名敌人。"
+    },
+    {
+      "id": "FarCry4_Ach_41",
+      "phase": 2,
+      "category": "normal",
+      "note": "用迫击炮击杀 30 名敌人，见「哨所重置」决策点。",
+      "warning": true,
+      "checkpoint": "outpost-reset"
+    },
+    {
+      "id": "FarCry4_Ach_42",
+      "phase": 2,
+      "category": "normal",
+      "note": "用弓箭或弩箭在 60 米以外击杀目标。"
+    },
+    {
+      "id": "FarCry4_Ach_43",
+      "phase": 2,
+      "category": "normal",
+      "note": "用狙击枪一枪打死 2 个目标。"
+    },
+    {
+      "id": "FarCry4_Ach_44",
+      "phase": 2,
+      "category": "normal",
+      "note": "从大黄蜂飞行器上执行一次处决。"
+    },
+    {
+      "id": "FarCry4_Ach_45",
+      "phase": 2,
+      "category": "normal",
+      "note": "用火焰击杀 50 名敌人，见「哨所重置」决策点。",
+      "warning": true,
+      "checkpoint": "outpost-reset"
+    },
+    {
+      "id": "FarCry4_Ach_46",
+      "phase": 2,
+      "category": "normal",
+      "note": "一边开车一边射击击杀 25 名敌人，见「哨所重置」决策点。",
+      "warning": true,
+      "checkpoint": "outpost-reset"
+    },
+    {
+      "id": "FarCry4_Ach_47",
+      "phase": 2,
+      "category": "normal",
+      "note": "达到业力 2 级并购买任意一项「雇佣枪手」升级。"
+    },
+    {
+      "id": "FarCry4_Ach_48",
+      "phase": 2,
+      "category": "normal",
+      "note": "用滑翔衣累计飞行 5000 米。"
+    },
+    {
+      "id": "FarCry4_Ach_49",
+      "phase": 2,
+      "category": "normal",
+      "note": "开车撞死 25 人，见「哨所重置」决策点。",
+      "warning": true,
+      "checkpoint": "outpost-reset"
+    },
+    {
+      "id": "FarCry4_Ach_50",
+      "phase": 2,
+      "category": "grind",
+      "note": "在竞技场模式打到第 5 名。"
+    },
+    {
+      "id": "FarCry4_Ach_51",
+      "phase": 2,
+      "category": "online",
+      "note": "在「基拉特之战」每种游戏类型各完成一场公开比赛。",
+      "warning": true,
+      "checkpoint": "coop-online"
+    },
+    {
+      "id": "FarCry4_Ach_52",
+      "phase": 2,
+      "category": "online",
+      "note": "在地图浏览器里游玩一张「最高评价」地图。",
+      "warning": true,
+      "checkpoint": "coop-online"
+    },
+    {
+      "id": "FarCry4_Ach_54",
+      "phase": 3,
+      "category": "dlc",
+      "note": "雪人谷 DLC：占领中继站，DLC 开场剧情白送。"
+    },
+    {
+      "id": "FarCry4_Ach_55",
+      "phase": 3,
+      "category": "dlc",
+      "note": "雪人谷 DLC：守住中继站并熬过第一晚。"
+    },
+    {
+      "id": "FarCry4_Ach_56",
+      "phase": 3,
+      "category": "dlc",
+      "note": "雪人谷 DLC：完成 1 个中继站升级任务（仅单人）。",
+      "warning": true,
+      "checkpoint": "valley-of-yetis"
+    },
+    {
+      "id": "FarCry4_Ach_57",
+      "phase": 3,
+      "category": "dlc",
+      "note": "雪人谷 DLC：完成全部中继站升级任务（仅单人）。",
+      "warning": true,
+      "checkpoint": "valley-of-yetis"
+    },
+    {
+      "id": "FarCry4_Ach_58",
+      "phase": 3,
+      "category": "dlc",
+      "note": "雪人谷 DLC：完成整个雪人谷战役。"
+    },
+    {
+      "id": "FarCry4_Ach_59",
+      "phase": 3,
+      "category": "dlc",
+      "note": "雪人谷 DLC：杀死 1 只雪人（仅单人）。"
+    },
+    {
+      "id": "FarCry4_Ach_60",
+      "phase": 3,
+      "category": "grind",
+      "note": "雪人谷 DLC：累计杀死 5 只雪人（仅单人）。",
+      "warning": true,
+      "checkpoint": "valley-of-yetis"
+    }
+  ]
+}

@@ -1,92 +1,230 @@
 {
   "appid": "990630",
   "name": "The Last Campfire",
-  "curated": false,
-  "phases": [],
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "3-6（休闲解谜，一周目救齐三大区域绝望者；通关后补漏另计）",
+    "difficulty": 3,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.powerpyx.com/the-last-campfire-trophy-guide-roadmap/",
+    "updatedAt": "2026-12-17",
+    "summary": "本作是 3-6 小时的休闲解谜游戏，一周目即可全成就：22 个成就里绝大多数随主线自动跳，真正要花心思的只有「救齐每个区域全部绝望者」和几条支线谜题（渔夫、补网、喂青蛙、喂肥猪、厨师、造船工、新船、蛇信标）。全程无永久错过点——通关后读自动存档可从交叉路口自由重访森林、沼泽、洞穴三区，漏救的绝望者随时能补。最关键的三个点：①开局一定选「正常模式」，探索模式会移除大量谜题、救不齐绝望者，选错只能重开存档；②每个区域的篝火旁毯子会显示该区需救人数，救齐后必须回到篝火再互动一次、火焰变蓝才算完全恢复，只救人而不点篝火不会跳成就；③菜单的谜题列表可逐个核对哪个绝望者还没救，卡关就照攻略找对应谜题。日记和 4 个额外挑战谜题与成就无关，不必强求。"
+  },
+  "checkpoints": [
+    {
+      "id": "mode-normal",
+      "severity": "critical",
+      "name": "开局决策 · 必须选「正常模式」，别选探索模式",
+      "warning": "游戏分「正常模式」和「探索模式」。探索模式会移除大量谜题、无法解救足够的绝望者，直接导致篝火完全恢复、绝望者全收集以及渔夫、青蛙、厨师等支线成就全部拿不到。用探索模式推进后想全成就，只能重开存档把 3-6 小时再花一遍，等于整周目白打。",
+      "beforeAchievements": [
+        "14_HopesCollectedAll",
+        "03_ForestCampfireComplete",
+        "05_MarshCampfireComplete",
+        "07_CaveCampfireComplete",
+        "16_FishermanFixedNet"
+      ],
+      "action": "新游戏界面选「正常模式」开始，全程不要切到探索模式。若已用探索模式推进，趁早重开正常模式新存档，别在错存档上浪费时间。"
+    },
+    {
+      "id": "campfire-register",
+      "severity": "caution",
+      "name": "篝火登记 · 救齐绝望者后要再互动一次篝火",
+      "warning": "每个区域篝火旁的毯子代表该区需要解救的绝望者。救齐全部绝望者后成就不会立刻跳——必须回到篝火再互动一次，火焰由橙变蓝才算完全恢复。很多人救完了人却忘了再点篝火，一直干等成就。",
+      "beforeAchievements": [
+        "03_ForestCampfireComplete",
+        "05_MarshCampfireComplete",
+        "07_CaveCampfireComplete"
+      ],
+      "action": "每区救齐后回篝火互动，确认毯子填满、火焰变蓝。若没跳成就，打开菜单谜题列表看本区哪个绝望者还没救，补完再互动篝火即可。"
+    },
+    {
+      "id": "hopes-tracking",
+      "severity": "info",
+      "name": "绝望者进度 · 三种查漏方法",
+      "warning": "绝望者是变石头的 NPC，散落在三大区域、每区 7 个，身边围着蓝色的忘却之灵，靠近会吓跑。篝火旁毯子和篝火石像都能提示本区还差几个。不做进度管理很容易漏，虽然都能补，但来回跑很费时间。",
+      "beforeAchievements": [
+        "10_HopesCollected01",
+        "11_HopesCollected05",
+        "12_HopesCollected10",
+        "13_HopesCollected15",
+        "14_HopesCollectedAll"
+      ],
+      "action": "养成习惯：进新区先找篝火，看毯子显示的需救人数；跟篝火石像对话听位置提示；主菜单的谜题列表可逐个核对哪个谜题没做。能进的谜题都是当前可解的，不用担心缺道具或没推主线。"
+    },
+    {
+      "id": "postgame-cleanup",
+      "severity": "info",
+      "name": "通关后补漏 · 三区域随时重访",
+      "warning": "本作没有永久错过点。通关看完字幕后，读取通关时生成的自动存档，就能从交叉路口（有鸟的中央区域）自由回到三大区域：森林走下坡、沼泽走右、洞穴走左。之前漏救的绝望者、没完成的支线都能补。",
+      "beforeAchievements": [
+        "14_HopesCollectedAll",
+        "03_ForestCampfireComplete",
+        "05_MarshCampfireComplete",
+        "07_CaveCampfireComplete",
+        "17_FrogFed"
+      ],
+      "action": "通关后若还差成就，读自动存档回交叉路口，按下坡=森林、右=沼泽、左=洞穴逐区排查；补救绝望者后记得再互动该区篝火登记。日记与 4 个额外挑战谜题不影响成就，可忽略。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑与森林",
+      "goal": "开局选「正常模式」。推进到第一个篝火后救齐森林区全部 7 个绝望者，把火焰恢复成蓝色；顺手完成渔夫、补网、喂青蛙三条支线，累计解锁「绝望者：一」「绝望者：五」。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 沼泽",
+      "goal": "驱散森林黑暗后经巨猪之门进入沼泽篝火。救齐沼泽区全部 7 个绝望者并再次互动篝火恢复蓝色；喂饱肥猪（电视、水果、头骨）并唤醒厨师，累计救人数到 10。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 洞穴与尾声",
+      "goal": "划船进洞穴，船沉后唤醒造船工、取回金属眼睛造新船，把巨蛇引到信标。救齐洞穴区全部绝望者并恢复篝火，凑齐「绝望者：十五」与全收集成就。最后回森林之王处拉手环继续流程，与红兜帽旅人重逢、看完字幕通关。漏了可读自动存档回三区补。"
+    }
+  ],
   "achievements": [
     {
       "id": "01_WakeUpRoomComplete",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "10_HopesCollected01",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "剧情成就。开局选「正常模式」，进入夹缝森林触发剧情即解锁，是第一跳的成就。"
     },
     {
       "id": "02_ForestCampfireLit",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "15_FishermanAwakened",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "17_FrogFed",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "11_HopesCollected05",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "16_FishermanFixedNet",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "主线推进到森林篝火并点亮它，剧情自动解锁；只需点亮，不要求救齐森林绝望者。"
     },
     {
       "id": "03_ForestCampfireComplete",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "19_PigSatiated",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "18_CookAwakened",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "12_HopesCollected10",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "collectible",
+      "note": "救齐森林区全部 7 个绝望者后，回到森林篝火再互动一次，火焰变蓝即完全恢复并解锁。只救人不点篝火不会跳；漏了随时回来补，详见下方决策点。",
+      "warning": true,
+      "checkpoint": "campfire-register"
     },
     {
       "id": "04_MarshCampfireLit",
-      "phase": 0,
+      "phase": 2,
+      "category": "story",
+      "note": "主线推进到沼泽篝火并点亮它，剧情自动解锁，不要求救齐沼泽绝望者。"
+    },
+    {
+      "id": "05_MarshCampfireComplete",
+      "phase": 2,
+      "category": "collectible",
+      "note": "救齐沼泽区全部 7 个绝望者后，回沼泽篝火再互动一次，火焰变蓝即完全恢复并解锁。漏了随时回来补，但必须再互动篝火才计数。",
+      "warning": true,
+      "checkpoint": "campfire-register"
+    },
+    {
+      "id": "06_CaveCampfireLit",
+      "phase": 3,
+      "category": "story",
+      "note": "主线划船进洞穴、点亮洞穴篝火，剧情自动解锁，不要求救齐洞穴绝望者。"
+    },
+    {
+      "id": "07_CaveCampfireComplete",
+      "phase": 3,
+      "category": "collectible",
+      "note": "救齐洞穴区全部 7 个绝望者后，回洞穴篝火再互动一次，火焰变蓝即完全恢复并解锁。漏了随时回来补，但必须再互动篝火才计数。",
+      "warning": true,
+      "checkpoint": "campfire-register"
+    },
+    {
+      "id": "08_ReunitedWithRed",
+      "phase": 3,
+      "category": "story",
+      "note": "尾声剧情成就。集齐绝望者后回森林之王（大鸟）处，互动它右后方的拉手环继续流程，走到最后的篝火处往右过门，与红兜帽旅人对话即解锁。"
+    },
+    {
+      "id": "09_GameFinished",
+      "phase": 3,
+      "category": "story",
+      "note": "通关成就。与红兜帽旅人对话后看完片尾字幕即解锁，通常是最后跳的成就之一。"
+    },
+    {
+      "id": "10_HopesCollected01",
+      "phase": 1,
+      "category": "story",
+      "note": "救下第一个绝望者即解锁。走到第一个篝火处触发剧情时会自动完成第一个的解谜，属于流程白送。"
+    },
+    {
+      "id": "11_HopesCollected05",
+      "phase": 1,
+      "category": "story",
+      "note": "累计救下 5 个绝望者自动解锁。森林区就有 7 个，边推主线边解谜即可凑够。"
+    },
+    {
+      "id": "12_HopesCollected10",
+      "phase": 2,
+      "category": "story",
+      "note": "累计救下 10 个绝望者自动解锁。森林 7 个加上沼泽解到 3 个即可达成。"
+    },
+    {
+      "id": "13_HopesCollected15",
+      "phase": 3,
+      "category": "story",
+      "note": "累计救下 15 个绝望者自动解锁。三区域各 7 个，推进到洞穴后自然凑够。"
+    },
+    {
+      "id": "14_HopesCollectedAll",
+      "phase": 3,
+      "category": "collectible",
+      "note": "救下全部绝望者（三区域各 7 个）。菜单谜题列表可逐个核对；通关后若仍差几个，读自动存档回交叉路口，森林走下坡、沼泽走右、洞穴走左，救齐后记得再互动对应篝火登记。",
+      "warning": true,
+      "checkpoint": "postgame-cleanup"
+    },
+    {
+      "id": "15_FishermanAwakened",
+      "phase": 1,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "森林支线。从篝火往左用火把烧掉荆棘进洞，在骷髅旁捡到破网；再绕到池塘区青蛙雕像一带的渔夫处，触发并完成唤醒谜题即解锁。唤醒后记得把破网交给他（对应下一条成就）。"
+    },
+    {
+      "id": "16_FishermanFixedNet",
+      "phase": 1,
+      "category": "normal",
+      "note": "唤醒渔夫后与他对话，把之前在洞穴骷髅旁捡到的破网交给他修补即可解锁。破网别丢，要先捡到再去找他。"
+    },
+    {
+      "id": "17_FrogFed",
+      "phase": 1,
+      "category": "normal",
+      "note": "森林支线，需先唤醒渔夫。回篝火往左到有火把和栅栏的场地，把两尊青蛙雕像压在两个洞上抓住虫子；再到渔夫下方木栈道旁，把虫子喂给出现的巨蛙即解锁。"
+    },
+    {
+      "id": "18_CookAwakened",
+      "phase": 2,
+      "category": "normal",
+      "note": "沼泽支线。喂完肥猪后踩它翻身到对岸，一路往左找到龟壳，靠近触发并完成谜题即唤醒厨师、解锁成就。"
+    },
+    {
+      "id": "19_PigSatiated",
+      "phase": 2,
+      "category": "normal",
+      "note": "沼泽支线。给大肥猪喂三样东西：它右侧的电视机、左侧的多汁水果，以及北边篝火旁岩石上的头骨，喂齐对话后即解锁。"
+    },
+    {
+      "id": "20_BoatBuilderAwakened",
+      "phase": 3,
+      "category": "normal",
+      "note": "洞穴支线。主线中进洞的船会沉（剧情必然发生），随后被送到锅炉状的造船工处，靠近触发并完成唤醒谜题即解锁。"
+    },
+    {
+      "id": "21_BoatBuilderBoat",
+      "phase": 3,
+      "category": "normal",
+      "note": "唤醒造船工后按他要求沿东北方向摇曲柄上去，找到金属眼睛取回还给他，他会造一艘新船（选哪款都行），造好即解锁。"
+    },
+    {
+      "id": "22_SnakeBeaconLit",
+      "phase": 3,
+      "category": "normal",
+      "note": "洞穴支线。进入洞穴左半区或右半区时，巨蛇会缠住该区的绝望者；把蛇引到信标光球处即可解锁，左右任一区域完成都算。"
     }
   ]
 }

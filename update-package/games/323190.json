@@ -1,0 +1,972 @@
+{
+  "appid": "323190",
+  "name": "冰汽时代",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 15,
+    "estimatedHours": "100-160（新家/难民/方舟/冬日之家/最后的秋天/帝国的边界各需2-4周目 + 无尽模式刷50/100天，超长线）",
+    "difficulty": 8,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": false,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=2684304516",
+    "updatedAt": "2026-12-17",
+    "summary": "这是城建模拟里最硬核的全成就之一：115条里约45条来自三个DLC（冬日之家/最后的秋天/帝国的边界），必须先买齐DLC才有戏。好消息是不存在真正绝版——每个剧情场景都能从菜单重开，靠「多周目 + 读档回溯」就能补救，问题纯粹是肝：约需15个周目、100小时以上。规划要点有三：①难度类成就（钢铁之躯=困难、幸存者模式）必须在开局选定、中途不能改，普通/困难/幸存者分开打；②大量成就互相冲突（素食↔肉食、比伦敦好↔比伦敦坏、黄金之路要全程干净、不可饶恕↔同在一条船上），一个周目只能做一组，剩余靠重打场景补；③「无人死亡」类和黄金之路判定极严，教会用简单难度+备份存档读档规避负面事件能省大量时间。无尽模式的马拉松（严酷模式50/100天）与最后的秋天的十几个互斥小成就是最耗时的两块，越早规划越好。没有难度选择通关的捷径，按阶段分场景清、每周目专攻一组目标最稳。"
+  },
+  "checkpoints": [
+    {
+      "id": "dlc-required",
+      "severity": "info",
+      "name": "开坑前置 · 三个DLC必买齐",
+      "warning": "115条成就中约45条属于DLC：冬日之家的陨落（5条）、最后的秋天（20条）、帝国的边界（17条）以及无尽模式的3条DLC成就（无尽社会活动家/同舟共济/奴役永无止境）。没买季票/对应DLC则这部分成就完全拿不到。",
+      "beforeAchievements": [
+        "Winterhome: Winterhome",
+        "Builders: Builder",
+        "Reconquest: This is New London, Over",
+        "Endless: Endless Social Activist"
+      ],
+      "action": "开坑前确认已购买并安装 Frostpunk 季票或三个DLC（冬日之家/最后的秋天/帝国的边界），否则把基础70条刷满也白搭。无尽模式的DLC成就还需在无尽模式里选带定居点的地图。"
+    },
+    {
+      "id": "difficulty-locked",
+      "severity": "caution",
+      "name": "难度锁定 · 每个场景的困难/幸存者成就分开打",
+      "warning": "「钢铁之躯」（困难难度）与「幸存者模式」成就必须在场景开局就选定难度，中途无法切换；普通/困难/幸存者三种难度成就不能在同一周目一起拿。选错只能重开该场景。",
+      "beforeAchievements": [
+        "New Home: Iron mam",
+        "New Home: Survivor mode",
+        "Refugee: Iron man (Refugees)",
+        "Tech Haven: Iron man (Tech Haven)",
+        "Winterhome: Iron man (Winterhome)",
+        "Builders: Iron man (The Last Autumn)",
+        "Reconquest: Iron Man (On the Edge)"
+      ],
+      "action": "每个场景至少排2-3个周目：一个普通难度做分支/剧情成就，一个困难难度拿钢铁之躯，一个幸存者模式拿幸存者成就。开局在难度选择界面确认清楚再进，进错了直接退到菜单重开该场景（不算永久损失）。"
+    },
+    {
+      "id": "conflicting-econ",
+      "severity": "caution",
+      "name": "经济成就互斥 · 素食↔肉食、好↔坏等分组打",
+      "warning": "多条经济成就条件互相冲突，同一周目只能满足一边：素食主义↔肉食主义（只能靠温室/只能靠猎人）、比伦敦还糟糕↔比伦敦更好（只造帐篷↔完全不造帐篷）、集中采暖↔人造卫星（不建枢纽↔不扩供热范围）等。同时还有「不建蒸汽/高级建筑」「无医务所」「只靠一座炭窑」等限定。",
+      "beforeAchievements": [
+        "Economy: Vegetarian",
+        "Economy: Carnivore",
+        "Economy: Worse than London",
+        "Economy: Better than London",
+        "Economy: Central heating",
+        "Economy: Sattelites"
+      ],
+      "action": "把互斥项分组，每周目专攻一组并用简单难度降低容错：比伦敦更好=简单难度憋出工棚科技前不造帐篷；比伦敦还糟糕=全程只住帐篷不造房屋/工棚；素食=只靠温室、肉食=只靠猎人过一章。冲突的留到下一周目，别想着一趟全拿。"
+    },
+    {
+      "id": "golden-path",
+      "severity": "caution",
+      "name": "黄金之路 · 全程干净通关 + 备份存档读档",
+      "warning": "「黄金之路」要求新家章节不通过严厉法律、不使用严酷能力，且判定极严——单看结局没有越界并不够，中途任何负面事件/非剧情死亡都可能导致拿不到，具体触发条件社区尚不完全明确。",
+      "beforeAchievements": [
+        "New Home: Golden path"
+      ],
+      "action": "开简单难度新家：不签童工（改签儿童庇护所+两种儿童辅助）、全程维持高希望低不满、每个请愿都满足、给残疾人装义肢、不签严厉法令。发现冬日之家前先备份存档，一旦出现负面事件就读档回溯换选择；一周目专做这条，别掺其他限定成就。"
+    },
+    {
+      "id": "no-deaths",
+      "severity": "caution",
+      "name": "无人死亡类 · 救世主/钢铁救星/善良家父靠读档保人",
+      "warning": "「救世主」（新家无人死于寒冷/饥饿/疾病/过劳）、「钢铁救星」（困难难度+无人死亡）、「善良家父」（最后的秋天无人死亡）判定极苛刻，一次意外死亡就前功尽弃；困难难度叠加无人死亡尤其容易翻车。",
+      "beforeAchievements": [
+        "New Home: The savior",
+        "New Home: The Iron savior",
+        "Builders: Bonus Pater Familias"
+      ],
+      "action": "定期在死亡高发节点（暴风雪、疾病爆发、食物短缺）前备份存档，出现死亡立刻读档回溯；供暖/医疗/口粮留足余量，宁可放慢建造速度也别让人冻饿病死。钢铁救星建议困难难度单独跑一趟，只盯零死亡。"
+    },
+    {
+      "id": "london-gang",
+      "severity": "caution",
+      "name": "伦敦帮三成就 · 发现冬日之家后按固定选项处理",
+      "warning": "「该我发言了」「涂鸦艺术家」「谈判专家」都绑伦敦帮事件，选项要求具体且容易错过窗口：涂鸦/盗窃要平和化解、演讲要让伦敦帮开口留遗言，错过当期事件就得靠读档或重开新家。",
+      "beforeAchievements": [
+        "New Home: My turn to speak",
+        "New Home: Banksy",
+        "New Home: Negotiator"
+      ],
+      "action": "开简单难度新家，在完美状态推进到发现冬日之家（伦敦帮成立）前备份存档：建警卫/维序者→把希望提到不闪红→第一/二次涂鸦都选清除→警卫遇袭选增派警卫→几天后跳涂鸦艺术家；盗窃事件选平和谈判跳谈判专家；希望较低时多次让伦敦帮演讲、不驱散人群，待选项变成「该我发言了」选中跳杯。三条可在同一档读档逐个解。"
+    },
+    {
+      "id": "endless-marathon",
+      "severity": "info",
+      "name": "无尽模式马拉松 · 50/100天是纯耗时长跑",
+      "warning": "严酷（Endurance）模式的马拉松系列要在中/困/极端难度存活50天与100天，极端100天尤其硬核；「辛勤劳作」还要求75天不用机器人。这些是耗时+续航挑战，不涉及「错过」，随时能开新档专门刷。",
+      "beforeAchievements": [
+        "Endless: Marathon Medium",
+        "Endless: Ultramarathon Hard",
+        "Endless: Ultramarathon Extreme",
+        "Endless: By the Sweat of their Brow"
+      ],
+      "action": "把游戏速度调快挂机推进，提前把煤炭/食物储备堆到「后备计划」的3.5万煤+1万口粮标准再进长跑；极端难度单独开档、稳扎稳打。无机器人成就记得整局都不造机器人。放在收尾阶段集中刷即可，不用赶进度。"
+    },
+    {
+      "id": "last-autumn-multirun",
+      "severity": "caution",
+      "name": "最后的秋天 · 十几个互斥成就至少3-4周目",
+      "warning": "「最后的秋天」DLC 的20条成就里有大量互斥建造条件：工人线（起来，工人们）↔工程师线（在瞭望塔下）、不用耗煤建筑（节能减排）、无采集员营地（渔业之王）、无人死亡（善良家父）、不用两班制（拒绝加班）、安全度卡中间（不好也不坏）等，一个周目只能满足一组。",
+      "beforeAchievements": [
+        "Builders: Arise Ye Workers",
+        "Builders: Watchtower",
+        "Builders: Emission reduction",
+        "Builders: Bonus Pater Familias",
+        "Builders: Not great, not terrible"
+      ],
+      "action": "用简单难度分周目：一周目走工人线（废除特权+法案剧情杀，起来，工人们）；二周目走工程师线（内部晋升+围捕，在瞭望塔下）；三周目不建澡堂/通风工厂（节能减排）或全程无人死亡（善良家父）。「不好也不坏」另开一周目造3个通风工厂、每天下班撤人把安全度卡在三个叹号再开工。完美主义建成后别离开继续升级。"
+    },
+    {
+      "id": "on-edge-choice",
+      "severity": "caution",
+      "name": "帝国的边界 · 救/不救新伦敦互斥 + 改名注意语言",
+      "warning": "「不可饶恕」（让新伦敦沦陷）与「同在一条船上」（拯救新伦敦）是互斥结局，必须两个周目分别选；「别无选择」要求把11号哨站改名为 New London，中文语言下输入无效，需切英文语言设置。",
+      "beforeAchievements": [
+        "Reconquest: Unforgiven",
+        "Reconquest: We are In This Together",
+        "Reconquest: You Had To Do It",
+        "Reconquest: Social Activist",
+        "Reconquest: Slave Driver"
+      ],
+      "action": "两个周目分别选沦陷（需造医务站和工棚）与拯救（需50个工人）。脱离母国后的改名环节把游戏语言切成英文再输入 New London；或在无尽模式建新档命名为 New London 也能跳。「社会活动家/过分奴役」在定居点事件里连续选满意/不满各五次，忠诚/不信任两条也要分开周目。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 通用经济与社会成就（任意场景穿插做）",
+      "goal": "Economy:* 与 Society:* 共28条不绑具体剧情，可在各场景顺手完成：15个机器人/650人口/4工作站等堆数据类；素食↔肉食、好↔坏等互斥项分组用简单难度分周目做。收尾时统一核对缺口。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 新家（New Home）",
+      "goal": "约3周目：普通难度做悲天悯人/团结一致/迷途的灵魂/伦敦帮三成就；困难难度拿钢铁之躯+钢铁救星；幸存者模式拿新家幸存者。黄金之路与救世主另开干净档+备份存档。核心收集品/无死亡类读档保人。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 难民（Refugees）",
+      "goal": "约2周目：一周目做联盟（接收所有贵族解决阶级矛盾）、搜救、未知之船；困难难度拿钢铁之躯（难民），幸存者模式拿难民幸存者（可与困难/普通合并规划）。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 方舟（Tech Haven）",
+      "goal": "约2周目：人只活一次（先自救再送满物资救新曼彻斯特）、保育斗士（存种子库）、速度之星（15天前找到新曼彻斯特）；困难难度拿钢铁之躯（方舟），幸存者模式拿方舟幸存者。"
+    },
+    {
+      "id": 5,
+      "name": "阶段五 · 冬日之家（DLC · 冬日之家的陨落）",
+      "goal": "约2周目：撤离所有儿童（早做义肢，残疾儿童不能送）、最强无畏战舰（满级+载满民众）；困难难度拿铁人，幸存者模式拿冬日之家的幸存者。"
+    },
+    {
+      "id": 6,
+      "name": "阶段六 · 最后的秋天（DLC · Builders）",
+      "goal": "最费周的DLC，3-4周目：建成能量塔（普通/困难/幸存者各一）后，分周目做工人线、工程师线、节能减排、无采集员营地、无人死亡、拒绝加班、有条不紊、不好也不坏、码头风云、回家过圣诞、没错是我干的等互斥成就。完美主义建成后继续升级不离开。"
+    },
+    {
+      "id": 7,
+      "name": "阶段七 · 帝国的边界（DLC · Reconquest）",
+      "goal": "约3周目：主线联系新伦敦、砍光秃峰、重命名11号哨站（英文语言输 New London）、发展三个定居点至满级、探索全部地点；沦陷/拯救两个结局分周目、社会活动家/过分奴役分周目；困难与幸存者各拿一个。"
+    },
+    {
+      "id": 8,
+      "name": "阶段八 · 无尽模式长线收尾",
+      "goal": "建历史档案馆填15件文物、造路灯/广场/花园、后备计划囤3.5万煤+1万口粮、20机器人/无机器人75天；马拉松50/100天（中/困/极端）挂机刷；最后的秋天无尽建筑工成就与3条DLC定居点成就一起收尾。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "Economy: Built to serve",
+      "phase": 1,
+      "category": "normal",
+      "note": "制造一个机器人。尽快探索特斯拉城拿蒸汽核心，建机器人工厂产出即可。"
+    },
+    {
+      "id": "Economy: Advanced designs",
+      "phase": 1,
+      "category": "normal",
+      "note": "同时拥有一座高级煤矿、高级钢厂和高级冰墙钻机。三样建筑并存时跳杯。"
+    },
+    {
+      "id": "Economy: Expats",
+      "phase": 1,
+      "category": "normal",
+      "note": "在一轮游戏里建成2座前哨站。派人建立两处前哨即可。"
+    },
+    {
+      "id": "Economy: Oxbridge",
+      "phase": 1,
+      "category": "normal",
+      "note": "同时有4个工作站在研究。多建工作站并让4座同时开工研究。"
+    },
+    {
+      "id": "Economy: City of steam",
+      "phase": 1,
+      "category": "normal",
+      "note": "同时拥有15个机器人。靠特斯拉城每日刷蒸汽核心，堆到15个机器人并存。"
+    },
+    {
+      "id": "Economy: City of man",
+      "phase": 1,
+      "category": "normal",
+      "note": "城中人数同时达到650人以上。无尽模式或新家后期堆人口与住房即可。"
+    },
+    {
+      "id": "Economy: Unqualified labor",
+      "phase": 1,
+      "category": "missable",
+      "note": "完成任意剧情章节且不建蒸汽建筑和高级建筑。选简单难度新家，全程只造基础建筑。见「经济成就互斥」决策点。",
+      "warning": true,
+      "checkpoint": "conflicting-econ"
+    },
+    {
+      "id": "Economy: Urban planner",
+      "phase": 1,
+      "category": "normal",
+      "note": "单个蒸汽枢纽供热场中住300人。造一根枢纽，把住宅全塞进它的供热范围。"
+    },
+    {
+      "id": "Economy: Power overwhelming",
+      "phase": 1,
+      "category": "normal",
+      "note": "拥有一座完全升级的能量塔（能量、范围、过载三项全点满）。"
+    },
+    {
+      "id": "Economy: Vegetarian",
+      "phase": 1,
+      "category": "missable",
+      "note": "在可选择的情况下只依靠温室完成一个剧情章节。与肉食主义互斥，分周目做。见下方决策点。",
+      "warning": true,
+      "checkpoint": "conflicting-econ"
+    },
+    {
+      "id": "Economy: Carnivore",
+      "phase": 1,
+      "category": "missable",
+      "note": "在可选择的情况下只依靠猎人完成一个剧情章节。与素食主义互斥，另开一周目。见下方决策点。",
+      "warning": true,
+      "checkpoint": "conflicting-econ"
+    },
+    {
+      "id": "Economy: Worse than London",
+      "phase": 1,
+      "category": "missable",
+      "note": "完成一轮游戏不建任何房屋或工棚（全程只住帐篷）。与「比伦敦更好」互斥。见下方决策点。",
+      "warning": true,
+      "checkpoint": "conflicting-econ"
+    },
+    {
+      "id": "Economy: Better than London",
+      "phase": 1,
+      "category": "missable",
+      "note": "完成一轮游戏不建任何帐篷。简单难度憋出工棚科技前让市民挤能量塔范围，出工棚后正常玩。见下方决策点。",
+      "warning": true,
+      "checkpoint": "conflicting-econ"
+    },
+    {
+      "id": "Economy: Hyperefficient",
+      "phase": 1,
+      "category": "normal",
+      "note": "拥有一个效率高于200%的工作场所。靠帮手/机器人/过载/法案叠加效率。"
+    },
+    {
+      "id": "Economy: Holy heal",
+      "phase": 1,
+      "category": "missable",
+      "note": "没有医务所和治疗室也能完成一轮游戏。靠充足供暖避免冻伤、及时治疗靠其他手段。见「经济成就互斥」决策点。",
+      "warning": true,
+      "checkpoint": "conflicting-econ"
+    },
+    {
+      "id": "Economy: Charcoaled",
+      "phase": 1,
+      "category": "missable",
+      "note": "只依靠一座炭窑提供煤炭完成一轮游戏（可建煤矿/采煤机，但炭窑只造一座）。见「经济成就互斥」决策点。",
+      "warning": true,
+      "checkpoint": "conflicting-econ"
+    },
+    {
+      "id": "Economy: Sattelites",
+      "phase": 1,
+      "category": "missable",
+      "note": "不扩大能量塔供热范围完成一个剧情章节。与「集中采暖」互斥，分开周目。见下方决策点。",
+      "warning": true,
+      "checkpoint": "conflicting-econ"
+    },
+    {
+      "id": "Economy: Central heating",
+      "phase": 1,
+      "category": "missable",
+      "note": "不建造任何蒸汽枢纽完成一个剧情章节。全程靠能量塔本体供热。见下方决策点。",
+      "warning": true,
+      "checkpoint": "conflicting-econ"
+    },
+    {
+      "id": "Economy: Autonomous city",
+      "phase": 1,
+      "category": "normal",
+      "note": "≥200人的城市里半数以上工作场所有机器人。新家尽快探索特斯拉城每天拿蒸汽核心，堆机器人。"
+    },
+    {
+      "id": "Economy: Summoning Shai Hulud",
+      "phase": 1,
+      "category": "normal",
+      "note": "同时有4个采煤机在工作。造4座采煤机并同时运转。"
+    },
+    {
+      "id": "Society: Once more into the breach",
+      "phase": 1,
+      "category": "normal",
+      "note": "给截肢者一个假肢。先研究假肢科技，对截肢居民安装即可。"
+    },
+    {
+      "id": "Society: Bread and games",
+      "phase": 1,
+      "category": "normal",
+      "note": "≥200人城市里每人都进酒馆和决斗场。注意小孩/残疾人/机器人不会去，需拆掉机器人等干扰因素再判定。"
+    },
+    {
+      "id": "Society: Promised land",
+      "phase": 1,
+      "category": "normal",
+      "note": "希望值达到最大且无不满值。把希望拉满、不满压到零的瞬间跳杯。"
+    },
+    {
+      "id": "Society: Politician",
+      "phase": 1,
+      "category": "normal",
+      "note": "人民威胁颠覆政权后你仍继续掌权。触发颠覆威胁时用秩序/信仰手段镇压并撑过去。"
+    },
+    {
+      "id": "Society: Bad at politics",
+      "phase": 1,
+      "category": "missable",
+      "note": "在一轮游戏中遵守每一个许下的诺言。整局不做任何违背承诺的选择。见「经济成就互斥」决策点。",
+      "warning": true,
+      "checkpoint": "conflicting-econ"
+    },
+    {
+      "id": "Society: The scientific method",
+      "phase": 1,
+      "category": "normal",
+      "note": "完成机器人计划（研究科技树里的机器人相关全部项目）。"
+    },
+    {
+      "id": "Society: The scientific method, vol 2",
+      "phase": 1,
+      "category": "normal",
+      "note": "改进根治疗法（研究根治疗法的升级项目）。"
+    },
+    {
+      "id": "Society: Consolation prize",
+      "phase": 1,
+      "category": "normal",
+      "note": "给童工额外口粮。在童工相关法案里选额外口粮。"
+    },
+    {
+      "id": "New Home: Leader",
+      "phase": 2,
+      "category": "story",
+      "note": "完成「新家」剧情章节，任意难度都跳。"
+    },
+    {
+      "id": "New Home: Iron mam",
+      "phase": 2,
+      "category": "missable",
+      "note": "困难难度下完成「新家」。开局选困难，中途不能改；普通成就也会一并解锁。见「难度锁定」决策点。",
+      "warning": true,
+      "checkpoint": "difficulty-locked"
+    },
+    {
+      "id": "New Home: Compassionate",
+      "phase": 2,
+      "category": "missable",
+      "note": "新家章节接收所有难民批次。每批难民事件都选接纳。"
+    },
+    {
+      "id": "New Home: United",
+      "phase": 2,
+      "category": "missable",
+      "note": "新家章节不让任何一个人去往伦敦。伦敦离开事件全部拒绝。"
+    },
+    {
+      "id": "New Home: Lost souls",
+      "phase": 2,
+      "category": "collectible",
+      "note": "新家章节拯救所有迷失在霜冻之地的人。派探索队把每个救回迷失者的地点都跑一遍。"
+    },
+    {
+      "id": "New Home: Golden path",
+      "phase": 2,
+      "category": "missable",
+      "note": "不通过严厉法律、不使用严酷能力完成新家。判定极严，简单难度干净通关+发现冬日之家前备份存档读档。见下方决策点。",
+      "warning": true,
+      "checkpoint": "golden-path"
+    },
+    {
+      "id": "New Home: The savior",
+      "phase": 2,
+      "category": "missable",
+      "note": "完成新家，无人死于寒冷/饥饿/疾病/过劳。备份存档读档保人，见「无人死亡类」决策点。",
+      "warning": true,
+      "checkpoint": "no-deaths"
+    },
+    {
+      "id": "New Home: The Iron savior",
+      "phase": 2,
+      "category": "missable",
+      "note": "困难难度完成新家且无人死亡。单独开困难档只盯零死亡，见「无人死亡类」决策点。",
+      "warning": true,
+      "checkpoint": "no-deaths"
+    },
+    {
+      "id": "New Home: My turn to speak",
+      "phase": 2,
+      "category": "missable",
+      "note": "让伦敦帮开口留下遗言。希望较低时多次让伦敦帮演讲不驱散，选项变成「该我发言了」时选中。见「伦敦帮三成就」决策点。",
+      "warning": true,
+      "checkpoint": "london-gang"
+    },
+    {
+      "id": "New Home: Banksy",
+      "phase": 2,
+      "category": "missable",
+      "note": "平和处理伦敦帮街头涂鸦：两次涂鸦都选清除、警卫遇袭选增派警卫。见「伦敦帮三成就」决策点。",
+      "warning": true,
+      "checkpoint": "london-gang"
+    },
+    {
+      "id": "New Home: Negotiator",
+      "phase": 2,
+      "category": "missable",
+      "note": "平和处理伦敦帮盗窃事件，选谈判而非镇压。见「伦敦帮三成就」决策点。",
+      "warning": true,
+      "checkpoint": "london-gang"
+    },
+    {
+      "id": "New Home: Survivor mode",
+      "phase": 2,
+      "category": "missable",
+      "note": "幸存者模式下完成新家。开局选幸存者模式，单独一周目。见「难度锁定」决策点。",
+      "warning": true,
+      "checkpoint": "difficulty-locked"
+    },
+    {
+      "id": "Refugee: Refugee",
+      "phase": 3,
+      "category": "story",
+      "note": "完成「难民」剧情章节，任意难度跳。"
+    },
+    {
+      "id": "Refugee: Iron man (Refugees)",
+      "phase": 3,
+      "category": "missable",
+      "note": "困难难度完成「难民」章节。开局选困难，见「难度锁定」决策点。",
+      "warning": true,
+      "checkpoint": "difficulty-locked"
+    },
+    {
+      "id": "Refugee: The Union",
+      "phase": 3,
+      "category": "missable",
+      "note": "完成难民章节，接收所有贵族并解决阶级矛盾。贵族事件全接纳、矛盾事件走和解路线。"
+    },
+    {
+      "id": "Refugee: Search and rescue",
+      "phase": 3,
+      "category": "collectible",
+      "note": "营救所有前往你城市的人们。把难民潮相关的搜救地点全部探索救回。"
+    },
+    {
+      "id": "Refugee: Uknown Ship",
+      "phase": 3,
+      "category": "collectible",
+      "note": "在霜冻之地找到未知的船。探索地图最右侧「未知的船」相关几个地点。"
+    },
+    {
+      "id": "Refugees: Survivor mode",
+      "phase": 3,
+      "category": "missable",
+      "note": "幸存者模式完成难民章节。开局选幸存者模式。见「难度锁定」决策点。",
+      "warning": true,
+      "checkpoint": "difficulty-locked"
+    },
+    {
+      "id": "Tech Haven: Technocrat",
+      "phase": 4,
+      "category": "story",
+      "note": "完成「方舟」剧情章节，任意难度跳。"
+    },
+    {
+      "id": "Tech Haven: Iron man (Tech Haven)",
+      "phase": 4,
+      "category": "missable",
+      "note": "困难难度完成「方舟」章节。开局选困难。见「难度锁定」决策点。",
+      "warning": true,
+      "checkpoint": "difficulty-locked"
+    },
+    {
+      "id": "Tech Haven: Everybody lived for once",
+      "phase": 4,
+      "category": "missable",
+      "note": "拯救两座城市完成方舟：先满足自救条件，再派最后一支救援队送满物资给新曼彻斯特。"
+    },
+    {
+      "id": "Tech Haven: Preserver",
+      "phase": 4,
+      "category": "collectible",
+      "note": "在方舟章节保存所有的种子库。探索时把每个种子库都保住。"
+    },
+    {
+      "id": "Tech Haven: Sprinter",
+      "phase": 4,
+      "category": "missable",
+      "note": "第15天前找到新曼彻斯特。前期早派探索队、研究2级雪橇加快探索。"
+    },
+    {
+      "id": "Tech Haven: Survivor mode",
+      "phase": 4,
+      "category": "missable",
+      "note": "幸存者模式完成方舟章节。开局选幸存者模式。见「难度锁定」决策点。",
+      "warning": true,
+      "checkpoint": "difficulty-locked"
+    },
+    {
+      "id": "Winterhome: Winterhome",
+      "phase": 5,
+      "category": "story",
+      "note": "DLC · 完成《冬日之家的陨落》剧情章节。需购买冬日之家DLC。"
+    },
+    {
+      "id": "Winterhome: All children on board",
+      "phase": 5,
+      "category": "missable",
+      "note": "DLC · 把所有儿童送往无畏战舰完成该章节。残疾儿童不能送，需提前做义肢。"
+    },
+    {
+      "id": "Winterhome: Full Dreadnought",
+      "phase": 5,
+      "category": "missable",
+      "note": "DLC · 完全升级无畏战舰并载满民众完成该章节。挖煤做饭攒蒸汽核心把战舰升满。"
+    },
+    {
+      "id": "Winterhome: Survivor mode",
+      "phase": 5,
+      "category": "missable",
+      "note": "DLC · 幸存者模式完成《冬日之家的陨落》。开局选幸存者模式。见「难度锁定」决策点。",
+      "warning": true,
+      "checkpoint": "difficulty-locked"
+    },
+    {
+      "id": "Winterhome: Iron man (Winterhome)",
+      "phase": 5,
+      "category": "missable",
+      "note": "DLC · 困难难度完成《冬日之家的陨落》。开局选困难。见「难度锁定」决策点。",
+      "warning": true,
+      "checkpoint": "difficulty-locked"
+    },
+    {
+      "id": "Endless: Master Archivist",
+      "phase": 8,
+      "category": "collectible",
+      "note": "填满历史档案馆：先造历史档案馆（博物馆），再搜索齐15件文物。"
+    },
+    {
+      "id": "Endless: A Tomb for Memories",
+      "phase": 8,
+      "category": "normal",
+      "note": "建造历史档案馆（博物馆）。无尽模式里造出来即可。"
+    },
+    {
+      "id": "Endless: Hi Marek",
+      "phase": 8,
+      "category": "normal",
+      "note": "在平静（Serenity）模式下失败：让能量塔过载导致游戏失败即可跳杯。"
+    },
+    {
+      "id": "Endless: Full House",
+      "phase": 8,
+      "category": "grind",
+      "note": "拥有700人以上的人口。无尽模式堆人口与住房达成。"
+    },
+    {
+      "id": "Endless: Notting Hollow",
+      "phase": 8,
+      "category": "normal",
+      "note": "仅住在房屋的人超过600人。把住房全部换成房屋类型并堆到600。"
+    },
+    {
+      "id": "Endless: Let There Be Light",
+      "phase": 8,
+      "category": "normal",
+      "note": "建造10座路灯。造够10座即可。"
+    },
+    {
+      "id": "Endless: Hyde Park Corner",
+      "phase": 8,
+      "category": "normal",
+      "note": "拥有各种大小的市镇广场。把三种尺寸的广场各造一座。"
+    },
+    {
+      "id": "Endless: Walk on the Grass",
+      "phase": 8,
+      "category": "normal",
+      "note": "拥有各种大小的花园。把三种尺寸的花园各造一座。"
+    },
+    {
+      "id": "Endless: Backup Plan",
+      "phase": 8,
+      "category": "grind",
+      "note": "储存35000煤炭及10000食物配给。挂机囤资源达成，马拉松长跑前先堆够。"
+    },
+    {
+      "id": "Endless: Marathon Medium",
+      "phase": 8,
+      "category": "grind",
+      "note": "严酷模式中等或更高难度存活50天。挂机推进，见「无尽模式马拉松」决策点。",
+      "warning": true,
+      "checkpoint": "endless-marathon"
+    },
+    {
+      "id": "Endless: Ultramarathon Medium",
+      "phase": 8,
+      "category": "grind",
+      "note": "严酷模式中等或更高难度存活100天。挂机推进，见「无尽模式马拉松」决策点。",
+      "warning": true,
+      "checkpoint": "endless-marathon"
+    },
+    {
+      "id": "Endless: Marathon Hard",
+      "phase": 8,
+      "category": "grind",
+      "note": "严酷模式困难或更高难度存活50天。见「无尽模式马拉松」决策点。",
+      "warning": true,
+      "checkpoint": "endless-marathon"
+    },
+    {
+      "id": "Endless: Ultramarathon Hard",
+      "phase": 8,
+      "category": "grind",
+      "note": "严酷模式困难或更高难度存活100天。见「无尽模式马拉松」决策点。",
+      "warning": true,
+      "checkpoint": "endless-marathon"
+    },
+    {
+      "id": "Endless: Marathon Extreme",
+      "phase": 8,
+      "category": "grind",
+      "note": "严酷模式极端难度存活50天。见「无尽模式马拉松」决策点。",
+      "warning": true,
+      "checkpoint": "endless-marathon"
+    },
+    {
+      "id": "Endless: Ultramarathon Extreme",
+      "phase": 8,
+      "category": "grind",
+      "note": "严酷模式极端难度存活100天，最难的长跑。见「无尽模式马拉松」决策点。",
+      "warning": true,
+      "checkpoint": "endless-marathon"
+    },
+    {
+      "id": "Endless: There was no Waldo",
+      "phase": 8,
+      "category": "collectible",
+      "note": "在暴风雪间隙探索霜冻之地的所有地点。前三波问号点全跑一遍。"
+    },
+    {
+      "id": "Endless: Rise of the Machines",
+      "phase": 8,
+      "category": "normal",
+      "note": "拥有20个能够运作的机器人。堆蒸汽核心造够20个。"
+    },
+    {
+      "id": "Endless: By the Sweat of their Brow",
+      "phase": 8,
+      "category": "grind",
+      "note": "无机器人的情况下存活75天。整局不造机器人，见「无尽模式马拉松」决策点。",
+      "warning": true,
+      "checkpoint": "endless-marathon"
+    },
+    {
+      "id": "Builders: Builder",
+      "phase": 6,
+      "category": "story",
+      "note": "DLC · 在《最后的秋天》剧情中建成能量塔，任意难度跳。"
+    },
+    {
+      "id": "Builders: Survivor mode",
+      "phase": 6,
+      "category": "missable",
+      "note": "DLC · 幸存者模式在《最后的秋天》建成能量塔。开局选幸存者模式，见「难度锁定」决策点。",
+      "warning": true,
+      "checkpoint": "difficulty-locked"
+    },
+    {
+      "id": "Builders: Iron man (The Last Autumn)",
+      "phase": 6,
+      "category": "missable",
+      "note": "DLC · 困难难度在《最后的秋天》建成能量塔。开局选困难，见「难度锁定」决策点。",
+      "warning": true,
+      "checkpoint": "difficulty-locked"
+    },
+    {
+      "id": "Builders: Perfectionist",
+      "phase": 6,
+      "category": "missable",
+      "note": "DLC · 建成一座全升级且无瑕疵的能量塔。建成后不要离开，继续把8个部件全部升级。"
+    },
+    {
+      "id": "Builders: Before Christmass",
+      "phase": 6,
+      "category": "missable",
+      "note": "DLC · 在最后一批船只抵达前建成能量塔。加快部件建造进度抢在船前完工。"
+    },
+    {
+      "id": "Builders: Waterfront",
+      "phase": 6,
+      "category": "normal",
+      "note": "DLC · 让4个高级码头和12个装卸站同时工作。造够并同时运转。"
+    },
+    {
+      "id": "Builders: Fisher King",
+      "phase": 6,
+      "category": "missable",
+      "note": "DLC · 不设任何采集员营地在最后的秋天建成能量塔。可建营地但不驻扎人，只用渔港供粮。见「最后的秋天」决策点。",
+      "warning": true,
+      "checkpoint": "last-autumn-multirun"
+    },
+    {
+      "id": "Builders: Not great, not terrible",
+      "phase": 6,
+      "category": "missable",
+      "note": "DLC · 工作场所安全度既非「安全」也非「致命」时建成能量塔。简单模式造3个通风工厂，每天下班撤人、上班后把安全度卡在三个叹号再开工，走工人线。见下方决策点。",
+      "warning": true,
+      "checkpoint": "last-autumn-multirun"
+    },
+    {
+      "id": "Builders: Messrs Gabriel",
+      "phase": 6,
+      "category": "normal",
+      "note": "DLC · 使用电报站至少20次。建电报站后一天用一次，20天足够。"
+    },
+    {
+      "id": "Builders: Emission reduction",
+      "phase": 6,
+      "category": "missable",
+      "note": "DLC · 不使用任何耗煤建筑建成能量塔。二周目不建澡堂和通风工厂。见「最后的秋天」决策点。",
+      "warning": true,
+      "checkpoint": "last-autumn-multirun"
+    },
+    {
+      "id": "Builders: Watchtower",
+      "phase": 6,
+      "category": "missable",
+      "note": "DLC · 只剩工程师和犯人时建成能量塔。简单模式二周目走工程师线，点内部晋升（5工人升工程师）和围捕（抓15工人为犯人）。见下方决策点。",
+      "warning": true,
+      "checkpoint": "last-autumn-multirun"
+    },
+    {
+      "id": "Builders: Arise Ye Workers",
+      "phase": 6,
+      "category": "missable",
+      "note": "DLC · 只剩工人时建成能量塔。简单模式一周目走工人线，点废除特权、法案剧情杀两人、第二次工地剧情把10-13个工程师放进去炸死。见下方决策点。",
+      "warning": true,
+      "checkpoint": "last-autumn-multirun"
+    },
+    {
+      "id": "Builders: Bonus Pater Familias",
+      "phase": 6,
+      "category": "missable",
+      "note": "DLC · 无人死亡建成能量塔。简单模式三周目全程保人，见「无人死亡类」决策点。",
+      "warning": true,
+      "checkpoint": "no-deaths"
+    },
+    {
+      "id": "Builders: No Crunch",
+      "phase": 6,
+      "category": "missable",
+      "note": "DLC · 不使用两班制和延时班次建成能量塔。全程改用短时班次。见「最后的秋天」决策点。",
+      "warning": true,
+      "checkpoint": "last-autumn-multirun"
+    },
+    {
+      "id": "Builders: Ducks in a Row",
+      "phase": 6,
+      "category": "missable",
+      "note": "DLC · 建造能量塔各部件的暂停间隔均不超过24小时。前期先把所有部件做好再开始建底座，连贯推进。见下方决策点。",
+      "warning": true,
+      "checkpoint": "last-autumn-multirun"
+    },
+    {
+      "id": "Builders: Weathering the Storm",
+      "phase": 6,
+      "category": "missable",
+      "note": "DLC · 无尽模式中不受暴风雪伤害建成能量塔。规划好供暖与工期避开暴风雪损失。"
+    },
+    {
+      "id": "Builders: Winter Ready",
+      "phase": 6,
+      "category": "missable",
+      "note": "DLC · 无尽模式中第49天前建成能量塔。极限压缩建造进度。"
+    },
+    {
+      "id": "Builders: One More Day Syndrome",
+      "phase": 6,
+      "category": "grind",
+      "note": "DLC · 无尽模式建成能量塔并挺过第100天。挂机长跑，见「无尽模式马拉松」决策点。",
+      "warning": true,
+      "checkpoint": "endless-marathon"
+    },
+    {
+      "id": "Builders: A for Effort",
+      "phase": 6,
+      "category": "missable",
+      "note": "DLC · 无尽模式建成含全部建造瑕疵的能量塔。把8个部件全部用加速建造方式做出瑕疵。"
+    },
+    {
+      "id": "Builders: It was me",
+      "phase": 6,
+      "category": "missable",
+      "note": "DLC · 找到运往冬日之家的能量塔部件并占为己有。建采集员营地占冬日之家的资源。"
+    },
+    {
+      "id": "Reconquest: This is New London, Over",
+      "phase": 7,
+      "category": "story",
+      "note": "DLC · 建立行政站并联系新伦敦，主线剧情白送。"
+    },
+    {
+      "id": "Reconquest: Bald Mountain",
+      "phase": 7,
+      "category": "normal",
+      "note": "DLC · 砍光11号哨站范围内的全部树木（两片树林全砍）。"
+    },
+    {
+      "id": "Reconquest: You Had To Do It",
+      "phase": 7,
+      "category": "missable",
+      "note": "DLC · 把11号哨站改名为 New London。脱离母国后切英文语言再改名；或无尽模式建新档命名 New London 也跳。见「帝国的边界」决策点。",
+      "warning": true,
+      "checkpoint": "on-edge-choice"
+    },
+    {
+      "id": "Reconquest: The Gardener",
+      "phase": 7,
+      "category": "missable",
+      "note": "DLC · 协助温泉乡完成所有改进。把该定居点的改进全部做完。"
+    },
+    {
+      "id": "Reconquest: The Defender of the Oppressed",
+      "phase": 7,
+      "category": "missable",
+      "note": "DLC · 协助遇难船营地完成所有改进。"
+    },
+    {
+      "id": "Reconquest: The Babysitter",
+      "phase": 7,
+      "category": "missable",
+      "note": "DLC · 协助童工矿井完成所有改进。"
+    },
+    {
+      "id": "Reconquest: First Steps",
+      "phase": 7,
+      "category": "normal",
+      "note": "DLC · 建造一条安全通道。与第一个定居点连通即可。"
+    },
+    {
+      "id": "Reconquest: The Contractor",
+      "phase": 7,
+      "category": "missable",
+      "note": "DLC · 使所有定居点发展至最高等级。温泉乡/遇难船营地/童工矿井三处都升到5级。"
+    },
+    {
+      "id": "Reconquest: Frostland Explorer",
+      "phase": 7,
+      "category": "collectible",
+      "note": "DLC · 探索《帝国的边界》霜冻之地的全部地点（含安全通道相关地点）。"
+    },
+    {
+      "id": "Reconquest: I Feel Lucky",
+      "phase": 7,
+      "category": "missable",
+      "note": "DLC · 始终选择霜冻之地上高风险的选项。特斯拉城/钢桥等带感叹号的危险选项每次都选高风险。"
+    },
+    {
+      "id": "Reconquest: All Your Base Are Connect To Us",
+      "phase": 7,
+      "category": "normal",
+      "note": "DLC · 建造全部安全通道。定居点升到3级会出选项，把三条通道都建齐。"
+    },
+    {
+      "id": "Reconquest: Social Activist",
+      "phase": 7,
+      "category": "missable",
+      "note": "DLC · 使其他定居点都对你保持忠诚。事件里连续选满意选项五次，与过分奴役互斥分周目。见「帝国的边界」决策点。",
+      "warning": true,
+      "checkpoint": "on-edge-choice"
+    },
+    {
+      "id": "Reconquest: Slave Driver",
+      "phase": 7,
+      "category": "missable",
+      "note": "DLC · 使其他定居点都对你表示不信任。事件里连续选不满选项五次，与社会活动家互斥。见下方决策点。",
+      "warning": true,
+      "checkpoint": "on-edge-choice"
+    },
+    {
+      "id": "Reconquest: Unforgiven",
+      "phase": 7,
+      "category": "missable",
+      "note": "DLC · 选择让新伦敦沦陷（需造医务站和工棚）。与「同在一条船上」互斥，另开一周目。见下方决策点。",
+      "warning": true,
+      "checkpoint": "on-edge-choice"
+    },
+    {
+      "id": "Reconquest: We are In This Together",
+      "phase": 7,
+      "category": "missable",
+      "note": "DLC · 选择拯救新伦敦（需50个工人）。与「不可饶恕」互斥，分周目做。见「帝国的边界」决策点。",
+      "warning": true,
+      "checkpoint": "on-edge-choice"
+    },
+    {
+      "id": "Reconquest: Iron Man (On the Edge)",
+      "phase": 7,
+      "category": "missable",
+      "note": "DLC · 困难难度完成《帝国的边界》。开局选困难。见「难度锁定」决策点。",
+      "warning": true,
+      "checkpoint": "difficulty-locked"
+    },
+    {
+      "id": "Reconquest: On the Edge Survivor",
+      "phase": 7,
+      "category": "missable",
+      "note": "DLC · 幸存者模式完成《帝国的边界》。开局选幸存者模式。见「难度锁定」决策点。",
+      "warning": true,
+      "checkpoint": "difficulty-locked"
+    },
+    {
+      "id": "Endless: Endless Social Activist",
+      "phase": 8,
+      "category": "missable",
+      "note": "DLC · 无尽模式（带定居点地图）让其他定居点都对你保持忠诚。事件刷满意五次，层级升级后可能要等一次暴风雪才出选项，耐心刷。见「帝国的边界」决策点。",
+      "warning": true,
+      "checkpoint": "on-edge-choice"
+    },
+    {
+      "id": "Endless: Clever Negotiator",
+      "phase": 8,
+      "category": "missable",
+      "note": "DLC · 让盟友向另一定居点提供紧急援助。无尽模式盟友随机求援时，若与另一盟友好感度高即可撮合援助。"
+    },
+    {
+      "id": "Endless: Endless Slave Driver",
+      "phase": 8,
+      "category": "missable",
+      "note": "DLC · 无尽模式让其他定居点都对你表示不信任。事件刷不满五次，与无尽社会活动家互斥分周目。见「帝国的边界」决策点。",
+      "warning": true,
+      "checkpoint": "on-edge-choice"
+    }
+  ]
+}

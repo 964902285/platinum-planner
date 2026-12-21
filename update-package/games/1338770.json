@@ -1,0 +1,466 @@
+{
+  "appid": "1338770",
+  "name": "狙击手：幽灵战士契约 2",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "20-30（首遍通关 8-12 + 最高难度重打与隐藏成就 8-12 + 解锁与收集扫尾 4-6）",
+    "difficulty": 6,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.playstationtrophies.org/game/sniper-ghost-warrior-contracts-2-ps5/guide/",
+    "updatedAt": "2026-12-18",
+    "summary": "本作和一代一样对全成就很友好：零不可错过成就、零在线成就、每张图都能反复重打并单独选难度，通关后随时回头补漏。整体分三步走：先正常通一遍五张图（辛达省、库玛尔山、泰吉高地、拉希达堡垒、马拉德旱谷）拿剧情与契约成就；再逐图重打切最高难度，五个「最高难度单次完成地区」成就有宽松判定——每图只做一个最简单合约再撤离就跳杯，不用硬啃整张图；最后清理隐藏暗杀、特殊击杀和解锁项。真正费心的是十来个隐藏成就，它们都有固定触发方式：对狙要先触发警报逼佩恩进狙击巢、遮阳篷顶要在扎尔萨乘车时击杀、致命准确性要在塔希尔低头未下车时爆头、沙漠商队要杀光油田三波增援——记好条件、失败读档当场重来即可。解锁类靠契约和挑战代币累积，收集品共 35 件、拿到就存不用撤离，都可以慢慢补。"
+  },
+  "checkpoints": [
+    {
+      "id": "highest-difficulty",
+      "severity": "info",
+      "name": "五个最高难度成就 · 每图只做一个合约就能跳杯",
+      "warning": "「沙漠风暴」「枪是最好的侵入工具」「真正的专家」「城堡之王」「极度有效」的描述像是要整张图所有合约都在最高难度（神射手）一次打完，实际只用在正常通关该图后重打、切最高难度、完成任意一个合约再撤离即可。最高难度没有落点红点、要自己算重力和风，别开局就选它——反正要重打，正常图先过更省事。",
+      "beforeAchievements": [
+        "DesertStorm",
+        "TheGunTool",
+        "GenuineProfessional",
+        "KingofTheCastle",
+        "DeadlyEfficient"
+      ],
+      "action": "每张图正常通关拿剧情杯后，重打该图并选最高难度，只做最简单的一个合约再撤离：辛达省杀安特万或破坏天线、库玛尔山任一合约、泰吉高地杀桑切斯、拉希达堡垒去水里卡车上拿芯片、马拉德旱谷找联络人。带敏捷弹（忽略风力和重力）或爆炸弹能大幅降低狙击难度。做完即跳杯，不必再碰最高难度。"
+    },
+    {
+      "id": "hidden-assassinations",
+      "severity": "caution",
+      "name": "隐藏暗杀 · 十个成就有固定触发方式，失手读档重来",
+      "warning": "遮阳篷顶、对狙、耐心是关键、将军、沙漠商队、因果报应、致命交易、女王万岁、致命的准确性、谨言慎行、单枪杀手这些成就不靠正面硬杀，而要先把目标逼进特定状态（触发警报、破坏天线、诱其下车等）。条件没满足就算打死了目标也不跳杯，且部分地点一次出击只有一次机会。",
+      "beforeAchievements": [
+        "Sunroof",
+        "SnipingTheSniper",
+        "PatienceIsKey",
+        "Check",
+        "Caravan",
+        "Karma",
+        "LethalBusiness",
+        "LongLiveTheQueen",
+        "FatalAccuracy",
+        "Discreet",
+        "SingleShotKiller"
+      ],
+      "action": "逐个按固定方式做：对狙先触发警报逼罗纳德·佩恩进狙击巢再用望远镜定位；遮阳篷顶触发警报打坏大门控制箱逼安特万停车后击杀；耐心是关键打掉四个天线的电源盒等诺维科夫检查天线；致命准确性用敏捷弹、别用狙击镜标记塔希尔、趁他在车里低头时爆头；沙漠商队在油田触发警报杀光三波增援。失败就读自动存档重试，条件对了再开枪。"
+    },
+    {
+      "id": "stealth-special",
+      "severity": "caution",
+      "name": "潜行与特殊击杀 · 不警报、无伤、限定手段需读档重试",
+      "warning": "迅速而谨慎（1 分钟杀 5 人不警报）、只许看不许摸（一个区域全程无伤）、一枪一命（每次命中敌人都必须致死）、鬼怪（贴脸 2 米 10 秒不被发现）这几个都是过程限定类成就，中途被看到或受伤就得重来。一枪一命尤其容易翻车——打墙引敌不算，但打中敌人却没杀死就失败。",
+      "beforeAchievements": [
+        "QuickAndDiscreet",
+        "LookButDontTouch",
+        "OneShotOneKill",
+        "Spectre"
+      ],
+      "action": "只许看不许摸放在第一张辛达省做，四个合约都能远距离完成、不被发现就不会挨枪。一枪一命可重打任意任务只做一个合约、一枪秒掉主要目标再撤离。迅速而谨慎用爆炸弹快速清场，鬼怪找个固定哨兵蹲他背后 10 秒。失手就读最近自动存档，别硬撑着继续。"
+    },
+    {
+      "id": "collectibles-35",
+      "severity": "info",
+      "name": "囤积者 · 35 件收集品，拿到即保存",
+      "warning": "「先到先得」「囤积者」要求找齐 35 件收集品。好消息是收集品一捡到就立刻保存，不用完成合约或撤离，死亡、直接退出任务都不影响进度。伪装道具不算收集品，别数错。",
+      "beforeAchievements": [
+        "FindersKeepers",
+        "Hoarder"
+      ],
+      "action": "每进一张图先用面罩视觉和地图扫一遍橙色收集品标记，边推合约边顺手捡。漏了随时重打该图继续找，进度跨任务累计，不必一次找全。"
+    },
+    {
+      "id": "unlock-grind",
+      "severity": "info",
+      "name": "解锁与技能 · 靠契约与挑战代币慢慢累积",
+      "warning": "「全副武装」「有备无患」「小而致命」要解锁全部狙击枪、副武器、备用武器，「全部潜力」要买 54 个技能。这些都靠完成契约、挑战和赏金拿到的金钱与代币兑换，是纯粹的重复劳动，没有任何错过窗口，只是代币攒够需要时间。",
+      "beforeAchievements": [
+        "NewToy",
+        "FirstPayday",
+        "FullArsenal",
+        "BetterSafeThanSorry",
+        "SmallAndLethal",
+        "FullPotential",
+        "EmployeeOfTheYear"
+      ],
+      "action": "每轮重打顺手把该图的挑战和赏金清一清，代币优先买武器和技能。技能买满 54 个前不必省着花，游戏内可反复刷契约赚代币；实在差几个就多打几轮合约，进度全程累计。"
+    },
+    {
+      "id": "kills-variety",
+      "severity": "caution",
+      "name": "花式击杀 · 满堂红、一穿二、炮台、毒枪等需凑特定条件",
+      "warning": "满堂红要在一次任务里把六种敌人各杀一个（普通兵、军官、重甲兵、狙击手、主要目标等，标记后头顶形状不同）；炮台操作员要用哨戒炮台单任务杀 5 人；毒液只能在第 2 关库玛尔山或第 4 关拉希达堡垒做（其它图无人机够不到主要目标）；钢肺要在耐力强化剂屏息期间杀 5 人。条件没凑齐不跳杯。",
+      "beforeAchievements": [
+        "FullHouse",
+        "ThriftyShooter",
+        "LockStockAndBarrel",
+        "TurretOperator",
+        "Venom",
+        "OneTrickPony",
+        "HorseshoesAndGrenades",
+        "SteelLungs",
+        "DistanceDoesntMatter"
+      ],
+      "action": "满堂红挑敌人种类全的一张图慢慢清；一穿二用穿甲弹等两人站一线、爆炸双杀打油桶；炮台要先买哨戒炮台并解锁射程研发；毒枪先买无人机和毒镖研发；距离不是问题找 1300 米以上的目标（用敏捷弹更好命中）。没跳出就读档或重打该图再凑。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑准备",
+      "goal": "确认零不可错过、任务可反复重打；记住最高难度只需做一个合约的关键判定，首遍不追求难度与全收集。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 首遍通关五张图（主线剧情）",
+      "goal": "依序打通辛达省→库玛尔山→泰吉高地→拉希达堡垒→马拉德旱谷，拿齐五张完成成就与「年度最佳员工」，顺手解锁首件武器、首个技能和首件收集品。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 最高难度重打五张图",
+      "goal": "逐图重打切最高难度，每图只做一个最简单合约再撤离，拿齐五个最高难度成就；带敏捷弹或爆炸弹降低狙击难度。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 隐藏暗杀与潜行成就",
+      "goal": "按固定触发方式做遮阳篷顶、对狙、耐心是关键、致命准确性、沙漠商队等隐藏项，以及无伤、不警报、一枪一命类过程成就，失手读档重试。"
+    },
+    {
+      "id": 5,
+      "name": "阶段五 · 解锁、收集与花式击杀扫尾",
+      "goal": "攒代币解锁全部武器、买满 54 技能，找齐 35 件收集品，凑齐满堂红、炮台、毒枪、手雷、远距离等花式击杀成就。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "NewToy",
+      "phase": 2,
+      "category": "story",
+      "note": "解锁 1 把武器。完成合约赚到钱后买第一把枪即跳杯，剧情流程中自然达成。"
+    },
+    {
+      "id": "FullArsenal",
+      "phase": 5,
+      "category": "grind",
+      "note": "解锁全部狙击步枪。靠完成合约与挑战攒金钱和代币，逐把买齐；代币不够就多刷几轮合约，进度累计。",
+      "warning": true,
+      "checkpoint": "unlock-grind"
+    },
+    {
+      "id": "BetterSafeThanSorry",
+      "phase": 5,
+      "category": "grind",
+      "note": "解锁全部副武器。攒够金钱与代币后全部买下即可，是纯累积项，没有错过窗口。",
+      "warning": true,
+      "checkpoint": "unlock-grind"
+    },
+    {
+      "id": "SmallAndLethal",
+      "phase": 5,
+      "category": "grind",
+      "note": "解锁全部备用武器（手枪一类）。和狙击枪、副武器一起买齐最省事，代币慢慢攒。",
+      "warning": true,
+      "checkpoint": "unlock-grind"
+    },
+    {
+      "id": "FirstPayday",
+      "phase": 2,
+      "category": "normal",
+      "note": "购买你的第一个技能。攒到第一笔代币后在技能菜单随便买一项即跳杯。"
+    },
+    {
+      "id": "FullPotential",
+      "phase": 5,
+      "category": "grind",
+      "note": "购买 54 个技能。技能靠挑战与合约代币兑换，边重打边买、不必省着花，累计买满 54 个即可。",
+      "warning": true,
+      "checkpoint": "unlock-grind"
+    },
+    {
+      "id": "FindersKeepers",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到首件收集品。开局用面罩视觉和地图扫橙色标记，捡到即保存、不用撤离。",
+      "warning": true,
+      "checkpoint": "collectibles-35"
+    },
+    {
+      "id": "Hoarder",
+      "phase": 5,
+      "category": "collectible",
+      "note": "找到全部 35 件收集品。拿到就自动保存，死亡或离开任务都不掉，可分多次重打慢慢找，注意伪装道具不算收集品。",
+      "warning": true,
+      "checkpoint": "collectibles-35"
+    },
+    {
+      "id": "Mirage",
+      "phase": 2,
+      "category": "story",
+      "note": "完成辛达省。做完该图全部 4 个合约并撤离，剧情白送。"
+    },
+    {
+      "id": "DesertStorm",
+      "phase": 3,
+      "category": "normal",
+      "note": "最高难度单次完成辛达省。正常通关后重打本图切最高难度，只做一个合约（如杀安特万或破坏天线）再撤离即跳杯，带敏捷弹更稳。",
+      "warning": true,
+      "checkpoint": "highest-difficulty"
+    },
+    {
+      "id": "TaketheNerdDown",
+      "phase": 2,
+      "category": "story",
+      "note": "完成库玛尔山。做完该图全部 5 个合约并撤离，剧情白送。"
+    },
+    {
+      "id": "TheGunTool",
+      "phase": 3,
+      "category": "normal",
+      "note": "最高难度单次完成库玛尔山。重打本图切最高难度，只做任意一个合约再撤离即可，不必做满五个。",
+      "warning": true,
+      "checkpoint": "highest-difficulty"
+    },
+    {
+      "id": "ConvictFreed",
+      "phase": 2,
+      "category": "story",
+      "note": "完成泰吉高地。做完该图全部 5 个合约并撤离，剧情白送。"
+    },
+    {
+      "id": "GenuineProfessional",
+      "phase": 3,
+      "category": "normal",
+      "note": "最高难度单次完成泰吉高地。重打本图切最高难度，只做最简单的杀桑切斯合约再撤离即可。",
+      "warning": true,
+      "checkpoint": "highest-difficulty"
+    },
+    {
+      "id": "Castling",
+      "phase": 2,
+      "category": "story",
+      "note": "完成拉希达堡垒。做完该图全部 5 个合约并撤离，剧情白送。"
+    },
+    {
+      "id": "KingofTheCastle",
+      "phase": 3,
+      "category": "normal",
+      "note": "最高难度单次完成拉希达堡垒。重打本图切最高难度，跳进水中卡车上拿安全芯片这一个合约再撤离即可。",
+      "warning": true,
+      "checkpoint": "highest-difficulty"
+    },
+    {
+      "id": "MeetingCancelled",
+      "phase": 2,
+      "category": "story",
+      "note": "完成马拉德旱谷。做完该图全部合约并撤离，剧情白送。"
+    },
+    {
+      "id": "DeadlyEfficient",
+      "phase": 3,
+      "category": "normal",
+      "note": "最高难度单次完成马拉德旱谷。重打本图切最高难度，只做找联络人合约再撤离即可。",
+      "warning": true,
+      "checkpoint": "highest-difficulty"
+    },
+    {
+      "id": "EmployeeOfTheYear",
+      "phase": 2,
+      "category": "story",
+      "note": "完成所有任务契约。五张图全部合约做完自然解锁，跟着主线推进即可。"
+    },
+    {
+      "id": "Sunroof",
+      "phase": 4,
+      "category": "missable",
+      "note": "在安特万·扎尔萨还在车里时击杀他。在辛达省触发警报，打坏大门控制箱逼他停车，趁他在车里时开枪（可用爆炸弹），不必爆头。",
+      "warning": true,
+      "checkpoint": "hidden-assassinations"
+    },
+    {
+      "id": "SnipingTheSniper",
+      "phase": 4,
+      "category": "missable",
+      "note": "当罗纳德·佩恩成为狙击手时击杀他。在辛达省相关区域触发警报，他会进入狙击巢，用望远镜找出位置后带爆炸弹狙杀。",
+      "warning": true,
+      "checkpoint": "hidden-assassinations"
+    },
+    {
+      "id": "PatienceIsKey",
+      "phase": 4,
+      "category": "missable",
+      "note": "当诺维科夫检查损坏天线时击杀他。打掉四个天线电源盒让他出来巡查，射开屋顶终端百叶窗，趁他检查天线时狙杀，别先惊动他。",
+      "warning": true,
+      "checkpoint": "hidden-assassinations"
+    },
+    {
+      "id": "Check",
+      "phase": 4,
+      "category": "missable",
+      "note": "不被侦测到逃离服务器机房埋伏。只能在第二张库玛尔山做：上传病毒触发警报后，用石头引开两名守卫，击杀持门禁卡的军官拿卡，躲进地板下潜行到电梯撤离。",
+      "warning": true,
+      "checkpoint": "hidden-assassinations"
+    },
+    {
+      "id": "Caravan",
+      "phase": 4,
+      "category": "missable",
+      "note": "油田契约中击杀增援波次的所有敌人。在油田区域触发警报，敌人会从后方分三波来袭，三波全部清光才跳杯。",
+      "warning": true,
+      "checkpoint": "hidden-assassinations"
+    },
+    {
+      "id": "Karma",
+      "phase": 4,
+      "category": "missable",
+      "note": "带领囚犯逃往安全地点而不触发警报。在泰吉高地先清掉囚犯路线的守卫，再引开看守，全程不惊动任何人把囚犯送到安全点。",
+      "warning": true,
+      "checkpoint": "hidden-assassinations"
+    },
+    {
+      "id": "LethalBusiness",
+      "phase": 4,
+      "category": "missable",
+      "note": "使两个目标逃跑并在逃脱前击杀。在泰吉高地射落两侧起重机钩让木板挡路，触发警报逼哈姆扎·汗和伊夫科·德拉戈维奇逃跑，趁被阻时用爆炸弹击杀。",
+      "warning": true,
+      "checkpoint": "hidden-assassinations"
+    },
+    {
+      "id": "LongLiveTheQueen",
+      "phase": 4,
+      "category": "missable",
+      "note": "取回安全芯片而不杀死毕比。拉希达堡垒开局直接跳进水里游到卡车拿芯片，全程不碰毕比即可，跳进水里不会掉血。",
+      "warning": true,
+      "checkpoint": "hidden-assassinations"
+    },
+    {
+      "id": "FatalAccuracy",
+      "phase": 4,
+      "category": "missable",
+      "note": "爆头击毙车里的泰吉·塔希尔。在马拉德旱谷别用狙击镜或望远镜标记他（标记会让他下车），用敏捷弹趁他在车里低头时打头，失手读档重试。",
+      "warning": true,
+      "checkpoint": "hidden-assassinations"
+    },
+    {
+      "id": "Discreet",
+      "phase": 4,
+      "category": "missable",
+      "note": "击毙目标和其他可疑对象而不触发警报。在马拉德旱谷扫描嫌疑人找出吸烟的那个（每次不一定同一人），等他落单时逐个击杀，全程不触发警报。",
+      "warning": true,
+      "checkpoint": "hidden-assassinations"
+    },
+    {
+      "id": "SingleShotKiller",
+      "phase": 4,
+      "category": "missable",
+      "note": "警报触发时只用一发子弹命中身体击杀所有可疑对象。马拉德旱谷开启瞄准辅助与子弹视角，对准每个可疑对象身体开枪、一枪一个，必须枪枪致死。",
+      "warning": true,
+      "checkpoint": "hidden-assassinations"
+    },
+    {
+      "id": "FullHouse",
+      "phase": 5,
+      "category": "normal",
+      "note": "一次任务中击杀每种敌人至少 1 名。敌人共六类，标记后头顶形状不同（三角普通兵、菱形军官、五边形重甲、圆形狙击手、六边形主要目标等），挑种类全的图慢慢凑。",
+      "warning": true,
+      "checkpoint": "kills-variety"
+    },
+    {
+      "id": "ThriftyShooter",
+      "phase": 5,
+      "category": "normal",
+      "note": "用 1 发子弹击杀 2 名敌人。用穿甲弹等两名敌人站成一线时一枪贯穿，没打中就读档重来。",
+      "warning": true,
+      "checkpoint": "kills-variety"
+    },
+    {
+      "id": "LockStockAndBarrel",
+      "phase": 5,
+      "category": "normal",
+      "note": "利用爆炸一次击杀 2 名敌人。找两个挨在一起的敌人，打旁边的油桶或用爆炸弹一发带走。",
+      "warning": true,
+      "checkpoint": "kills-variety"
+    },
+    {
+      "id": "TurretOperator",
+      "phase": 5,
+      "category": "normal",
+      "note": "一次任务中用哨戒炮台击杀 5 名敌人。先买哨戒炮台并解锁射程研发（否则只有 200 米），部署后靠着捡敌人弹药补足击杀数。",
+      "warning": true,
+      "checkpoint": "kills-variety"
+    },
+    {
+      "id": "Spectre",
+      "phase": 5,
+      "category": "normal",
+      "note": "距离一名敌人 2 米内保持 10 秒不被发现。找个固定哨位的小兵或狙击手，蹲在他背后不动 10 秒即可，注意别被其他巡逻兵看到。",
+      "warning": true,
+      "checkpoint": "stealth-special"
+    },
+    {
+      "id": "Venom",
+      "phase": 5,
+      "category": "normal",
+      "note": "用无人机毒枪击杀任意契约目标。只能在库玛尔山或拉希达堡垒做（其它图无人机够不到主要目标），先买无人机和毒镖研发，靠近目标后发射毒镖。",
+      "warning": true,
+      "checkpoint": "kills-variety"
+    },
+    {
+      "id": "OneTrickPony",
+      "phase": 5,
+      "category": "normal",
+      "note": "只使用狙击步枪完成一个契约。选刺杀目标类合约，全程只用狙击枪清人，击杀主要目标后立刻去撤离点上传数据。",
+      "warning": true,
+      "checkpoint": "kills-variety"
+    },
+    {
+      "id": "HorseshoesAndGrenades",
+      "phase": 5,
+      "category": "normal",
+      "note": "用手雷击杀 2 名敌人。等两名敌人靠近时扔手雷一发带走，没凑齐就读档重来。",
+      "warning": true,
+      "checkpoint": "kills-variety"
+    },
+    {
+      "id": "QuickAndDiscreet",
+      "phase": 5,
+      "category": "normal",
+      "note": "1 分钟内击杀 5 名敌人而不触发警报。用爆炸弹快速清掉聚集的敌人，全程别被发现；失手就读自动存档重试。",
+      "warning": true,
+      "checkpoint": "stealth-special"
+    },
+    {
+      "id": "LookButDontTouch",
+      "phase": 5,
+      "category": "normal",
+      "note": "在一个区域内无伤完成所有契约。放在第一张辛达省做最容易，四个合约都能远距离完成，不被发现就不会挨枪；被发现就读最近自动存档。",
+      "warning": true,
+      "checkpoint": "stealth-special"
+    },
+    {
+      "id": "OneShotOneKill",
+      "phase": 5,
+      "category": "normal",
+      "note": "完成契约且每次击中敌人都致死。重打任意任务只做一个合约，一枪秒掉主要目标再撤离；打墙引敌不算击中敌人，但打中没杀死就失败。",
+      "warning": true,
+      "checkpoint": "stealth-special"
+    },
+    {
+      "id": "SteelLungs",
+      "phase": 5,
+      "category": "normal",
+      "note": "使用耐力强化剂屏息时击杀 5 名敌人。喝下耐力强化剂延长屏息时间，按住屏息键在时间内连续击杀 5 人。",
+      "warning": true,
+      "checkpoint": "kills-variety"
+    },
+    {
+      "id": "DistanceDoesntMatter",
+      "phase": 5,
+      "category": "normal",
+      "note": "在 1300 米或更远距离击中目标。找超远距离的敌人，用敏捷弹忽略重力下坠更好命中，命中即跳杯、不要求击杀。",
+      "warning": true,
+      "checkpoint": "kills-variety"
+    }
+  ]
+}

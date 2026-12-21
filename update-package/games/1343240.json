@@ -1,0 +1,362 @@
+{
+  "appid": "1343240",
+  "name": "记忆边境",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "15-20（一周目全收集，含五结局反复打最终BOSS+刷1000桶/满级）",
+    "difficulty": 5,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://psnprofiles.com/guide/15018-thymesia-trophy-guide",
+    "updatedAt": "2026-12-17",
+    "summary": "本作一周目可白金，节奏是「序章先捡满 → 主线推到最终BOSS前停手 → 反复打最终BOSS凑齐5结局 → 补收集与刷子」。唯一真正会翻车的地方是序章（教程关）：离开后永久无法返回，序章里的传说/故事记忆收藏必须第一次就捡齐，且Varg首条血打空成就也只能在序章做——这两处漏了就得重开档。好消息是本体没有章节选择，但通关一次后贤者之山（大本营）可自由返回各关，收集品会随关卡推进刷新，所以非序章的收集能在终章前回头补。五结局不用打五遍游戏、也不用本地备份存档：最终BOSS打完后在「这就是真相」选「否」即可回到BOSS前，换核心组合再打，重复5次；核心搭配见下方决策点。剩下就是刷1000个桶和升到满级，重复打第一个副本最后的突变Odur最快。按下面路线走，一周目稳妥白金。"
+  },
+  "checkpoints": [
+    {
+      "id": "tutorial-collectibles",
+      "severity": "critical",
+      "name": "序章 · 传说与故事收藏必须一次捡齐（离开不可回头）",
+      "warning": "教程关（序章）离开后永久无法返回，序章内的传说（Lore）和故事片段（Story Bits）收藏就锁死在里面。Good Listener / Memory Weaver / The Great Collector 三条成就都依赖这些收藏，序章漏一条就得整个重开新档重玩，代价极高。",
+      "beforeAchievements": [
+        "ACH_COLLECT_ALL_LORES",
+        "ACH_COLLECT_ALL_STORIES",
+        "ACH_COLLECT_EVERYTHING"
+      ],
+      "action": "开局序章照全收集攻略逐项捡：掉头巷子的行政命令、偏转提示小屋的地上纸01、篝火后无名士兵日记01、铁门外居民日记、分岔向下的地上纸02等共5处1级记忆收藏；边走边对照收藏菜单勾数，确认序章收藏满再推进离开。"
+    },
+    {
+      "id": "tutorial-varg",
+      "severity": "critical",
+      "name": "序章 · Varg首条血打空（YOU SHALL NOT PASS）",
+      "warning": "「你不能通过！！！」要求序章教程BOSS Varg在教程阶段耗尽其第一条生命条。这只能在序章教程战中完成，离开序章后再无该场景；误把Varg第一条血直接打空跳过或没在教程触发，就得重开档重打序章。",
+      "beforeAchievements": [
+        "ACH_DEFEAT_TUTORIAL_VARG"
+      ],
+      "action": "序章教程战Varg时，专注把他的第一条血条打空（教程会提示打空第一条），确保成就弹出再继续击杀；若没跳，重开新档到序章很快能补（序章很短）。可与序章收集一起做，一趟搞定。"
+    },
+    {
+      "id": "five-endings",
+      "severity": "caution",
+      "name": "最终BOSS · 五结局靠「否」+换核心，不用备份存档",
+      "warning": "五个结局由最终混合的核心组合决定，一周目要拿全必须反复打最终BOSS 5次。核心类型：Varg/Urd=纯洁，Odur/愚者之神/深渊之声=邪恶，突变Odur/倒吊女王=融合。搭配错或没打相应可选BOSS就凑不齐结局。",
+      "beforeAchievements": [
+        "ACH_ENDING_001",
+        "ACH_ENDING_002",
+        "ACH_ENDING_003",
+        "ACH_ENDING_004",
+        "ACH_ENDING_005",
+        "ACH_ALL_ENDING"
+      ],
+      "action": "先打掉所有可选BOSS拿齐核心（Urd在赫尔墨斯要塞支线、突变Odur在树海、愚者之神/深渊之声在树海、倒吊女王为主线）。推到最终BOSS前，贤者之山 confirm「还不想结束」留在枢纽；进Ocean of Memories打完最终BOSS后，在「这就是真相」选「否」回到BOSS前，换核心再打。搭配：混沌=任意不匹配的两核；邪恶之血=任意两邪恶核（如愚者之神+深渊之声）；纯洁之血=Varg+Urd；协调力量=突变Odur+倒吊女王；净化之力=突变Odur+倒吊女王但刺石头过场后往前走。重打5次拿全5结局，不必备份存档。"
+    },
+    {
+      "id": "collectibles-hub",
+      "severity": "caution",
+      "name": "全收集 · 贤者之山随进度刷新，终章前回头补",
+      "warning": "原料、配方、瘟疫武器、传说、故事片段都绑具体关卡；部分贤者之山的拾取物要通关相应副本后才刷新出来。除序章外，通关一次后可自由回各关补，但序章那段已永久错过——所以序章必须当场捡满，其余留到终章前统一扫尾。",
+      "beforeAchievements": [
+        "ACH_COLLECT_ALL_INGREDIENTS",
+        "ACH_COLLECT_ALL_FORMULAS",
+        "ACH_COLLECT_ALL_WEAPONS",
+        "ACH_COLLECT_ALL_LORES",
+        "ACH_COLLECT_ALL_STORIES",
+        "ACH_COLLECT_EVERYTHING"
+      ],
+      "action": "每通关一个副本就回贤者之山转一圈，看有没有新刷出的拾取物。传说/故事全收集照图文攻略逐个核对（共94个记忆收藏）；瘟疫武器要从各BOSS处掠夺并解锁；配方/原料收集齐后制作。发现缺哪个就对应关卡重进补，终章前把收藏菜单补满。"
+    },
+    {
+      "id": "grind",
+      "severity": "info",
+      "name": "刷子 · 1000桶与满级（重复打突变Odur最快）",
+      "warning": "「前方需要滚动」要打碎1000个桶、「巅峰演出」要升到最高等级，都是纯重复劳动，累计计数、无错过窗口，随时可做，但要预留时间。",
+      "beforeAchievements": [
+        "ACH_MISC_BREAK_1000_BARRELS",
+        "ACH_MISC_MAX_LEVEL"
+      ],
+      "action": "反复进出第一个副本最后的「突变Odur」关，沿途见桶就砸、速杀突变Odur拿经验，效率最高；升满级和砸够1000桶会自然跳杯。放在五结局和收集都做完后统一刷即可。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 序章（一次性收集，最关键的开坑点）",
+      "goal": "完成教程并打空Varg第一条血（YOU SHALL NOT PASS）；把序章内全部传说/故事记忆收藏一次捡齐，对照收集菜单勾满再离开——序章离开后永久无法返回。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 主线全关卡（推到最终BOSS前停手）",
+      "goal": "依次完成树海（含5个副本）、王室花园（4个副本）、赫尔墨斯要塞（3个副本），击败Varg/Odur/倒吊女王/Corvus等主线BOSS及Urd/突变Odur/愚者之神/深渊之声等可选BOSS，拿齐核心。完成全部12关后在枢纽选「还不想结束」，不要进Ocean of Memories。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 五结局（反复打最终BOSS）",
+      "goal": "用不同核心组合打最终BOSS 5次解锁5个结局+Memory Seeker。每次打完在「这就是真相」选「否」回到BOSS前换核心，无需备份存档或重开游戏。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 全收集与刷子收尾",
+      "goal": "通关后自由回各关+贤者之山扫尾补齐全收集（原料/配方/瘟疫武器/传说/故事），重复打突变Odur刷满级并砸够1000桶；再做「不使用药水击败任意BOSS」，白金。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ACH_DEFEAT_VARG",
+      "phase": 2,
+      "category": "story",
+      "note": "击败主线BOSS Varg，剧情白送。"
+    },
+    {
+      "id": "ACH_DEFEAT_MAGICIAN",
+      "phase": 2,
+      "category": "story",
+      "note": "击败主线BOSS Odur，剧情白送。"
+    },
+    {
+      "id": "ACH_DEFEAT_BAT",
+      "phase": 2,
+      "category": "story",
+      "note": "击败主线BOSS倒吊女王（The Hanged Queen），剧情白送。"
+    },
+    {
+      "id": "ACH_DEFEAT_CORVUS",
+      "phase": 2,
+      "category": "story",
+      "note": "击败主线BOSS Corvus，剧情白送。"
+    },
+    {
+      "id": "ACH_DEFEAT_URD",
+      "phase": 2,
+      "category": "story",
+      "note": "击败可选BOSS Urd：在赫尔墨斯要塞支线1副本里，两条血条、速度快，用弓瘟疫武器+反击打法。她掉纯洁核心，收集/结局要用到。"
+    },
+    {
+      "id": "ACH_DEFEAT_MAGICIAN_LV2",
+      "phase": 2,
+      "category": "story",
+      "note": "击败可选BOSS突变Odur：树海「突变Odur」副本，只有一条血，后期也是刷级首选。掉融合核心。"
+    },
+    {
+      "id": "ACH_DEFEAT_PUPPET",
+      "phase": 2,
+      "category": "story",
+      "note": "击败可选BOSS愚者之神（God of the Fools）：树海「愚者之神」副本。掉邪恶核心。"
+    },
+    {
+      "id": "ACH_DEFEAT_BUG",
+      "phase": 2,
+      "category": "story",
+      "note": "击败可选BOSS深渊之声（Sound of the Abyss）：树海相关副本。掉邪恶核心。"
+    },
+    {
+      "id": "ACH_ENDING_001",
+      "phase": 3,
+      "category": "story",
+      "note": "混沌力量结局：最终BOSS混合任意两枚不匹配类型的核心即可（如不进化时只有异类核心可配）。见「五结局」决策点。",
+      "warning": true,
+      "checkpoint": "five-endings"
+    },
+    {
+      "id": "ACH_ENDING_002",
+      "phase": 3,
+      "category": "story",
+      "note": "邪恶之血力量结局：混合任意两枚邪恶核心（Odur/愚者之神/深渊之声，如愚者之神+深渊之声）。见下方决策点。",
+      "warning": true,
+      "checkpoint": "five-endings"
+    },
+    {
+      "id": "ACH_ENDING_003",
+      "phase": 3,
+      "category": "story",
+      "note": "纯洁之血祝福结局：混合Varg核心+Urd核心（两枚纯洁核心）。见下方决策点。",
+      "warning": true,
+      "checkpoint": "five-endings"
+    },
+    {
+      "id": "ACH_ENDING_004",
+      "phase": 3,
+      "category": "story",
+      "note": "协调力量结局：混合突变Odur核心+倒吊女王核心（两枚融合核心）。见下方决策点。",
+      "warning": true,
+      "checkpoint": "five-endings"
+    },
+    {
+      "id": "ACH_ENDING_005",
+      "phase": 3,
+      "category": "story",
+      "note": "净化之力结局：同样用突变Odur核心+倒吊女王核心，但在用刀刺水晶的过场动画后往前走触发。与协调力量区别就在这个分支动作。见下方决策点。",
+      "warning": true,
+      "checkpoint": "five-endings"
+    },
+    {
+      "id": "ACH_COMPLETE_LEVEL_TUTORIAL",
+      "phase": 1,
+      "category": "story",
+      "note": "完成序章教程，剧情白送。注意顺手做序章收集与Varg首条血（见阶段一）。"
+    },
+    {
+      "id": "ACH_COMPLETE_LEVEL_CIRCUS",
+      "phase": 2,
+      "category": "story",
+      "note": "完成「树海」关卡（含5个副本），剧情白送。"
+    },
+    {
+      "id": "ACH_COMPLETE_LEVEL_GARDEN",
+      "phase": 2,
+      "category": "story",
+      "note": "完成「王室花园」关卡（含4个副本），剧情白送。"
+    },
+    {
+      "id": "ACH_COMPLETE_LEVEL_FORTRESS",
+      "phase": 2,
+      "category": "story",
+      "note": "完成「赫尔墨斯要塞」关卡（含3个副本），剧情白送。"
+    },
+    {
+      "id": "ACH_COMPLETE_ALL_LEVELS",
+      "phase": 2,
+      "category": "story",
+      "note": "完成全部12个关卡（树海5+王室花园4+赫尔墨斯要塞3），剧情白送。做完停在枢纽别进终章。"
+    },
+    {
+      "id": "ACH_FIRST_ENTER_LEVEL",
+      "phase": 1,
+      "category": "normal",
+      "note": "首次开始回忆（首次进入关卡），剧情白送。"
+    },
+    {
+      "id": "ACH_FIRST_REAVE_WEAPON",
+      "phase": 1,
+      "category": "normal",
+      "note": "首次掠夺一把瘟疫武器（Reave），开局教学就会自然解锁。"
+    },
+    {
+      "id": "ACH_FIRST_REACH_BEACON",
+      "phase": 1,
+      "category": "normal",
+      "note": "首次在信标（Beacon）处休息，序章自然解锁。"
+    },
+    {
+      "id": "ACH_FIRST_DEATH",
+      "phase": 1,
+      "category": "normal",
+      "note": "首次死亡，剧情/流程自然解锁。"
+    },
+    {
+      "id": "ACH_FIRST_UNLOCK_WEAPON",
+      "phase": 1,
+      "category": "normal",
+      "note": "首次解锁一把瘟疫武器，教学后自然解锁。"
+    },
+    {
+      "id": "ACH_FIRST_CRAFT_FORMULA",
+      "phase": 1,
+      "category": "normal",
+      "note": "首次制作/研发一瓶药水配方，照炼金系统引导做一次即可。"
+    },
+    {
+      "id": "ACH_FIRST_MAX_LEVEL_WEAPON",
+      "phase": 4,
+      "category": "normal",
+      "note": "首次把一把瘟疫武器完全升级，攒够材料升满任意一把即可。"
+    },
+    {
+      "id": "ACH_FIRST_FULL_UPGRADE_POTION",
+      "phase": 4,
+      "category": "normal",
+      "note": "完全升级一瓶药水（Alchemist），把某瓶药水的升级项点满。"
+    },
+    {
+      "id": "ACH_COLLECT_ALL_INGREDIENTS",
+      "phase": 4,
+      "category": "collectible",
+      "note": "收集全部药水原料（Herb Gatherer），照攻略逐关捡，缺的终章前回对应关卡补。",
+      "warning": true,
+      "checkpoint": "collectibles-hub"
+    },
+    {
+      "id": "ACH_COLLECT_ALL_FORMULAS",
+      "phase": 4,
+      "category": "collectible",
+      "note": "收集全部药水配方（Plague Doctor），逐关捡齐并制作。非序章部分可回头补。",
+      "warning": true,
+      "checkpoint": "collectibles-hub"
+    },
+    {
+      "id": "ACH_COLLECT_ALL_WEAPONS",
+      "phase": 4,
+      "category": "collectible",
+      "note": "解锁全部瘟疫武器（Lord of Plague）：从各BOSS处掠夺并解锁，见各BOSS成就。",
+      "warning": true,
+      "checkpoint": "collectibles-hub"
+    },
+    {
+      "id": "ACH_COLLECT_ALL_LORES",
+      "phase": 4,
+      "category": "collectible",
+      "note": "收集全部传说（Good Listener）。⚠️序章那段离开不可返回，必须序章当场捡满；其余可回头补。见下方决策点。",
+      "warning": true,
+      "checkpoint": "tutorial-collectibles"
+    },
+    {
+      "id": "ACH_COLLECT_ALL_STORIES",
+      "phase": 4,
+      "category": "collectible",
+      "note": "收集全部故事片段（Memory Weaver）。⚠️序章部分一次性，必须序章捡齐；其余终章前回头补。见下方决策点。",
+      "warning": true,
+      "checkpoint": "tutorial-collectibles"
+    },
+    {
+      "id": "ACH_COLLECT_EVERYTHING",
+      "phase": 4,
+      "category": "collectible",
+      "note": "集齐收藏菜单中的全部条目（The Great Collector），是传说+故事+其他收藏的总和。序章部分不可回头，必须一次到位。",
+      "warning": true,
+      "checkpoint": "tutorial-collectibles"
+    },
+    {
+      "id": "ACH_DEFEAT_TUTORIAL_VARG",
+      "phase": 1,
+      "category": "missable",
+      "note": "序章教程战打空Varg第一条生命条（YOU SHALL NOT PASS）。⚠️仅序章可做，离开无法返回，务必当场完成。见下方决策点。",
+      "warning": true,
+      "checkpoint": "tutorial-varg"
+    },
+    {
+      "id": "ACH_DEFEAT_BOSS_NO_POTION",
+      "phase": 4,
+      "category": "normal",
+      "note": "不使用任何药水击败任意BOSS（Piece of Cake）。选个好打的BOSS全程不喝药即可，无错过窗口。"
+    },
+    {
+      "id": "ACH_MISC_BREAK_1000_BARRELS",
+      "phase": 4,
+      "category": "grind",
+      "note": "累计打碎1000个桶。反复刷第一个副本沿途砸桶，计数累计。见「刷子」决策点。",
+      "warning": true,
+      "checkpoint": "grind"
+    },
+    {
+      "id": "ACH_MISC_MAX_LEVEL",
+      "phase": 4,
+      "category": "grind",
+      "note": "升到最高等级（Peak Performance，50级）。反复速杀突变Odur刷经验最快。见「刷子」决策点。",
+      "warning": true,
+      "checkpoint": "grind"
+    },
+    {
+      "id": "ACH_ALL_ENDING",
+      "phase": 3,
+      "category": "story",
+      "note": "达成全部5个结局（Memory Seeker），五结局成就齐后自然解锁。见「五结局」决策点。",
+      "warning": true,
+      "checkpoint": "five-endings"
+    },
+    {
+      "id": "ACH_ALL_ACHIEVEMENT_DESC",
+      "phase": 4,
+      "category": "normal",
+      "note": "解锁全部成就（Thymesia），其余37条齐后自动解锁，白金。"
+    }
+  ]
+}

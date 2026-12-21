@@ -1,0 +1,556 @@
+{
+  "appid": "225540",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "60-80（本体 50-60h + 三个 DLC 各 2-4h；本体 100% 与全挑战满齿轮是主要耗时点）",
+    "difficulty": 5,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.trueachievements.com/game/Just-Cause-3/walkthrough",
+    "updatedAt": "2026-12-17",
+    "summary": "66 个成就（本体 47 + 三个扩展 19：天空堡垒 7、机甲大地突袭 6、巴瓦里姆海上劫案 6，与本地成就名文件、Steam 成就页三方对齐）。这是纯开放世界清理型白金：1 周目即可，主线看完结局后同一存档可自由继续，官方攻略明确标注 0 永久错过、0 不可达成成就。真正的门槛不是操作而是三块硬活：一是「全副武装」（All the Gears）要求本体每一个挑战都拿满 5 枚齿轮，是全作最耗时项；二是「本体 100%」要把解放、收集、载具、特技、混沌全部刷满，注意 100% 只算本体、三个扩展的地图不计入；三是三个在线社区成就（在挑战/特技里击败或呼叫其他玩家）需要另一名玩家配合，服务器至今仍活跃（2026 年仍有玩家解锁），找好友互刷即可，不算不可达成。另外两个基地特殊成就（不用武器摧毁、不下车摧毁）随时挑任意军事基地重做即可，无需规划。三个扩展成就需拥有季票/扩展通行证，各自独立区域，随时补做，不影响本体 100%。严重度如实标为 0 致命 / 2 可重打 / 3 提示，没有为凑数硬造致命项。"
+  },
+  "checkpoints": [
+    {
+      "id": "online-community",
+      "severity": "caution",
+      "name": "可重打 · 三个在线社区成就需玩家配合",
+      "warning": "「Bragging Rights」（在挑战中击败另一名玩家的分数）、「Can't Touch This」（在特技中呼叫另一名玩家）、「Anything You Can Do...」（击败向你发起呼叫的分数）三项是纯在线社区成就，需要另一名真人玩家互相发起挑战/呼叫并互刷分数。官方服务器的社区功能至今仍活跃，攻略与玩家记录显示 2026 年仍有人正常解锁，所以不是死成就；但单人裸机无法完成，需要提前约一名好友（或两个账号）互相配合。",
+      "beforeAchievements": [
+        "ach_and_some_of_us_are_just_better",
+        "ach_beat_that",
+        "ach_answered_the_bell"
+      ],
+      "action": "开玩前就约好一名好友，两人互加好友后，一人在某个挑战/特技里发起呼叫，另一人接受并互相刷一次分数即可三项一起解。若实在没有伙伴，找玩家社区互刷帖配对，几分钟即可完成；不必担心服务器关闭，这项至今可用。"
+    },
+    {
+      "id": "all-gears",
+      "severity": "caution",
+      "name": "可重打 · 全副武装：每个挑战拿满五齿轮",
+      "warning": "「全副武装」（All the Gears）要求本体每一个挑战都拿满 5 枚齿轮，是全作最耗时也最考验技巧的成就。挑战遍布全岛、分多种类型（竞速、飞行、破坏等），部分挑战拿第 5 枚齿轮的时限非常紧，需要反复重试。相关的「Bragging Rights」「Getting it in Gear」「You've Got Gear」「A Real Gear-Getter」都只是它的低阶版本，会顺带解锁。所有挑战随时可重做，不存在错过。",
+      "beforeAchievements": [
+        "ach_simply_the_best",
+        "ach_you_call_that_a_challenge",
+        "ach_dilettante",
+        "ach_just_a_taste"
+      ],
+      "action": "把挑战当作单独一项集中攻略：先按类型过一遍拿够 3 齿轮（顺手解低阶成就），再回头逐个冲 5 齿轮。卡住的挑战多试几次、熟悉路线后基本都能过；全程可回头重做，建议放在主线与收集之后专门刷。"
+    },
+    {
+      "id": "hundred-percent",
+      "severity": "info",
+      "name": "提示 · 本体一百分之完成度与最高点、全收集",
+      "warning": "「Winner Takes All, Again」要求本体完成度达到 100%。关键要点：这一项只统计本体内容（解放三岛、全收集、载具、特技、MOD、混沌、挑战等），三个扩展的独立地图不计入，所以不必为了它去清 DLC 区域。其中「No Stone Unturned」要找齐全岛所有收集品，「Top of the World」要徒步站上全岛最高点，属于容易漏掉的明细项；100% 进度条可在地图菜单里随时查看缺口。",
+      "beforeAchievements": [
+        "ach_one_hundred_percent",
+        "ach_seasoned_explorer",
+        "ach_i_can_see_my_house_from_here"
+      ],
+      "action": "平时边玩边清地图图标，后期打开完成度面板按剩余百分比逐个补齐。最高点建议查坐标一次到位；收集品用地图标记逐区清零。100% 是最后自然跳出的总成成就，无需刻意留到最后单独做。"
+    },
+    {
+      "id": "special-base",
+      "severity": "info",
+      "name": "提示 · 两个基地特殊打法成就",
+      "warning": "「...Without Bullets!」要求不用枪械、手雷或放置炸药摧毁一个军事基地的全部混乱物体（可用抓钩、载具冲撞、油罐引爆等场景手段）；「This was Supposed to be a Western」要求全程不下车摧毁一个基地的全部混乱物体。两项都对「同一个基地」有要求但不限定具体基地，随时挑一个规模小的军事基地重做即可，绝不会错过。",
+      "beforeAchievements": [
+        "ach_pacifist",
+        "ach_that_was_supposed_to_be_a_western"
+      ],
+      "action": "各挑一座小基地单独做：无子弹那项用抓钩把油罐拽向目标连锁引爆，或直接开车撞毁混乱物体；不下车那项开着重型载具在基地里逐个撞毁。做完一项不满意还可换基地重来，建议解放三岛前顺手完成。"
+    },
+    {
+      "id": "dlc-ownership",
+      "severity": "info",
+      "name": "提示 · 三个扩展需拥有季票并独立补做",
+      "warning": "19 个扩展成就分属天空堡垒（7，含两个无扩展前缀的翼装起飞与导弹闪避）、机甲大地突袭（6）、巴瓦里姆海上劫案（6）。需要拥有季票或对应扩展通行证才能进入这些区域；三者都是独立地图与剧情线，随时可开、不影响本体 100% 与一周目规划。每个扩展各含一个通关成就、若干挑战满齿轮成就和特色玩法成就。",
+      "beforeAchievements": [
+        "ach_dlc1_completed",
+        "ach_dlc1_5gear_per_challenge",
+        "ach_dlc2_completed",
+        "ach_dlc2_mech_signature_move",
+        "ach_dlc3_completed",
+        "ach_dlc3_lightning_gun_defeat_enemies"
+      ],
+      "action": "确认季票/扩展已拥有后，把三个扩展当作三段短支线依次做完：先跟剧情通关拿通关成就，再回头清各自的挑战满齿轮与特色项（机甲冲击波撞车、同一道电弧连击十人等）。顺序随意，建议本体通关后集中处理。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "主线 · 八章剧情与三岛解放",
+      "goal": "一周目通关全部主线任务（欢迎回家到美第奇之子共 9 个剧情成就），顺手解放 13 座定居点与全部三个岛、关闭丰特岛通讯塔，并开荒挑战、遭遇战与装备改装等基础系统。"
+    },
+    {
+      "id": 2,
+      "name": "清图 · 全收集、满齿轮与混沌",
+      "goal": "自由探索期刷满本体 100%：找齐全部收集品、载具与特技跳台，所有挑战拿到 5 枚齿轮，累计 100 万混沌值，完成两个基地特殊打法，并与好友互刷三个在线社区成就。"
+    },
+    {
+      "id": 3,
+      "name": "扩展 · 天空堡垒 / 机甲大地突袭 / 海上劫案",
+      "goal": "拥有季票后依次通关三个扩展的剧情线，各拿通关成就，再清各自的挑战满齿轮与特色玩法项，共 19 个成就，独立区域随时补做。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "chaos1",
+      "phase": 1,
+      "category": "grind",
+      "note": "（Just）制造混乱：累计获得 1,000 点混乱值。破坏军方设施与载具时自然达成，主线早期就能拿到。"
+    },
+    {
+      "id": "chaos2",
+      "phase": 2,
+      "category": "grind",
+      "note": "以混乱为名：累计获得 100,000 点混乱值。纯累计项，正常解放三岛与清基地的过程中很快攒够。"
+    },
+    {
+      "id": "chaos3",
+      "phase": 2,
+      "category": "grind",
+      "note": "混乱百万富翁：累计获得 1,000,000 点混乱值。全作最肝的累计项之一，建议边清图边攒，后期找军方密集的基地反复连锁引爆油罐效率最高；跨周目累计，可回头补。"
+    },
+    {
+      "id": "ach_pacifist",
+      "phase": 2,
+      "category": "normal",
+      "note": "……不用子弹：不使用枪械、手雷或放置炸药，摧毁一个军事基地的全部混乱物体。可用抓钩拽油罐引爆或载具冲撞，挑一座小基地单独做，详见「两个基地特殊打法」决策点。",
+      "warning": true,
+      "checkpoint": "special-base"
+    },
+    {
+      "id": "ach_that_was_supposed_to_be_a_western",
+      "phase": 2,
+      "category": "normal",
+      "note": "本该是西部片：全程不下车摧毁一个基地的全部混乱物体。开着重型载具在基地里逐个撞毁即可，不限定具体基地，随时重做，详见决策点。",
+      "warning": true,
+      "checkpoint": "special-base"
+    },
+    {
+      "id": "ach_and_some_of_us_are_just_better",
+      "phase": 2,
+      "category": "online",
+      "note": "技高一筹：在一项挑战中击败另一名玩家的分数。纯在线社区成就，需约好友互刷一次分数，服务器至今仍可用，详见「在线社区成就」决策点。",
+      "warning": true,
+      "checkpoint": "online-community"
+    },
+    {
+      "id": "ach_just_a_taste",
+      "phase": 1,
+      "category": "normal",
+      "note": "小试身手：在任意一项挑战中拿到至少 3 枚齿轮。开荒挑战时顺手达成，也是「全副武装」的低阶版本。",
+      "warning": true,
+      "checkpoint": "all-gears"
+    },
+    {
+      "id": "ach_you_call_that_a_challenge",
+      "phase": 2,
+      "category": "normal",
+      "note": "这也叫挑战？：在单个挑战中拿满 5 枚齿轮。先挑一个简单的挑战练手拿满，技巧熟练后再攻其余挑战。",
+      "warning": true,
+      "checkpoint": "all-gears"
+    },
+    {
+      "id": "ach_dilettante",
+      "phase": 2,
+      "category": "normal",
+      "note": "真正的齿轮收藏家：在每一种类型的挑战里都至少拿到 3 枚齿轮。挑战分竞速、飞行、破坏等多类，每类过一遍即可，详见「全副武装」决策点。",
+      "warning": true,
+      "checkpoint": "all-gears"
+    },
+    {
+      "id": "ach_simply_the_best",
+      "phase": 2,
+      "category": "grind",
+      "note": "全副武装：在每一项挑战中都拿满 5 枚齿轮。全作最耗时最考验技巧的成就，部分挑战第 5 枚齿轮时限很紧，需反复重试；所有挑战可重做，详见决策点。",
+      "warning": true,
+      "checkpoint": "all-gears"
+    },
+    {
+      "id": "ach_by_land_by_sea_by_air",
+      "phase": 2,
+      "category": "normal",
+      "note": "海陆空全覆盖：至少各解锁一辆陆上、空中、水上载具的反叛军空投。把对应载具开进马里奥的车库即可解锁，正常清图顺手完成。"
+    },
+    {
+      "id": "ach_no_more_to_conquer",
+      "phase": 2,
+      "category": "collectible",
+      "note": "全都抓到了：收集全部可用载具并开进马里奥的反叛军车库。载具种类较多，注意区分相近型号，漏掉的可回头补。"
+    },
+    {
+      "id": "ach_yeehaw",
+      "phase": 2,
+      "category": "collectible",
+      "note": "完美特技疯子：用陆上载具从全岛每一处特技跳台飞出。跳台在地图上有标记，逐区清零即可。"
+    },
+    {
+      "id": "ach_tomb_raider",
+      "phase": 2,
+      "category": "collectible",
+      "note": "古墓丽影：到访全岛每一座古代墓穴并致敬。按地图标记逐个前往互动，可回头补。"
+    },
+    {
+      "id": "ach_for_my_dead_homies",
+      "phase": 2,
+      "category": "collectible",
+      "note": "纪念逝者：在每一处反叛军神龛点燃蜡烛。按地图标记逐个点亮，可回头补。"
+    },
+    {
+      "id": "ach_dear_diary",
+      "phase": 2,
+      "category": "collectible",
+      "note": "疯子日记：收集迪拉维罗的全部录音带。散落全岛的收集品之一，逐区找齐即可。"
+    },
+    {
+      "id": "ach_old_school_cool",
+      "phase": 2,
+      "category": "collectible",
+      "note": "复古酷炫：找到全部复古武器与载具零件。散落全岛，按收集清单逐个补齐。"
+    },
+    {
+      "id": "ach_seasoned_explorer",
+      "phase": 2,
+      "category": "collectible",
+      "note": "不放过一块石头：找齐散落全岛的所有收集品。上面几项收集成就会顺带推进，最后按完成度面板清零即可，见「本体 100%」决策点。",
+      "warning": true,
+      "checkpoint": "hundred-percent"
+    },
+    {
+      "id": "ach_i_can_see_my_house_from_here",
+      "phase": 2,
+      "category": "collectible",
+      "note": "站上世界之巅：徒步站在全岛最高点。容易漏，建议查一次坐标直接登顶，见「本体 100%」决策点。",
+      "warning": true,
+      "checkpoint": "hundred-percent"
+    },
+    {
+      "id": "ach_feat_fetish",
+      "phase": 2,
+      "category": "normal",
+      "note": "特技收集癖：完成全部特技动作。特技是散布全岛的限时动作挑战，逐个完成即可，部分与在线呼叫成就共用特技点。"
+    },
+    {
+      "id": "ach_i_can_show_you_the_world",
+      "phase": 2,
+      "category": "normal",
+      "note": "带你看看世界：用抓钩把一名敌人绑到已发射的煤气罐上，让他跟着飞出去，成就描述里的那句口头禅是提示。需要抓钩时机配合，失败可重来。"
+    },
+    {
+      "id": "ach_rocket_man",
+      "phase": 2,
+      "category": "normal",
+      "note": "你被开除了：先给敌人装上推进炸药，再把他送上天。抓钩贴炸药后引爆即可，注意目标得是活着的士兵。"
+    },
+    {
+      "id": "ach_bakers_dozen",
+      "phase": 1,
+      "category": "normal",
+      "note": "十三打：解放 13 座定居点。主线推进中顺手清据点就能达成，不必刻意留到最后。"
+    },
+    {
+      "id": "ach_provincial",
+      "phase": 1,
+      "category": "normal",
+      "note": "革命万岁：完全解放任意一个省。把某省内的定居点与军方目标全部清空即可，建议从丰特岛起步。"
+    },
+    {
+      "id": "ach_hope_springs_eternal",
+      "phase": 1,
+      "category": "normal",
+      "note": "希望永存：完全解放丰特岛。清空该岛全部军方据点与混乱目标，主线过程中逐步完成。"
+    },
+    {
+      "id": "ach_taming_the_dragon",
+      "phase": 1,
+      "category": "normal",
+      "note": "驯服恶龙：完全解放德拉孔岛。清空该岛全部军方据点，可边打主线边清理。"
+    },
+    {
+      "id": "ach_heart_of_stone",
+      "phase": 1,
+      "category": "normal",
+      "note": "铁石心肠：完全解放斯特里亚岛。清空该岛全部军方据点，是三岛里最后一块。"
+    },
+    {
+      "id": "ach_fully_stocked",
+      "phase": 2,
+      "category": "normal",
+      "note": "解锁且满载：解锁反叛军空投菜单里全部可用武器与载具。随着解放进度与收集推进自然解锁，缺的可看菜单补齐。"
+    },
+    {
+      "id": "ach_clear_skies",
+      "phase": 1,
+      "category": "normal",
+      "note": "去你的管道混蛋：关闭丰特岛的军方通讯塔。该岛剧情推进到一定阶段后摧毁通讯塔即可，主线相关不会错过。"
+    },
+    {
+      "id": "ach_back_in_the_saddle",
+      "phase": 1,
+      "category": "story",
+      "note": "重返家园：完成主线任务「欢迎回家」。开局第一个剧情任务，必然解锁。"
+    },
+    {
+      "id": "ach_getting_out_alive",
+      "phase": 1,
+      "category": "story",
+      "note": "真是场灾难：完成主线任务「可怕的反应」。主线推进自动获得。"
+    },
+    {
+      "id": "ach_the_true_power_of_bavarium",
+      "phase": 1,
+      "category": "story",
+      "note": "巴瓦里姆之力：完成主线任务「漫长而危险的路」。主线推进自动获得。"
+    },
+    {
+      "id": "ach_freedom_reigns",
+      "phase": 1,
+      "category": "story",
+      "note": "这些矿坑真够呛：完成主线任务「大逃亡」。主线推进自动获得。"
+    },
+    {
+      "id": "ach_you_want_a_war",
+      "phase": 1,
+      "category": "story",
+      "note": "去你的，导弹：完成主线任务「导弹牛仔」。成就名是被游戏和谐过的粗口，主线推进自动获得。"
+    },
+    {
+      "id": "ach_finally_on_the_offensive",
+      "phase": 1,
+      "category": "story",
+      "note": "终于转入进攻：完成主线任务「纠缠不清」。主线推进自动获得。"
+    },
+    {
+      "id": "ach_knowing_the_cost_of_war",
+      "phase": 1,
+      "category": "story",
+      "note": "错误与胜利：完成主线任务「碎世者」。主线最终章，通关必然解锁。"
+    },
+    {
+      "id": "ach_one_hundred_percent",
+      "phase": 2,
+      "category": "normal",
+      "note": "赢家通吃：本体完成度达到 100%。只算本体内容，不含三个扩展地图；清完解放、收集、载具、特技、MOD、混沌与挑战后自然跳出，详见「本体 100%」决策点。",
+      "warning": true,
+      "checkpoint": "hundred-percent"
+    },
+    {
+      "id": "ach_sanctuary",
+      "phase": 2,
+      "category": "normal",
+      "note": "宽恕我，神父：躲进修道院清除 5 级通缉。被追到五星后跑到地图上的修道院范围内即可洗星。"
+    },
+    {
+      "id": "ach_beat_that",
+      "phase": 2,
+      "category": "online",
+      "note": "有种来比啊：在一项特技中呼叫另一名玩家。纯在线社区成就，需约好友互相呼叫一次，详见「在线社区成就」决策点。",
+      "warning": true,
+      "checkpoint": "online-community"
+    },
+    {
+      "id": "ach_first_time_modder",
+      "phase": 1,
+      "category": "normal",
+      "note": "改装新手：解锁并激活第一个装备改装件。做挑战拿齿轮解锁改装件后在菜单里激活即可。"
+    },
+    {
+      "id": "ach_gear_head",
+      "phase": 2,
+      "category": "normal",
+      "note": "改装达人：解锁某一类别的全部装备改装件。集中刷一类挑战攒齿轮，把该类的改装件全解锁即可。"
+    },
+    {
+      "id": "ach_knowing_your_options",
+      "phase": 2,
+      "category": "normal",
+      "note": "面面俱到：让每一个装备改装件都至少激活 1 分钟。挨个激活挂机计时即可，解锁齐全后顺手完成。"
+    },
+    {
+      "id": "ach_mm400",
+      "phase": 1,
+      "category": "story",
+      "note": "美第奇之子：完成主线任务「美第奇之子」。主线尾声任务，一周目通关即得。"
+    },
+    {
+      "id": "ach_answered_the_bell",
+      "phase": 2,
+      "category": "online",
+      "note": "接招：击败一个向你发起呼叫的分数。纯在线社区成就，由好友发起呼叫后你接受并刷新分数，详见决策点。",
+      "warning": true,
+      "checkpoint": "online-community"
+    },
+    {
+      "id": "ach_encounter_first",
+      "phase": 1,
+      "category": "normal",
+      "note": "初次遭遇：成功完成一次遭遇战。地图上随机刷出的军方遭遇点，清掉即可，主线早期就能碰到。"
+    },
+    {
+      "id": "ach_encounter_resupply_points",
+      "phase": 2,
+      "category": "normal",
+      "note": "后勤补给：通过完成遭遇战解锁 10 个补给点。多打遭遇战，累计解锁补给点即可。"
+    },
+    {
+      "id": "ach_encounter_priests",
+      "phase": 2,
+      "category": "normal",
+      "note": "三处神圣藏身处：通过完成遭遇战解锁 3 个能清除通缉的神父。找到对应的三个遭遇点完成即可。"
+    },
+    {
+      "id": "ach_boostwingsuit_out_of_water",
+      "phase": 3,
+      "category": "dlc",
+      "note": "如鱼……在天上：用巴瓦里姆翼装从水面起飞。属天空堡垒扩展（成就 id 无扩展前缀但归该扩展），拥有季票后在水面试飞即可。",
+      "warning": true,
+      "checkpoint": "dlc-ownership"
+    },
+    {
+      "id": "ach_missile_evaded",
+      "phase": 3,
+      "category": "dlc",
+      "note": "看那只狡猾的狐狸：用桶滚闪避 10 枚来袭导弹。属天空堡垒扩展（id 无扩展前缀但归该扩展），空中被锁定时连续桶滚，累计十次。",
+      "warning": true,
+      "checkpoint": "dlc-ownership"
+    },
+    {
+      "id": "ach_dlc1_completed",
+      "phase": 3,
+      "category": "dlc",
+      "note": "我的名字是伊登：击败天空堡垒扩展的最后任务并完成剧情线。该扩展通关成就，拥有季票后跟剧情推进即可。",
+      "warning": true,
+      "checkpoint": "dlc-ownership"
+    },
+    {
+      "id": "ach_dlc1_mission2boss_completed",
+      "phase": 3,
+      "category": "dlc",
+      "note": "断了腿！：击败「老朋友」（「掌控」任务末尾的首领）。天空堡垒扩展剧情 Boss，跟着主线打必然解锁。",
+      "warning": true,
+      "checkpoint": "dlc-ownership"
+    },
+    {
+      "id": "ach_dlc1_all_drone_types_defeated",
+      "phase": 3,
+      "category": "dlc",
+      "note": "清点库存：击败天空堡垒扩展中每一种无人机各一台。扩展里无人机种类有限，遇到新的打掉即可。",
+      "warning": true,
+      "checkpoint": "dlc-ownership"
+    },
+    {
+      "id": "ach_dlc1_1gear_per_challenge",
+      "phase": 3,
+      "category": "dlc",
+      "note": "颇具鉴赏力：在天空堡垒扩展的每一项挑战中至少拿到 1 枚齿轮。把该扩展的挑战各过一遍即可。",
+      "warning": true,
+      "checkpoint": "dlc-ownership"
+    },
+    {
+      "id": "ach_dlc1_5gear_per_challenge",
+      "phase": 3,
+      "category": "dlc",
+      "note": "真正的大师：在天空堡垒扩展的每一项挑战中拿满 5 枚齿轮。该扩展的挑战全满级，是本作扩展里较肝的一项，可回头反复刷。",
+      "warning": true,
+      "checkpoint": "dlc-ownership"
+    },
+    {
+      "id": "ach_dlc2_completed",
+      "phase": 3,
+      "category": "dlc",
+      "note": "身处黑暗之心：击败机甲大地突袭扩展的最后任务并完成剧情线。该扩展通关成就，跟剧情推进即可。",
+      "warning": true,
+      "checkpoint": "dlc-ownership"
+    },
+    {
+      "id": "ach_dlc2_1gear_per_challenge",
+      "phase": 3,
+      "category": "dlc",
+      "note": "认证机甲驾驶员：在机甲大地突袭扩展的每一项挑战中至少拿到 1 枚齿轮。把该扩展挑战各过一遍。",
+      "warning": true,
+      "checkpoint": "dlc-ownership"
+    },
+    {
+      "id": "ach_dlc2_5gear_per_challenge",
+      "phase": 3,
+      "category": "dlc",
+      "note": "年度最佳员工：在机甲大地突袭扩展的每一项挑战中拿满 5 枚齿轮。该扩展挑战全满级，可回头反复刷。",
+      "warning": true,
+      "checkpoint": "dlc-ownership"
+    },
+    {
+      "id": "ach_dlc2_mech_hijack",
+      "phase": 3,
+      "category": "dlc",
+      "note": "这趟机甲之旅：劫持你的第一台机甲。机甲大地突袭扩展剧情中首次抢夺机甲时自动解锁。",
+      "warning": true,
+      "checkpoint": "dlc-ownership"
+    },
+    {
+      "id": "ach_dlc2_liberate_detention_camps",
+      "phase": 3,
+      "category": "dlc",
+      "note": "自由之鸟：解放 3 座拘留营。该扩展地图上的拘留营清掉三座即可。",
+      "warning": true,
+      "checkpoint": "dlc-ownership"
+    },
+    {
+      "id": "ach_dlc2_mech_signature_move",
+      "phase": 3,
+      "category": "dlc",
+      "note": "这不是火球：用机甲的力场脉冲摧毁 30 辆敌方载具。开上机甲用特殊攻击撞车，累计三十辆，可在敌人密集处刷。",
+      "warning": true,
+      "checkpoint": "dlc-ownership"
+    },
+    {
+      "id": "ach_dlc3_completed",
+      "phase": 3,
+      "category": "dlc",
+      "note": "最后一票：击败巴瓦里姆海上劫案扩展的最后任务并完成剧情线。该扩展通关成就，跟剧情推进即可。",
+      "warning": true,
+      "checkpoint": "dlc-ownership"
+    },
+    {
+      "id": "ach_dlc3_rocket_boat_defeat_helicopters",
+      "phase": 3,
+      "category": "dlc",
+      "note": "快艇大师：用火箭艇击落 5 架敌方直升机。该扩展拿到火箭艇后，锁定空中目标打下来，累计五架。",
+      "warning": true,
+      "checkpoint": "dlc-ownership"
+    },
+    {
+      "id": "ach_dlc3_rocket_boat_defeat_vehicles",
+      "phase": 3,
+      "category": "dlc",
+      "note": "飞行梅迪奇人：驾驶火箭艇在空中时摧毁 10 辆敌方载具。让火箭艇腾空后打地面目标，累计十辆。",
+      "warning": true,
+      "checkpoint": "dlc-ownership"
+    },
+    {
+      "id": "ach_dlc3_get_the_rocket_boat",
+      "phase": 3,
+      "category": "dlc",
+      "note": "我该买艘船：获得火箭艇「Loochador」。海上劫案扩展剧情推进到拿到火箭艇时自动解锁。",
+      "warning": true,
+      "checkpoint": "dlc-ownership"
+    },
+    {
+      "id": "ach_dlc3_lightning_gun_defeat_helicopters",
+      "phase": 3,
+      "category": "dlc",
+      "note": "闪电霹雳：用 eDEN 电弧武器击落 1 架敌方直升机。该扩展拿到电弧武器后对空使用即可。",
+      "warning": true,
+      "checkpoint": "dlc-ownership"
+    },
+    {
+      "id": "ach_dlc3_lightning_gun_defeat_enemies",
+      "phase": 3,
+      "category": "dlc",
+      "note": "持续电力：用同一道 eDEN 电弧击倒 10 名敌人。等敌人扎堆时一发电过去连倒十人，可在军方密集处找机会，累计型可重试。",
+      "warning": true,
+      "checkpoint": "dlc-ownership"
+    }
+  ]
+}

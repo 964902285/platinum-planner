@@ -1,0 +1,192 @@
+[
+  {
+    "id": "Game_Startup",
+    "name": "欢迎来到《动物园之星》",
+    "desc": "创建你的虚拟人物并将其放在星球上"
+  },
+  {
+    "id": "Campaign_AnyBronze",
+    "name": "青铜奖励",
+    "desc": "在生涯模式中获得青铜奖励"
+  },
+  {
+    "id": "Campaign_AnySilver",
+    "name": "白银奖励",
+    "desc": "在生涯模式中获得白银奖励"
+  },
+  {
+    "id": "Campaign_AnyGold",
+    "name": "黄金奖励",
+    "desc": "在生涯模式中获得黄金奖励"
+  },
+  {
+    "id": "Campaign_AllBronze",
+    "name": "完成生涯",
+    "desc": "以铜级完成生涯模式所有关卡"
+  },
+  {
+    "id": "Campaign_AllSilver",
+    "name": "银级生涯",
+    "desc": "以银级完成生涯模式所有关卡"
+  },
+  {
+    "id": "Campaign_AllGold",
+    "name": "金级生涯",
+    "desc": "以金级完成生涯模式所有关卡"
+  },
+  {
+    "id": "Franchise_FirstFranchise",
+    "name": "品牌事业动物园",
+    "desc": "开办你的第一个品牌事业动物园"
+  },
+  {
+    "id": "Franchise_ManyFranchise",
+    "name": "全球动物园",
+    "desc": "开办 25 个品牌事业动物园"
+  },
+  {
+    "id": "Game_TrackLength",
+    "name": "导游",
+    "desc": "建造 1 千米的轨道游览设施"
+  },
+  {
+    "id": "Game_BarrierLength",
+    "name": "围栏建造者",
+    "desc": "建造 10 千米的围栏"
+  },
+  {
+    "id": "Animal_Birth",
+    "name": "生命自有出路 ",
+    "desc": "在动物园中迎来第一个幼崽的诞生"
+  },
+  {
+    "id": "Animal_ManyBirth",
+    "name": "幼崽潮",
+    "desc": "迎来 73 个幼崽的诞生"
+  },
+  {
+    "id": "Animal_Albino",
+    "name": "幽灵",
+    "desc": "养一只白化的动物"
+  },
+  {
+    "id": "Animal_ReleaseAny",
+    "name": "告别",
+    "desc": "野放你的第一只动物"
+  },
+  {
+    "id": "Animal_AdoptAny",
+    "name": "欢迎加入这个家庭",
+    "desc": "认养你的第一只动物"
+  },
+  {
+    "id": "Game_StaffMaxLevel",
+    "name": "培训者",
+    "desc": "全面培训一位员工"
+  },
+  {
+    "id": "Game_ZoopediaComplete",
+    "name": "动物园学家",
+    "desc": "完成动物园百科"
+  },
+  {
+    "id": "Franchise_AllContinent",
+    "name": "动物园之星",
+    "desc": "在每个大陆开办一个动物园"
+  },
+  {
+    "id": "Franchise_AllBiome",
+    "name": "多样化",
+    "desc": "在每个生物群系开办一个动物园"
+  },
+  {
+    "id": "Franchise_Education",
+    "name": "书呆子",
+    "desc": "在一座品牌事业动物园教育评分达到 5 星"
+  },
+  {
+    "id": "Franchise_Loans",
+    "name": "贷款者",
+    "desc": "偿还 $50,000 的贷款"
+  },
+  {
+    "id": "Franchise_Community",
+    "name": "社区",
+    "desc": "参与社区挑战"
+  },
+  {
+    "id": "Game_ManyUniqueEnrichments",
+    "name": "丰富多彩",
+    "desc": "放置 25 种不同的丰富化项目"
+  },
+  {
+    "id": "Franchise_ThreeKeeperRoster",
+    "name": "这个家伙可得留住",
+    "desc": "在一座沙盒、品牌事业或挑战模式动物园的园内有至少 3 名饲养员，且每个人的工作区都不同"
+  },
+  {
+    "id": "Animal_CircleOfLife",
+    "name": "生命循环",
+    "desc": "在包含至少 10 个物种的动物园中迎来幼狮的降生"
+  },
+  {
+    "id": "Animal_LionBearTigerPresent",
+    "name": "天哪！",
+    "desc": "动物园在任何时候含有一头狮子、一只老虎和一头熊"
+  },
+  {
+    "id": "Animal_DiverseBabyElephants",
+    "name": "房间里的大象",
+    "desc": "有两种不同品种的大象在你的动物园中出生"
+  },
+  {
+    "id": "Animal_HighGenetic",
+    "name": "自然选择",
+    "desc": "动物园中有一只动物的所有类别基因组成都超过 90%"
+  },
+  {
+    "id": "Exhibit_AllItems",
+    "name": "重新装修",
+    "desc": "在展示区中启用所有丰富化项目"
+  },
+  {
+    "id": "Franchise_ResearchAnimalAny",
+    "name": "动物研究",
+    "desc": "在品牌事业模式中完成对一只动物的研究"
+  },
+  {
+    "id": "Animal_ManyHighWelfare",
+    "name": "哇，好多！",
+    "desc": "建造一个内含 30 只福利超过 75% 的动物的栖地"
+  },
+  {
+    "id": "Animal_ReleaseManyEndangered",
+    "name": "重建",
+    "desc": "将 20 只极危动物放回野外"
+  },
+  {
+    "id": "Animal_Hero",
+    "name": "明星登场",
+    "desc": "拥有达到 5 星级动物评分的动物"
+  },
+  {
+    "id": "Campaign_AdoptStoryElephant",
+    "name": "大象永远不会忘记",
+    "desc": "在关卡 7 中认养退休的印度象"
+  },
+  {
+    "id": "Campaign_AllBronze_Hard",
+    "name": "完成生涯（困难）",
+    "desc": "在困难难度中，以铜级完成生涯模式所有关卡"
+  },
+  {
+    "id": "Campaign_AllSilver_Hard",
+    "name": "银级生涯（困难）",
+    "desc": "在困难难度中，以银级完成生涯模式所有关卡"
+  },
+  {
+    "id": "Campaign_AllGold_Hard",
+    "name": "金级生涯（困难）",
+    "desc": "在困难难度中，以金级完成生涯模式所有关卡"
+  }
+]

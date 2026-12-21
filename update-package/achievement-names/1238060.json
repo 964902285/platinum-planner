@@ -1,0 +1,292 @@
+[
+  {
+    "id": "Achievement_GOSCC_1",
+    "name": "Stranger in a Strange Land",
+    "desc": "Complete the Prologue."
+  },
+  {
+    "id": "Achievement_GOSCC_2",
+    "name": "Space Odyssey",
+    "desc": "Survive your first spacewalk."
+  },
+  {
+    "id": "Achievement_GOSCC_3",
+    "name": "Critical Mass",
+    "desc": "Recover the shuttle."
+  },
+  {
+    "id": "Achievement_GOSCC_4",
+    "name": "Snow Crash",
+    "desc": "Reach Tau Volantis."
+  },
+  {
+    "id": "Achievement_GOSCC_5",
+    "name": "Intestinal Fortitude",
+    "desc": "Defeat the Hive Mind."
+  },
+  {
+    "id": "Achievement_GOSCC_6",
+    "name": "Hydra",
+    "desc": "Kill the Snowbeast."
+  },
+  {
+    "id": "Achievement_GOSCC_7",
+    "name": "Together as One",
+    "desc": "Reassemble Rosetta."
+  },
+  {
+    "id": "Achievement_GOSCC_8",
+    "name": "Infernal Machine",
+    "desc": "Reach the Alien Machine."
+  },
+  {
+    "id": "Achievement_GOSCC_9",
+    "name": "Shoot for the Moon",
+    "desc": "Defeat the Moon."
+  },
+  {
+    "id": "Achievement_GOSCC_10",
+    "name": "Under a Buck",
+    "desc": "Shoot the deer head trophy in the Admiral's Quarters."
+  },
+  {
+    "id": "Achievement_GOSCC_11",
+    "name": "Space Ace",
+    "desc": "Shoot at least 70 targets during the ride to Tau Volantis."
+  },
+  {
+    "id": "Achievement_GOSCC_12",
+    "name": "Hungry",
+    "desc": "Reach the pump room of the Waystation without alerting any Feeders."
+  },
+  {
+    "id": "Achievement_GOSCC_13",
+    "name": "Drill Sergeant",
+    "desc": "Complete the Drill Room without taking any damage."
+  },
+  {
+    "id": "Achievement_GOSCC_14",
+    "name": "Weedkiller",
+    "desc": "Kill 5 Cysts in the Biology Building with a single poison gas cloud."
+  },
+  {
+    "id": "Achievement_GOSCC_15",
+    "name": "Get On My Level",
+    "desc": "Complete the game on any difficulty setting."
+  },
+  {
+    "id": "Achievement_GOSCC_16",
+    "name": "The Explorer",
+    "desc": "Complete all optional missions."
+  },
+  {
+    "id": "Achievement_GOSCC_17",
+    "name": "Aren't You Thankful?",
+    "desc": "Complete the game on Hardcore Mode."
+  },
+  {
+    "id": "Achievement_GOSCC_18",
+    "name": "Epic Tier 4 Engineer",
+    "desc": "Complete the game in Classic Mode."
+  },
+  {
+    "id": "Achievement_GOSCC_19",
+    "name": "Survivalist",
+    "desc": "Complete the game in Pure Survival Mode."
+  },
+  {
+    "id": "Achievement_GOSCC_20",
+    "name": "Gun Collector",
+    "desc": "Collect all Weapon Parts."
+  },
+  {
+    "id": "Achievement_GOSCC_21",
+    "name": "Aliens",
+    "desc": "Collect all Alien Artifacts."
+  },
+  {
+    "id": "Achievement_GOSCC_22",
+    "name": "The Professor",
+    "desc": "Collect all Artifacts."
+  },
+  {
+    "id": "Achievement_GOSCC_23",
+    "name": "The Librarian",
+    "desc": "Collect all Logs."
+  },
+  {
+    "id": "Achievement_GOSCC_24",
+    "name": "The Armorer",
+    "desc": "Collect all Circuits."
+  },
+  {
+    "id": "Achievement_GOSCC_25",
+    "name": "There's Always Peng!",
+    "desc": "Find Peng."
+  },
+  {
+    "id": "Achievement_GOSCC_26",
+    "name": "My Buddy",
+    "desc": "Retrieve Resources from a Scavenger Bot at a Bench."
+  },
+  {
+    "id": "Achievement_GOSCC_27",
+    "name": "Metal Detector",
+    "desc": "Successfully deploy Scavenger Bots to 15 Resource Areas."
+  },
+  {
+    "id": "Achievement_GOSCC_28",
+    "name": "Strapped",
+    "desc": "Craft a Weapon."
+  },
+  {
+    "id": "Achievement_GOSCC_29",
+    "name": "Circuit's Edge",
+    "desc": "Add a Circuit to a Weapon."
+  },
+  {
+    "id": "Achievement_GOSCC_30",
+    "name": "EMT",
+    "desc": "Craft a Large Med Pack."
+  },
+  {
+    "id": "Achievement_GOSCC_31",
+    "name": "Full House",
+    "desc": "Craft a Weapon with 2 Tools, Tips, and Attachments with all Circuit slots filled."
+  },
+  {
+    "id": "Achievement_GOSCC_32",
+    "name": "RIG Master",
+    "desc": "Fully upgrade your RIG."
+  },
+  {
+    "id": "Achievement_GOSCC_33",
+    "name": "Master Plan",
+    "desc": "Create a Blueprint that needs at least 2000 resources worth of parts and Circuits to build."
+  },
+  {
+    "id": "Achievement_GOSCC_34",
+    "name": "From the Jaws",
+    "desc": "Save your Co-Op partner from an execution by killing the attacker."
+  },
+  {
+    "id": "Achievement_GOSCC_35",
+    "name": "Share and Share Alike",
+    "desc": "Use the RIG to give an item to your Co-Op partner."
+  },
+  {
+    "id": "Achievement_GOSCC_36",
+    "name": "Medic!",
+    "desc": "Revive your Co-Op partner 10 times."
+  },
+  {
+    "id": "Achievement_GOSCC_37",
+    "name": "Ghosts of the Past",
+    "desc": "Face all of Carver’s demons by completing all Co-Op only optional missions."
+  },
+  {
+    "id": "Achievement_GOSCC_38",
+    "name": "Architect",
+    "desc": "Share a Blueprint with your Co-Op partner."
+  },
+  {
+    "id": "Achievement_GOSCC_39",
+    "name": "Axes High",
+    "desc": "Kill 30 enemies using Fodder axes."
+  },
+  {
+    "id": "Achievement_GOSCC_40",
+    "name": "Payback",
+    "desc": "Kill a Soldier by TK'ing a grenade or rocket back at them."
+  },
+  {
+    "id": "Achievement_GOSCC_41",
+    "name": "Close Encounter",
+    "desc": "Kill 10 alien Necromorphs."
+  },
+  {
+    "id": "Achievement_GOSCC_42",
+    "name": "Go for the Limbs!",
+    "desc": "Dismember 500 limbs from living enemies."
+  },
+  {
+    "id": "Achievement_GOSCC_43",
+    "name": "And Then We Doubled It!",
+    "desc": "Dismember 1000 limbs from living enemies."
+  },
+  {
+    "id": "Achievement_GOSCC_44",
+    "name": "Slow Mo",
+    "desc": "Kill 50 enemies while they are in stasis."
+  },
+  {
+    "id": "Achievement_GOSCC_45",
+    "name": "Blast Corps",
+    "desc": "Kill 30 enemies with explosion damage."
+  },
+  {
+    "id": "Achievement_GOSCC_46",
+    "name": "Shootbang",
+    "desc": "Kill 30 Soldiers with head shots."
+  },
+  {
+    "id": "Achievement_GOSCC_47",
+    "name": "Empty Chamber",
+    "desc": "Kill 30 enemies using melee strikes or a melee Weapon Part."
+  },
+  {
+    "id": "Achievement_GOSCC_48",
+    "name": "Dropping Acid",
+    "desc": "Dissolve 50 enemies with acid."
+  },
+  {
+    "id": "Achievement_GOSCC_49",
+    "name": "Electric Lawnmower",
+    "desc": "Kill 30 enemies using an electrified Ripper blade."
+  },
+  {
+    "id": "Achievement_GOSCC_50",
+    "name": "Overpowered Healing",
+    "desc": "Use quick heal to heal yourself 20 times."
+  },
+  {
+    "id": "Achievement_GOSCC_51",
+    "name": "Bad Moon Rising",
+    "desc": "Complete Dead Space™ 3 Awakened."
+  },
+  {
+    "id": "Achievement_GOSCC_52",
+    "name": "Heretic",
+    "desc": "Kill the Unitologist Cult Leader."
+  },
+  {
+    "id": "Achievement_GOSCC_53",
+    "name": "True Believer",
+    "desc": "Allow the Unitologist Cult Leader to survive."
+  },
+  {
+    "id": "Achievement_GOSCC_54",
+    "name": "Get to the Chopper!",
+    "desc": "Escape from Tau Volantis to the Terra Nova."
+  },
+  {
+    "id": "Achievement_GOSCC_55",
+    "name": "Pure Lunacy",
+    "desc": "Complete Dead Space™ 3 Awakened in Pure Survival Mode."
+  },
+  {
+    "id": "Achievement_GOSCC_56",
+    "name": "Just the Tip",
+    "desc": "Craft a weapon using a MK-II Weapon Tip."
+  },
+  {
+    "id": "Achievement_GOSCC_57",
+    "name": "Heaven Can Wait",
+    "desc": "Stasis your Co-Op partner when he is downed to slow his bleed out timer."
+  },
+  {
+    "id": "Achievement_GOSCC_58",
+    "name": "Supercharger",
+    "desc": "Finish charging the reactor in under 90 seconds."
+  }
+]

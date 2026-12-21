@@ -1,0 +1,227 @@
+[
+  {
+    "id": "STEAM_ACHIEVEMENT_1",
+    "name": "其他人？",
+    "desc": "第一次扮演艾登的角色。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_2",
+    "name": "顺从",
+    "desc": "自愿停止了实验。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_3",
+    "name": "队友情深",
+    "desc": "使用朱迪和艾登进行了 3 次恶作剧。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_4",
+    "name": "灵体学徒",
+    "desc": "用艾登降服了灵体。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_5",
+    "name": "对不起",
+    "desc": "原谅了朱迪的父亲。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_6",
+    "name": "不是我的父亲",
+    "desc": "使用艾登掐住了菲利普的脖子。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_7",
+    "name": "复仇",
+    "desc": "使用艾登给 3 名或者更多的青少年教训，或者点燃了房子。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_8",
+    "name": "冷血",
+    "desc": "没有用艾登吓唬青少年或者给他们教训。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_9",
+    "name": "永远在一起",
+    "desc": "保护朱迪免受攻击。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_10",
+    "name": "通道关闭",
+    "desc": "成功地关闭了聚魂器通道。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_11",
+    "name": "通灵大师",
+    "desc": "与聚魂器混合体中的所有死尸通灵。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_12",
+    "name": "完美战士",
+    "desc": "成功地完成了大部分的体能训练。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_13",
+    "name": "战斗学徒",
+    "desc": "在每次战斗中在被击中少于 5 次的情况下获胜。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_14",
+    "name": "潜匿学徒",
+    "desc": "完成所有的潜匿训练而不被发现。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_15",
+    "name": "干净利落",
+    "desc": "仅使用艾登关闭了监视器并完成了任务。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_16",
+    "name": "占有欲强的间谍",
+    "desc": "仅使用谢赫完成了任务。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_17",
+    "name": "完美爱人",
+    "desc": "做了饭，打扫了房间，洗了澡，穿了优雅的衣服，并放了一些音乐。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_18",
+    "name": "休闲派女孩",
+    "desc": "点了份披萨，看了会儿电视，并穿了休闲的衣服。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_19",
+    "name": "爱上雷恩",
+    "desc": "与雷恩上了床。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_20",
+    "name": "潜匿大师",
+    "desc": "成功抵达教堂而不被发现。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_21",
+    "name": "来抓我呀",
+    "desc": "在没有被逮捕的情况下逃离了火车。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_22",
+    "name": "大杀四方的艾登",
+    "desc": "摧毁了加油站、教堂、枪支商店和直升机。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_23",
+    "name": "逃脱术大师",
+    "desc": "被逮捕了三次，并且每次都成功逃脱。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_24",
+    "name": "吃饭的钱",
+    "desc": "赚了足够的钱，可以在晚餐时吃一些巧克力。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_25",
+    "name": "聪明的小偷",
+    "desc": "关闭了超市的摄像头。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_26",
+    "name": "奇迹",
+    "desc": "照顾了星期二的孩子，治疗了吉米，并为斯坦做了通灵。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_27",
+    "name": "巫术女孩",
+    "desc": "成功地完成了整个仪式。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_28",
+    "name": "不只是沙子",
+    "desc": "从沙尘暴中逃离，且被击中少于 3 次。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_29",
+    "name": "以眼还眼",
+    "desc": "审讯过程中没有说话。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_30",
+    "name": "894732 号探员",
+    "desc": "在审讯中说了实话。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_31",
+    "name": "轻而易举",
+    "desc": "使用将军的角色前往了污染防护盾。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_32",
+    "name": "选择来生",
+    "desc": "进入了异世界。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_33",
+    "name": "选择活着",
+    "desc": "留在了现实世界中。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_34",
+    "name": "说服道金斯",
+    "desc": "帮助道金斯看清了真相。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_35",
+    "name": "黑太阳坠落",
+    "desc": "关闭了黑太阳。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_36",
+    "name": "两个灵魂",
+    "desc": "在双人模式下启动了一个场景。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_37",
+    "name": "结局",
+    "desc": "发现了一个可能的现实……"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_38",
+    "name": "无法控制",
+    "desc": "作为艾登时，抓住一切机会变得邪恶。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_39",
+    "name": "从不孤单",
+    "desc": "开始了至少一段恋情。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_40",
+    "name": "灵体大师",
+    "desc": "在每一场与邪恶灵体的战斗中都取得了胜利。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_41",
+    "name": "更好的世界",
+    "desc": "让每一个可能的角色死去，然后选择和他们一起前往异世界。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_42",
+    "name": "探险家",
+    "desc": "发现了所有的附加内容。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_43",
+    "name": "相伴到最后",
+    "desc": "在双人模式下完成游戏。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_44",
+    "name": "所有结局...",
+    "desc": "看到了所有的结局。"
+  },
+  {
+    "id": "STEAM_ACHIEVEMENT_45",
+    "name": "拯救所有",
+    "desc": "救了所有可以救的角色."
+  }
+]

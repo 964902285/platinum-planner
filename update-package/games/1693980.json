@@ -1,0 +1,435 @@
+{
+  "appid": "1693980",
+  "name": "死亡空间",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "25-35（按 PowerPyx：1 遍全收集 + NG+ + 不可能模式；只打 2 遍需首周目直接不可能，推荐 3 遍更稳）",
+    "difficulty": 6,
+    "hasNewGamePlus": true,
+    "freeExplorationAfterEnding": false,
+    "source": "https://www.powerpyx.com/dead-space-remake-trophy-guide-roadmap/",
+    "updatedAt": "2026-12-17",
+    "summary": "这是 2023 年重制版（47 成就，Steam 口径）。最少 2 周目、推荐 3 周目，才能真正会永久错过的只有 2 个：第 9 章『此面向敌』（USM Valor 射击长廊，本章一去不返）与『重聚』（只能在 NG+ 用 12 块神印碎片触发的替代结局）。其余收集品与升级在第 11 章末尾『不归点』之前都能回头补，且收集与升级会继承到 NG+，所以过关前留一个手动存档、并按攻略一次收齐是关键。三条支线（最终重生／重新融为一体／完全许可）跨章节，必须在不归点前做完。推荐路线：首周目任意难度全收集＋三条支线＋六把武器各 30 杀；二周目 NG+ 只用等离子切割机通关（近战与 Kinesis 允许，其它武器放仓库），顺路收齐 12 块神印碎片放到舰长办公室触发替代结局，并把全武器装备升满（约需 189 个节点，一周目不够）；三周目开普通新游戏打『不可能』难度（NG+ 不能直接开），该模式无自动存档、只有一个存档槽、死亡会让存档退回普通难度，快死就暂停退出或先备份存档，拿『不可触碰』与『树立典范』。首周目别直接打不可能，会很痛苦。"
+  },
+  "checkpoints": [
+    {
+      "id": "point-of-no-return",
+      "severity": "caution",
+      "name": "第 11 章末 · 不归点前 backups 存档检查",
+      "warning": "第 11 章末尾越过『不归点』后，USG 石村号各区域无法再返回。三条支线、所有遗漏收集品、神印碎片放置、杂项成就都必须在越过前完成，否则本周目无法回头。",
+      "beforeAchievements": [
+        "ach13",
+        "ach14",
+        "ach41",
+        "ach30",
+        "ach40"
+      ],
+      "action": "到第 11 章末尾系统给出警告时停下，先在存档站手动备份存档，再逐项核对：三条支线已完成、日志/原理图/物品补齐、神印碎片已放置、失重篮球与 Peng 宝藏已拿。漏了就回到飞船各处补，补完再越过不归点。"
+    },
+    {
+      "id": "chapter-nine-missable",
+      "severity": "caution",
+      "name": "第 9 章 · 一去不返，射击长廊与本章收集当场做",
+      "warning": "第 9 章『Dead on Arrival』全程一次性、无法返回。『此面向敌』（USM Valor 上的射击长廊）只能在这里做，本章的原理图/收集品也错过即本周目无。奖杯只需 13 个原理图中的 12 个，但其中一个在第 9 章。",
+      "beforeAchievements": [
+        "ach38",
+        "ach30",
+        "ach09"
+      ],
+      "action": "进第 9 章前（第 8 章末）先手动备份存档。第 9 章在去回收奇点核心途中、右侧房间启动射击长廊面板，约 30 秒后触发隔离并刷出尸变体，清光即跳杯；同时把本章收集品和原理图拿齐。漏了就读档回第 8 章重做。"
+    },
+    {
+      "id": "marker-ending",
+      "severity": "caution",
+      "name": "NG+ · 12 块神印碎片与替代结局",
+      "warning": "『重聚』（替代结局）只能在 NG+ 达成：需集齐 12 块神印碎片（每章 1 块，第 5、10 章各 2 块，第 9、12 章没有），并在第 11 章不归点前于舰长办公室桌上放好。首次拾取碎片还会跳『标记』。碎片只在 NG+ 出现。",
+      "beforeAchievements": [
+        "ach46",
+        "ach47",
+        "ach17"
+      ],
+      "action": "进 NG+ 后按章节收集 12 块碎片（漏一块就回头找），在 Crew Deck 的 Executive Chambers 船长办公室把碎片放上基座，再推进到通关。若越过不归点才发现没放/没收齐，重开一次 NG+ 即可，不会永久失去。"
+    },
+    {
+      "id": "impossible-mode",
+      "severity": "info",
+      "name": "不可能模式 · 单存档槽与死亡回退机制",
+      "warning": "『不可触碰』要求在普通新游戏（非 NG+）以不可能难度通关。该模式关闭自动存档、只有一个存档槽可在存档站覆盖；一旦死亡，存档立刻退回普通难度，等于进度报废。这是全成就最耗时高压的一环。",
+      "beforeAchievements": [
+        "ach16",
+        "ach15"
+      ],
+      "action": "把其它成就基本清完、流程熟悉后再挑战。勤在存档站覆盖唯一存档；状态不好或快死就暂停退出重读，若平台支持云存档先上传并关闭自动同步。推荐只带等离子切割机/脉冲步枪/线形枪/聚力枪，善用 Kinesis 与爆炸罐；通关不可能也会一并解锁中等难度的『树立典范』。"
+    },
+    {
+      "id": "plasma-cutter-only",
+      "severity": "info",
+      "name": "单枪匹马 · 全程只用等离子切割机",
+      "warning": "『单枪匹马』要求整周目只用等离子切割机开火。近战/踩踏、Kinesis 抓取投掷、投掷爆炸罐都允许；其它武器可以持有和升级但只要不开火就不算破坏。",
+      "beforeAchievements": [
+        "ach26",
+        "ach18",
+        "ach19"
+      ],
+      "action": "推荐放在 NG+（收集与升级继承、难度可开最低）。把其它武器立刻存入仓库避免误射，可留聚力枪收高价弹药卖钱。开火一律用等离子切割机，副武器击杀类成就在另一周目做。"
+    },
+    {
+      "id": "maxed-out",
+      "severity": "info",
+      "name": "满级全装备 · 约需 189 节点，必须靠 NG+",
+      "warning": "『达到极限』要把全部武器与装备完全升满，共约需 189 个节点，而一周目最多约 90 个，必须靠 NG+ 重收＋商店购买补齐。『接单制造』（21 个武器升级）还需安全等级 3 与主控覆盖。",
+      "beforeAchievements": [
+        "ach37",
+        "ach19",
+        "ach30"
+      ],
+      "action": "首周目尽量多捡节点；NG+ 继承收集后重扫一遍并去商店买齐材料，优先把等离子切割机与装甲升满。同周目完成三条支线拿主控覆盖，解锁上锁房间的升级。"
+    },
+    {
+      "id": "playthrough-plan",
+      "severity": "info",
+      "name": "开坑规划 · 2 周目可行但推荐 3 周目",
+      "warning": "白金最少 2 周目（首周目直接打不可能＋二周目 NG+ 只用切割机并触发替代结局），但首周目就打不可能极其痛苦；PowerPyx 推荐 3 周目更稳。武器击杀 30 敌、日志 150 个等都需要专门规划周目。",
+      "beforeAchievements": [
+        "ach16",
+        "ach17",
+        "ach26",
+        "ach29"
+      ],
+      "action": "推荐：①首周目任意难度全收集＋支线＋各武器 30 杀；②NG+ 单切割机通关＋12 碎片替代结局＋满级；③普通新游戏不可能难度。若只打 2 遍，把不可能提到首周目、NG+ 做其余，但容错很低。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑准备",
+      "goal": "确认走 2-3 周目路线，备好收集/原理图/支线攻略。明确第 9 章与不归点两个一次性窗口，准备在第 8 章末和第 11 章末备份存档。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 首周目全收集（任意难度）",
+      "goal": "按收集指南走完 12 章主线，当场完成第 9 章射击长廊；三条支线（最终重生/重新融为一体/完全许可）跨章推进；六把武器各 30 杀、日志 150、原理图 12、Boss 与杂项成就，全部在不归点前做完。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · NG+ 单切割机与替代结局",
+      "goal": "只用等离子切割机通关（近战与 Kinesis 允许），收集 12 块神印碎片并在不归点前放到船长办公室触发『重聚』；补齐满级全装备（约 189 节点），完成 NG+ 成就。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 不可能难度通关",
+      "goal": "开普通新游戏以不可能难度通关，拿『不可触碰』与『树立典范』。勤存唯一存档槽、快死暂停退出或先备份；用推荐的四把武器与 Kinesis 战术。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ach01",
+      "phase": 2,
+      "category": "story",
+      "note": "以任意难度完成第 1 章，剧情自动跳杯。"
+    },
+    {
+      "id": "ach02",
+      "phase": 2,
+      "category": "story",
+      "note": "以任意难度完成第 2 章，剧情自动跳杯。"
+    },
+    {
+      "id": "ach03",
+      "phase": 2,
+      "category": "story",
+      "note": "以任意难度完成第 3 章，剧情自动跳杯。"
+    },
+    {
+      "id": "ach04",
+      "phase": 2,
+      "category": "story",
+      "note": "以任意难度完成第 4 章，剧情自动跳杯。"
+    },
+    {
+      "id": "ach05",
+      "phase": 2,
+      "category": "story",
+      "note": "以任意难度完成第 5 章，剧情自动跳杯。"
+    },
+    {
+      "id": "ach06",
+      "phase": 2,
+      "category": "story",
+      "note": "以任意难度完成第 6 章，剧情自动跳杯。"
+    },
+    {
+      "id": "ach07",
+      "phase": 2,
+      "category": "story",
+      "note": "以任意难度完成第 7 章，剧情自动跳杯。"
+    },
+    {
+      "id": "ach08",
+      "phase": 2,
+      "category": "story",
+      "note": "以任意难度完成第 8 章，剧情自动跳杯。"
+    },
+    {
+      "id": "ach09",
+      "phase": 2,
+      "category": "story",
+      "note": "以任意难度完成第 9 章，剧情自动跳杯。⚠ 本章一次性、无法返回，收集与射击长廊要当场做完。",
+      "warning": true,
+      "checkpoint": "chapter-nine-missable"
+    },
+    {
+      "id": "ach10",
+      "phase": 2,
+      "category": "story",
+      "note": "以任意难度完成第 10 章，剧情自动跳杯。"
+    },
+    {
+      "id": "ach11",
+      "phase": 2,
+      "category": "story",
+      "note": "以任意难度完成第 11 章，剧情自动跳杯。章末有不归点，越过前先备份存档并查漏。"
+    },
+    {
+      "id": "ach12",
+      "phase": 2,
+      "category": "story",
+      "note": "以任意难度完成第 12 章（通关），剧情自动跳杯。"
+    },
+    {
+      "id": "ach13",
+      "phase": 2,
+      "category": "normal",
+      "note": "查明狩猎者的起源：完成跨章支线『Premeditated Malpractice』（第 6 章开始收集组织样本，第 7 章完成），需看完整段录音。",
+      "warning": true,
+      "checkpoint": "point-of-no-return"
+    },
+    {
+      "id": "ach14",
+      "phase": 2,
+      "category": "normal",
+      "note": "追踪妮可的调查：完成跨章支线『Scientific Methods』（第 2 章开始，第 10 章完成），沿妮可全息影像的线索逐段看完。",
+      "warning": true,
+      "checkpoint": "point-of-no-return"
+    },
+    {
+      "id": "ach15",
+      "phase": 4,
+      "category": "normal",
+      "note": "以中等或更高难度完成游戏。打通不可能难度时会自动一并解锁，无需单独再打一遍中等。"
+    },
+    {
+      "id": "ach16",
+      "phase": 4,
+      "category": "normal",
+      "note": "在不可能模式下完成游戏（须普通新游戏，NG+ 默认不能开）。金色成就，最耗时高压的一项；勤存唯一存档槽，快死暂停退出或备份存档。",
+      "warning": true,
+      "checkpoint": "impossible-mode"
+    },
+    {
+      "id": "ach17",
+      "phase": 3,
+      "category": "story",
+      "note": "在任意难度完成一次新游戏+（NG+）。通关本体后解锁 NG+，收集与升级全部继承。",
+      "warning": true,
+      "checkpoint": "marker-ending"
+    },
+    {
+      "id": "ach18",
+      "phase": 2,
+      "category": "normal",
+      "note": "拥有游戏中的所有武器：共 9 件（等离子切割机、脉冲步枪、电锯枪、火焰喷射器、接触光束、线形枪、聚力枪及两个模块），随主线到第 6 章全部可获得。"
+    },
+    {
+      "id": "ach19",
+      "phase": 2,
+      "category": "normal",
+      "note": "安装所有武器升级：共 21 个（每把武器 3 个），需安全等级 3 与主控覆盖开启上锁房间，按收集指南逐一安装。"
+    },
+    {
+      "id": "ach20",
+      "phase": 2,
+      "category": "grind",
+      "note": "使用脉冲步枪消灭 30 名敌人。在第 2 章拿到脉冲步枪后刷，留到不做单切割机的那一周目完成。"
+    },
+    {
+      "id": "ach21",
+      "phase": 2,
+      "category": "grind",
+      "note": "使用火焰喷射器消灭 30 名敌人。第 3 章可获得，在敌人密集处刷。"
+    },
+    {
+      "id": "ach22",
+      "phase": 2,
+      "category": "grind",
+      "note": "使用电锯枪（Ripper）消灭 30 名敌人。第 3 章可获得。"
+    },
+    {
+      "id": "ach23",
+      "phase": 2,
+      "category": "grind",
+      "note": "使用聚力枪（Force Gun）消灭 30 名敌人。第 6 章可获得，群怪处很好刷。"
+    },
+    {
+      "id": "ach24",
+      "phase": 2,
+      "category": "grind",
+      "note": "使用线形枪（Line Gun）消灭 30 名敌人。第 5 章可获得。"
+    },
+    {
+      "id": "ach25",
+      "phase": 2,
+      "category": "grind",
+      "note": "使用接触光束（Contact Beam）消灭 30 名敌人。第 4 章可获得。"
+    },
+    {
+      "id": "ach26",
+      "phase": 3,
+      "category": "normal",
+      "note": "仅使用等离子切割机完成游戏：整周目只用切割机开火，近战/踩踏、Kinesis 投掷、爆炸罐都允许，其它武器放仓库避免误射。推荐在 NG+ 做。",
+      "warning": true,
+      "checkpoint": "plasma-cutter-only"
+    },
+    {
+      "id": "ach27",
+      "phase": 2,
+      "category": "normal",
+      "note": "在仓库（Storage）中放置 25 件物品：在商店把 25 件物品存入仓库即可，随流程累积。"
+    },
+    {
+      "id": "ach28",
+      "phase": 2,
+      "category": "collectible",
+      "note": "收集 75 个日志（Logs）：主线自动给 100+ 个，正常推进即可达成。"
+    },
+    {
+      "id": "ach29",
+      "phase": 2,
+      "category": "collectible",
+      "note": "收集 150 个日志：全游戏共 188 个，主线约 100 个，需额外手动补约 50 个散落日志。少量动作触发型日志会错过，但不影响（只要 150）。"
+    },
+    {
+      "id": "ach30",
+      "phase": 2,
+      "category": "collectible",
+      "note": "收集所有原理图（Schematics）：共 13 个、奖杯只需 12 个，其中一个在第 9 章且随该章一去不返，务必当场拿；漏了可在 NG+ 补。",
+      "warning": true,
+      "checkpoint": "chapter-nine-missable"
+    },
+    {
+      "id": "ach31",
+      "phase": 2,
+      "category": "grind",
+      "note": "肢解 50 条四肢：优先射击敌人肢体而非躯干，累计 50 条；与『外科医生』同步累积。"
+    },
+    {
+      "id": "ach32",
+      "phase": 2,
+      "category": "grind",
+      "note": "肢解 500 条四肢：战斗核心机制，全程刻意打肢体，一周目接近达成，不够就在 NG+ 继续。"
+    },
+    {
+      "id": "ach33",
+      "phase": 2,
+      "category": "normal",
+      "note": "使用动态能力（Kinesis）扯下悬垂的肢体：先射断/削弱肢体使其悬垂，再用 Kinesis 扯下；对已死亡尸变体的肢体也可用。"
+    },
+    {
+      "id": "ach34",
+      "phase": 2,
+      "category": "normal",
+      "note": "将敌人钉住（Raise The Stakes）：用 Kinesis 抓起浅蓝色尖头金属杆投掷敌人，钉在墙上秒杀即跳杯。"
+    },
+    {
+      "id": "ach35",
+      "phase": 2,
+      "category": "grind",
+      "note": "对 50 名敌人使用静态能力（Stasis）：在静止装置附近反复对尸变体使用即可累计。"
+    },
+    {
+      "id": "ach36",
+      "phase": 2,
+      "category": "normal",
+      "note": "通过踩踏攻击消灭 10 名敌人：对怀孕体生成的小怪、守卫荚舱等能被单次踩杀的敌人执行踩踏（R2）。"
+    },
+    {
+      "id": "ach37",
+      "phase": 3,
+      "category": "grind",
+      "note": "完全升级所有武器和装备（Maxed Out）：需约 189 个节点，一周目不够，靠 NG+ 继承收集＋商店购买补齐，优先升满切割机与装甲。",
+      "warning": true,
+      "checkpoint": "maxed-out"
+    },
+    {
+      "id": "ach38",
+      "phase": 2,
+      "category": "missable",
+      "note": "完成射击长廊小游戏（Front Toward Enemy）：第 9 章 USM Valor 上右侧房间启动面板，约 30 秒后刷出尸变体，清光跳杯。本章一去不返，漏了读档回第 8 章重做。",
+      "warning": true,
+      "checkpoint": "chapter-nine-missable"
+    },
+    {
+      "id": "ach39",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成失重篮球（Zero-G Basketball）第 6 关：第 10 章 Crew Deck 餐厅旁，用 Kinesis 投篮达 220 分；先清掉刷出的敌人。第一次尝试会刷怪。"
+    },
+    {
+      "id": "ach40",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到小鹏宝藏（There's Always Peng!）：第 11 章 Alternate Solutions 的 Cargo Bay，下电梯后转身用 Kinesis 移开挡住储物柜的箱子，打开即拿（可卖 30000 信用点）。",
+      "warning": true,
+      "checkpoint": "point-of-no-return"
+    },
+    {
+      "id": "ach41",
+      "phase": 2,
+      "category": "normal",
+      "note": "创建主安全超控（Full Clearance）：完成支线『You Are Not Authorized』，第 4 章开始收集 7 个 Rigs，第 10 章前回 Captain's Nest 使用即可；能打开上锁房间与箱子。",
+      "warning": true,
+      "checkpoint": "point-of-no-return"
+    },
+    {
+      "id": "ach42",
+      "phase": 2,
+      "category": "story",
+      "note": "杀死狂暴者（Brute）：剧情相关不会错过，第 4 章起会遇到，冲锋时用 Stasis 后绕后打关节快速击杀。"
+    },
+    {
+      "id": "ach43",
+      "phase": 2,
+      "category": "story",
+      "note": "杀死利维坦（Leviathan）：第 5 章末尾 Boss，射击触手弱点并利用爆炸物攻击嘴部。"
+    },
+    {
+      "id": "ach44",
+      "phase": 2,
+      "category": "story",
+      "note": "消灭利维坦残余（Leviathan Remnant）：第 8 章末尾，操作左/中/右三台 ADS 炮射击弱点。"
+    },
+    {
+      "id": "ach45",
+      "phase": 2,
+      "category": "story",
+      "note": "杀死群巢之主（Hive Mind）：第 12 章末尾 Boss，先打嘴周围 5 个弱点、再打胸部 5 个，最后打嘴部最终弱点。"
+    },
+    {
+      "id": "ach46",
+      "phase": 3,
+      "category": "collectible",
+      "note": "首次拾起神印碎片（Marker Fragment）：碎片只在 NG+ 出现，按章节收集共 12 块时自然跳杯。",
+      "warning": true,
+      "checkpoint": "marker-ending"
+    },
+    {
+      "id": "ach47",
+      "phase": 3,
+      "category": "missable",
+      "note": "见证另一种结局（Reunion）：只能在 NG+ 达成——集齐 12 块神印碎片，在第 11 章不归点前放到舰长办公室桌上，再通关。漏放要重开 NG+，但不会永久失去。",
+      "warning": true,
+      "checkpoint": "marker-ending"
+    }
+  ]
+}

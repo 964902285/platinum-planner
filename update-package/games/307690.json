@@ -1,0 +1,163 @@
+{
+  "appid": "307690",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "50-70（本体主线约 20h + 清图收集 25-40h，两个剧情 DLC 各 4-6h）",
+    "difficulty": 4,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=545360738",
+    "updatedAt": "2026-12-17",
+    "summary": "59 个成就（与本地成就名文件、Steam 成就页三方对齐），结构为本体 50 + 两个剧情 DLC 9（北角噩梦 5 + 蛇年 4）。决定版（Definitive Edition）已内置全部 DLC，不用另外购买，DLC 从主菜单独立进入、独立存档。全作零战斗难度门槛、无在线依赖、无永久错过项——主线结局（是否杀对方）不影响任何成就，通关后同一存档可继续自由清图。真正的门槛只有两个：一是「威望 10 级 + 买 15% 三合会经验套装」，不买会导致三合会等级卡在 9 级、Ultimate Fighter 无法解锁，这是唯一需要在早期规划的隐性坑；二是 30 金 + 30 银的统计数据成就和 100% 总督察，属于纯清图肝活。开放世界事件（肇事逃逸、后车厢垃圾、卖场巡逻）随机刷新且不在地图显示，看到一处就立刻跑其他点位触发。严重度如实标为 0 致命 / 1 可重打 / 4 提示，没有为凑数硬造致命项。"
+  },
+  "checkpoints": [
+    {
+      "id": "face-level-gear",
+      "severity": "caution",
+      "name": "可重打 · 威望 10 级务必买 15% 三合会经验套装",
+      "warning": "这是全作唯一需要在中途规划的坑。三合会经验套装有 5% / 10% / 15% 三档，只有在威望（Face）达到 10 级后，服装店才卖 15% 那套。攻略反复提醒：若穿着 5% 或 10% 套把本体任务全部做完，三合会等级会卡在 9 级，差一级拿不到 Ultimate Fighter（解锁 10 个三合会升级），只能二周目补。所以升威望时优先做赛车与社交任务，一到 10 级立刻去坚尼地城服装店买齐 15% 三件套再继续推主线。警察等级同理，穿上 CSI 制服做女警探任务轻松满 10 级。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_07",
+        "ACHIEVEMENT_29",
+        "ACHIEVEMENT_30"
+      ],
+      "action": "主线推到能赛车就先赛车升威望，威望 10 级后马上买 15% 三合会经验三件套（约需数百万），再继续做任务；警察升级靠 CSI 制服刷女警探任务。"
+    },
+    {
+      "id": "open-world-events",
+      "severity": "info",
+      "name": "提示 · 开放世界事件随机刷新，看到就跑图",
+      "warning": "28 个开放世界事件里的「肇事逃逸」「后车厢的垃圾」「卖场巡逻」不在地图上常驻显示，只有一个感叹号或走近才刷出，而且三处共用一个随机池。攻略经验：在「拜会新头目」任务后才开始刷，一旦在某处看到其中一个事件，立刻跑去另外两处点位，通常也会同时刷出来。卖场巡逻只在早上出现。漏掉不影响白金——它们会计入完成度百分比，通关后回到游戏照样能刷。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_25",
+        "ACHIEVEMENT_26",
+        "ACHIEVEMENT_50"
+      ],
+      "action": "对照互动地图（wand.com 的 Sleeping Dogs 地图）按英文名搜 Side Mission，看到一处事件立刻连跑其他点位；卖场巡逻选游戏内早上去做。"
+    },
+    {
+      "id": "cockfight-bet",
+      "severity": "info",
+      "name": "提示 · 斗鸡两成就靠下注读档",
+      "warning": "「观光客」只要赢一场斗鸡；「鸡会来了」要求单场斗鸡本金赢到 5 万。坚尼地城斗鸡场下最大注，赢了跳杯，输了就读档重来，反复几次即可，不涉及永久错过。建议下注前先手动存档。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_19",
+        "ACHIEVEMENT_20"
+      ],
+      "action": "到坚尼地城斗鸡场先存档，押最高注，没赢就读档重试；两场成就分别完成。"
+    },
+    {
+      "id": "stats-and-100pct",
+      "severity": "info",
+      "name": "提示 · 30 金 30 银 + 100% 总督察是纯肝活",
+      "warning": "本体统计（Social Hub）金牌超过 30 个，挑简单的凑 30 金 + 30 银即可：使用断肢 50 次、缴械 50 次、飞刀杀 10 人、十二宫场景击杀 50 人、全收集十二宫岛雕像、累计安全驾驶 30 分钟、A 级车全速行驶 30 分钟等。100% 总督察要求做完所有任务 / 案件 / 人情 / 事件 / 工作 / 赛事：30 主线 + 4 案件 + 36 人情 + 28 事件 + 50 工作 + 21 赛事。约会的偷车任务、Roland 的讨债工作、Tran 的车辆交付都要主动打电话触发——每做完一个主线就按 ↑ 查一次有没有电话。这些都是累计或可回头补的，无错过风险。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_40",
+        "ACHIEVEMENT_41",
+        "ACHIEVEMENT_42",
+        "ACHIEVEMENT_43",
+        "ACHIEVEMENT_44",
+        "ACHIEVEMENT_45",
+        "ACHIEVEMENT_46",
+        "ACHIEVEMENT_47",
+        "ACHIEVEMENT_48",
+        "ACHIEVEMENT_49",
+        "ACHIEVEMENT_50"
+      ],
+      "action": "边玩边在统计奖励页查漏；所有电话触发类的支线（女友、Tran、Roland）做完主线就查电话，最后对着完成度百分比补齐剩余任务。"
+    },
+    {
+      "id": "dlc-separate",
+      "severity": "info",
+      "name": "提示 · 两个剧情 DLC 从主菜单独立进入",
+      "warning": "决定版内置「北角噩梦」（5 项）与「蛇年」（4 项）两个剧情 DLC，从主菜单单独进入、独立存档（HK GameSlotG 1 为北角噩梦、HK GameSlotN 1 为蛇年），不影响本体进度。两者流程必得的成就自动解锁，额外要做的是：北角噩梦找齐 10 个阴司纸神龛、在主线外刷满 5 金（决战刷僵尸最快）；蛇年找齐所有证据收集品、完成全部支线。均为可回头补的内容，无错过点。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_51",
+        "ACHIEVEMENT_54",
+        "ACHIEVEMENT_55",
+        "ACHIEVEMENT_58",
+        "ACHIEVEMENT_59"
+      ],
+      "action": "本体白金前后随时从主菜单进 DLC：北角噩梦先跑支线与神龛、决战时刷满 5 金；蛇年做完支线再扫证据收集品。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 主线剧情与同步解锁",
+      "goal": "推进主线至结局，顺手完成主线流程成就、威望等级、基础武器/环境击杀；尽早把威望升到 10 级并买 15% 三合会经验套装。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 清图收集与统计补完",
+      "goal": "通关后同一存档扫全图：所有案件/人情/事件/工作/赛事、锁箱/神龛/摄像头、服装与载具购买、30 金 30 银统计、100% 总督察。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 剧情 DLC（北角噩梦 + 蛇年）",
+      "goal": "从主菜单进入两个内置剧情 DLC，完成流程成就、支线全清与各自的收集品。"
+    }
+  ],
+  "achievements": [
+    { "id": "ACHIEVEMENT_01", "name": "In With the Gang", "note": "主线第一个任务「Night Market Chase」完成后自动解锁，剧情必得。", "phase": 1, "category": "story" },
+    { "id": "ACHIEVEMENT_02", "name": "That'll Show 'em", "note": "完成主线任务「Payback」后自动解锁，剧情必得。", "phase": 1, "category": "story" },
+    { "id": "ACHIEVEMENT_03", "name": "A Big Betrayal", "note": "完成主线任务「Dockyard Heist」后自动解锁，剧情必得。", "phase": 1, "category": "story" },
+    { "id": "ACHIEVEMENT_04", "name": "Big Smiles All Around", "note": "完成主线最终任务「Big Smile Lee」自动解锁。结局选择（是否杀对方）不影响此成就，也不影响其他任何成就。", "phase": 1, "category": "story" },
+    { "id": "ACHIEVEMENT_05", "name": "Minor Face", "note": "威望（Face）等级达到 2 级自动解锁，做任务与赛车自然涨。", "phase": 1, "category": "normal" },
+    { "id": "ACHIEVEMENT_06", "name": "Gaining Face", "note": "威望等级达到 5 级自动解锁。", "phase": 1, "category": "normal" },
+    { "id": "ACHIEVEMENT_07", "name": "Great Face", "note": "威望等级达到 10 级自动解锁。关键节点：到 10 级立刻去坚尼地城服装店买 15% 三合会经验套装，否则 Ultimate Fighter 会卡 9 级，详见「威望等级套装」决策点。", "phase": 1, "category": "normal", "checkpoint": "face-level-gear" },
+    { "id": "ACHIEVEMENT_08", "name": "Fashion Statement", "note": "在衣柜或服装店把身上每一部位（衣、裤、鞋、帽、饰品）各换一遍即可，随时可做。", "phase": 2, "category": "normal" },
+    { "id": "ACHIEVEMENT_09", "name": "Stuntman", "note": "行驶中从当前车跳到另一辆车（动作劫车），主线会教学，成功后自动解锁。", "phase": 1, "category": "normal" },
+    { "id": "ACHIEVEMENT_10", "name": "A Slap in the Face", "note": "用一条鱼砸死敌人。夜市鱼摊买鱼，对准敌人投掷即可，无难度。", "phase": 1, "category": "normal" },
+    { "id": "ACHIEVEMENT_11", "name": "Take A Bite Out Of Crime", "note": "完成任意一个案件（女警探任务，蓝色警星图标）自动解锁，剧情/支线必得。", "phase": 1, "category": "normal" },
+    { "id": "ACHIEVEMENT_12", "name": "Man Around Town", "note": "到访四个区：香港仔、中环、坚尼地城、北角。推进主线自然全走过。", "phase": 2, "category": "collectible" },
+    { "id": "ACHIEVEMENT_13", "name": "Foodie", "note": "品尝 10 种不同食物或饮料。夜市把能吃的吃完，再到附近逛；香港仔鱼市场码头有麻辣鱿鱼和咖喱鱼丸两样易漏。", "phase": 1, "category": "normal" },
+    { "id": "ACHIEVEMENT_14", "name": "Environmentalist", "note": "完成 5 种不同的环境击杀（电击、投掷、火盆等），用不同方式各杀一次即可。", "phase": 1, "category": "normal" },
+    { "id": "ACHIEVEMENT_15", "name": "Gadgetman", "note": "各做一次：开锁、植入窃听器、追踪电话、破解保险箱、接管监控摄像头。追踪电话那步注意看小人的位置，只有一个小人的位置始终不变，选它。", "phase": 1, "category": "normal" },
+    { "id": "ACHIEVEMENT_16", "name": "Safe Driver", "note": "车辆不受损的情况下以时速 60 公里以上行驶 2 分钟。找高速公路环岛满速绕圈较稳，也可刷 A 级车全速行驶的统计金牌。", "phase": 2, "category": "normal" },
+    { "id": "ACHIEVEMENT_17", "name": "Gun Nut", "note": "用 10 种不同枪械击败敌人，跟着主线与支线自然解锁。", "phase": 1, "category": "normal" },
+    { "id": "ACHIEVEMENT_18", "name": "Whatever's Handy", "note": "用 10 种不同近战武器击败敌人，跟着主线与支线自然解锁。", "phase": 1, "category": "normal" },
+    { "id": "ACHIEVEMENT_19", "name": "Tourist", "note": "赢得一场斗鸡。坚尼地城斗鸡场下注，读档刷到赢即可，详见「斗鸡下注」决策点。", "phase": 2, "category": "normal", "checkpoint": "cockfight-bet" },
+    { "id": "ACHIEVEMENT_20", "name": "Infowlable", "note": "单场斗鸡本金赢到 5 万。下最大注，输了读档重来，反复几次即可，无错过风险。", "phase": 2, "category": "normal", "checkpoint": "cockfight-bet" },
+    { "id": "ACHIEVEMENT_21", "name": "Kleptomaniac", "note": "劫持 5 辆蓝色特种货车（头顶橘色图标）并把货物送到目的地。游戏进行到一定阶段自动出现，通常先做一次教学再重复 5 次。", "phase": 1, "category": "normal" },
+    { "id": "ACHIEVEMENT_22", "name": "Sharpshooter", "note": "警追中射爆警车的轮胎。等警察追击任务时打轮胎即可。", "phase": 1, "category": "normal" },
+    { "id": "ACHIEVEMENT_23", "name": "Case Closed", "note": "完成全部 4 个案件（女警探任务）。清图阶段对照地图逐个做，无时限。", "phase": 2, "category": "normal" },
+    { "id": "ACHIEVEMENT_24", "name": "Mr. Nice Guy", "note": "完成全部 36 个人情任务（黄色小人图标 + 社交任务）。做完女友的社交任务后，地图会标出更多可补内容。", "phase": 2, "category": "normal" },
+    { "id": "ACHIEVEMENT_25", "name": "Event Driven", "note": "完成一半开放世界事件（共 28 个）。肇事逃逸等随机事件需跑图触发，详见「开放世界事件」决策点。", "phase": 2, "category": "normal", "checkpoint": "open-world-events" },
+    { "id": "ACHIEVEMENT_26", "name": "Event Planner", "note": "完成全部开放世界事件。警察任务地图会标注，其他事件走近或被触发才显示，部分限晴天白天。", "phase": 2, "category": "normal", "checkpoint": "open-world-events" },
+    { "id": "ACHIEVEMENT_27", "name": "Martial Law", "note": "击败全部 4 家武术俱乐部。北边那家在巷子后的白色铁门里面，冲刺撞开即可，别漏。", "phase": 2, "category": "normal" },
+    { "id": "ACHIEVEMENT_28", "name": "Wei of the Road", "note": "完成全部街头赛事（约 21-22 场）。第二起案件「进入赛车现场」后解锁，部分赛事要做完珊卓拉的社交任务「玩命珊卓拉」才出现（含太平山赛事）。", "phase": 2, "category": "normal" },
+    { "id": "ACHIEVEMENT_29", "name": "Ultimate Fighter", "note": "解锁 10 个三合会升级。严重依赖 15% 三合会经验套装——不买会卡在 9 级，务必威望 10 级后立刻买，详见「威望等级套装」决策点。", "phase": 2, "category": "normal", "checkpoint": "face-level-gear" },
+    { "id": "ACHIEVEMENT_30", "name": "Super Cop", "note": "解锁 10 个警察升级。警察经验好升：穿上 2 倍警察经验套装去做女警探任务即可满级。", "phase": 2, "category": "normal", "checkpoint": "face-level-gear" },
+    { "id": "ACHIEVEMENT_31", "name": "North Point Scavenger", "note": "解锁北区（North Point）所有锁箱。做完女友社交任务后地图上会标出；左下角有个看似过不去的锁箱，靠墙栅栏门可以打开。", "phase": 2, "category": "collectible" },
+    { "id": "ACHIEVEMENT_32", "name": "Central Scavenger", "note": "解锁中环（Central）所有锁箱，地图上逐个对照即可。", "phase": 2, "category": "collectible" },
+    { "id": "ACHIEVEMENT_33", "name": "West End Scavenger", "note": "解锁坚尼地城与香港仔（Kennedy Town and Aberdeen）所有锁箱。", "phase": 2, "category": "collectible" },
+    { "id": "ACHIEVEMENT_34", "name": "Bounty Hunter", "note": "完成 Roland 的全部 5 个讨债工作。主线「白叔」后可通过打电话给他触发，每做完一个主线查一次电话。", "phase": 2, "category": "normal" },
+    { "id": "ACHIEVEMENT_35", "name": "Karaoke Superstar", "note": "香港所有 KTV 歌曲评分都达 90% 以上。最后一首歌要做约会任务才解锁（中环苏豪区俱乐部触发），90% 准确率不难。", "phase": 2, "category": "normal" },
+    { "id": "ACHIEVEMENT_36", "name": "Hong Kong Super Hacker", "note": "黑掉游戏里所有监控摄像头。做完女友社交任务后地图会标出，找不到的可跟着摄像头的连线走。", "phase": 2, "category": "collectible" },
+    { "id": "ACHIEVEMENT_37", "name": "Fashion Victim", "note": "买下全部服装（含箱子与任务所得）。威望 10 级拿到购物折扣并买 15% 套装后再买，约需准备 300 万，DLC 衣服要在夜市的黄色服装图标处买齐。", "phase": 2, "category": "collectible" },
+    { "id": "ACHIEVEMENT_38", "name": "Spiritual Healing", "note": "在所有生命神龛（石敢当）上香。做完女友社交任务后地图标出，逐个走一遍。", "phase": 2, "category": "collectible" },
+    { "id": "ACHIEVEMENT_39", "name": "Auto Enthusiast", "note": "买下全部载具（含任务所得）。威望 10 级有 15% 载具优惠后去各车行买，约需准备 200 万。", "phase": 2, "category": "collectible" },
+    { "id": "ACHIEVEMENT_40", "name": "Slight Silver", "note": "获得 5 枚银色统计奖章。边玩边在统计奖励页查看，累计自然达成。", "phase": 2, "category": "grind", "checkpoint": "stats-and-100pct" },
+    { "id": "ACHIEVEMENT_41", "name": "Substantial Silver", "note": "获得 15 枚银色统计奖章，累计类。", "phase": 2, "category": "grind", "checkpoint": "stats-and-100pct" },
+    { "id": "ACHIEVEMENT_42", "name": "Solid Silver", "note": "获得 30 枚银色统计奖章，累计类。", "phase": 2, "category": "grind", "checkpoint": "stats-and-100pct" },
+    { "id": "ACHIEVEMENT_43", "name": "Strike Gold", "note": "获得 1 枚金色统计奖章。简单项：游戏完成度达 100%、累计安全驾驶 30 分钟等。", "phase": 2, "category": "grind", "checkpoint": "stats-and-100pct" },
+    { "id": "ACHIEVEMENT_44", "name": "Gold Rush", "note": "获得 5 枚金色统计奖章。挑简单的刷：断肢 50 次、缴械 50 次、飞刀杀 10 人、十二宫场景击杀 50 人等。", "phase": 2, "category": "grind", "checkpoint": "stats-and-100pct" },
+    { "id": "ACHIEVEMENT_45", "name": "Golden Touch", "note": "获得 15 枚金色统计奖章，累计类，边玩边查漏。", "phase": 2, "category": "grind", "checkpoint": "stats-and-100pct" },
+    { "id": "ACHIEVEMENT_46", "name": "Pure Gold", "note": "获得 30 枚金色统计奖章。金牌总数超过 30 个，挑简单的凑够即可，这是全作最后一块硬活。", "phase": 2, "category": "grind", "checkpoint": "stats-and-100pct" },
+    { "id": "ACHIEVEMENT_47", "name": "Rookie", "note": "完成 10% 的全部任务/案件/人情/事件/工作/赛事，清图过程中自动跳过。", "phase": 2, "category": "normal", "checkpoint": "stats-and-100pct" },
+    { "id": "ACHIEVEMENT_48", "name": "Officer", "note": "完成 25% 的全部任务/案件/人情/事件/工作/赛事。", "phase": 2, "category": "normal", "checkpoint": "stats-and-100pct" },
+    { "id": "ACHIEVEMENT_49", "name": "Detective", "note": "完成 50% 的全部任务/案件/人情/事件/工作/赛事。", "phase": 2, "category": "normal", "checkpoint": "stats-and-100pct" },
+    { "id": "ACHIEVEMENT_50", "name": "Chief Inspector", "note": "完成 100% 的全部任务/案件/人情/事件/工作/赛事。共约 30 主线 + 4 案件 + 36 人情 + 28 事件 + 50 工作 + 21 赛事，全部做完即可。约会偷车、Roland 讨债、Tran 车辆交付需主动打电话触发，每做完一个主线按 ↑ 查电话。", "phase": 2, "category": "normal", "checkpoint": "stats-and-100pct" },
+    { "id": "ACHIEVEMENT_51", "name": "Pet Cemetery", "note": "DLC「北角噩梦」剧情成就：把 Dogeyes、Ratface、Ponytail 三个头目送回地狱，跟着主线打即可。", "phase": 3, "category": "dlc", "checkpoint": "dlc-separate" },
+    { "id": "ACHIEVEMENT_52", "name": "I Can Haz Banishment", "note": "DLC「北角噩梦」剧情成就：驱逐 Smiley Cat，跟着主线推进自动解锁。", "phase": 3, "category": "dlc", "checkpoint": "dlc-separate" },
+    { "id": "ACHIEVEMENT_53", "name": "Ghosts and Stuff", "note": "DLC「北角噩梦」：完成地图上所有支线内容（带标识的都做完），无时限可回头补。", "phase": 3, "category": "dlc", "checkpoint": "dlc-separate" },
+    { "id": "ACHIEVEMENT_54", "name": "Cursed Gold", "note": "DLC「北角噩梦」：获得 5 个金牌统计。注意主线剧情里的僵尸刷不满 5 金，需要跑到地图各点位去清僵尸；建议支线清光前、在最后决战刷僵尸数量时达成。", "phase": 3, "category": "dlc", "checkpoint": "dlc-separate" },
+    { "id": "ACHIEVEMENT_55", "name": "Hell Money", "note": "DLC「北角噩梦」：找齐所有阴司纸神龛（地狱钱神龛），对照攻略地图逐个找。", "phase": 3, "category": "dlc", "checkpoint": "dlc-separate" },
+    { "id": "ACHIEVEMENT_56", "name": "Bomb Squad", "note": "DLC「蛇年」剧情成就：完成最终任务「End of the World」，跟着主线打即可。", "phase": 3, "category": "dlc", "checkpoint": "dlc-separate" },
+    { "id": "ACHIEVEMENT_57", "name": "Cult Master", "note": "DLC「蛇年」剧情成就：击败邪教徒，跟着主线推进自动解锁。", "phase": 3, "category": "dlc", "checkpoint": "dlc-separate" },
+    { "id": "ACHIEVEMENT_58", "name": "Hong Kong's Finest", "note": "DLC「蛇年」：完成全部支线内容（地图带标识的都做完），无时限。", "phase": 3, "category": "dlc", "checkpoint": "dlc-separate" },
+    { "id": "ACHIEVEMENT_59", "name": "Goodie Monster", "note": "DLC「蛇年」：找齐全部证据收集品（Evidence Collectibles），对照攻略地图扫图即可。", "phase": 3, "category": "dlc", "checkpoint": "dlc-separate" }
+  ]
+}

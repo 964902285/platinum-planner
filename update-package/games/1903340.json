@@ -1,0 +1,452 @@
+{
+  "appid": "1903340",
+  "name": "光与影：33号远征队",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "50-70（一周目主线约 40-50，全收集与 99 级刷子另计；可 NG+ 加速但会重置收集品）",
+    "difficulty": 4,
+    "hasNewGamePlus": true,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.powerpyx.com/clair-obscur-expedition-33-trophy-guide-roadmap/",
+    "updatedAt": "2026-12-17",
+    "summary": "一周目即可白金，难度选择不影响任何成就，通关后读档会回到最终 BOSS 前的旗帜、所有区域仍可探索补漏——所以核心不是怕漏，而是守住序章两个硬锁、Act3 一个对话锁：①序章推进前必须击败右侧舞者舞台旁的默偶（A Peculiar Encounter 仅此一只）并在节日摊位兑换 Old Key（否则 Follow the Trail 的一本日志本周目拿不到）；②Act3 玛埃尔关系 7 级最终互动必须选 (Truth)，选 (Lie) 直接锁掉玛埃尔成就和她的 3 级灵墨攻击，选错立刻读自动存档重来。真正会翻车的就这三处。唱片（33 张）与日志（49 本）是白金最大门槛：两张唱片绑定序章默偶和 Act2 首个车由泰坦后的营地钢琴场景（Lettre à Maelle），别两处都漏；无伤成就留一只 Chromatic 敌人后期等级高了再打即可。NG+ 会重置大多数收集品，所以收集品务必一周目收齐、通关后自由探索补漏，别指望 NG+ 省力；只有 99 级刷子可考虑用 NG+ 继承等级加速。内置 21 格自动存档轮换（回标题界面/换装可强制存档），没有手动存档。"
+  },
+  "checkpoints": [
+    {
+      "id": "prologue-locks",
+      "severity": "critical",
+      "name": "序章 · 默偶与 Old Key 两个硬锁，过了就锁一周目",
+      "warning": "序章有两处不可回头点：第一段与索菲探索主街时，在确认推进到下一段（下码头）之前，右侧靠近舞者舞台处有一只默偶，A Peculiar Encounter 只认这一只，后面的默偶都不算；第二段节日区域结束前，必须在左侧第三个摊位用代币兑换 Old Key，否则 Follow the Trail 需要它开的一本日志本周目永久拿不到。两处一旦推进过确认对话就没有游戏内低成本补救，只能 NG+ 或新档（NG+ 还会重置收集品）。",
+      "beforeAchievements": [
+        "LUMIERE_MIME",
+        "JOURNALS"
+      ],
+      "action": "序章第一段先别下码头，走到主街远端右侧舞台旁击败默偶（顺手用古斯塔夫满蓄力过荷击破它，一并拿 BREAK 与 GUSTAVE_OVERCHARGE）；第二段节日区域把三个摊位代币物品换完，务必拿到 Old Key。若已错过：默偶只能 NG+ 重打；Old Key 在 v1.5.0+ 的最终区域有第二把可在通关后探索时取用，老版本则需 NG+。"
+    },
+    {
+      "id": "maelle-truth",
+      "severity": "caution",
+      "name": "Act3 · 玛埃尔关系 7 级必选 (Truth)",
+      "warning": "玛埃尔是唯一会选错的关系线：Act3 她的 7 级最终互动给出 (Truth)/(Lie) 两个选项，选 (Lie) 不会满级，直接锁掉玛埃尔成就和她的 3 级灵墨攻击（进而拖累需要该攻击的战斗成就）。",
+      "beforeAchievements": [
+        "MAELLE_RELATIONSHIP",
+        "LVL3_GRADIENT_ATTACK"
+      ],
+      "action": "互动到玛埃尔 7 级时明确选 (Truth)。选错别继续推进，立刻从标题界面读一个较早的自动存档回到选择前重选；本作无手动存档，21 格自动存档轮换，回标题界面或换装可强制存一次档保底。"
+    },
+    {
+      "id": "records-and-journals",
+      "severity": "caution",
+      "name": "唱片与日志 · 两张唱片锁时间点，收集品通关后可补",
+      "warning": "雅乐鉴赏要集齐 33 张唱片，其中两张绑定时间点：序章默偶掉落一张，Act2 击败第一个车由泰坦后的营地 Verso/玛埃尔钢琴场景（Lettre à Maelle）给一张，两处都漏则本周目最多 32 张、成就锁死。日志 49 本里有一本靠序章 Old Key 开（见 prologue-locks）。收集品种类多又无分区计数，最容易靠积累漏掉。",
+      "beforeAchievements": [
+        "ALL_SONGS",
+        "JOURNALS",
+        "OPTIONAL_CAMP"
+      ],
+      "action": "序章默偶照 prologue-locks 打掉拿第一张唱片；Act2 打完第一个车由泰坦后回营地，翻所有可选营地场景，完成钢琴互动拿 Lettre à Maelle（同时也解好奇）。其余唱片/日志照收集攻略边推边拿并随时看菜单清单；通关后读档回到最终 BOSS 前，所有区域可自由探索补齐——但收集品须在 NG+ 前收完，NG+ 会重置。"
+    },
+    {
+      "id": "professional",
+      "severity": "caution",
+      "name": "无伤 BOSS · 留一只 Chromatic 后期打",
+      "warning": "身手了得要求无伤击败任意 BOSS。理论上可以把所有 BOSS 都带伤打完而错过；注意 Chromatic 敌人算 BOSS、默偶不算，埃斯基耶巢的 Francois 似乎也不算。",
+      "beforeAchievements": [
+        "NO_DAMAGE_BOSS"
+      ],
+      "action": "别急着清光所有 BOSS：留一只明显的 Chromatic（如春意原野的 Chromatic Lancelier、石涛崖洞穴的 Chromatic Hexga），通关后等级碾压时回来无伤击杀；或打 Monoco 剧情战受伤后读档重打（读档会回到入房前）。可借菜单返回标题刷存档反复尝试。"
+    },
+    {
+      "id": "collect-before-ngplus",
+      "severity": "info",
+      "name": "收集品须一周目收齐，NG+ 会重置",
+      "warning": "本作有 NG+ 且继承等级，但 NG+ 会重置大多数与成就相关的收集品（日志、唱片、刷头精小游戏、失踪刷头精等）。别指望二周目省力补收集，那样得全部重收。",
+      "beforeAchievements": [
+        "JOURNALS",
+        "ALL_SONGS",
+        "GESTRAL_BEACH",
+        "LOST_GESTRALS",
+        "NEVRON_QUESTS"
+      ],
+      "action": "把日志/唱片/刷头精小游戏/失踪刷头精/经怪任务都放在第一周目完成；通关后读档回最终 BOSS 前用自由探索补齐。经怪任务完成后要把对话全部耗尽才算完成，别杀已互动的经怪（Act3 有一只主动要求被杀的例外）；NG+ 只用来加速 99 级或重玩。"
+    },
+    {
+      "id": "level99",
+      "severity": "info",
+      "name": "99 级 · 白金最耗时项",
+      "warning": "死里逃生（99 级）是白金最大肝点，33/66 级随主线自然达成，99 级需要专门刷。这是纯耗时提醒，不涉及任何错过窗口。",
+      "beforeAchievements": [
+        "LEVEL_33",
+        "LEVEL_66",
+        "LEVEL_99"
+      ],
+      "action": "主线结束时通常到 60-70 级，剩下的靠后期高经验区反复刷精英/Chromatic，或开 NG+ 继承等级快速冲 99。击败绘母后记得装上 Painted Power 并给全队装上解 9999 伤害上限的灵光，刷怪效率大幅提升。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 序章（两个硬锁）",
+      "goal": "推进前先击败主街舞台旁的默偶拿 A Peculiar Encounter，并在节日摊位兑换 Old Key；用古斯塔夫满蓄力过荷击破默偶顺手拿过荷与 BREAK。这两处过了就锁一周目。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 一周目主线（Act 1-3）",
+      "goal": "推全部剧情区成就与角色剧情；照收集攻略随手拿日志/唱片/刷头精小游戏/失踪刷头精，完成所有经怪任务（耗尽对话、别乱杀）；角色关系全部练到 7 级，Act3 玛埃尔 7 级必选 (Truth)；各角色机制成就与武器/灵光升级顺手做，留一只 Chromatic 给无伤成就。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 通关后收尾（自由探索 / 可选 NG+）",
+      "goal": "通关后读档回最终 BOSS 前旗帜，所有区域自由探索：补齐收集品、刷 99 级、无伤打留存的 Chromatic、清可选 BOSS（西蒙/克莱雅/细偶/灯首蛟/无尽楼/画室谜团）。收集品务必在开 NG+ 前收完；NG+ 仅用于加速 99 级或重玩。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "LUMIERE",
+      "phase": 2,
+      "category": "story",
+      "note": "完成序章、登上远征船自动解锁，不会错过。"
+    },
+    {
+      "id": "SPRING_MEADOWS",
+      "phase": 2,
+      "category": "story",
+      "note": "穿过春意原野（第一个剧情区）自动解锁。区内有可选 BOSS Chromatic Lancelier，可留给无伤成就。"
+    },
+    {
+      "id": "FLYING_WATERS",
+      "phase": 2,
+      "category": "story",
+      "note": "穿过飞流域自动解锁。开头第一个白色经怪的任务别攻击它，耗尽对话完成任务。"
+    },
+    {
+      "id": "ANCIENT_SANCTUARY",
+      "phase": 2,
+      "category": "story",
+      "note": "穿过古代圣所自动解锁；末尾是第一个难度小坎，多练闪避。"
+    },
+    {
+      "id": "GESTRAL_VILLAGE",
+      "phase": 2,
+      "category": "story",
+      "note": "穿过刷头村自动解锁，出村时熙艾尔加入。刷头精小游戏和失踪刷头精从此处开始留意。"
+    },
+    {
+      "id": "ESQUIES_NEST",
+      "phase": 2,
+      "category": "story",
+      "note": "穿过埃斯基耶的巢自动解锁，同时解锁埃斯基耶（传奇生物）。入口正前方有第一个失踪刷头精，顺手拿。"
+    },
+    {
+      "id": "STONE_WAVE_CLIFFS",
+      "phase": 2,
+      "category": "story",
+      "note": "穿过石涛崖自动解锁，之后埃斯基耶学会游泳。洞穴支线的 Chromatic Hexga 可留给无伤成就。"
+    },
+    {
+      "id": "FORGOTTEN_BATTLEFIELD",
+      "phase": 2,
+      "category": "story",
+      "note": "穿过遗落的战场（Act2 首区）自动解锁。Act2 起开放营地关系对话与灵墨攻击，见人就聊推进关系。"
+    },
+    {
+      "id": "GRANDIS_STATION",
+      "phase": 2,
+      "category": "story",
+      "note": "穿过莫诺柯的车站自动解锁。剧情中要和莫诺柯打一场，打完他就入队；此后一直带他刷技能。"
+    },
+    {
+      "id": "OLD_LUMIERE",
+      "phase": 2,
+      "category": "story",
+      "note": "穿过卢明旧城自动解锁。序章拿的 Old Key 在此开一道门取一本日志；v1.5.0+ final 区域有第二把钥匙兜底。"
+    },
+    {
+      "id": "FIRST_AXON",
+      "phase": 2,
+      "category": "story",
+      "note": "击败第一个车由泰坦自动解锁（多个区域任选顺序，推荐先打 Visages）。打完回营地做 Verso/玛埃尔钢琴场景拿唱片 Lettre à Maelle，同时解好奇。"
+    },
+    {
+      "id": "SECOND_AXON",
+      "phase": 2,
+      "category": "story",
+      "note": "击败第二个车由泰坦自动解锁，剧情白送。"
+    },
+    {
+      "id": "MONOLITH",
+      "phase": 2,
+      "category": "story",
+      "note": "抵达纪石自动解锁，剧情白送。"
+    },
+    {
+      "id": "PAINTRESS",
+      "phase": 2,
+      "category": "story",
+      "note": "击败绘母自动解锁。掉落的 Pictos Painted Power 立刻装上并给全队配 9999 伤害上限灵光，之后刷怪/打 BOSS 大幅变强。"
+    },
+    {
+      "id": "BACK_TO_LUMIERE",
+      "phase": 2,
+      "category": "story",
+      "note": "Act2 末重返卢明城自动解锁，剧情白送。"
+    },
+    {
+      "id": "THE_END",
+      "phase": 3,
+      "category": "story",
+      "note": "击败 Act3 终局 BOSS 抵达终点自动解锁。通关后读档回终局旗帜可自由探索补漏。"
+    },
+    {
+      "id": "ESQUIE_UPGRADES",
+      "phase": 2,
+      "category": "normal",
+      "note": "三栖制霸：解锁埃斯基耶全部能力（陆地/游泳/珊瑚/飞行等）。多数随剧情解锁，最后一项靠埃斯基耶关系互动拿到，把埃斯基耶关系练满即可。"
+    },
+    {
+      "id": "JOURNALS",
+      "phase": 2,
+      "category": "collectible",
+      "note": "前赴后继：找齐全部 49 本日志。其中一本需序章节日摊位兑换的 Old Key 在卢明旧城开门取得——序章没换钥匙本周目锁死，见 checkpoint prologue-locks。通关后自由探索补齐，须在 NG+ 前收完。",
+      "warning": true,
+      "checkpoint": "prologue-locks"
+    },
+    {
+      "id": "NEVRON_QUESTS",
+      "phase": 2,
+      "category": "normal",
+      "note": "帮助敌人：完成全部 10 个白色经怪任务。每个任务的对话一定要耗尽到领到奖励；完成后别杀经怪（会让最终奖励变差并触发强 BOSS），唯 Act3 有一只主动求死的例外可杀。见 checkpoint collect-before-ngplus。",
+      "warning": true,
+      "checkpoint": "collect-before-ngplus"
+    },
+    {
+      "id": "SIMON",
+      "phase": 3,
+      "category": "normal",
+      "note": "终得安息：在深渊击败隐藏 BOSS 西蒙，公认白金最难一战（需精通弹反/闪避）。通关后在自由探索阶段做好充分准备再去挑战。"
+    },
+    {
+      "id": "GESTRAL_BEACH",
+      "phase": 2,
+      "category": "collectible",
+      "note": "横刷冠军：在刷头精的所有小游戏中获胜（含刷头村的各类挑战）。照收集攻略逐处完成；通关后自由探索可补，但须在 NG+ 前做完。"
+    },
+    {
+      "id": "CLEA",
+      "phase": 3,
+      "category": "normal",
+      "note": "击败可选 BOSS 克莱雅，弹反要求高，通关后等级/装备成型再打更稳。属终局可选 BOSS 之一。"
+    },
+    {
+      "id": "ENDLESS_TOWER",
+      "phase": 3,
+      "category": "normal",
+      "note": "无尽有尽：爬到无尽楼顶层，连续多场战斗的耐力挑战。通关后刷完级再去，是获取高级灵光/资源的好去处。"
+    },
+    {
+      "id": "LOST_GESTRALS",
+      "phase": 2,
+      "category": "collectible",
+      "note": "失踪的刷头精：找到全部失踪刷头精。埃斯基耶巢入口就有第一个；多数需后期能力/飞行解锁区域。照收集攻略逐区找，通关后自由探索补齐，NG+ 前收完。"
+    },
+    {
+      "id": "SERPENPHARE",
+      "phase": 3,
+      "category": "normal",
+      "note": "除害：击败可选 BOSS 灯首蛟（海上一带）。通关后终局收集阶段处理。"
+    },
+    {
+      "id": "SPRONG",
+      "phase": 3,
+      "category": "normal",
+      "note": "击败可选 BOSS 细偶。通关后自由探索阶段挑战，注意它的高伤害招式。"
+    },
+    {
+      "id": "PAINTING_WORKSHOP",
+      "phase": 3,
+      "category": "normal",
+      "note": "黑与白：解开画室的谜团。属终局可选解谜内容，跟随提示完成全部谜题即可。"
+    },
+    {
+      "id": "SCIEL_RELATIONSHIP",
+      "phase": 2,
+      "category": "normal",
+      "note": "和熙艾尔感情达到 7 级。Act2 起营地出现对话选项就去找她聊，随剧情推进到 7 级自动解锁；选择不影响结果。"
+    },
+    {
+      "id": "MONOCO_RELATIONSHIP",
+      "phase": 2,
+      "category": "normal",
+      "note": "和莫诺柯感情达到 7 级。他入队后一直带在队伍里刷技能，营地对话随剧情聊到 7 级即可。"
+    },
+    {
+      "id": "MAELLE_RELATIONSHIP",
+      "phase": 2,
+      "category": "missable",
+      "note": "和玛埃尔感情达到 7 级。Act3 的 7 级最终互动必须选 (Truth)，选 (Lie) 锁成就且拿不到她 3 级灵墨攻击；选错立刻读自动存档重选。见 checkpoint maelle-truth。",
+      "warning": true,
+      "checkpoint": "maelle-truth"
+    },
+    {
+      "id": "LUNE_RELATIONSHIP",
+      "phase": 2,
+      "category": "normal",
+      "note": "和吕涅感情达到 7 级。Act2 起营地对话随剧情聊满即可，无错误选项。"
+    },
+    {
+      "id": "ESQUIE_RELATIONSHIP",
+      "phase": 2,
+      "category": "normal",
+      "note": "和埃斯基耶感情达到 7 级。营地对话聊满；她的 7 级互动还会给最后一项飞行能力，关系与三栖制霸一并完成。"
+    },
+    {
+      "id": "WEAPON_FIRST_UPGRADE",
+      "phase": 2,
+      "category": "normal",
+      "note": "升级任意武器一次。飞流域后 curator 入驻营地即可升级，顺手完成。"
+    },
+    {
+      "id": "WEAPON_FULL_UPGRADE",
+      "phase": 3,
+      "category": "normal",
+      "note": "武器精通：把一把武器升到最高级（满级 33）。需要收集足够升级材料，通关后集中资源拉满一把即可。"
+    },
+    {
+      "id": "FIRST_LUMINA_POINT",
+      "phase": 2,
+      "category": "normal",
+      "note": "消耗一个灵光点（Lumina）。给任意角色装备并消耗一次灵光即可，早期自然解锁。"
+    },
+    {
+      "id": "LEVEL_33",
+      "phase": 2,
+      "category": "normal",
+      "note": "达到 33 级，主线推进中自然达成，无需刻意刷。"
+    },
+    {
+      "id": "LEVEL_66",
+      "phase": 2,
+      "category": "normal",
+      "note": "达到 66 级，主线后期至通关前后自然达成。"
+    },
+    {
+      "id": "LEVEL_99",
+      "phase": 3,
+      "category": "grind",
+      "note": "达到 99 级，白金最耗时项。后期高经验区反复刷精英/Chromatic，或开 NG+ 继承等级加速；装备 9999 伤害上限灵光提升效率。见 checkpoint level99。",
+      "warning": true,
+      "checkpoint": "level99"
+    },
+    {
+      "id": "GUSTAVE_OVERCHARGE",
+      "phase": 2,
+      "category": "normal",
+      "note": "过荷：用古斯塔夫满蓄力的过荷技能击破一名敌人。最方便是序章默偶战（开场有护盾需击破），蓄满放一次即可。并非真正的错过点，但建议尽早拿。"
+    },
+    {
+      "id": "LUNE_STAINS",
+      "phase": 2,
+      "category": "normal",
+      "note": "环环相扣：吕涅连续 4 回合消耗异色（Stains）。把吕涅编入队伍，连续四回合各用一次消耗异色的技能即可。"
+    },
+    {
+      "id": "MAELLE_STANCES",
+      "phase": 2,
+      "category": "normal",
+      "note": "配合无间：玛埃尔处于高手站姿（Virtuose Stance）时对标记的敌人发动突破（Percée）。先用技能攒到高手站姿、标记敌人，再放突破。"
+    },
+    {
+      "id": "SCIEL_FORETELL",
+      "phase": 2,
+      "category": "normal",
+      "note": "顶格处理：熙艾尔在薄暮（Twilight）期间对单个目标消耗 20 层先见（Foretell）。石涛崖掉她的 Chation 武器可快速叠层，攒够 20 层一次性消耗。"
+    },
+    {
+      "id": "VERSO_PERFECTION",
+      "phase": 2,
+      "category": "normal",
+      "note": "至臻：维尔索达到 S 阶。用维尔索战斗、避免受伤并打出高评价，积累到 S 评级即可。"
+    },
+    {
+      "id": "MONOCO_WHEEL",
+      "phase": 2,
+      "category": "normal",
+      "note": "拨轮如飞：莫诺柯连续 4 回合施展升过级的技能。把莫诺柯留在队伍里，先升满他的技能，再连续四回合用升级技能。"
+    },
+    {
+      "id": "PETANK_ALPHA",
+      "phase": 3,
+      "category": "normal",
+      "note": "球技精湛：击败源色滚球（Chromatic Pétank）。属可选 Chromatic 挑战，通关后按攻略找到并击败。"
+    },
+    {
+      "id": "ALL_MONOCO_SKILLS",
+      "phase": 2,
+      "category": "normal",
+      "note": "腿脚收藏：莫诺柯习得所有技能。他入队后一直带在队伍里，靠击败各类敌人学会全部变身技能，通关前基本能收齐。"
+    },
+    {
+      "id": "ALL_CHARACTERS",
+      "phase": 2,
+      "category": "story",
+      "note": "33号远征队：解锁全部可玩角色。随主线剧情推进自然全员入队，不会错过。"
+    },
+    {
+      "id": "LVL3_GRADIENT_ATTACK",
+      "phase": 3,
+      "category": "normal",
+      "note": "源色精通：施展 3 级灵墨攻击。把对应角色（如玛埃尔）关系练到 7 级解锁 3 级灵墨攻击后在战斗中放一次；玛埃尔的需在 Act3 选对 (Truth) 才拿得到，见 checkpoint maelle-truth。",
+      "warning": true,
+      "checkpoint": "maelle-truth"
+    },
+    {
+      "id": "ALL_SONGS",
+      "phase": 2,
+      "category": "collectible",
+      "note": "雅乐鉴赏：找齐全部 33 张唱片。两张锁时间点——序章默偶掉落、Act2 首个车由泰坦后营地钢琴场景（Lettre à Maelle），两处都漏则锁死。通关后自由探索补齐，NG+ 前收完。见 checkpoint records-and-journals。",
+      "warning": true,
+      "checkpoint": "records-and-journals"
+    },
+    {
+      "id": "PAINT_CAGE",
+      "phase": 2,
+      "category": "normal",
+      "note": "绘笼：破坏一个绘笼。第一个绘笼就在飞流域开头，剧情推进中顺手打破即可。"
+    },
+    {
+      "id": "BREAK",
+      "phase": 2,
+      "category": "normal",
+      "note": "墨洒战场：第一次击破敌人（Break）。序章默偶战用满蓄力过荷击破，或任意战斗打出击破，很容易达成。"
+    },
+    {
+      "id": "NO_DAMAGE_BOSS",
+      "phase": 3,
+      "category": "missable",
+      "note": "身手了得：无伤击败任意 BOSS。Chromatic 敌人算、默偶不算。留一只 Chromatic 后期等级碾压回来打，或打 Monoco 受伤后读档重来。见 checkpoint professional。",
+      "warning": true,
+      "checkpoint": "professional"
+    },
+    {
+      "id": "OPTIONAL_CAMP",
+      "phase": 2,
+      "category": "normal",
+      "note": "好奇：触发营地的可选场景。Act2 击败第一个车由泰坦后回营地选「查看伙伴/与其他人聊聊」触发 Verso 与玛埃尔钢琴场景，同时拿唱片 Lettre à Maelle。"
+    },
+    {
+      "id": "ESQUIE_UNLOCK",
+      "phase": 2,
+      "category": "story",
+      "note": "传奇生物：解锁埃斯基耶。穿过埃斯基耶的巢时剧情自动解锁，不会错过。"
+    },
+    {
+      "id": "LUMIERE_MIME",
+      "phase": 2,
+      "category": "missable",
+      "note": "静默奇遇：击败卢明城（序章）的默偶。仅认序章主街舞台旁这一只，过了下码头的确认对话本周目锁死，只能 NG+。务必在序章推进前打掉，见 checkpoint prologue-locks。",
+      "warning": true,
+      "checkpoint": "prologue-locks"
+    }
+  ]
+}

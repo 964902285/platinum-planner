@@ -1,0 +1,227 @@
+[
+  {
+    "id": "NEW_ACHIEVEMENT_1_0",
+    "name": "汉堡小哥帮扶员",
+    "desc": "在橡树实验室爆炸后拯救汉堡小哥"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_1",
+    "name": "树篱实验室",
+    "desc": "建成树篱实验室"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_2",
+    "name": "池塘实验室",
+    "desc": "建成池塘实验室"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_3",
+    "name": "科学最酷",
+    "desc": "从 ASL 站购买你的第一个升级"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_4",
+    "name": "痛苦加剧",
+    "desc": "获得您的第一个突变"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_5",
+    "name": "资源丰富",
+    "desc": "分析15个资源"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_6",
+    "name": "完美盛宴",
+    "desc": "在烧烤架上烹制一只虫子"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_7",
+    "name": "远投得分",
+    "desc": "在40厘米外投篮得分"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_8",
+    "name": "闲情逸致",
+    "desc": "在椅子上闲坐一下"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_9",
+    "name": "格挡大牛",
+    "desc": "连续完成10次完美的格挡"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_10",
+    "name": "外骨骼",
+    "desc": "装备一套2阶护甲"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_11",
+    "name": "升级增强",
+    "desc": "制作您的第一个3阶物品"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_12",
+    "name": "色彩鲜明",
+    "desc": "获得10种新的SCA.B色彩方案"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_13",
+    "name": "蛋白质奶昔",
+    "desc": "饮用5种配方的强力饮品"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_14",
+    "name": "强力加固",
+    "desc": "建成您的第一栋蘑菇砖块建筑"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_15",
+    "name": "四处刺探",
+    "desc": "在地图上发现20个位置"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_16",
+    "name": "直面恐惧",
+    "desc": "击杀您的第一只狼蛛"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_17",
+    "name": "蛛网大师",
+    "desc": "在长度超过100cm的角色自制滑索上滑行"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_18",
+    "name": "患难好友",
+    "desc": "驯服一只虫子作为宠物"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_19",
+    "name": "母系基因",
+    "desc": "击杀育母蜘蛛"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_20",
+    "name": "黏糊的手",
+    "desc": "堵上雾霭区炸药桶"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_21",
+    "name": "黑蚁丘实验室",
+    "desc": "完成黑蚁丘实验室"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_22",
+    "name": "武装到牙",
+    "desc": "将自己和20颗乳牙融合"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_23",
+    "name": "聪明绝顶",
+    "desc": "达到10级脑力"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_24",
+    "name": "玲珑巧匠",
+    "desc": "在锻造站将一个3阶物品升到满级"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_25",
+    "name": "视微知着",
+    "desc": "在30厘米外用箭矢击杀一只飞虫"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_26",
+    "name": "曝光不足",
+    "desc": "用拍照模式拍摄一张照片"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_27",
+    "name": "碎片大师",
+    "desc": "制作3阶箭矢"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_28",
+    "name": "微缩人",
+    "desc": "找到温德尔·塔利博士"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_29",
+    "name": "紧身三角裤",
+    "desc": "杀死人蚁"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_30",
+    "name": "刺客 刺客",
+    "desc": "杀死螳螂"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_31",
+    "name": "醒来的美妙之处",
+    "desc": "成功酿造巨化鸡尾酒"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_0",
+    "name": "得全瞧一眼",
+    "desc": "解锁所有生物卡"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_1",
+    "name": "奥美能施密特",
+    "desc": "突显人性之恶的施密克主管"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_2",
+    "name": "迷你混合物",
+    "desc": "保卫所有 MIX.R 和超级 MIX.R"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_3",
+    "name": "大展身手",
+    "desc": "又变大了！"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_4",
+    "name": "大获全胜",
+    "desc": "再次变大，并在最终游戏报告卡上获得满分"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_5",
+    "name": "缪斯之刺",
+    "desc": "杀死黄蜂女王"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_6",
+    "name": "超级诈欺师",
+    "desc": "在超级诈欺师处复制物品"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_7",
+    "name": "放轻松",
+    "desc": "在基地放松身心，同时体验最大的舒适感"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_8",
+    "name": "诡异爬虫",
+    "desc": "击杀被感染的育母蜘蛛"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_9",
+    "name": "不再有家庭作业啦！",
+    "desc": "完成汉堡小哥的任务列表"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_10",
+    "name": "皇家安排",
+    "desc": "对付所有的蚂蚁女王"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_11",
+    "name": "是我做的吗？",
+    "desc": "激活 REMIX.R"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_12",
+    "name": "再次变大",
+    "desc": "激活 REMIX.R 后再次变大"
+  }
+]

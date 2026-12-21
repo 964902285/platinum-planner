@@ -1,0 +1,514 @@
+{
+  "appid": "1238060",
+  "name": "Dead Space™ 3",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 5,
+    "estimatedHours": "50-70（标准一周目约 12-15h 收集+支线；另有 Classic/Pure Survival/Hardcore 三种模式各一遍；Awakened DLC 两遍含互斥结局）",
+    "difficulty": 8,
+    "hasNewGamePlus": true,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.trueachievements.com/game/Dead-Space-3/walkthrough",
+    "updatedAt": "2026-12-17",
+    "summary": "本作 58 个成就＝50 本体＋8 Awakened DLC，是典型的「高耗时、低技巧」白金：难点不在操作，而在要打够遍数并满足几个苛刻的零失误条件。通关一遍任意难度后解锁 Classic / Pure Survival / Hardcore 三种奖励模式，加上可选收集的标准首周目和 DLC，全成就至少要 4-5 遍主线＋2 遍 DLC。开局务必规划：首遍标准难度边玩边集齐武器部件/神器/日志/电路/外星文物，顺手把支线全清；收集类有章节进度追踪器可回头补，但注意部分收集品只在支线/合作任务里出现。三个必翻车点：①Hardcore 模式从序章到第 19 章全程不能死，死了重头再来——每章及险阻前用云存档/U 盘备份续命；②「Drill Sergeant」训练室无伤、「Hungry」不惊动 Feeders、「Space Ace」射满 70 靶等支线挑战要单独重打对应章节；③5 个合作成就＋合作限定收集必须有联网队友（单人几乎无法全成就，这是本作最大的现实门槛）。DLC 里 Heretic（杀教主）/True Believer（放教主）互斥，打两遍或备份存档换选项。三模式可用 Classic 通关送的 Devil Horns 神器和备份存档大幅降低难度。"
+  },
+  "checkpoints": [
+    {
+      "id": "multiple-playthroughs",
+      "severity": "info",
+      "name": "开坑规划 · 至少 4-5 遍主线 + 2 遍 DLC",
+      "warning": "通关一次任意难度才解锁 Classic/Pure Survival/Hardcore 三种奖励模式，每个模式都要完整通关一遍才能拿对应成就，且 Hardcore 无法与其他模式合并。加上 Awakened DLC 的互斥结局，纯单人也要 4-5 遍主线 + 2 遍 DLC，全成就 50-70 小时起步。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_15",
+        "Achievement_GOSCC_17",
+        "Achievement_GOSCC_18",
+        "Achievement_GOSCC_19"
+      ],
+      "action": "首遍标准难度边玩边全收集、清支线、做合作；之后依次 Classic、Pure Survival、Hardcore 各通关一遍（Hardcore 放最后、用备份存档）。DLC 两遍拿互斥结局。"
+    },
+    {
+      "id": "hardcore-no-death",
+      "severity": "caution",
+      "name": "Hardcore 模式 · 全程零死亡（死了从头再来）",
+      "warning": "「Aren't You Thankful?」要求 Hardcore 模式从序章一路到第 19 章全程不死亡；一旦被处决或环境陷阱秒杀就得从序章重来，且此模式下检查点无意义，是本作最硬的门槛。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_17"
+      ],
+      "action": "用 Classic 通关奖励的 Devil Horns 神器（若数字版装了 DLC 需用断网清缓存法带进 Hardcore）配缓速涂层；优先升级 Stasis 与生命。每到检查点/险阻前「save and quit」后把存档备份到 U 盘或云存档，死亡就恢复备份重来。Hardcore 全程别收集、别做支线，只求速通。"
+    },
+    {
+      "id": "coop-partner",
+      "severity": "info",
+      "name": "合作成就 · 5 个成就 + 部分收集需联网队友",
+      "warning": "「From the Jaws」「Share and Share Alike」「Medic!」「Ghosts of the Past」「Architect」5 个成就必须在合作模式完成，且「Ghosts of the Past」要通全部合作专属支线；部分武器部件/收集品也只在合作任务出现。单人几乎无法全成就，需提前找好联网搭档。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_34",
+        "Achievement_GOSCC_35",
+        "Achievement_GOSCC_36",
+        "Achievement_GOSCC_37",
+        "Achievement_GOSCC_38"
+      ],
+      "action": "找一名联网队友：让敌人抓住搭档时射杀救下（From the Jaws）、用 RIG 给道具、扶起搭档 10 次、分享蓝图、通关全部 Carver 合作支线。合作任务里的专属收集顺手拿齐。"
+    },
+    {
+      "id": "optional-challenges",
+      "severity": "caution",
+      "name": "支线挑战 · 无伤/潜行/限时等需重打章节",
+      "warning": "「Drill Sergeant」训练室无伤、「Hungry」不惊动任何 Feeder 到泵房、「Weedkiller」一团毒气杀 5 个囊肿、「Space Ace」飞行途中射 70 个靶、「Under a Buck」射中鹿头奖杯等都在特定章节，条件不满足需重打本章（通关后可用章节选择回头补）。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_10",
+        "Achievement_GOSCC_11",
+        "Achievement_GOSCC_12",
+        "Achievement_GOSCC_13",
+        "Achievement_GOSCC_14",
+        "Achievement_GOSCC_16"
+      ],
+      "action": "首遍标准难度遇到就按攻略一次做到位：第 4 章射鹿头；第 7 章飞行射击刷满 70 靶；第 8 章潜行避开 Feeder；第 10 章训练室无伤；第 14 章用毒气云一次杀 5 囊肿。漏了用章节选择重打对应章节。"
+    },
+    {
+      "id": "collectibles",
+      "severity": "info",
+      "name": "收集品 · 6 类全收集（部分仅支线/合作可获得）",
+      "warning": "武器部件、外星文物、艺术品、日志、电路、Peng 共 6 类收集，游戏内有各章节进度追踪器。注意「The Explorer」要通全部支线、部分收集品只在支线与合作任务出现，首遍普通流程拿不全属正常。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_20",
+        "Achievement_GOSCC_21",
+        "Achievement_GOSCC_22",
+        "Achievement_GOSCC_23",
+        "Achievement_GOSCC_24",
+        "Achievement_GOSCC_25",
+        "Achievement_GOSCC_16"
+      ],
+      "action": "首遍边玩边用收集攻略，勤看章节进度追踪器定位遗漏；用钨条扭矩棒开 8 道特殊门。剩缺的用章节选择回访，合作限定品配合队友补。Peng 在后续章节的隐藏位置。"
+    },
+    {
+      "id": "dlc-exclusive-choices",
+      "severity": "caution",
+      "name": "Awakened DLC · Heretic / True Believer 互斥",
+      "warning": "DLC「Heretic」（杀死统一教教主）与「True Believer」（放任教主存活）在同一剧情点互斥，一遍只能拿一个，需打两遍 DLC 或在抉择前备份存档换选项。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_52",
+        "Achievement_GOSCC_53"
+      ],
+      "action": "第一遍选杀教主拿 Heretic，第二遍（或读抉择前备份）选放过拿 True Believer。两遍顺带完成 DLC 通关、Pure Survival、90 秒充满反应堆、合作时给倒地搭档施停滞等其余 DLC 成就。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 标准首周目（全收集 + 全支线 + 合作）",
+      "goal": "任意难度通关一遍解锁奖励模式。边玩边集齐 6 类收藏、清完支线、处理各章节无伤/潜行/限时挑战，并与联网队友完成 5 个合作成就及合作限定收集。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 章节选择扫尾（挑战 + 收集 + 战斗计数）",
+      "goal": "通关后用章节选择回头补漏掉的支线挑战与收集品，并顺手刷各类战斗计数成就（断肢、爆头、停滞击杀等）。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 三种奖励模式各通关一遍",
+      "goal": "依次打 Classic、Pure Survival、Hardcore。用 Devil Horns 神器与备份存档降低难度；Hardcore 全程零死亡、放最后打。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · Awakened DLC（两遍）",
+      "goal": "打两遍 DLC 拿互斥的 Heretic/True Believer，顺带完成 DLC 通关、Pure Survival、90 秒反应堆、合作停滞等 8 个 DLC 成就。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "Achievement_GOSCC_1",
+      "phase": 1,
+      "category": "story",
+      "note": "「Stranger in a Strange Land」完成序章，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_2",
+      "phase": 1,
+      "category": "story",
+      "note": "「Space Odyssey」完成第一次太空行走，剧情白送（第 2 章）。"
+    },
+    {
+      "id": "Achievement_GOSCC_3",
+      "phase": 1,
+      "category": "story",
+      "note": "「Critical Mass」回收穿梭机，剧情白送（第 6 章）。"
+    },
+    {
+      "id": "Achievement_GOSCC_4",
+      "phase": 1,
+      "category": "story",
+      "note": "「Snow Crash」抵达 Tau Volantis，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_5",
+      "phase": 1,
+      "category": "story",
+      "note": "「Intestinal Fortitude」击败蜂巢意识（Hive Mind），剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_6",
+      "phase": 1,
+      "category": "story",
+      "note": "「Hydra」杀死雪兽（Snowbeast），剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_7",
+      "phase": 1,
+      "category": "story",
+      "note": "与同伴重组罗塞塔（Rosetta），剧情白送（第 15 章）。"
+    },
+    {
+      "id": "Achievement_GOSCC_8",
+      "phase": 1,
+      "category": "story",
+      "note": "「Infernal Machine」抵达外星机器，剧情白送（第 18 章）。"
+    },
+    {
+      "id": "Achievement_GOSCC_9",
+      "phase": 1,
+      "category": "story",
+      "note": "「Shoot for the Moon」击败月球（the Moon），剧情白送、最终 BOSS。"
+    },
+    {
+      "id": "Achievement_GOSCC_10",
+      "phase": 1,
+      "category": "missable",
+      "note": "「Under a Buck」第 4 章舰长宿舍射中鹿头奖杯 trophy。漏了用章节选择回第 4 章补。",
+      "warning": true,
+      "checkpoint": "optional-challenges"
+    },
+    {
+      "id": "Achievement_GOSCC_11",
+      "phase": 1,
+      "category": "missable",
+      "note": "「Space Ace」第 7 章前往 Tau Volantis 途中射击至少 70 个靶子，飞行段一次刷够，漏了章节选择重打本章。",
+      "warning": true,
+      "checkpoint": "optional-challenges"
+    },
+    {
+      "id": "Achievement_GOSCC_12",
+      "phase": 1,
+      "category": "missable",
+      "note": "「Hungry」第 8 章 Waystation 不惊动任何 Feeder 抵达泵房；被发现需重来，用章节选择补。",
+      "warning": true,
+      "checkpoint": "optional-challenges"
+    },
+    {
+      "id": "Achievement_GOSCC_13",
+      "phase": 1,
+      "category": "missable",
+      "note": "「Drill Sergeant」第 10 章 Drill Room 训练室不受任何伤害完成；受伤就重打，章节选择可补。",
+      "warning": true,
+      "checkpoint": "optional-challenges"
+    },
+    {
+      "id": "Achievement_GOSCC_14",
+      "phase": 2,
+      "category": "missable",
+      "note": "「Weedkiller」第 14 章生物楼用一团毒气一次杀死 5 个囊肿，需把囊肿引到一处再放毒，漏了章节选择重打本章。",
+      "warning": true,
+      "checkpoint": "optional-challenges"
+    },
+    {
+      "id": "Achievement_GOSCC_15",
+      "phase": 1,
+      "category": "story",
+      "note": "「Get On My Level」任意难度通关游戏，首周目自然解锁。"
+    },
+    {
+      "id": "Achievement_GOSCC_16",
+      "phase": 2,
+      "category": "collectible",
+      "note": "「The Explorer」完成全部支线任务；部分支线仅在特定章节/合作时出现，按支线清单逐条补，通关后可用章节选择回头。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "Achievement_GOSCC_17",
+      "phase": 3,
+      "category": "normal",
+      "note": "「Aren't You Thankful?」Hardcore 模式从序章到第 19 章全程零死亡通关；死了从头来，务必每章备份存档、用 Devil Horns 神器速通。",
+      "warning": true,
+      "checkpoint": "hardcore-no-death"
+    },
+    {
+      "id": "Achievement_GOSCC_18",
+      "phase": 3,
+      "category": "normal",
+      "note": "「Epic Tier 4 Engineer」Classic 模式通关（无自动制作、资源紧张）。通关奖励 Devil Horns 神器可用于后续模式，建议先打这一遍。",
+      "warning": true,
+      "checkpoint": "multiple-playthroughs"
+    },
+    {
+      "id": "Achievement_GOSCC_19",
+      "phase": 3,
+      "category": "normal",
+      "note": "「Survivalist」Pure Survival 模式通关：敌人只掉材料，弹药/补给/电路全靠制作；用 Devil Horns 神器显著降低难度。",
+      "warning": true,
+      "checkpoint": "multiple-playthroughs"
+    },
+    {
+      "id": "Achievement_GOSCC_20",
+      "phase": 1,
+      "category": "collectible",
+      "note": "「Gun Collector」集齐所有武器部件（Weapon Parts）；按章节进度追踪器查漏，部分在支线/合作任务里。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "Achievement_GOSCC_21",
+      "phase": 1,
+      "category": "collectible",
+      "note": "「Aliens」集齐所有外星文物（Alien Artifacts）；对照收集攻略，注意合作专属文物。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "Achievement_GOSCC_22",
+      "phase": 1,
+      "category": "collectible",
+      "note": "「The Professor」集齐所有艺术品（Artifacts）；按章节追踪器补齐。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "Achievement_GOSCC_23",
+      "phase": 1,
+      "category": "collectible",
+      "note": "「The Librarian」集齐所有日志（Logs）；按章节追踪器补齐。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "Achievement_GOSCC_24",
+      "phase": 1,
+      "category": "collectible",
+      "note": "「The Armorer」集齐所有电路（Circuits）；按章节追踪器补齐，含工作台制作所需。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "Achievement_GOSCC_25",
+      "phase": 2,
+      "category": "collectible",
+      "note": "「There's Always Peng!」找到隐藏的 Peng 小雕像；按攻略定位，漏了章节选择回访。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "Achievement_GOSCC_26",
+      "phase": 1,
+      "category": "normal",
+      "note": "「My Buddy」在工作台（Bench）回收清道夫机器人（Scavenger Bot）收集的资源；剧情送第一个机器人，等它搜索完取回即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_27",
+      "phase": 1,
+      "category": "normal",
+      "note": "「Metal Detector」在高资源区域成功部署清道夫机器人 15 次；用机器人雷达找闪烁圆形的高产点部署，勤回收刷新次数。"
+    },
+    {
+      "id": "Achievement_GOSCC_28",
+      "phase": 1,
+      "category": "normal",
+      "note": "「Strapped」在工作台制作一把武器，流程早期自然解锁。"
+    },
+    {
+      "id": "Achievement_GOSCC_29",
+      "phase": 1,
+      "category": "normal",
+      "note": "「Circuit's Edge」给一把武器装上电路（Circuit），工作台操作。"
+    },
+    {
+      "id": "Achievement_GOSCC_30",
+      "phase": 1,
+      "category": "normal",
+      "note": "「EMT」在工作台制作一个大号医疗包（Large Med Pack）。"
+    },
+    {
+      "id": "Achievement_GOSCC_31",
+      "phase": 1,
+      "category": "normal",
+      "note": "「Full House」制作/改造一把塞满 15 件部件的武器：上下 Tool 及 Tip、两个 Attachment、Frame 全填满并插满 8 个电路槽。备足材料后在工作台完成。"
+    },
+    {
+      "id": "Achievement_GOSCC_32",
+      "phase": 1,
+      "category": "normal",
+      "note": "「RIG Master」完全升级 RIG：生命/氧气/装甲、Stasis（能源/冻结时间/回复）、Kinesis（伤害/距离）共 3 大项 8 小项全部升满，资源需求大，全程攒材料。"
+    },
+    {
+      "id": "Achievement_GOSCC_33",
+      "phase": 1,
+      "category": "normal",
+      "note": "「Master Plan」创建一张需要至少 2000 资源价值的部件与电路才能制作的蓝图：改好武器后按对应键发布蓝图即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_34",
+      "phase": 1,
+      "category": "online",
+      "note": "「From the Jaws」合作模式下，在搭档被处决前射杀攻击者救下他；让敌人抓住搭档再开枪。需联网队友。",
+      "warning": true,
+      "checkpoint": "coop-partner"
+    },
+    {
+      "id": "Achievement_GOSCC_35",
+      "phase": 1,
+      "category": "online",
+      "note": "「Share and Share Alike」合作模式用 RIG 给搭档一个道具（道具栏选道具后选 GIVE）。需联网队友。",
+      "warning": true,
+      "checkpoint": "coop-partner"
+    },
+    {
+      "id": "Achievement_GOSCC_36",
+      "phase": 1,
+      "category": "online",
+      "note": "「Medic!」合作模式扶起倒地搭档 10 次；注意自己随后死亡会重置计数。需联网队友。",
+      "warning": true,
+      "checkpoint": "coop-partner"
+    },
+    {
+      "id": "Achievement_GOSCC_37",
+      "phase": 1,
+      "category": "online",
+      "note": "「Ghosts of the Past」合作模式完成全部 Carver 专属支线，面对他所有心魔。需联网队友。",
+      "warning": true,
+      "checkpoint": "coop-partner"
+    },
+    {
+      "id": "Achievement_GOSCC_38",
+      "phase": 1,
+      "category": "online",
+      "note": "「Architect」合作模式与搭档分享一张武器蓝图。需联网队友。",
+      "warning": true,
+      "checkpoint": "coop-partner"
+    },
+    {
+      "id": "Achievement_GOSCC_39",
+      "phase": 2,
+      "category": "grind",
+      "note": "「Axes High」用 Fodder 斧头击杀 30 个敌人；斧头敌人多的区域反复刷，或用章节选择重打。"
+    },
+    {
+      "id": "Achievement_GOSCC_40",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Payback」用 Kinesis 把士兵的手雷或火箭弹扔回去炸死他；等士兵投掷时按念力反弹。"
+    },
+    {
+      "id": "Achievement_GOSCC_41",
+      "phase": 1,
+      "category": "normal",
+      "note": "「Close Encounter」击杀 10 个外星 Necromorph，流程中自然达成。"
+    },
+    {
+      "id": "Achievement_GOSCC_42",
+      "phase": 2,
+      "category": "grind",
+      "note": "「Go for the Limbs!」从活敌人身上切断 500 只肢体；流程累积，不够就用敌人密集的章节反复刷断肢。"
+    },
+    {
+      "id": "Achievement_GOSCC_43",
+      "phase": 2,
+      "category": "grind",
+      "note": "「And Then We Doubled It!」从活敌人身上切断 1000 只肢体；与上一个累计，靠反复刷肢体完成。"
+    },
+    {
+      "id": "Achievement_GOSCC_44",
+      "phase": 2,
+      "category": "grind",
+      "note": "「Slow Mo」击杀 50 个处于 Stasis（停滞）状态的敌人；先停滞再补刀，配停滞涂层连射武器更快。"
+    },
+    {
+      "id": "Achievement_GOSCC_45",
+      "phase": 2,
+      "category": "grind",
+      "note": "「Blast Corps」用爆炸伤害击杀 30 个敌人；手雷/火箭筒/爆炸桶群杀。"
+    },
+    {
+      "id": "Achievement_GOSCC_46",
+      "phase": 2,
+      "category": "grind",
+      "note": "「Shootbang」用爆头击杀 30 个士兵（Soldiers）；瞄准头部点射。"
+    },
+    {
+      "id": "Achievement_GOSCC_47",
+      "phase": 2,
+      "category": "grind",
+      "note": "「Empty Chamber」用近战攻击或近战武器部件击杀 30 个敌人；敌人残血时近战补刀。"
+    },
+    {
+      "id": "Achievement_GOSCC_48",
+      "phase": 2,
+      "category": "grind",
+      "note": "「Dropping Acid」用酸液溶解 50 个敌人；用酸雾/酸弹武器群杀累积。"
+    },
+    {
+      "id": "Achievement_GOSCC_49",
+      "phase": 2,
+      "category": "grind",
+      "note": "「Electric Lawnmower」用带电的 Ripper 刀片击杀 30 个敌人；Ripper 装电击电路板后近战刷。"
+    },
+    {
+      "id": "Achievement_GOSCC_50",
+      "phase": 2,
+      "category": "grind",
+      "note": "「Overpowered Healing」用快速治疗（quick heal）给自己回血 20 次；受小伤后反复快速回血即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_51",
+      "phase": 4,
+      "category": "dlc",
+      "note": "「Bad Moon Rising」通关 Awakened DLC，DLC 剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_52",
+      "phase": 4,
+      "category": "dlc",
+      "note": "「Heretic」Awakened DLC 杀死统一教教主；与「True Believer」互斥，打两遍 DLC 或抉择前备份存档换选。",
+      "warning": true,
+      "checkpoint": "dlc-exclusive-choices"
+    },
+    {
+      "id": "Achievement_GOSCC_53",
+      "phase": 4,
+      "category": "dlc",
+      "note": "「True Believer」Awakened DLC 放任统一教教主存活；与「Heretic」互斥，第二遍或读备份选放过。",
+      "warning": true,
+      "checkpoint": "dlc-exclusive-choices"
+    },
+    {
+      "id": "Achievement_GOSCC_54",
+      "phase": 4,
+      "category": "dlc",
+      "note": "「Get to the Chopper!」Awakened DLC 从 Tau Volantis 逃到 Terra Nova，DLC 剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_55",
+      "phase": 4,
+      "category": "dlc",
+      "note": "「Pure Lunacy」Awakened DLC 以 Pure Survival 模式通关；用 Devil Horns 神器降低难度。"
+    },
+    {
+      "id": "Achievement_GOSCC_56",
+      "phase": 4,
+      "category": "dlc",
+      "note": "「Just the Tip」用 MK-II Weapon Tip 制作一把武器；DLC 中拿到 MK-II 尖端后在工作台改装。"
+    },
+    {
+      "id": "Achievement_GOSCC_57",
+      "phase": 4,
+      "category": "dlc",
+      "note": "「Heaven Can Wait」合作搭档倒地时对他使用 Stasis 减缓流血计时；需联网队友，DLC 合作时完成。",
+      "warning": true,
+      "checkpoint": "coop-partner"
+    },
+    {
+      "id": "Achievement_GOSCC_58",
+      "phase": 4,
+      "category": "dlc",
+      "note": "「Supercharger」在 90 秒内完成反应堆充能；DLC 对应段落速冲，超时重来。"
+    }
+  ]
+}

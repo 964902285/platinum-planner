@@ -1,0 +1,222 @@
+[
+  {
+    "id": "ACHALARMS",
+    "name": "Hackerman",
+    "desc": "Disable 10 control panels"
+  },
+  {
+    "id": "ACHALLCARS",
+    "name": "Crazy about cars",
+    "desc": "Steal 5 cars"
+  },
+  {
+    "id": "ACHART1",
+    "name": "Art connoisseur",
+    "desc": "Steal 10 paintings"
+  },
+  {
+    "id": "ACHBRICK",
+    "name": "Nice throw man",
+    "desc": "Break a window with a brick"
+  },
+  {
+    "id": "ACHCAR1",
+    "name": "Car enthusiast 1",
+    "desc": "Steal Bolthorn 86 Classic"
+  },
+  {
+    "id": "ACHCAR2",
+    "name": "Car enthusiast 2",
+    "desc": "Steal Aisan Cougar"
+  },
+  {
+    "id": "ACHCAR3",
+    "name": "Car enthusiast 3",
+    "desc": "Steal Bolthorn Family MkV"
+  },
+  {
+    "id": "ACHCAR4",
+    "name": "Car enthusiast 4",
+    "desc": "Steal Vulcan Spectre"
+  },
+  {
+    "id": "ACHCAR5",
+    "name": "Car enthusiast 5",
+    "desc": "Steal Kubra GTS"
+  },
+  {
+    "id": "ACHCASH1",
+    "name": "Wealth redistribution 1",
+    "desc": "Steal items worth 5000"
+  },
+  {
+    "id": "ACHCASH2",
+    "name": "Wealth redistribution 2",
+    "desc": "Steal items worth 20000"
+  },
+  {
+    "id": "ACHCASH3",
+    "name": "Wealth redistribution 3",
+    "desc": "Steal items worth 50000"
+  },
+  {
+    "id": "ACHCASH4",
+    "name": "Wealth redistribution 4",
+    "desc": "Steal items worth 100000"
+  },
+  {
+    "id": "ACHCONSOLES",
+    "name": "Console gamer",
+    "desc": "Steal 5 consoles "
+  },
+  {
+    "id": "ACHDISHES",
+    "name": "Who needs dishes",
+    "desc": "Break 10 dishes"
+  },
+  {
+    "id": "ACHFREEMAN",
+    "name": "Debt free man",
+    "desc": "Get fired"
+  },
+  {
+    "id": "ACHSNEAK",
+    "name": "Sneaky sneak",
+    "desc": "Finish 10 S rank thefts without beeing seen"
+  },
+  {
+    "id": "ACHTOILETS",
+    "name": "Plumbing expert",
+    "desc": "Break 10 toilets"
+  },
+  {
+    "id": "ACHTV",
+    "name": "Too much television is bad for you",
+    "desc": "Steal 5 TVs"
+  },
+  {
+    "id": "ACHWINDOWS",
+    "name": "Fresh air",
+    "desc": "Break 10 windows"
+  },
+  {
+    "id": "ACHTOAST",
+    "name": "All Toasters Toast Toast",
+    "desc": "Steal 10 toasters"
+  },
+  {
+    "id": "ACHEGG",
+    "name": "Egg hunt",
+    "desc": "Find 5 Faberge Egg replicas in Richie R."
+  },
+  {
+    "id": "ACHXMAS",
+    "name": "Reverse Santa",
+    "desc": "Sell all presents on BlackBay"
+  },
+  {
+    "id": "ACHCLOAK",
+    "name": "A what?",
+    "desc": "Buy a cloaking device on ng+"
+  },
+  {
+    "id": "ACHEQUIPMENT",
+    "name": "Well equipped",
+    "desc": "Steal 5 construction yellow boxes"
+  },
+  {
+    "id": "ACHCARFORKLIFT",
+    "name": "Forking workflow",
+    "desc": "Steal the forklift"
+  },
+  {
+    "id": "ACHCARSKIDLOADER",
+    "name": "Skid mark",
+    "desc": "Steal the skid loader"
+  },
+  {
+    "id": "ACHHALLOWEENCANDY",
+    "name": "Like candy from a baby",
+    "desc": "Steal and sell 8 candy bags on BlackBay"
+  },
+  {
+    "id": "ACHHALLOWEENDOLLS",
+    "name": "Creepy",
+    "desc": "Steal and sell 4 creepy dolls on BlackBay"
+  },
+  {
+    "id": "ACHHALLOWEENPUMPKINS",
+    "name": "Halloween is here",
+    "desc": "Steal and sell 7 pumpkins on BlackBay"
+  },
+  {
+    "id": "ACHXMASSLEIGH",
+    "name": "Dude, where's my sleigh?",
+    "desc": "Steal santa sleigh car"
+  },
+  {
+    "id": "ACHBIGTOYS",
+    "name": "Toys for greedy boys",
+    "desc": "Steal 6 big toy boxes"
+  },
+  {
+    "id": "ACHVHS",
+    "name": "VHS is the best",
+    "desc": "Sell 5 VHS on BlackBay"
+  },
+  {
+    "id": "ACHPCVOGEL",
+    "name": "Borrowed Time",
+    "desc": "Steal every piece of the Horologist Collection."
+  },
+  {
+    "id": "ACHPCCADENZA",
+    "name": "Encore",
+    "desc": "Steal every piece of the Virtuoso Collection."
+  },
+  {
+    "id": "ACHPCHALE",
+    "name": "Heavy Provenance",
+    "desc": "Steal every piece of the Antiquarian Collection."
+  },
+  {
+    "id": "ACHPCREEVE",
+    "name": "White Walls",
+    "desc": "Steal every piece of the Connoisseur Collection."
+  },
+  {
+    "id": "ACHPCCABINET",
+    "name": "The Real Private Collection",
+    "desc": "Reunite the Aurelian Cabinet."
+  },
+  {
+    "id": "ACHPCNOTFORSALE",
+    "name": "Not For Sale",
+    "desc": "Have all four collections and the Aurelian Cabinet on display at the same time."
+  },
+  {
+    "id": "ACHPCSPECIALIST",
+    "name": "Specialist",
+    "desc": "Cut open 5 display cases, spoof 5 pressure pads and dismount 5 alarmed frames, without setting any of them off."
+  },
+  {
+    "id": "ACHPCSEER",
+    "name": "Nobody Saw the Seer",
+    "desc": "Steal La Veggente without anyone noticing you."
+  },
+  {
+    "id": "ACHPCSOLD",
+    "name": "Everything Has a Price",
+    "desc": "Sell the Aurelian Cabinet."
+  },
+  {
+    "id": "ACHPCWHITEGLOVES",
+    "name": "White Gloves",
+    "desc": "Steal all four collections without damaging a single piece."
+  },
+  {
+    "id": "ACHPCBUTTERFINGERS",
+    "name": "Butterfingers",
+    "desc": "Damage every piece of all four collections."
+  }
+]

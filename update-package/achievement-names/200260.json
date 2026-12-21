@@ -1,0 +1,322 @@
+[
+  {
+    "id": "NEW_ACHIEVEMENT_1_0",
+    "name": "I'm Batman",
+    "desc": "Become the Bat"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_1",
+    "name": "Acid Bath",
+    "desc": "Save the damsel, but is she in distress?"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_2",
+    "name": "Savior",
+    "desc": "Save the medical volunteers"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_3",
+    "name": "Chimney Sweep",
+    "desc": "There is only one way in"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_4",
+    "name": "One-Armed Bandit",
+    "desc": "Hammer the point home"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_5",
+    "name": "Communication Breakdown",
+    "desc": "Clear the airwaves"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_6",
+    "name": "Gladiator",
+    "desc": "Last man standing"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_7",
+    "name": "Wrecking Ball",
+    "desc": "Stop the unstoppable"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_8",
+    "name": "Lost And Found",
+    "desc": "Uncover the secret of Arkham City"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_9",
+    "name": "Sandstorm",
+    "desc": "We are legion"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_10",
+    "name": "Hide And Seek",
+    "desc": "A deadly game of hide and seek"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_11",
+    "name": "Ghost Train",
+    "desc": "Fight for survival"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_12",
+    "name": "Freefall",
+    "desc": "Don't look down"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_13",
+    "name": "Exit Stage Right",
+    "desc": "All the world is a stage"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_15",
+    "name": "Contract Terminated",
+    "desc": "Stop the contract operative"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_16",
+    "name": "Serial Killer",
+    "desc": "Track down the serial killer"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_17",
+    "name": "Mystery Stalker",
+    "desc": "Reveal the mystery watcher"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_19",
+    "name": "Broken Toys",
+    "desc": "Destroy it all"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_21",
+    "name": "Dial Z For Murder",
+    "desc": "Stop the phone booth killer"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_22",
+    "name": "Stop the Clock",
+    "desc": "Time is running out"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_23",
+    "name": "Bargaining Chip",
+    "desc": "Reunite the separated couple"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_24",
+    "name": "AR Knight",
+    "desc": "Complete all augmented reality training exercises"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_25",
+    "name": "Fully Loaded",
+    "desc": "Collect all of Batman's gadgets and upgrades"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_26",
+    "name": "Aggravated Assault",
+    "desc": "Stop all assaults in Arkham City"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_27",
+    "name": "IQ Test",
+    "desc": "Solve the first riddle"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_28",
+    "name": "Conundrum",
+    "desc": "Rescue the first hostage from Riddler"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_29",
+    "name": "Mastermind",
+    "desc": "Rescue the second hostage from Riddler"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_30",
+    "name": "Puzzler",
+    "desc": "Rescue the third hostage from Riddler"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_1_31",
+    "name": "Intellectual",
+    "desc": "Rescue the fourth hostage from Riddler"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_0",
+    "name": "Brainteaser",
+    "desc": "Rescue the fifth hostage from Riddler"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_1",
+    "name": "Genius",
+    "desc": "Rescue all the hostages from Riddler"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_2",
+    "name": "Bronze Revenge",
+    "desc": "Obtain 24 medals on the original Arkham City maps (as Batman)"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_3",
+    "name": "Silver Revenge",
+    "desc": "Obtain 48 medals on the original Arkham City maps (as Batman)"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_4",
+    "name": "Gold Revenge",
+    "desc": "Obtain all 72 medals on the original Arkham City maps (as Batman)"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_5",
+    "name": "Campaign Bronze",
+    "desc": "Obtain 36 medals on the original Arkham City campaigns (as Batman)"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_6",
+    "name": "Campaign Silver",
+    "desc": "Obtain 72 medals on the original Arkham City campaigns (as Batman)"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_7",
+    "name": "Campaign Gold",
+    "desc": "Obtain all 108 medals on the original Arkham City campaigns (as Batman)"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_8",
+    "name": "Flawless Freeflow Fighter 2.0",
+    "desc": "Complete one combat challenge without taking damage (any character)"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_9",
+    "name": "Twice Nightly",
+    "desc": "Complete New Game Plus"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_11",
+    "name": "Pay Your Respects",
+    "desc": "A moment of remembrance"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_12",
+    "name": "Storyteller",
+    "desc": "Have 12 murderous dates with Calendar Man"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_15",
+    "name": "Perfect Freeflow 2.0",
+    "desc": "Perform a perfect combo including all of Batman's combat moves (any play mode)"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_16",
+    "name": "Gadget Attack",
+    "desc": "Use 5 different Quickfire gadgets in one fight  (any play mode)"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_17",
+    "name": "Perfect Knight - Day 2",
+    "desc": "Complete every challenge in Arkham City - Main Story, Side Missions, Upgrades, Collectables, New Game Plus and Riddlers Revenge (as Batman)"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_18",
+    "name": "Sphinx' Riddle",
+    "desc": "Complete all 40 of the Catwoman Riddler grid items"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_19",
+    "name": "Arkham City Sirens",
+    "desc": "Drop in on an old friend"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_20",
+    "name": "Pick Pocket",
+    "desc": "Steal the score of a lifetime"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_21",
+    "name": "Family Jewels",
+    "desc": "Retrieve your stolen goods"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_22",
+    "name": "Feline Revenge",
+    "desc": "Obtain all 72 medals on the original Arkham City maps (as Catwoman)"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_23",
+    "name": "Campaign Kitty",
+    "desc": "Obtain all 108 medals on the original Arkham City campaigns (as Catwoman)"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_24",
+    "name": "Robin Revenge",
+    "desc": "Obtain 78 medals on the original Arkham City and Robin Bundle Pack maps (as Robin)"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_25",
+    "name": "Campaign Wonder",
+    "desc": "Obtain 114 medals on the original Arkham City and Robin Bundle Pack campaigns (as Robin)"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_26",
+    "name": "Nightwing Revenge",
+    "desc": "Obtain 78 medals on the original Arkham City and Nightwing Bundle Pack maps (as Nightwing)"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_27",
+    "name": "Campaign Nightwing",
+    "desc": "Obtain 114 medals on the original Arkham City and Nightwing Bundle Pack campaigns (as Nightwing)"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_28",
+    "name": "Lost Property",
+    "desc": "No crimefighter should be without this"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_29",
+    "name": "Breaking and Entering",
+    "desc": "Find a way into the secret base"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_30",
+    "name": "How's It Hanging?",
+    "desc": "Clean up the Dry Docks"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_2_31",
+    "name": "The Last Laugh",
+    "desc": "The joke's on who?"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_3_0",
+    "name": "Frequent Flyer",
+    "desc": "Zip Kick 5 different thugs"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_3_1",
+    "name": "Battering Ram",
+    "desc": "Shield Bash 5 different thugs"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_3_2",
+    "name": "Snap To It",
+    "desc": "Snap Flash an unarmed thug, an armed thug, an environmental object and a Titan"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_3_3",
+    "name": "Bomb Squad",
+    "desc": "Defuse all bombs in 3 minutes or less"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_3_4",
+    "name": "A Few New Tricks",
+    "desc": "Use 5 different Quickfire gadgets in one fight as Robin in Harley Quinn's Revenge"
+  },
+  {
+    "id": "NEW_ACHIEVEMENT_3_5",
+    "name": "Party's Over",
+    "desc": "Destroy all Harley Balloons"
+  }
+]

@@ -1,0 +1,233 @@
+{
+  "appid": "292030",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "150-200（本体主线 60-80h + 全支线收集与战斗累计 60-90h + 石之心/血与酒各 15-25h）",
+    "difficulty": 7,
+    "hasNewGamePlus": true,
+    "freeExplorationAfterEnding": true,
+    "source": "https://game.3loumao.org/34099",
+    "updatedAt": "2026-12-17",
+    "summary": "78 个成就（与本地成就名文件、Steam 成就页三方对齐），结构为本体 52 + 石之心 DLC 13（EP1_1~13）+ 血与酒 DLC 13（EP2_1~13）。这是重制版（Wild Hunt — Remastered），成就与年度版一致、全为单机、无在线依赖。三个核心判断：①难度成就叠加——开局选最高「死而无憾」且中途不切换难度，一周目通关就能一次点亮「通过试炼/坎坷之旅/渡尽劫波」三个，中途降难度会丢掉后两个，这是全作最关键的开局决策；②一周目即可全清，希里当猎魔人/女王/死亡等多结局完全不影响成就，无数结局刷取；③真正在本周目锁定的只有「卡牌收藏家」——本体昆特牌在新周目会清零，必须本周目收齐。几处支线选择绑定成就（国王推手选凯瑞丝、凯拉线劝去凯尔莫罕凑全员到齐、森林之心必须杀鹿首精、为祖国的长任务链），错过要读档或 NG+ 补，但都有明确补救。大量战斗累计成就推荐在威伦「恶魔坑」刷——敌人弱、数量多、切地图即刷新。DLC 里多个任务内一次性窗口（婚礼小游戏、画中世界、哥亚特之眼、童话世界选缎带）务必任务前备份存档。严重度如实标为 0 致命 / 5 可重打 / 3 提示，没有为凑数硬造致命项。"
+  },
+  "checkpoints": [
+    {
+      "id": "difficulty-stack",
+      "severity": "caution",
+      "name": "可重打 · 开局选死而无憾且中途不切换，一次点亮三个难度成就",
+      "warning": "本体三个通关成就是叠加的：「通过试炼」任意难度、「坎坷之旅」想流点血或死而无愧、「渡尽劫波」死而无愧（即最高「死而无憾」）。开局直接选最高难度死而无憾，一遍通关就能同时拿三个。关键坑：中途一旦切换难度（哪怕临时调低），「渡尽劫波」就不跳——攻略作者亲测切了难度结果只拿到第一个成就。这类难度成就在新周目（NG+）仍可补，所以不是永久错过，但代价是重玩一遍 60-80h 的主线。",
+      "beforeAchievements": [
+        "PASSED_THE_TRIAL",
+        "RAN_THE_GAUNTLET",
+        "WALKED_THE_PATH"
+      ],
+      "action": "开局难度选「死而无憾」，全程不点难度设置。前 10 级略虐，之后越玩越轻松，技能点多投昆恩法印即可。若已中途降了难度，用 NG+ 补拿渡尽劫波。"
+    },
+    {
+      "id": "gwent-collector",
+      "severity": "caution",
+      "name": "可重打 · 卡牌收藏家本周目限定，昆特牌 NG+ 清零",
+      "warning": "「卡牌收藏家」要求取得本体全部昆特牌，只能在本周目完成——进入新周目后昆特牌全部清零，必须重新收集（NG+ 可再收一次，所以不是永久错过，但别指望继承）。同名牌只算一张。前期路过商人有卖的先买下，每个 NPC 第一次打牌都能拿到牌；特殊牌要特定任务获取，对话时若可打牌就先打牌再推剧情。要与石之心的「昆特成瘾」（史凯利格牌组）和血与酒的扩展卡组区分开，收藏家只算本体基础版。",
+      "beforeAchievements": [
+        "CARD_COLLECTOR"
+      ],
+      "action": "本周目内对照全昆特牌收集清单查漏：商人处买、每个 NPC 首次对局拿牌、任务对话先打牌。别急着开 NG+。"
+    },
+    {
+      "id": "story-branch-choices",
+      "severity": "caution",
+      "name": "可重打 · 几处支线选择绑定成就，须按条件选",
+      "warning": "有四个成就绑具体选择/任务链：①「国王推手」——史凯利格「国王的赌局」选凯瑞丝当国王，才能进城堡附近问号的魔力之所，选错虽仍跳成就但会漏那个魔力之所，攻略建议选凯瑞丝；②「交情匪浅」与「全员到齐」——凯拉·梅兹线（老鼠之塔、拔刀相助）啪啪啪后要劝她去凯尔莫罕，否则全员到齐少一人（杀她也能拿交情匪浅，但全员到齐会缺）；③「森林精灵」——森林之心必须选择杀鹿首精才跳成就；④「刺王者」——「为祖国」任务链长（以眼还眼/生死交关/逃出生天/致命阴谋），且主线「最后的准备·显而易见」救出菲丽芭后，迪科斯彻拦路时要用情报换菲丽芭、别动手打他，否则后面不触发。错过这些要读档回选择点或 NG+ 补。",
+      "beforeAchievements": [
+        "MAKER",
+        "FRIENDS_WITH_BENEFITS",
+        "FULL_CREW",
+        "WOODLAND_SPIRIT",
+        "ASSASSIN"
+      ],
+      "action": "关键选择前手动存档：国王赌局选凯瑞丝；凯拉线劝去凯尔莫罕；森林之心选杀鹿首精；救菲丽芭后用情报换人不动手。漏了读档回溯。"
+    },
+    {
+      "id": "even-odds",
+      "severity": "caution",
+      "name": "可重打 · 公平战斗要留两个低等级委托不用道具",
+      "warning": "「公平战斗」要求不用法印、魔药、突变诱发物、剑油或炸弹，纯靠剑解决一个委托上的两只怪物。委托数量有限，若一路打太快、把合适的高等级委托都清了，会暂时无题可做（可用官方免费 DLC 的委托补）。攻略建议刻意留两个低等级委托专门做这个成就。同样性质的还有「迅雷不及掩耳」（4 秒内攻击/反击/法印/炸弹）等战斗计数成就，都推荐在恶魔坑刷。",
+      "beforeAchievements": [
+        "EVEN_ODDS"
+      ],
+      "action": "前期留两个低等级狩魔委托别做，洗掉剑油/魔药加成，只用剑击杀两只怪物；战斗类累计成就统一到威伦恶魔坑刷（敌人弱、切图刷新）。"
+    },
+    {
+      "id": "dlc-one-time-windows",
+      "severity": "caution",
+      "name": "可重打 · 两个 DLC 多处任务内一次性窗口，务必先存档",
+      "warning": "石之心与血与酒各有多处只在任务进行中有效的窗口，错过要读档：石之心「美好时光」要把婚礼所有小游戏做完（楼梯上二楼有张昆特牌和坐垫要调查、赶猪必须赢且不能用符印、吞火人最后做）、「重现梦魇」进画中世界先修身后场景别先去喷泉、「以寡敌众」要先用阿尔德激活所有分身再逐个消灭（激活前一个都不能杀，最难）；血与酒「眼中钉」是刚进陶森特时一箭射中巨人哥亚特的眼睛，一次性机会、「葡萄英雄」童话世界要拿卖火柴小女孩的缎带且最后对席安娜选原谅等好结局、「狱狱寡欢」则相反——不拿缎带并放走狄拉夫（与葡萄英雄同段互斥，需读档分两次做）。两个 DLC 从本体存档继续，通关后仍可回头，不算永久错过。",
+      "beforeAchievements": [
+        "EP1_2",
+        "EP1_4",
+        "EP1_6",
+        "EP2_13",
+        "EP2_2",
+        "EP2_3"
+      ],
+      "action": "进每个 DLC 关键任务前手动备份存档：婚礼小游戏全做、画中世界先修场景、分身先全激活再杀；陶森特入门先射哥亚特，童话世界分别读档做缎带好结局与放走狄拉夫两条。"
+    },
+    {
+      "id": "difficulty-not-ending",
+      "severity": "info",
+      "name": "提示 · 希里多结局不影响成就，无需刷结局",
+      "warning": "主线结尾希里可走向当女王/猎魔人/死亡等多个结局，凯尔莫罕大战的存活人数也有分支，但没有任何成就绑定结局或存活名单——「全员到齐」是在大战前「并肩作战」系列招齐盟友即跳，与结局无关。想体验不同结局再单独读档即可，为成就不必反复通关。",
+      "beforeAchievements": [
+        "FULL_CREW",
+        "THE_KING",
+        "SOMETHING_MORE"
+      ],
+      "action": "结局按自己心意选，成就进度不受影响；另存一个分支档体验其他结局即可。"
+    },
+    {
+      "id": "mainline-side-order",
+      "severity": "info",
+      "name": "提示 · 主线必得成就与猎魔委托随流程解锁",
+      "warning": "本体 7 个主线成就（丁香与醋栗、伸出援手、招魂问卜、家庭顾问、未了之事、舌灿莲花、国王已死）跟着主线走自动跳，其中「招魂问卜」建议先做支线「以狼皮为衣」再打。「杰洛特：专业好手」要求完成所有本体狩魔委托——在各地告示板一次全接（疯狂按 E）即可，只会漏接不会失败；尖叫怪/变形怪/无畏吸血鬼杀手/尘归尘等委托随探索触发。这些无时限，通关后同一存档可继续扫图补。",
+      "beforeAchievements": [
+        "LILAC",
+        "FRIEND_IN_NEED",
+        "NECROMANCER",
+        "FAMILY_COUNSELOR",
+        "SOMETHING_MORE",
+        "XENONAUT",
+        "THE_KING",
+        "THE_PROFESSIONAL",
+        "SHRIEKER",
+        "THE_DOPPLER_EFFECT"
+      ],
+      "action": "跟着主线推进即可拿 7 个主线成就；每到一个告示板把所有委托全接，通关后对照清单补齐剩余委托。"
+    },
+    {
+      "id": "survival-guide",
+      "severity": "info",
+      "name": "提示 · 战斗累计与收集成就的高效刷法",
+      "warning": "大量战斗计数成就（敌人的敌人 20 次亚克席反杀、失足致死 10 次阿尔德震落、环境危害 50 次、凯尔莫罕出品连续 10 次反击、你碰不到我无伤杀 5 人、布拉维坎屠夫 10 秒杀 5 人等）推荐集中到威伦「恶魔坑」刷：敌人弱、约十人一群、地形可卡点，杀光后传送到维吉玛王宫再传回来即刷新。神射手（十字弓爆头 50）要洗点点满十字弓技能、换猫眼、最后一击爆暴击才算。快速移动点 100 个、怪物巢穴、30 本书、12 魔药/6 炸弹配方、35 级、单色技能树点满等都是探索累计，正常游玩+查漏即可。",
+      "beforeAchievements": [
+        "ENEMY_OF_MY_ENEMY",
+        "HUMPTY_DUMPTY",
+        "ENVIRONMENTALLY_UNFRIENDLY",
+        "KAER_MORHEN_TRAINED",
+        "CANT_TOUCH_THIS",
+        "BUTCHER_OF_BLAVIKEN",
+        "MASTER_MARKSMAN",
+        "GLOBETROTTER",
+        "PEST_CONTROL",
+        "BOOKWORM",
+        "LETS_COOK",
+        "BOMBARDIER",
+        "MUNCHKIN",
+        "DENDROLOGIST"
+      ],
+      "action": "战斗计数成就统一去恶魔坑刷，杀光传维吉玛王宫再回来刷新；探索类成就边玩边查漏，后期洗点补神射手。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 本体主线、难度与剧情支线",
+      "goal": "死而无憾难度开局不切换，推完主线拿 7 个主线成就 + 3 个叠加难度成就；按条件完成凯拉线、国王赌局、森林之心、为祖国等剧情支线。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 本体收集、战斗累计与昆特牌",
+      "goal": "本周目收齐本体昆特牌，扫 100 快速移动点/怪物巢穴/书籍配方，在恶魔坑刷满战斗计数成就，点满技能树与等级。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 石之心 DLC（13 项）",
+      "goal": "完成石之心主线（真爱之吻/信守承诺）与婚礼、画中世界、购物狂、收集等支线成就，任务前备份存档。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 血与酒 DLC（13 项）",
+      "goal": "前往陶森特，完成骑士比武、湖女之剑、葡萄酒大战、庄园改造、师匠套装与突变等 13 项成就。"
+    }
+  ],
+  "achievements": [
+    { "id": "LILAC", "name": "丁香与醋栗", "note": "主线「寻找温格堡的叶奈法」完成自动解锁，剧情必得。", "phase": 1, "category": "story", "checkpoint": "mainline-side-order" },
+    { "id": "FRIEND_IN_NEED", "name": "患难之交", "note": "主线「寻找并解救丹德里恩」完成自动解锁，剧情必得。", "phase": 1, "category": "story", "checkpoint": "mainline-side-order" },
+    { "id": "NECROMANCER", "name": "死灵术", "note": "主线「帮助叶奈法从史凯裘尸体获取情报」完成解锁，建议先做支线「以狼皮为衣」再打。", "phase": 1, "category": "story", "checkpoint": "mainline-side-order" },
+    { "id": "FAMILY_COUNSELOR", "name": "家庭顾问", "note": "主线「寻找男爵的妻女」完成自动解锁，剧情必得。", "phase": 1, "category": "story", "checkpoint": "mainline-side-order" },
+    { "id": "SOMETHING_MORE", "name": "未了之事", "note": "主线「寻找希里」完成自动解锁，剧情必得。", "phase": 1, "category": "story", "checkpoint": "mainline-side-order" },
+    { "id": "XENONAUT", "name": "三寸之舌", "note": "主线「前往提尔纳丽雅说服盖尔背叛艾瑞汀」完成解锁，剧情必得。", "phase": 1, "category": "story", "checkpoint": "mainline-side-order" },
+    { "id": "THE_KING", "name": "国王已死", "note": "主线「打败艾瑞汀」完成自动解锁，剧情必得，多结局不影响。", "phase": 1, "category": "story", "checkpoint": "mainline-side-order" },
+    { "id": "PASSED_THE_TRIAL", "name": "通过试炼", "note": "以任意难度完成游戏即解锁，通关必得。", "phase": 1, "category": "story", "checkpoint": "difficulty-stack" },
+    { "id": "RAN_THE_GAUNTLET", "name": "坎坷之旅", "note": "以「想流点血！」或「死而无愧！」难度通关解锁；开局选最高死而无憾即可一并拿下。中途切难度会丢。", "phase": 1, "category": "story", "checkpoint": "difficulty-stack" },
+    { "id": "WALKED_THE_PATH", "name": "渡尽劫波", "note": "以「死而无憾！」（最高）难度通关解锁，且中途不能切换难度——切过就只拿到通过试炼。开局选最高并全程不点难度设置即可三成就一次拿齐。", "phase": 1, "category": "story", "checkpoint": "difficulty-stack" },
+    { "id": "THE_PROFESSIONAL", "name": "杰洛特：猎魔专家", "note": "完成所有本体狩魔人委托。每个告示板一次把委托全接（疯狂按 E），只算本体、不计 DLC，只会漏接不会失败。", "phase": 2, "category": "normal", "checkpoint": "mainline-side-order" },
+    { "id": "MAKER", "name": "国王推手", "note": "完成史凯利格「国王的赌局」（前置：乌德维克之王→恶灵缠身→国王赌局→加冕典礼）。建议选凯瑞丝当国王，可进城堡附近问号的魔力之所；选错虽仍跳成就但会漏那个点。", "phase": 1, "category": "story", "checkpoint": "story-branch-choices" },
+    { "id": "ASSASSIN", "name": "刺王者", "note": "完成支线「为祖国」。前置多（以眼还眼/生死交关/逃出生天/致命阴谋），且主线「显而易见的准备」救出菲丽芭后，迪科斯彻拦路时要用情报换人、别动手，之后才触发「为祖国」杀光头佬。", "phase": 1, "category": "story", "checkpoint": "story-branch-choices" },
+    { "id": "FRIENDS_WITH_BENEFITS", "name": "同床好友", "note": "完成凯拉·梅兹支线（老鼠之塔、拔刀相助等），啪啪啪之后要劝她去凯尔莫罕（同时是全员到齐的条件）。杀她也能拿本成就，但全员到齐会缺人。", "phase": 1, "category": "story", "checkpoint": "story-branch-choices" },
+    { "id": "FULL_CREW", "name": "全员到齐", "note": "凯尔莫罕大战前完成「并肩作战」系列把可招募盟友都招齐。凯拉线务必劝她去凯尔莫罕，死胖子不会来、矮人朋友不做支线也无妨；大战前系统会提示存档，别错过。", "phase": 1, "category": "story", "checkpoint": "story-branch-choices" },
+    { "id": "DENDROLOGIST", "name": "植树专家", "note": "学会某一个技能树上的全部技能（黄色那一系全点满即可）。喝药水洗点后重点也计数。", "phase": 2, "category": "grind", "checkpoint": "survival-guide" },
+    { "id": "ENEMY_OF_MY_ENEMY", "name": "敌人的敌人", "note": "用亚克席法印（点满第二技能「牵线木偶」）强迫敌人杀敌，累计 20 次。恶魔坑刷，别清完，传送白果园再回来敌人刷新。", "phase": 2, "category": "grind", "checkpoint": "survival-guide" },
+    { "id": "HUMPTY_DUMPTY", "name": "失足致死", "note": "用阿尔德法印把 10 个敌人从高处震下摔死。恶魔坑地形适合，累计类。", "phase": 2, "category": "grind", "checkpoint": "survival-guide" },
+    { "id": "ENVIRONMENTALLY_UNFRIENDLY", "name": "环境危害", "note": "利用环境（沼泽毒气、火药桶、昆虫等）杀死 50 个敌人。恶魔坑用震荡波震倒再补刀也可计。", "phase": 2, "category": "grind", "checkpoint": "survival-guide" },
+    { "id": "KAER_MORHEN_TRAINED", "name": "凯尔莫罕出品", "note": "不被击中或格挡的情况下连续打出 10 次有效反击。敌人血条闪红时按格挡键，留一个敌人慢慢刷。", "phase": 2, "category": "grind", "checkpoint": "survival-guide" },
+    { "id": "CANT_TOUCH_THIS", "name": "你碰不到我！", "note": "一场战斗中无伤（毒性伤害除外）、不用昆恩法印杀 5 个敌人。恶魔坑或野狗堆刷。", "phase": 2, "category": "grind", "checkpoint": "survival-guide" },
+    { "id": "THE_EVILEST_THING", "name": "残虐至极", "note": "用燃烧的敌人点燃龙之梦炸弹的易燃气体，累计 10 次。先用火印点燃敌人再丢龙之梦。", "phase": 2, "category": "grind" },
+    { "id": "MUTANT", "name": "变种人", "note": "填满所有突变诱发物能力槽（突变外的四个格子全放满）。需要一定剧情进度解锁突变系统。", "phase": 2, "category": "grind" },
+    { "id": "BUTCHER_OF_BLAVIKEN", "name": "布拉维坎的屠夫", "note": "10 秒内杀死 5 名以上敌人。找 5 个低等级敌人集中秒杀。", "phase": 2, "category": "grind", "checkpoint": "survival-guide" },
+    { "id": "TRIPLE_THREAT", "name": "三重威胁", "note": "一场战斗用 3 种不同方式（剑、炸弹、十字弓、法印等）各杀一个敌人。", "phase": 2, "category": "grind", "checkpoint": "survival-guide" },
+    { "id": "BRAWLER", "name": "打架好手", "note": "在拳赛中打败史凯利格冠军奥拉夫，跟着群岛拳赛任务线打即可。", "phase": 2, "category": "normal" },
+    { "id": "OVERKILL", "name": "虐杀", "note": "使一个敌人同时流血、中毒和燃烧，累计 10 次。攻略推荐毒炸弹+喷火+最后一刀砍流血（火易熄、毒血流血掉太快）。", "phase": 2, "category": "grind" },
+    { "id": "MASTER_MARKSMAN", "name": "神射手", "note": "用十字弓爆头击杀 50 个人类/亚人。洗点点满十字弓技能、换猫眼，最后一击打头出暴击才算，约需数小时，最耗时成就之一。", "phase": 2, "category": "grind", "checkpoint": "survival-guide" },
+    { "id": "WHAT_WAS_THAT", "name": "迅雷不及掩耳", "note": "4 秒内使出攻击、反击、施放法印、丢炸弹（顺序不限）。建议先格挡再平A、法印、扔炸弹。", "phase": 2, "category": "grind", "checkpoint": "survival-guide" },
+    { "id": "EVEN_ODDS", "name": "公平战斗", "note": "不用法印、魔药、突变诱发物、剑油或炸弹，纯剑杀死一个委托上的两只怪物。委托有限，务必留两个低等级委托专门做，错过可用免费 DLC 委托补。", "phase": 2, "category": "normal", "checkpoint": "even-odds" },
+    { "id": "GLOBETROTTER", "name": "勇闯天涯", "note": "找到 100 个快速移动点。探索地图时路过的路标都会点亮，正常游玩+查漏即可。", "phase": 2, "category": "collectible", "checkpoint": "survival-guide" },
+    { "id": "PEST_CONTROL", "name": "为民除害", "note": "摧毁威伦、诺维格瑞或史凯利格其中一个地区的所有怪物巢穴（只需一个地区全清）。", "phase": 2, "category": "collectible", "checkpoint": "survival-guide" },
+    { "id": "CARD_COLLECTOR", "name": "卡牌收藏家", "note": "取得本体基础版本的全部昆特牌，本周目限定——NG+ 会清零，同名牌只算一张。商人有卖先买、每个 NPC 首次对局拿牌、特殊牌靠任务，对话能打牌就先打牌再推剧情。", "phase": 2, "category": "collectible", "checkpoint": "gwent-collector" },
+    { "id": "GWENT_MASTER", "name": "昆特牌大师", "note": "完成支线「大赌局」（帕西佛罗拉），每一场都打赢，最后击败泰伯特。", "phase": 2, "category": "normal" },
+    { "id": "LETS_COOK", "name": "制药师", "note": "学习 12 个魔药配方，随探索与购买配方书自然达成。", "phase": 2, "category": "collectible", "checkpoint": "survival-guide" },
+    { "id": "BOMBARDIER", "name": "炸弹专家", "note": "收集 6 种不同类型炸弹的配方，探索购买即可。", "phase": 2, "category": "collectible", "checkpoint": "survival-guide" },
+    { "id": "BOOKWORM", "name": "书呆子", "note": "阅读 30 本书籍、日志或文件。地图上的问号与商人处书籍很多，边玩边读。", "phase": 2, "category": "collectible", "checkpoint": "survival-guide" },
+    { "id": "ARMED_AND_DANGEROUS", "name": "全副武装", "note": "找到并装备一整套猎魔人套装（熊/猫/狼/狮鹫任一学派全套），图纸在问号或商人处收集。", "phase": 2, "category": "collectible" },
+    { "id": "POWER_OVERWHELMING", "name": "能量不灭", "note": "同时拥有全部可能的魔力之所增益。在白果园先找出所有魔力之所位置，全部抽取一遍。选凯瑞丝当国王能进城堡附近那个问号，否则会漏一个。", "phase": 2, "category": "collectible", "checkpoint": "story-branch-choices" },
+    { "id": "BRAWL_MASTER", "name": "打架大师", "note": "完成威伦、史凯利格与诺维格瑞的所有拳赛任务线（含群岛冠军奥拉夫）。", "phase": 2, "category": "normal" },
+    { "id": "FAST_AND_FURIOUS", "name": "速度与激情", "note": "赢得游戏中所有地区的赛马比赛，每个地区一场，正常游玩即可全清。", "phase": 2, "category": "normal" },
+    { "id": "MUNCHKIN", "name": "封顶至尊", "note": "角色等级达到 35 级。主线+全支线正常通关基本就到，差一点去恶魔坑刷怪。", "phase": 2, "category": "grind", "checkpoint": "survival-guide" },
+    { "id": "FIRE_IN_THE_HOLE", "name": "小心炸弹", "note": "用炸弹摧毁 10 个怪物巢穴，配合为民除害顺带做。", "phase": 2, "category": "grind" },
+    { "id": "FIST_OF_THE_SOUTH_STAR", "name": "南方之星的拳头", "note": "任意一场拳赛中无伤击败敌人，拳赛任务里刷一次即可。", "phase": 2, "category": "normal" },
+    { "id": "GERALT_AND_FRIENDS", "name": "杰洛特与朋友们", "note": "只用中立牌赢下一局昆特牌。找一个没有英雄牌的普通选手，开局丢 15 点的杰洛特或希里，对面多半弃牌。", "phase": 2, "category": "normal" },
+    { "id": "ALL_IN", "name": "尽遣王牌", "note": "在一局昆特牌里打出 3 张英雄牌并获胜，带齐太阳英雄牌打弱对手即可。", "phase": 2, "category": "normal" },
+    { "id": "SHRIEKER", "name": "尖叫怪", "note": "完成尖叫怪的委托（乌鸦窝），告示板接取。", "phase": 2, "category": "normal", "checkpoint": "mainline-side-order" },
+    { "id": "FEARLESS_VAMPIRE_SLAYER", "name": "无畏的吸血鬼杀手", "note": "完成委托「拜维斯谋杀案之谜」（威伦），告示板接取。", "phase": 2, "category": "normal", "checkpoint": "mainline-side-order" },
+    { "id": "WOODLAND_SPIRIT", "name": "林妖", "note": "完成支线「森林之心」（群岛），必须选择杀死鹿首精才跳成就——选放过则不跳，需读档。", "phase": 1, "category": "story", "checkpoint": "story-branch-choices" },
+    { "id": "FIEND_OR_FOE", "name": "鹿首魔还是敌人？", "note": "完成莫伍德的委托（群岛），告示板接取。", "phase": 2, "category": "normal", "checkpoint": "mainline-side-order" },
+    { "id": "ASHES_TO_ASHES", "name": "尘归尘", "note": "完成委托「门户紧闭」（诺维格瑞），告示板接取。", "phase": 2, "category": "normal", "checkpoint": "mainline-side-order" },
+    { "id": "THE_DOPPLER_EFFECT", "name": "变形怪效应", "note": "完成委托「神秘的小偷」，解决诺维格瑞的变形怪麻烦。", "phase": 2, "category": "normal", "checkpoint": "mainline-side-order" },
+    { "id": "EP1_1", "name": "鬼才亲他", "note": "石之心 DLC：杀死受诅咒变成蟾蜍的王子，跟着 DLC 主线推进自动解锁。", "phase": 3, "category": "dlc" },
+    { "id": "EP1_2", "name": "美好时光", "note": "石之心 DLC：主线「阳间派对」参加婚礼所有活动。楼梯上二楼有张昆特牌和坐垫要调查、赶猪必须赢且不能用符印、吞火人任务最后做。任务前备份存档。", "phase": 3, "category": "dlc", "checkpoint": "dlc-one-time-windows" },
+    { "id": "EP1_3", "name": "购物狂", "note": "石之心 DLC：主线「芝麻开门」买下波索迪拍卖行全部 3 件拍卖品（共约 670 克朗）。", "phase": 3, "category": "dlc" },
+    { "id": "EP1_4", "name": "重现梦魇", "note": "石之心 DLC：主线「婚姻回忆」进入画中世界后，先修复身后的场景再按流程走，别先去喷水池。", "phase": 3, "category": "dlc", "checkpoint": "dlc-one-time-windows" },
+    { "id": "EP1_5", "name": "信守承诺", "note": "石之心 DLC：完成《石之心》全部剧情，跟着主线打自动解锁。", "phase": 3, "category": "dlc" },
+    { "id": "EP1_6", "name": "以寡敌众", "note": "石之心 DLC：主线「婚姻回忆」激怒所有爱丽丝梦魇让它们同时攻击并击败。要先用阿尔德激活所有分身、激活前一个都不能杀，石之心最难成就之一，任务前存档反复试。", "phase": 3, "category": "dlc", "checkpoint": "dlc-one-time-windows" },
+    { "id": "EP1_7", "name": "物归原主", "note": "石之心 DLC：用敌人射出的箭反弹杀死 3 个弓箭手。点出「箭矢偏移」技能、看准时机格挡反弹，别穿有偏转的护甲。", "phase": 3, "category": "dlc" },
+    { "id": "EP1_8", "name": "醉生梦死", "note": "石之心 DLC：同时让 7 种不同魔药或煎药发挥作用，选毒性低的喝即可。", "phase": 3, "category": "dlc" },
+    { "id": "EP1_9", "name": "蔷薇拔刺", "note": "石之心 DLC：打败所有堕落骑士、洗劫他们的营地（诺维格瑞 8 个营地）。", "phase": 3, "category": "dlc" },
+    { "id": "EP1_10", "name": "独领风骚", "note": "石之心 DLC：搜集所有欧菲尔护甲、马匹装备及至少一把欧菲尔剑。北磨坊找商人赛马得马鞍、买眼罩与套装图纸、接「欧菲尔出品」任务打造。", "phase": 3, "category": "dlc" },
+    { "id": "EP1_11", "name": "牛牛杀手", "note": "石之心 DLC：杀死 20 头牛。马汀·费力有奶牛牧场，不能反复读档或冥想刷新计数，一次性杀够。", "phase": 3, "category": "dlc" },
+    { "id": "EP1_12", "name": "极限滑行", "note": "石之心 DLC：不中断滑下山坡至少 10 秒。群岛右下角酿酒厂往下冲即可。", "phase": 3, "category": "dlc" },
+    { "id": "EP1_13", "name": "大获全胜", "note": "石之心 DLC：以至少 187 总战力赢一场昆特牌。找小村庄铁匠打、英雄牌带希里和杰洛特、间谍全带摸牌、号角加力量、诱饵带两张。", "phase": 3, "category": "dlc" },
+    { "id": "EP2_1", "name": "国境之南", "note": "血与酒 DLC：前往陶森特公国，跟着 DLC 入门剧情自动解锁。", "phase": 4, "category": "dlc" },
+    { "id": "EP2_2", "name": "葡萄英雄", "note": "血与酒 DLC：获得酿酒葡萄勋章。童话世界务必在卖火柴小女孩处拿到缎带，最后对席安娜选原谅等好结局对话。与「狱狱寡欢」同段互斥，需读档分两次做。", "phase": 4, "category": "dlc", "checkpoint": "dlc-one-time-windows" },
+    { "id": "EP2_3", "name": "狱狱寡欢", "note": "血与酒 DLC：在陶森特入狱服刑。童话世界不要拿缎带、最后放走狄拉夫——与葡萄英雄相反，任务前存档，做完好结局再读档走这条。", "phase": 4, "category": "dlc", "checkpoint": "dlc-one-time-windows" },
+    { "id": "EP2_4", "name": "全能骑士", "note": "血与酒 DLC：骑士比武大赛所有比赛项目完全胜利，并打败沙尔玛，跟着支线「骑士的恋爱」打。", "phase": 4, "category": "dlc" },
+    { "id": "EP2_5", "name": "五德化身", "note": "血与酒 DLC：支线「命运之人」从湖中女神获得湖女之剑。需具备怜悯、慷慨、荣誉、英勇、智慧五德，按任务提示逐条满足。", "phase": 4, "category": "dlc" },
+    { "id": "EP2_6", "name": "全能庄园改造王", "note": "血与酒 DLC：执行白乌鸦葡萄园所有发展选项（装修全做，约需 2 万克朗）。", "phase": 4, "category": "dlc" },
+    { "id": "EP2_7", "name": "终极收集狂", "note": "血与酒 DLC：找到所有猎魔人学派各自的宗师级图纸，在法拉葵处接「不只是大师」任务后收集打造。", "phase": 4, "category": "dlc" },
+    { "id": "EP2_8", "name": "昆特成瘾", "note": "血与酒 DLC：收集所有史凯利格牌组的昆特牌，与本体「卡牌收藏家」是两套，注意区分。", "phase": 4, "category": "dlc" },
+    { "id": "EP2_9", "name": "化解愤怒的葡萄", "note": "血与酒 DLC：完成「葡萄酒大战」系列任务，平息葡萄园争端并获得以你命名的葡萄酒。", "phase": 4, "category": "dlc" },
+    { "id": "EP2_10", "name": "人要衣装", "note": "血与酒 DLC：穿戴某一猎魔人学派的全部装备并解锁套装加乘效果（师匠级套装）。", "phase": 4, "category": "dlc" },
+    { "id": "EP2_11", "name": "突变世代杀人武器", "note": "血与酒 DLC：支线「转身面对陌生人」让身上出现新突变，跟着任务线做即可。", "phase": 4, "category": "dlc" },
+    { "id": "EP2_12", "name": "莎唷娜拉", "note": "血与酒 DLC：用十字弓弩箭射杀被北风冻结的敌人，配合昆恩/北风法印冻住敌人再射。", "phase": 4, "category": "dlc" },
+    { "id": "EP2_13", "name": "眼中钉", "note": "血与酒 DLC：发射十字弓弩箭击中刚进陶森特时看到的巨人哥亚特的眼睛——一次性窗口，错过只能读档或 NG+，进陶森特前先存档。", "phase": 4, "category": "dlc", "checkpoint": "dlc-one-time-windows" }
+  ]
+}

@@ -1,0 +1,704 @@
+{
+  "appid": "8870",
+  "name": "《生化奇兵：无限 传承版》",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "28-42（本体两遍 20-28 ＋ 云端激战 5-7 ＋ 海葬 4-7）",
+    "difficulty": 8,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=242376714",
+    "updatedAt": "2026-12-18",
+    "summary": "本作没有像初代那样互斥的善恶抉择成就——洗礼与否这类剧情选项都不单独给成就，所以本体不用为结局分支多打几遍。真正的门槛是难度与两类特殊通关：四条难度成就（简单／中等／困难／1999 模式以上通关）会在高难度一遍里向上兼容地一起弹，所以安排两遍即可——第一遍普通难度边推边全收集、在贩卖机花满一万美元，第二遍开局就选 1999 模式且全程不从贩卖机买任何东西，一次拿下「友谊地久天长」和「独力闯天下」。注意 1999 模式必须在开新档时就选定，中途改不了，开局选错等于这一遍报废。「天钩闯关」只允许天钩／活素／裂隙造成伤害，建议单独留一遍专门打。DLC 是三块独立内容：挑战模式「云端激战」四个竞技场、「海葬」第一章和第二章；其中「工作的乐趣」要求「海葬」第二章开局选 1998 模式（别选成 1999），每个 DLC 的录音／留声机收集都要求单次通关内集齐。通关后会开放章节选择，大多数收集品可以回章节补，但「超能药剂」「哥伦比亚游客」这类写明「单次通关」的成就必须在一遍里连续完成，不能东拼西凑。"
+  },
+  "checkpoints": [
+    {
+      "id": "two-playthroughs",
+      "severity": "critical",
+      "name": "开坑规划 · 1999 模式开局锁定，且不能买东西",
+      "warning": "「友谊地久天长」要用 1999 模式通关，「独力闯天下」还要求 1999 模式下不从贩卖机买任何东西。1999 模式必须在开新档时就选定，中途无法切换，开局选错这一遍就废了。而「出手阔绰」又要求在贩卖机花满 1 万美元，和「独力闯天下」的「不购买」天然冲突，绝不能塞在同一遍。",
+      "beforeAchievements": [
+        "Achievement_13",
+        "Achievement_50",
+        "Achievement_48"
+      ],
+      "action": "第一遍普通难度：照收集攻略全收集，并在贩卖机花满 1 万美元拿「出手阔绰」；第二遍开新档立刻选 1999 模式，全程只捡不买、只靠拾取和冻结升级，通关同时拿「友谊地久天长」「独力闯天下」以及难度向上兼容的另外两条。1999 遍开档前确认难度显示正确再往下推。"
+    },
+    {
+      "id": "single-run-collectibles",
+      "severity": "caution",
+      "name": "单次通关收集 · 能力药剂与报纸日志不能跨遍拼",
+      "warning": "「超能药剂」要求在同一遍里搜集所有能力升级药剂，「哥伦比亚游客」要求单次通关集齐所有报纸和日志。通关后虽有章节选择，但这类写明「单次通关」的成就不能东拼西凑，跨遍收集不计入。",
+      "beforeAchievements": [
+        "Achievement_44",
+        "ACHIEVEMENT_1163"
+      ],
+      "action": "第一遍普通难度就对照收集攻略按章节顺序连续集齐所有能力药剂与报纸日志，中途不要用章节选择跳章、不要开新档。真漏了就老老实实重开一遍连续走完，别指望分几次补齐。"
+    },
+    {
+      "id": "skyline-only-run",
+      "severity": "caution",
+      "name": "天钩闯关 · 整遍只能用天钩／活素／裂隙造成伤害",
+      "warning": "「天钩闯关」要求整遍通关只对敌人造成天钩、活素、伊丽莎白裂隙三类直接伤害，不能用枪械。规则从开局算到通关，中途开枪就得重开这一遍。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_1162"
+      ],
+      "action": "单独留一遍专打：全程依靠天钩处决、活素击杀与召唤盟友、裂隙抓敌人造成伤害，枪械只作摆设不开火。BOSS 战靠天钩和活素磨，耐心一点；真开枪了就读档或重开该遍，别和 1999 无购买遍合并以免双重压力。"
+    },
+    {
+      "id": "weapon-kills",
+      "severity": "info",
+      "name": "武器击杀 · 每种武器单独计数，靠敌人掉落续弹",
+      "warning": "从「真枪实弹」到「调味高手」等近十条成就分别要求用某一种指定武器击杀 20-150 名敌人（手枪、机枪、霰弹枪、猎枪、手铳、狙击枪、榴弹枪、火箭筒、曲柄枪等），都是累计计数、随时可做，但每把武器要单独刷够数，容易漏掉冷门武器。",
+      "beforeAchievements": [
+        "Achievement_17",
+        "Achievement_18",
+        "Achievement_24",
+        "Achievement_25"
+      ],
+      "action": "第一遍全收集时见到新武器就优先用它多杀敌，弹药靠搜刮和贩卖机补；冷门武器（火箭筒、榴弹枪、手铳）在敌人密集处专门刷。通关后章节选择可回早期章节对着无限刷新的敌人补次数。"
+    },
+    {
+      "id": "clash-in-the-clouds",
+      "severity": "info",
+      "name": "云端激战 DLC · 四个竞技场＋蓝缎带挑战",
+      "warning": "「天下太平」「杜克还是蒂姆维特？」「屋顶狂徒」「先知之手」分别要在四个竞技场击退全部波次；「博物馆长」「荷枪军士」「连环攻击」「导弹防御系统」「倚绳战术」是特定打法条件；「蓝缎带冠军」要完成所有蓝缎带挑战。这些成就只在「云端激战」挑战模式里拿，主线推进不会解锁。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_51",
+        "ACHIEVEMENT_55",
+        "ACHIEVEMENT_60"
+      ],
+      "action": "主菜单选「游玩附加内容」进入「云端激战」，四个竞技场各打通全部波次；按成就描述用指定武器／活素组合击杀、把火箭射到空中打溅射、用暗潮汹涌把敌人击飞出城再救起再击飞。最后逐条清完蓝缎带挑战拿「蓝缎带冠军」。挑战里死亡可重试，不消耗主线存档。"
+    },
+    {
+      "id": "burial-at-sea",
+      "severity": "caution",
+      "name": "海葬 DLC · 1998 模式开局锁定，收集要单次通关",
+      "warning": "「工作的乐趣」要求「海葬」第二章开局就选 1998 模式（不是 1999，别选错）；「录音狂粉」要第一章单次通关集齐所有录音日记，「完整故事」要第二章单次通关集齐所有录音日记和留声机。跨遍拼凑不计入。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_75",
+        "ACHIEVEMENT_63",
+        "ACHIEVEMENT_74"
+      ],
+      "action": "先按普通难度连续打通「海葬」第一章和第二章，沿途照收集攻略一次集齐录音与留声机；再单独重开第二章，开档时确认选的是 1998 模式完成一遍拿「工作的乐趣」。DLC 可章节选择回放，但收集成就仍要在单次通关内完成。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑规划",
+      "goal": "确定两遍本体：第一遍普通难度全收集＋花满 1 万美元，第二遍开局 1999 模式且全程不购买。另外预留一遍专打「天钩闯关」，DLC 分三块单独处理。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 第一遍本体（普通难度 · 全收集＋花钱）",
+      "goal": "12-16 小时。按章节顺序连续通关，拿全剧情成就、各武器击杀、活素与裂隙击杀、望远镜／留声机／开锁／搜刮等收集，单次通关集齐能力药剂与报纸日志，贩卖机花满 1 万美元。开局即可解锁 1999 模式成就前置。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 第二遍本体（1999 模式 · 不购买）",
+      "goal": "8-12 小时。开新档立刻选 1999 模式，全程不从贩卖机购买任何东西，通关一次拿下「友谊地久天长」「独力闯天下」及难度向上兼容的另外两条。另找一遍用天钩／活素／裂隙完成「天钩闯关」。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 云端激战 DLC",
+      "goal": "5-7 小时。进挑战模式打通四个竞技场全部波次，按描述完成特定武器／活素打法，最后清完所有蓝缎带挑战。"
+    },
+    {
+      "id": 5,
+      "name": "阶段五 · 海葬 DLC（第一章＋第二章，含 1998 模式）",
+      "goal": "4-7 小时。连续通关两章集齐录音与留声机，再单独以 1998 模式重打第二章拿「工作的乐趣」，并完成噪音箭、毒气箭、钢铁护盾、隐身近战等条件成就。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "Achievement_1",
+      "phase": 2,
+      "category": "story",
+      "note": "完成灯塔任务，本体开场剧情成就，推进白送。"
+    },
+    {
+      "id": "Achievement_2",
+      "phase": 2,
+      "category": "story",
+      "note": "抵达纪念碑岛，本体剧情白送。"
+    },
+    {
+      "id": "Achievement_3",
+      "phase": 2,
+      "category": "story",
+      "note": "拿回能量电击（震撼战术），本体剧情白送。"
+    },
+    {
+      "id": "Achievement_4",
+      "phase": 2,
+      "category": "story",
+      "note": "登上第一夫人飞艇，本体剧情白送。"
+    },
+    {
+      "id": "Achievement_5",
+      "phase": 2,
+      "category": "story",
+      "note": "为枪匠提供帮助（武装叛乱），本体剧情白送。"
+    },
+    {
+      "id": "Achievement_6",
+      "phase": 2,
+      "category": "story",
+      "note": "完成工厂任务（工人阶级英雄），本体剧情白送。"
+    },
+    {
+      "id": "Achievement_7",
+      "phase": 2,
+      "category": "story",
+      "note": "完成恩波利亚任务（血染街市），本体剧情白送。"
+    },
+    {
+      "id": "Achievement_8",
+      "phase": 2,
+      "category": "story",
+      "note": "完成康姆斯托克府任务（高深学问），本体剧情白送。"
+    },
+    {
+      "id": "Achievement_9",
+      "phase": 2,
+      "category": "story",
+      "note": "完成先知之手任务（鸟或笼之选），本体剧情白送。游戏里的洗礼等选项不给独立成就，不用为剧情分支多打几遍。"
+    },
+    {
+      "id": "Achievement_10",
+      "phase": 2,
+      "category": "story",
+      "note": "以简单或更高难度完成主游戏。第一遍普通难度通关即可拿到，高难度向下兼容。"
+    },
+    {
+      "id": "Achievement_11",
+      "phase": 2,
+      "category": "story",
+      "note": "以中等或更高难度完成主游戏。第一遍普通难度通关即可拿到。"
+    },
+    {
+      "id": "Achievement_12",
+      "phase": 3,
+      "category": "ending",
+      "note": "以困难或更高难度完成主游戏。第二遍 1999 模式通关时向上兼容一起弹，不用单独打困难遍。"
+    },
+    {
+      "id": "Achievement_13",
+      "phase": 3,
+      "category": "ending",
+      "note": "以 1999 模式完成主游戏。必须在开新档时就选 1999，中途改不了。见下方开坑规划决策点。",
+      "warning": true,
+      "checkpoint": "two-playthroughs"
+    },
+    {
+      "id": "Achievement_14",
+      "phase": 2,
+      "category": "story",
+      "note": "解锁 1999 模式。第一遍本体通关后自动解锁，为第二遍 1999 模式做准备。"
+    },
+    {
+      "id": "Achievement_15",
+      "phase": 2,
+      "category": "grind",
+      "note": "在本体用天钩处决 20 个敌人。见到天钩就跳上去处决，章节选择可回早期章节补次数。见下方武器击杀决策点。"
+    },
+    {
+      "id": "Achievement_16",
+      "phase": 2,
+      "category": "grind",
+      "note": "在本体用天轨突袭击杀 20 个敌人。跳上天轨俯冲击杀即可，累计计数。"
+    },
+    {
+      "id": "Achievement_17",
+      "phase": 2,
+      "category": "grind",
+      "note": "本体用速射手枪击杀 25 个敌人。见下方武器击杀决策点。",
+      "warning": true,
+      "checkpoint": "weapon-kills"
+    },
+    {
+      "id": "Achievement_18",
+      "phase": 2,
+      "category": "grind",
+      "note": "本体用罗氏泵式机枪或革命军重机枪击杀 150 个敌人，是击杀量最大的一条，尽早用机枪推流程。见下方武器击杀决策点。",
+      "warning": true,
+      "checkpoint": "weapon-kills"
+    },
+    {
+      "id": "Achievement_19",
+      "phase": 2,
+      "category": "grind",
+      "note": "本体用中国金雀花霰弹枪或革命军焰弹枪击杀 50 个敌人。见下方武器击杀决策点。",
+      "warning": true,
+      "checkpoint": "weapon-kills"
+    },
+    {
+      "id": "Achievement_20",
+      "phase": 2,
+      "category": "grind",
+      "note": "本体用猎手卡宾枪或革命军连发枪击杀 100 个敌人。见下方武器击杀决策点。",
+      "warning": true,
+      "checkpoint": "weapon-kills"
+    },
+    {
+      "id": "Achievement_21",
+      "phase": 2,
+      "category": "grind",
+      "note": "本体用飙火手铳击杀 25 个敌人，冷门武器记得专门刷。见下方武器击杀决策点。",
+      "warning": true,
+      "checkpoint": "weapon-kills"
+    },
+    {
+      "id": "Achievement_22",
+      "phase": 2,
+      "category": "grind",
+      "note": "本体用鸟眼狙击步枪击杀 30 个敌人。见下方武器击杀决策点。",
+      "warning": true,
+      "checkpoint": "weapon-kills"
+    },
+    {
+      "id": "Achievement_23",
+      "phase": 2,
+      "category": "grind",
+      "note": "本体用猪鼻榴弹枪或革命军弹射枪击杀 30 个敌人。见下方武器击杀决策点。",
+      "warning": true,
+      "checkpoint": "weapon-kills"
+    },
+    {
+      "id": "Achievement_24",
+      "phase": 2,
+      "category": "grind",
+      "note": "本体用江湖艺人火箭筒击杀 20 个敌人，火箭筒弹药少，挑敌人密集处刷。见下方武器击杀决策点。",
+      "warning": true,
+      "checkpoint": "weapon-kills"
+    },
+    {
+      "id": "Achievement_25",
+      "phase": 2,
+      "category": "grind",
+      "note": "本体用胡椒磨曲柄枪击杀 30 个敌人，冷门武器记得专门刷。见下方武器击杀决策点。",
+      "warning": true,
+      "checkpoint": "weapon-kills"
+    },
+    {
+      "id": "Achievement_26",
+      "phase": 2,
+      "category": "normal",
+      "note": "在本体用全部 8 种活素各与敌人交战一次。每种活素找敌人放一次即可，见缝插针完成。"
+    },
+    {
+      "id": "Achievement_27",
+      "phase": 2,
+      "category": "grind",
+      "note": "本体用活素直接击杀或击杀受活素影响的敌人共 75 人。多用活素开路，累计到 75 即可。"
+    },
+    {
+      "id": "Achievement_28",
+      "phase": 2,
+      "category": "normal",
+      "note": "本体把 3 个敌人引入同一个活素陷阱，重复 5 次。找三人扎堆处放陷阱引敌，做满 5 轮。"
+    },
+    {
+      "id": "Achievement_29",
+      "phase": 2,
+      "category": "normal",
+      "note": "本体使用全部 8 种活素组合（两种活素叠放）。照组合清单逐对试用一遍即可。"
+    },
+    {
+      "id": "Achievement_30",
+      "phase": 2,
+      "category": "normal",
+      "note": "本体用被魅惑的机器累计击杀 20 个敌人。魅惑炮台或机器后让它们杀敌，反复刷够数。"
+    },
+    {
+      "id": "Achievement_31",
+      "phase": 2,
+      "category": "normal",
+      "note": "本体打开 30 个裂隙。沿途裂隙见到就开，章节选择可补。"
+    },
+    {
+      "id": "Achievement_32",
+      "phase": 2,
+      "category": "normal",
+      "note": "本体利用从裂隙召唤的盟友击杀 20 个敌人。开裂隙召盟友让它们杀敌，累计即可。"
+    },
+    {
+      "id": "Achievement_33",
+      "phase": 2,
+      "category": "grind",
+      "note": "本体在使用天轨时击杀 30 个敌人。多利用天轨机动处决，累计 30 个。"
+    },
+    {
+      "id": "Achievement_34",
+      "phase": 2,
+      "category": "normal",
+      "note": "本体在天轨上以爆头方式击杀 5 个敌人。跳上天轨瞄准头部开枪，做满 5 次。"
+    },
+    {
+      "id": "Achievement_35",
+      "phase": 2,
+      "category": "normal",
+      "note": "本体利用危险环境累计击杀 10 个敌人。把敌人引到电线、火焰等环境危险处击杀，累计 10 个。"
+    },
+    {
+      "id": "Achievement_36",
+      "phase": 2,
+      "category": "normal",
+      "note": "本体把 20 个敌人击飞让他们掉出哥伦比亚城外。用击退类武器或活素把敌人掀出边缘，累计 20 个。"
+    },
+    {
+      "id": "Achievement_37",
+      "phase": 2,
+      "category": "normal",
+      "note": "本体击杀 5 个正在坠落的敌人。把敌人打飞后趁其下坠时开枪击杀，做满 5 次。"
+    },
+    {
+      "id": "Achievement_38",
+      "phase": 2,
+      "category": "normal",
+      "note": "本体在醉酒状态下击杀 5 个敌人。喝下酒瓶进入醉酒状态后击杀 5 人，效果消失前尽快完成。"
+    },
+    {
+      "id": "Achievement_39",
+      "phase": 2,
+      "category": "normal",
+      "note": "本体击杀 20 个「重量级」敌人（巨型机械兵）。这类敌人血厚，靠天钩和活素磨，累计 20 个。"
+    },
+    {
+      "id": "Achievement_40",
+      "phase": 2,
+      "category": "normal",
+      "note": "本体只射击心脏的方式击杀巨臂巧匠。把巨臂匠引到天轨附近，趁它伸手放电时精确打心脏，注意别打到其他部位。"
+    },
+    {
+      "id": "Achievement_41",
+      "phase": 2,
+      "category": "normal",
+      "note": "本体把四个装备栏都装上装备。捡到装备就往空栏位装，凑齐四格即可。"
+    },
+    {
+      "id": "Achievement_42",
+      "phase": 2,
+      "category": "normal",
+      "note": "本体把一件武器和一种活素都升到顶级。去升级站把常用的武器和活素各升满。"
+    },
+    {
+      "id": "Achievement_43",
+      "phase": 2,
+      "category": "normal",
+      "note": "本体把一项属性（生命、护盾或魔盐）升到最大值。在升级站优先点满其中一项。"
+    },
+    {
+      "id": "Achievement_44",
+      "phase": 2,
+      "category": "collectible",
+      "note": "在单次通关中搜集所有能力升级药剂。第一遍按章节顺序连续集齐，别跳章或开新档拼凑。见下方单次通关收集决策点。",
+      "warning": true,
+      "checkpoint": "single-run-collectibles"
+    },
+    {
+      "id": "Achievement_45",
+      "phase": 2,
+      "category": "collectible",
+      "note": "使用本体里所有望远镜和活动电影放映机。见到就互动一次，对照位置攻略逐个找齐。"
+    },
+    {
+      "id": "Achievement_46",
+      "phase": 2,
+      "category": "normal",
+      "note": "借助伊丽莎白撬开 30 把锁。开锁小游戏见到锁就让伊丽莎白开，累计 30 次。"
+    },
+    {
+      "id": "Achievement_47",
+      "phase": 2,
+      "category": "collectible",
+      "note": "收集本体所有留声机。对照收集攻略逐章找齐，通关后可用章节选择补。"
+    },
+    {
+      "id": "Achievement_48",
+      "phase": 2,
+      "category": "grind",
+      "note": "在哥伦比亚城的贩卖机累计消费 1 万美元。第一遍普通难度边搜刮边花，买装备和升级自然累积；与「独力闯天下」的不购买冲突，别放进 1999 遍。见下方开坑规划决策点。",
+      "warning": true,
+      "checkpoint": "two-playthroughs"
+    },
+    {
+      "id": "Achievement_49",
+      "phase": 2,
+      "category": "grind",
+      "note": "本体搜刮 200 个容器。沿途箱子、垃圾桶全搜一遍，累计 200 个。"
+    },
+    {
+      "id": "Achievement_50",
+      "phase": 3,
+      "category": "ending",
+      "note": "1999 模式下完成主游戏且全程未从贩卖机购买任何东西。第二遍开局选 1999，只靠拾取和冻结升级，别碰贩卖机。见下方开坑规划决策点。",
+      "warning": true,
+      "checkpoint": "two-playthroughs"
+    },
+    {
+      "id": "ACHIEVEMENT_51",
+      "phase": 4,
+      "category": "dlc",
+      "note": "在「云端激战」的狂热行动竞技场击退全部波次。见下方云端激战决策点。",
+      "warning": true,
+      "checkpoint": "clash-in-the-clouds"
+    },
+    {
+      "id": "ACHIEVEMENT_52",
+      "phase": 4,
+      "category": "dlc",
+      "note": "在「云端激战」的杜克和蒂姆维特剧场击退全部波次。见下方云端激战决策点。",
+      "warning": true,
+      "checkpoint": "clash-in-the-clouds"
+    },
+    {
+      "id": "ACHIEVEMENT_53",
+      "phase": 4,
+      "category": "dlc",
+      "note": "在「云端激战」的渡鸦穹顶击退全部波次。见下方云端激战决策点。",
+      "warning": true,
+      "checkpoint": "clash-in-the-clouds"
+    },
+    {
+      "id": "ACHIEVEMENT_54",
+      "phase": 4,
+      "category": "dlc",
+      "note": "在「云端激战」的恩波利亚广场击退全部波次。见下方云端激战决策点。",
+      "warning": true,
+      "checkpoint": "clash-in-the-clouds"
+    },
+    {
+      "id": "ACHIEVEMENT_55",
+      "phase": 4,
+      "category": "dlc",
+      "note": "在「云端激战」解锁所有画廊藏品。见下方云端激战决策点。",
+      "warning": true,
+      "checkpoint": "clash-in-the-clouds"
+    },
+    {
+      "id": "ACHIEVEMENT_56",
+      "phase": 4,
+      "category": "dlc",
+      "note": "在「云端激战」用每种武器和活素（野马奔腾除外）各击杀一个敌人。见下方云端激战决策点。",
+      "warning": true,
+      "checkpoint": "clash-in-the-clouds"
+    },
+    {
+      "id": "ACHIEVEMENT_57",
+      "phase": 4,
+      "category": "dlc",
+      "note": "在「云端激战」用暗潮汹涌把敌人击飞出城，救起后再击飞一次。见下方云端激战决策点。",
+      "warning": true,
+      "checkpoint": "clash-in-the-clouds"
+    },
+    {
+      "id": "ACHIEVEMENT_58",
+      "phase": 4,
+      "category": "dlc",
+      "note": "在「云端激战」用全部 8 种活素组合各击杀一个敌人。见下方云端激战决策点。",
+      "warning": true,
+      "checkpoint": "clash-in-the-clouds"
+    },
+    {
+      "id": "ACHIEVEMENT_59",
+      "phase": 4,
+      "category": "dlc",
+      "note": "在「云端激战」把火箭射到半空造成溅射伤害击杀敌人。见下方云端激战决策点。",
+      "warning": true,
+      "checkpoint": "clash-in-the-clouds"
+    },
+    {
+      "id": "ACHIEVEMENT_60",
+      "phase": 4,
+      "category": "dlc",
+      "note": "在「云端激战」完成所有蓝缎带挑战。见下方云端激战决策点。",
+      "warning": true,
+      "checkpoint": "clash-in-the-clouds"
+    },
+    {
+      "id": "ACHIEVEMENT_61",
+      "phase": 5,
+      "category": "dlc",
+      "note": "在「海葬」第一章乘坐球形潜水器，剧情白送。见下方海葬决策点。",
+      "warning": true,
+      "checkpoint": "burial-at-sea"
+    },
+    {
+      "id": "ACHIEVEMENT_62",
+      "phase": 5,
+      "category": "dlc",
+      "note": "完成「海葬」第一章，剧情白送。见下方海葬决策点。",
+      "warning": true,
+      "checkpoint": "burial-at-sea"
+    },
+    {
+      "id": "ACHIEVEMENT_63",
+      "phase": 5,
+      "category": "dlc",
+      "note": "在「海葬」第一章单次通关中收集所有录音日记。见下方海葬决策点。",
+      "warning": true,
+      "checkpoint": "burial-at-sea"
+    },
+    {
+      "id": "ACHIEVEMENT_64",
+      "phase": 5,
+      "category": "dlc",
+      "note": "在「海葬」第一章为凛冬老者质体或雷达射线枪购买任意两项升级。见下方海葬决策点。",
+      "warning": true,
+      "checkpoint": "burial-at-sea"
+    },
+    {
+      "id": "ACHIEVEMENT_65",
+      "phase": 5,
+      "category": "dlc",
+      "note": "在「海葬」第一章摧毁 10 座炮台。见下方海葬决策点。",
+      "warning": true,
+      "checkpoint": "burial-at-sea"
+    },
+    {
+      "id": "ACHIEVEMENT_66",
+      "phase": 5,
+      "category": "dlc",
+      "note": "在「海葬」第一章用雷达射线枪让 5 个敌人爆炸。见下方海葬决策点。",
+      "warning": true,
+      "checkpoint": "burial-at-sea"
+    },
+    {
+      "id": "ACHIEVEMENT_67",
+      "phase": 5,
+      "category": "dlc",
+      "note": "在「海葬」第一章用雷达射线枪引爆一个敌人并使 15 个敌人受到连带伤害。见下方海葬决策点。",
+      "warning": true,
+      "checkpoint": "burial-at-sea"
+    },
+    {
+      "id": "ACHIEVEMENT_68",
+      "phase": 5,
+      "category": "dlc",
+      "note": "在「海葬」第一章打碎 5 个被凛冬老者冻住的敌人。见下方海葬决策点。",
+      "warning": true,
+      "checkpoint": "burial-at-sea"
+    },
+    {
+      "id": "ACHIEVEMENT_69",
+      "phase": 5,
+      "category": "dlc",
+      "note": "在「海葬」第一章用同一个凛冬老者陷阱一次冻住 2 个敌人。见下方海葬决策点。",
+      "warning": true,
+      "checkpoint": "burial-at-sea"
+    },
+    {
+      "id": "ACHIEVEMENT_70",
+      "phase": 5,
+      "category": "dlc",
+      "note": "在「海葬」第一章乘坐有轨电车，剧情白送。见下方海葬决策点。",
+      "warning": true,
+      "checkpoint": "burial-at-sea"
+    },
+    {
+      "id": "ACHIEVEMENT_71",
+      "phase": 5,
+      "category": "dlc",
+      "note": "在「海葬」第二章修好苏崇实验室中的机器，剧情白送。见下方海葬决策点。",
+      "warning": true,
+      "checkpoint": "burial-at-sea"
+    },
+    {
+      "id": "ACHIEVEMENT_72",
+      "phase": 5,
+      "category": "dlc",
+      "note": "在「海葬」第二章递送毛发样品，剧情白送。见下方海葬决策点。",
+      "warning": true,
+      "checkpoint": "burial-at-sea"
+    },
+    {
+      "id": "ACHIEVEMENT_73",
+      "phase": 5,
+      "category": "dlc",
+      "note": "完成「海葬」第二章，剧情白送。见下方海葬决策点。",
+      "warning": true,
+      "checkpoint": "burial-at-sea"
+    },
+    {
+      "id": "ACHIEVEMENT_74",
+      "phase": 5,
+      "category": "dlc",
+      "note": "在「海葬」第二章单次通关中收集所有录音日记和留声机（共 25 份），还要收齐 4 段加密通讯才能开隐藏门。见下方海葬决策点。",
+      "warning": true,
+      "checkpoint": "burial-at-sea"
+    },
+    {
+      "id": "ACHIEVEMENT_75",
+      "phase": 5,
+      "category": "dlc",
+      "note": "以 1998 模式完成「海葬」第二章。开局就要选 1998 模式，千万别选成 1999。见下方海葬决策点。",
+      "warning": true,
+      "checkpoint": "burial-at-sea"
+    },
+    {
+      "id": "ACHIEVEMENT_76",
+      "phase": 5,
+      "category": "dlc",
+      "note": "通过开锁获得 5 支噪音箭。开锁小游戏里击中蓝色管柱即可拿到噪音箭，累计 5 支。见下方海葬决策点。",
+      "warning": true,
+      "checkpoint": "burial-at-sea"
+    },
+    {
+      "id": "ACHIEVEMENT_77",
+      "phase": 5,
+      "category": "dlc",
+      "note": "用同一支毒气箭毒晕两个或更多敌人。找敌人扎堆处射一发毒气箭即可。见下方海葬决策点。",
+      "warning": true,
+      "checkpoint": "burial-at-sea"
+    },
+    {
+      "id": "ACHIEVEMENT_78",
+      "phase": 5,
+      "category": "dlc",
+      "note": "在「海葬」第二章用钢铁护盾（吸弹神盾）收集 20 发或更多子弹。先把弹匣打空，再吸收敌人射击的子弹。见下方海葬决策点。",
+      "warning": true,
+      "checkpoint": "burial-at-sea"
+    },
+    {
+      "id": "ACHIEVEMENT_79",
+      "phase": 5,
+      "category": "dlc",
+      "note": "三次从货钩上悄然跃下并各击倒一个敌人。跳下时按蹲下静默落地再近战击倒，重复三次。见下方海葬决策点。",
+      "warning": true,
+      "checkpoint": "burial-at-sea"
+    },
+    {
+      "id": "ACHIEVEMENT_80",
+      "phase": 5,
+      "category": "dlc",
+      "note": "装备偷窥狂人质体隐身后用近战攻击击倒 15 个敌人。隐身状态下逐个近战，注意补满魔盐。见下方海葬决策点。",
+      "warning": true,
+      "checkpoint": "burial-at-sea"
+    },
+    {
+      "id": "ACHIEVEMENT_1161",
+      "phase": 2,
+      "category": "normal",
+      "note": "在本体集市赢得所有奖品。按集市小游戏攻略把每个摊位的奖品都赢到手，属于抽彩类玩法，多试几次即可。"
+    },
+    {
+      "id": "ACHIEVEMENT_1162",
+      "phase": 3,
+      "category": "ending",
+      "note": "仅用天钩、活素和伊丽莎白的裂隙造成直接伤害通关。单独留一遍专打，中途开枪就得重来。见下方天钩闯关决策点。",
+      "warning": true,
+      "checkpoint": "skyline-only-run"
+    },
+    {
+      "id": "ACHIEVEMENT_1163",
+      "phase": 2,
+      "category": "collectible",
+      "note": "在单次通关中收集所有报纸和日志（哥伦比亚游客）。第一遍连续集齐，别用章节选择东拼西凑。见下方单次通关收集决策点。",
+      "warning": true,
+      "checkpoint": "single-run-collectibles"
+    }
+  ]
+}

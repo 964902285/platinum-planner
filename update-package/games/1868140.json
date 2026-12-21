@@ -1,0 +1,495 @@
+{
+  "appid": "1868140",
+  "name": "潜水员戴夫 DAVE THE DIVER",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "40-60（本体主线约 20h，通关后补长线与收集约 20-40h；DLC 另加 15-20h；喂猫/员工/GYAO 按天数推进，实际周期可能更长）",
+    "difficulty": 4,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3003748604",
+    "updatedAt": "2026-12-17",
+    "summary": "56 个成就＝本体 43 个 + DLC「In The Jungle」13 个，一周目即可全清：主线看完结尾字幕后同一存档能继续自由探索，所有成就都能接着补，没有二周目与互斥结局。全作几乎没有操作门槛，真正卡人的是天数与金币，所以 40-50h 只是参考，喂猫、养鱼、员工升级这些按游戏内天数走的成就越早开工越顺。唯一永久错过点是「吃粮者」：第 5 章末潜入蓝海团加工厂时，顶层有个可互动的口粮/罐头，必须吃掉，过了这段只能重开档——这是全作唯一一处致命遗漏，别的漏了都能回头。第二个要注意的是冰河通道第 3 层巨人加顿 Boss 房里的壁画，主线会直接把你拖进 Boss 战，跟进战斗前先拍照，漏了通关后回冰河补拍即可。几个隐藏成就不必紧张：开发者杀手在通关字幕里限时打 20 个名字，失败了能重开小游戏；雷神靠冰河随机刷出的特殊冰川取锤；生物猎人把主线加支线的十几个 Boss 清完自然到手。DLC 13 个独立成就到乌塔拉村开启，没有错过点，留到本体通关后慢慢做就行。"
+  },
+  "checkpoints": [
+    {
+      "id": "ration-eater",
+      "severity": "critical",
+      "name": "吃粮者 · 全作唯一永久错过点",
+      "warning": "错过后本存档无法补救的唯一个成就。主线第 5 章末会潜入蓝海团加工厂，顶层有可互动的口粮/罐头，互动吃掉即可解锁。位置不显眼、剧情推进又紧凑，一旦离开该场景就再也回不去，两份中文全成就指南都确认这是全作唯一的致命遗漏点。",
+      "beforeAchievements": [
+        "Achievement_14130029"
+      ],
+      "action": "推进到第 5 章末「潜入蓝海团加工厂」任务时先别急着跟剧情走，在顶层仔细搜一遍可互动的物件，找到口粮/罐头后按互动吃掉，确认成就弹出再继续主线。别指望事后补——这一段过了只能重开新档重打，所以宁可多花两分钟把顶层翻一遍。"
+    },
+    {
+      "id": "glacial-mural",
+      "severity": "caution",
+      "name": "鲛人族历史学家 · 加顿 Boss 房的壁画",
+      "warning": "冰河通道共 5 处鲛人族壁画，随主线能拍到 4 处，剩下 1 处在巨人加顿 Boss 房（冰河通道第 3 层左边）。主线走到这里会直接触发 Boss 战，来不及拍就被拖进战斗，绝大多数人第一次都会漏。好在通关后能自由返回冰河区域补拍，不属于永久错过。",
+      "beforeAchievements": [
+        "Achievement_14130027"
+      ],
+      "action": "进入冰河通道后养成习惯：每到一个新区域先把壁画拍下来再往前走，尤其是第 3 层左侧、靠近巨人加顿的区域，进 Boss 战之前务必确认壁画已入镜。万一漏了，通关后回冰河通道补拍这一处，再回游艇结算成就即可。"
+    },
+    {
+      "id": "long-term-dailies",
+      "severity": "info",
+      "name": "长线日常 · 猫 / 员工 / 养鱼 / 鱼怪 / 餐厅评级",
+      "warning": "一批成就靠的是天数与金币而不是操作：喂猫每天白天只能 1 次，猫奴要 20 次（至少 20 个游戏日），莫莫的秘密也要先喂 5 次才触发；GYAO 大师要养 5 只成体，每只游戏内约 3 天且不能同时养；领导力把一名员工升到 20 级要 35-40 万金币；班乔寿司常客和 COOKSTA 网红要冲铂金与钻石；奇怪的鱼群每周末才出一次。这些都不会永久错过，但越晚开工越拖全成就节奏。",
+      "beforeAchievements": [
+        "Achievement_14130030",
+        "Achievement_14130019",
+        "Achievement_14130034",
+        "Achievement_14130043",
+        "Achievement_14130042",
+        "Achievement_14130044",
+        "Achievement_14130036"
+      ],
+      "action": "第 1 天就开始白天喂猫，顺带推进莫莫的夜晚剧情；钱一宽裕先把大堂员工升到 7 级拿两个技能，再集中资源砸一个角色（推荐拉乌尔德瑞）冲 20 级；餐厅优先升级高级寿司拉满意度冲 COOKSTA 评级；解锁电子养鱼后立刻开始养 GYAO，成年后放养加速下一轮；每个周末的鱼怪必抓，漏一次就多等一周。"
+    },
+    {
+      "id": "hidden-and-collectibles",
+      "severity": "info",
+      "name": "隐藏与运气成就 · 开发者 / 雷神 / Boss / 设计图",
+      "warning": "本体有 4 个隐藏成就，吃粮者单列在致命决策点，其余是开发者杀手、雷神、生物猎人。开发者杀手在通关后的宇宙字幕场景，要限时打掉 20 个开发者名字，失败可以在小游戏里重开，不算错过；雷神要在冰河区域碰到随机刷出的特殊冰川，近战打破取出雷神之锤再拿来抓鱼；生物猎人要抓齐约 14 个带名字的 Boss，主线加支线做完即可。武器收藏家的 8 把设计图靠开红色武器箱刷，每种捡到 3 次才算解锁，寒冰枪这类末期武器爆率偏低，也是纯耗时项。",
+      "beforeAchievements": [
+        "Achievement_14130037",
+        "Achievement_14130041",
+        "Achievement_14130038",
+        "Achievement_14130025"
+      ],
+      "action": "通关字幕出现时抓紧用枪扫掉飘过的开发者名字，没打完就重开这段小游戏再来一次；冰河区域多留意被坚冰包裹的特殊冰川，碰到就打破拿雷神之锤，抓一条小鱼即可解锁；Boss 按主线加支线的清单逐个清；设计图前期随缘开红箱，寒冰枪留到冰河区域后期集中刷。"
+    },
+    {
+      "id": "jungle-dlc",
+      "severity": "info",
+      "name": "In The Jungle DLC · 13 个独立成就",
+      "warning": "清单里 1423 开头的 13 个成就来自 DLC「In The Jungle」，要到乌塔拉村开启，与本体成就完全独立，没有互斥或永久错过点。DLC 内部有射击场全等级 S、班乔烧烤最高等级、5 名村民好感这些耗时项，但没有操作难度门槛。",
+      "beforeAchievements": [
+        "Achievement_14230001",
+        "Achievement_14230003",
+        "Achievement_14230004",
+        "Achievement_14230005",
+        "Achievement_14230006",
+        "Achievement_14230007",
+        "Achievement_14230008",
+        "Achievement_14230009",
+        "Achievement_14230010",
+        "Achievement_14230011",
+        "Achievement_14230012",
+        "Achievement_14230013",
+        "Achievement_14230014"
+      ],
+      "action": "本体通关后进入 DLC 到达乌塔拉村触发欢迎成就，沿 DLC 主线打完看结局；顺手做甲虫对决 3 胜、射击场全 S、5 名村民好感、采集陆地材料 100 次、净化乌塔拉湖、复原独角化石；大王花在海洋卡布鲁姆，巨型鲄鱼水龙在湖里，按提示去对应地点即可。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "本体主线 · 一周目通关",
+      "goal": "推完第 7 章主线并看完结尾字幕，随剧情完成鲛人村支线；第 5 章末务必吃掉加工厂的口粮（唯一致命点），冰河通道顺手拍全壁画。"
+    },
+    {
+      "id": 2,
+      "name": "本体通关后 · 长线经营与收集",
+      "goal": "主线结束后同一存档继续玩，补齐钓鱼/料理/餐厅/农场/猫/员工/养鱼/鱼怪等累计成就，以及隐藏成就、Boss 与武器设计图收集。"
+    },
+    {
+      "id": 3,
+      "name": "In The Jungle DLC",
+      "goal": "进入乌塔拉村开启 DLC，完成主线、射击场、甲虫对决、村庄好感与采集任务，拿满 13 个 DLC 成就。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "Achievement_14130001",
+      "phase": 1,
+      "category": "story",
+      "note": "班乔寿司回来了！：教程，修好被毁的寿司店，随开局剧情必定解锁。"
+    },
+    {
+      "id": "Achievement_14130002",
+      "phase": 1,
+      "category": "story",
+      "note": "大海的枪手：教程，完成枪支使用教学，随主线必得。"
+    },
+    {
+      "id": "Achievement_14130003",
+      "phase": 1,
+      "category": "story",
+      "note": "海豚的朋友：支线，下海后海豚会多次请求帮忙救另一条粉海豚，完成它的请求即可。"
+    },
+    {
+      "id": "Achievement_14130004",
+      "phase": 1,
+      "category": "story",
+      "note": "更好的装备：教程，第一次进行装备升级，随主线必得。"
+    },
+    {
+      "id": "Achievement_14130005",
+      "phase": 1,
+      "category": "story",
+      "note": "海底文明！：主线第 2 章末打完狼鳗 Boss 后进入鲛人村，首次发现即解锁。"
+    },
+    {
+      "id": "Achievement_14130006",
+      "phase": 1,
+      "category": "story",
+      "note": "深海的潜水员：主线拿到头灯后首次进入深海区域。"
+    },
+    {
+      "id": "Achievement_14130012",
+      "phase": 1,
+      "category": "story",
+      "note": "网红：在 COOKSTA 达到铜牌级别，第一次升级寿司店就会达成。"
+    },
+    {
+      "id": "KillFishes_GTID_2",
+      "phase": 1,
+      "category": "story",
+      "note": "愤怒的鲨鱼！：主线中首次捕获三齿鲨即可。"
+    },
+    {
+      "id": "PlayerDeadCnt_0",
+      "phase": 1,
+      "category": "story",
+      "note": "屏住呼吸戴夫：水下氧气耗尽死亡一次后被救回即可，基本都会自然遇到。"
+    },
+    {
+      "id": "Achievement_14130018",
+      "phase": 1,
+      "category": "story",
+      "note": "阴暗寒冷的地方：主线拿到钥匙后首次发现冰河通道。"
+    },
+    {
+      "id": "Achievement_14130019",
+      "phase": 1,
+      "category": "story",
+      "note": "莫莫的秘密：支线，白天给猫投喂 5 次后触发夜晚剧情，发现母猫和小猫并带回寿司店。要尽早开始每天喂。",
+      "warning": true,
+      "checkpoint": "long-term-dailies"
+    },
+    {
+      "id": "Achievement_14130020",
+      "phase": 1,
+      "category": "story",
+      "note": "阿嚏！：主线冰河通道尽头打完巨人加顿 Boss，首次进入冰河区域。"
+    },
+    {
+      "id": "Achievement_14130021",
+      "phase": 1,
+      "category": "story",
+      "note": "祥和的蓝洞：主线第 7 章打完巨奇虾并启动装置，夜晚回寿司店与每个人对话、看完结尾字幕。"
+    },
+    {
+      "id": "Achievement_14130022",
+      "phase": 1,
+      "category": "story",
+      "note": "水中饺子：支线，完成鲛人村米玛的餐馆任务，米玛的餐馆开张。"
+    },
+    {
+      "id": "Achievement_14130023",
+      "phase": 1,
+      "category": "story",
+      "note": "茂盛的海藻！：支线，完成古莫的农场任务，解锁海草种植。"
+    },
+    {
+      "id": "Achievement_14130024",
+      "phase": 1,
+      "category": "story",
+      "note": "虚弱的铁匠：支线，完成杜瓦的铁匠铺任务，解锁武器升级材料购买。"
+    },
+    {
+      "id": "Achievement_14130029",
+      "phase": 1,
+      "category": "missable",
+      "note": "吃粮者：隐藏成就，第 5 章末潜入蓝海团加工厂，顶层有可互动的口粮/罐头，吃掉即解锁。全作唯一永久错过点，务必当场完成，详见决策点。",
+      "warning": true,
+      "checkpoint": "ration-eater"
+    },
+    {
+      "id": "Achievement_14130046",
+      "phase": 1,
+      "category": "story",
+      "note": "经理：后期 VIP 路易斯会来店，完成他的挑战即可开设寿司分店。"
+    },
+    {
+      "id": "Achievement_14130009",
+      "phase": 2,
+      "category": "normal",
+      "note": "料理研究家：在班乔寿司研究 5 种新料理，前期就能顺手做掉。"
+    },
+    {
+      "id": "Achievement_14130010",
+      "phase": 2,
+      "category": "normal",
+      "note": "味道达人：强化班乔寿司的 5 种料理，随经营自然完成。"
+    },
+    {
+      "id": "Achievement_14130011",
+      "phase": 2,
+      "category": "normal",
+      "note": "干练的店！：第一次购买寿司店装修，几十金币即可。"
+    },
+    {
+      "id": "RootingItems_GTID_1",
+      "phase": 2,
+      "category": "grind",
+      "note": "废铁收藏家：在蓝洞累计捡 100 个道具，多捞绿光箱子和地上的道具，后期本身也用得上。"
+    },
+    {
+      "id": "KillingCount_ByGTIDWeapons_3",
+      "phase": 2,
+      "category": "normal",
+      "note": "狙击手戴夫：用狙击步枪抓到 10 条鱼，拿到狙击枪后顺手打即可。"
+    },
+    {
+      "id": "CloseCombatExpert_0",
+      "phase": 2,
+      "category": "normal",
+      "note": "近战的男子汉：用近战武器（武士刀）捕获 20 条鱼，砍攻击性鱼类或水母都算。"
+    },
+    {
+      "id": "Achievement_14130025",
+      "phase": 2,
+      "category": "collectible",
+      "note": "武器收藏家：收集全部 8 把武器设计图，靠开红色武器箱每次解锁 1/3，同一把捡到 3 次才算；榴弹/粘弹/网枪中期解锁，寒冰枪要比较末期。",
+      "warning": true,
+      "checkpoint": "hidden-and-collectibles"
+    },
+    {
+      "id": "Achievement_14130026",
+      "phase": 2,
+      "category": "normal",
+      "note": "武器工匠：强化枪支 3 次，支线解锁武器强化后在应用里操作，推荐火/普通/睡眠三种属性。"
+    },
+    {
+      "id": "Achievement_14130027",
+      "phase": 2,
+      "category": "collectible",
+      "note": "鲛人族历史学家：拍下冰河通道全部 5 处壁画，其中巨人加顿 Boss 房的一处极易漏，通关后可返回补拍，详见决策点。",
+      "warning": true,
+      "checkpoint": "glacial-mural"
+    },
+    {
+      "id": "Achievement_14130028",
+      "phase": 2,
+      "category": "grind",
+      "note": "蓝洞捕食者：在蓝洞累计抓到 300 条鱼，日常游玩过程基本就能达成。"
+    },
+    {
+      "id": "Achievement_14130030",
+      "phase": 2,
+      "category": "grind",
+      "note": "猫奴：给猫咪喂 20 次饲料，每天白天只能喂 1 次，至少 20 个游戏日，要尽早开始。",
+      "warning": true,
+      "checkpoint": "long-term-dailies"
+    },
+    {
+      "id": "Achievement_14130031",
+      "phase": 2,
+      "category": "grind",
+      "note": "铁匠铺支持者：向铁匠铺出售 200 件物品，倒卖武器碎片最省事（2 块买来 1 块卖出去）。"
+    },
+    {
+      "id": "Achievement_14130032",
+      "phase": 2,
+      "category": "normal",
+      "note": "农耕专家：在农场奥托处把洒水壶升满变成洒水器，尽早升级可以解放双手。"
+    },
+    {
+      "id": "Achievement_14130034",
+      "phase": 2,
+      "category": "grind",
+      "note": "GYAO大师：养出 5 只 GYAO 成体，每只游戏内显示 4-5 年（约 3 天）才成年且不能同时养，成年后放养可加快下一轮。",
+      "warning": true,
+      "checkpoint": "long-term-dailies"
+    },
+    {
+      "id": "Achievement_14130035",
+      "phase": 2,
+      "category": "normal",
+      "note": "摄影师：在蓝洞的拍照点累计拍 10 次照，前期解锁拍照功能后下海顺手完成。"
+    },
+    {
+      "id": "Achievement_14130036",
+      "phase": 2,
+      "category": "grind",
+      "note": "奇怪的鱼群：报社记者的周末任务，累计捕获 5 只鱼怪；每周末才出现一次，每周必抓。",
+      "warning": true,
+      "checkpoint": "long-term-dailies"
+    },
+    {
+      "id": "Achievement_14130037",
+      "phase": 2,
+      "category": "normal",
+      "note": "开发者杀手：隐藏成就，通关后进宇宙字幕场景，在限时内用枪打掉 20 位开发者的名字；失败或错过可在小游戏里重新开始。",
+      "warning": true,
+      "checkpoint": "hidden-and-collectibles"
+    },
+    {
+      "id": "Achievement_14130038",
+      "phase": 2,
+      "category": "collectible",
+      "note": "生物猎人：隐藏成就，抓齐蓝洞约 14 个带名字的 Boss，主线加支线做完即可。",
+      "warning": true,
+      "checkpoint": "hidden-and-collectibles"
+    },
+    {
+      "id": "Achievement_14130039",
+      "phase": 2,
+      "category": "normal",
+      "note": "我的水稻棒棒哒！：在农场奥托处把稻田扩大到最大，白米后期需求量大，尽早升满。"
+    },
+    {
+      "id": "Achievement_14130040",
+      "phase": 2,
+      "category": "normal",
+      "note": "我的菜地棒棒哒！：把菜地扩大到最大共 4 排，尽早升满以满足农作物需求。"
+    },
+    {
+      "id": "Achievement_14130041",
+      "phase": 2,
+      "category": "collectible",
+      "note": "雷神：隐藏成就，冰河区域有概率遇到被坚冰包裹的特殊冰川，近战打破取出雷神之锤，用它抓一条鱼即可。",
+      "warning": true,
+      "checkpoint": "hidden-and-collectibles"
+    },
+    {
+      "id": "Achievement_14130042",
+      "phase": 2,
+      "category": "grind",
+      "note": "班乔寿司常客：在 COOKSTA 升到铂金级，靠升级高级寿司或拼盘拉满意度。",
+      "warning": true,
+      "checkpoint": "long-term-dailies"
+    },
+    {
+      "id": "Achievement_14130043",
+      "phase": 2,
+      "category": "grind",
+      "note": "领导力：把一名员工培训到 20 级，约需 35-40 万金币，末期每天收入几万再集中砸，推荐升级拉乌尔德瑞。",
+      "warning": true,
+      "checkpoint": "long-term-dailies"
+    },
+    {
+      "id": "Achievement_14130044",
+      "phase": 2,
+      "category": "grind",
+      "note": "COOKSTA网红：在 COOKSTA 升到钻石级，需长期攒点赞与口碑，是本体最慢的成就之一。",
+      "warning": true,
+      "checkpoint": "long-term-dailies"
+    },
+    {
+      "id": "Achievement_14130045",
+      "phase": 2,
+      "category": "grind",
+      "note": "匠人之火：在班乔寿司研究 30 种新料理，每天开饭攒匠人之火，优先升几个 15 火的再补便宜菜谱。"
+    },
+    {
+      "id": "Achievement_14230001",
+      "phase": 3,
+      "category": "dlc",
+      "note": "欢迎来到丛林：DLC 成就，进入乌塔拉村即解锁。",
+      "warning": true,
+      "checkpoint": "jungle-dlc"
+    },
+    {
+      "id": "Achievement_14230003",
+      "phase": 3,
+      "category": "dlc",
+      "note": "丛林的守护者：DLC 成就，观看 In The Jungle DLC 的结局。",
+      "warning": true,
+      "checkpoint": "jungle-dlc"
+    },
+    {
+      "id": "Achievement_14230004",
+      "phase": 3,
+      "category": "dlc",
+      "note": "甲虫斗士：DLC 成就，在甲虫对决中获胜 3 次。",
+      "warning": true,
+      "checkpoint": "jungle-dlc"
+    },
+    {
+      "id": "Achievement_14230005",
+      "phase": 3,
+      "category": "dlc",
+      "note": "甲虫之王：DLC 成就，捕获两只巨型昆虫。",
+      "warning": true,
+      "checkpoint": "jungle-dlc"
+    },
+    {
+      "id": "Achievement_14230006",
+      "phase": 3,
+      "category": "dlc",
+      "note": "神射手：DLC 成就，在射击场所有等级都达成 S。",
+      "warning": true,
+      "checkpoint": "jungle-dlc"
+    },
+    {
+      "id": "Achievement_14230007",
+      "phase": 3,
+      "category": "dlc",
+      "note": "丛林的人气店：DLC 成就，获得班乔烧烤的最高等级。",
+      "warning": true,
+      "checkpoint": "jungle-dlc"
+    },
+    {
+      "id": "Achievement_14230008",
+      "phase": 3,
+      "category": "dlc",
+      "note": "村子的朋友：DLC 成就，与 5 名乌塔拉居民变得非常亲近。",
+      "warning": true,
+      "checkpoint": "jungle-dlc"
+    },
+    {
+      "id": "Achievement_14230009",
+      "phase": 3,
+      "category": "dlc",
+      "note": "环境保护：DLC 成就，净化乌塔拉湖。",
+      "warning": true,
+      "checkpoint": "jungle-dlc"
+    },
+    {
+      "id": "Achievement_14230010",
+      "phase": 3,
+      "category": "dlc",
+      "note": "采集达人：DLC 成就，累计采集陆地材料 100 次。",
+      "warning": true,
+      "checkpoint": "jungle-dlc"
+    },
+    {
+      "id": "Achievement_14230011",
+      "phase": 3,
+      "category": "dlc",
+      "note": "考古学家戴夫：DLC 成就，完美复原独角化石。",
+      "warning": true,
+      "checkpoint": "jungle-dlc"
+    },
+    {
+      "id": "Achievement_14230012",
+      "phase": 3,
+      "category": "dlc",
+      "note": "大王花：DLC 成就，在海洋卡布鲁姆让花绽放。",
+      "warning": true,
+      "checkpoint": "jungle-dlc"
+    },
+    {
+      "id": "Achievement_14230013",
+      "phase": 3,
+      "category": "dlc",
+      "note": "丛林枪的威力：DLC 成就，将丛林枪的一种类型改造到最高值。",
+      "warning": true,
+      "checkpoint": "jungle-dlc"
+    },
+    {
+      "id": "Achievement_14230014",
+      "phase": 3,
+      "category": "dlc",
+      "note": "湖中的暴君：DLC 成就，击败巨型鲄鱼水龙。",
+      "warning": true,
+      "checkpoint": "jungle-dlc"
+    }
+  ]
+}

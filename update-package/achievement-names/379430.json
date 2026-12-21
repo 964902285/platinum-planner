@@ -1,0 +1,412 @@
+[
+  {
+    "id": "Alcoholic",
+    "name": "酗酒成性",
+    "desc": "沉迷于饮酒"
+  },
+  {
+    "id": "Insomniac",
+    "name": "熬夜狂魔",
+    "desc": "连续两天不睡觉"
+  },
+  {
+    "id": "Fatso",
+    "name": "大快朵颐",
+    "desc": "连续两天吃撑"
+  },
+  {
+    "id": "Anorectic",
+    "name": "饥肠辘辘",
+    "desc": "连续饿三天"
+  },
+  {
+    "id": "Bookworm",
+    "name": "博览群书",
+    "desc": "阅读20本书"
+  },
+  {
+    "id": "EdwardKelly",
+    "name": "扁鹊转世",
+    "desc": "调制15种不同的药剂"
+  },
+  {
+    "id": "StealthKiller",
+    "name": "刺客之魂",
+    "desc": "暗杀20个敌人"
+  },
+  {
+    "id": "Hunter",
+    "name": "丛林猎人",
+    "desc": "猎杀50只动物"
+  },
+  {
+    "id": "Bard",
+    "name": "妙语连珠",
+    "desc": "升满口才等级"
+  },
+  {
+    "id": "KarelGott",
+    "name": "名满天下",
+    "desc": "在所有城镇都享有极高的人气"
+  },
+  {
+    "id": "Completionist",
+    "name": "完美主义",
+    "desc": "完成所有任务"
+  },
+  {
+    "id": "Merciful",
+    "name": "慈悲为怀",
+    "desc": "在主线剧情中不杀一个人（除了矮子）"
+  },
+  {
+    "id": "SerialKiller",
+    "name": "嗜血之徒",
+    "desc": "杀了200人"
+  },
+  {
+    "id": "Traveller",
+    "name": "大好河山",
+    "desc": "发现地图上所有的地点"
+  },
+  {
+    "id": "Knightrider",
+    "name": "风驰电掣",
+    "desc": "赢得在塔尔木堡的赛马"
+  },
+  {
+    "id": "Ranger",
+    "name": "水宿山行",
+    "desc": "走50公里"
+  },
+  {
+    "id": "Pilgrim",
+    "name": "心虔志诚",
+    "desc": "发现所有的路边神龛和十字架"
+  },
+  {
+    "id": "Thief",
+    "name": "江洋大盗",
+    "desc": "累计偷走价值30000块钱的物品"
+  },
+  {
+    "id": "LevelCap",
+    "name": "我满级了",
+    "desc": "升至满级"
+  },
+  {
+    "id": "Fighter",
+    "name": "当世剑圣",
+    "desc": "在战斗中做出超过100次连击"
+  },
+  {
+    "id": "Sniper",
+    "name": "百步穿杨",
+    "desc": "以爆头的方式杀死50个敌人"
+  },
+  {
+    "id": "Haggler",
+    "name": "不烂之舌",
+    "desc": "讨价还价省下2000块钱"
+  },
+  {
+    "id": "Scrooge",
+    "name": "善财难舍",
+    "desc": "囤积5000块钱"
+  },
+  {
+    "id": "Convict",
+    "name": "锒铛入狱",
+    "desc": "在监狱呆3天"
+  },
+  {
+    "id": "DavidHorak",
+    "name": "本草纲目",
+    "desc": "采集10000棵草药"
+  },
+  {
+    "id": "Gambler",
+    "name": "究极赌徒",
+    "desc": "在赌博小游戏里赌赢1000块钱"
+  },
+  {
+    "id": "BlacksmithsSon",
+    "name": "铁匠之子",
+    "desc": "完成第一个任务"
+  },
+  {
+    "id": "Cavalier",
+    "name": "白马王子",
+    "desc": "从库曼人的手中救出特丽萨"
+  },
+  {
+    "id": "Awakening",
+    "name": "大觉醒",
+    "desc": "加入拉德季大人的卫戍部队"
+  },
+  {
+    "id": "Buddy",
+    "name": "生死之交",
+    "desc": "从库曼人的手中救出少主卡蓬"
+  },
+  {
+    "id": "Ginger",
+    "name": "黄毛小子",
+    "desc": "从强盗的手中救出金杰"
+  },
+  {
+    "id": "Runt",
+    "name": "罪有应得",
+    "desc": "杀掉矮子"
+  },
+  {
+    "id": "Monk",
+    "name": "吾心向主",
+    "desc": "变成一个僧侣"
+  },
+  {
+    "id": "Bastard",
+    "name": "私生子",
+    "desc": "知道你亲生父亲是谁"
+  },
+  {
+    "id": "Conqueror",
+    "name": "征服者",
+    "desc": "打下弗拉尼克的敌方营地"
+  },
+  {
+    "id": "TalmbergPreparation",
+    "name": "塔尔木人",
+    "desc": "在围城任务中完成所有可选目标"
+  },
+  {
+    "id": "TheEnd",
+    "name": "最终一幕",
+    "desc": "完成全部主线任务"
+  },
+  {
+    "id": "Firestarter",
+    "name": "纵火之人",
+    "desc": "被关进斯卡里茨的监狱"
+  },
+  {
+    "id": "Sinner",
+    "name": "有罪之人",
+    "desc": "和古德温神父一起喝得烂醉"
+  },
+  {
+    "id": "PlagueDoctor",
+    "name": "华佗转世",
+    "desc": "治好莫霍杰德所有的病人"
+  },
+  {
+    "id": "McLovin",
+    "name": "一见钟情",
+    "desc": "追求特丽莎"
+  },
+  {
+    "id": "Casanova",
+    "name": "风流浪子",
+    "desc": "追求斯蒂芬妮夫人"
+  },
+  {
+    "id": "Judas",
+    "name": "卑鄙小人",
+    "desc": "在任务《难兄难弟》里背叛你的朋友"
+  },
+  {
+    "id": "Freud",
+    "name": "分析帝",
+    "desc": "了解到埃里克的过去"
+  },
+  {
+    "id": "MasterHuntsman",
+    "name": "狩猎大师",
+    "desc": "成为塔尔木堡的猎人"
+  },
+  {
+    "id": "RobberBaron",
+    "name": "贵族强盗",
+    "desc": "完成任务“贵族强盗”"
+  },
+  {
+    "id": "EnoughRope",
+    "name": "侠肝义胆",
+    "desc": "三次劫法场"
+  },
+  {
+    "id": "BadTrip",
+    "name": "与魔共舞",
+    "desc": "与恶魔共舞"
+  },
+  {
+    "id": "Virgin",
+    "name": "处男之身",
+    "desc": "在打通整个游戏之后依然是纯洁之身"
+  },
+  {
+    "id": "HardcoreHenry",
+    "name": "硬核亨利",
+    "desc": "已极难模式通关游戏"
+  },
+  {
+    "id": "TisButAScratch",
+    "name": "不值一提",
+    "desc": "在选择全部的负面技能的条件下，以极难模式通关游戏"
+  },
+  {
+    "id": "KingdomDidNotCome",
+    "name": "天国未临",
+    "desc": "在极难模式中第一次死亡"
+  },
+  {
+    "id": "Bailiff",
+    "name": "执政官",
+    "desc": "使普拉比西拉维奇重获新生"
+  },
+  {
+    "id": "TrialAndError",
+    "name": "试错法",
+    "desc": "在大字不识的情况下使普拉比西拉维奇重获新生"
+  },
+  {
+    "id": "Perfectionist",
+    "name": "完美主义",
+    "desc": "在普拉比西拉维奇日入2000格罗申"
+  },
+  {
+    "id": "FriendsWithoutBenefits",
+    "name": "真挚友谊",
+    "desc": "邀请弗利兹与马修到普拉比西拉维奇"
+  },
+  {
+    "id": "MasterOfArena",
+    "name": "比武场大师",
+    "desc": "从拉泰比武场获得全套盔甲"
+  },
+  {
+    "id": "TrueFriend",
+    "name": "真正的朋友",
+    "desc": "哪怕你坑了卡蓬，让他长了疹子，他还是会成功的"
+  },
+  {
+    "id": "Wingman",
+    "name": "僚机",
+    "desc": "一切都是按照卡蓬大人的计划进行的"
+  },
+  {
+    "id": "ICanStop",
+    "name": "我可以随时离开",
+    "desc": "玩骰子最重要了，其他的事情总会自己解决的"
+  },
+  {
+    "id": "GhostOfCapon",
+    "name": "卡蓬之魂",
+    "desc": "不经过任何人的允许，要回卡蓬的项链"
+  },
+  {
+    "id": "RevenantOfLedechko",
+    "name": "拉镇幽灵",
+    "desc": "想出更多闹鬼吓唬拉迪亚茨克村民的方法，得比那个江湖骗子教得还要多"
+  },
+  {
+    "id": "ChristianBurial",
+    "name": "基督徒的葬礼",
+    "desc": "确保不幸的烧炭工列夫得到永恒的救赎"
+  },
+  {
+    "id": "NotSoChristianBurial",
+    "name": "不太基督徒的葬礼",
+    "desc": "为不幸的烧炭工列夫的灵魂带来安息"
+  },
+  {
+    "id": "Tracker",
+    "name": "追踪者",
+    "desc": "追踪袭击了农场的入侵者"
+  },
+  {
+    "id": "Chivalrous",
+    "name": "骑士之魂",
+    "desc": "说服库诺立刻进攻磨坊"
+  },
+  {
+    "id": "PinkyPromis",
+    "name": "小手拉钩",
+    "desc": "不计代价遵守约定"
+  },
+  {
+    "id": "Torture",
+    "name": "拷打专家",
+    "desc": "留下杰克反思错误"
+  },
+  {
+    "id": "MercenarysHonor",
+    "name": "佣兵的荣耀",
+    "desc": "激起佣兵的荣誉感"
+  },
+  {
+    "id": "GameIsOver",
+    "name": "游戏结束",
+    "desc": "巴克斯之戒回到了它的原主人身边"
+  },
+  {
+    "id": "LostTrinket",
+    "name": "遗失首饰",
+    "desc": "你不是唯一一个在玩这个戒指游戏的人，所以小心其他人！"
+  },
+  {
+    "id": "Saviour",
+    "name": "救星亨利",
+    "desc": "拯救所有幸存者"
+  },
+  {
+    "id": "DieByTheSplinter",
+    "name": "刺伤致死",
+    "desc": "亨利遭受了致命一击"
+  },
+  {
+    "id": "AWomansLot",
+    "name": "她的命运",
+    "desc": "完成特丽莎的剧情"
+  },
+  {
+    "id": "BadGirl",
+    "name": "坏女孩儿",
+    "desc": "早起旷工！"
+  },
+  {
+    "id": "LikeGhost",
+    "name": "幽灵行动",
+    "desc": "在没被人发现的情况下追回帕瓦尔的宝物"
+  },
+  {
+    "id": "OneJob",
+    "name": "连这点事都做不好！",
+    "desc": "和安布洛斯一起喝个酩酊大醉！"
+  },
+  {
+    "id": "Voyeur",
+    "name": "偷窥癖",
+    "desc": "在不被发现的情况下，看看亨斯林的衬裤里有什么"
+  },
+  {
+    "id": "FullhouseSinner",
+    "name": "恶贯满盈",
+    "desc": "犯下乔汉卡能想到的每一种罪"
+  },
+  {
+    "id": "InfernalJustice",
+    "name": "正义恶人",
+    "desc": "为罪犯合理量刑"
+  },
+  {
+    "id": "ASoulSaved",
+    "name": "慈悲天使",
+    "desc": "让乔汉卡免遭最严重的异端者指控！"
+  },
+  {
+    "id": "ClergyBoy",
+    "name": "教士的忠犬",
+    "desc": "将这一带所有的不法行为全部报告审判官"
+  }
+]

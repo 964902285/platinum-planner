@@ -1,0 +1,302 @@
+[
+  {
+    "id": "AC_1",
+    "name": "Chrysalis",
+    "desc": "Finish Episode 1: Chrysalis"
+  },
+  {
+    "id": "AC_2",
+    "name": "Macro Eyes",
+    "desc": "Take optional photo #1 in Episode 1: Chrysalis"
+  },
+  {
+    "id": "AC_3",
+    "name": "Wide Angles",
+    "desc": "Take optional photo #2 in Episode 1: Chrysalis"
+  },
+  {
+    "id": "AC_4",
+    "name": "Telephotogenic",
+    "desc": "Take optional photo #3 in Episode 1: Chrysalis"
+  },
+  {
+    "id": "AC_5",
+    "name": "Close-Ups",
+    "desc": "Take optional photo #4 in Episode 1: Chrysalis"
+  },
+  {
+    "id": "AC_6",
+    "name": "Red Eye",
+    "desc": "Take optional photo #5 in Episode 1: Chrysalis"
+  },
+  {
+    "id": "AC_7",
+    "name": "Focused",
+    "desc": "Take optional photo #6 in Episode 1: Chrysalis"
+  },
+  {
+    "id": "AC_8",
+    "name": "Zoomed In",
+    "desc": "Take optional photo #7 in Episode 1: Chrysalis"
+  },
+  {
+    "id": "AC_9",
+    "name": "Focal Pointed",
+    "desc": "Take optional photo #8 in Episode 1: Chrysalis"
+  },
+  {
+    "id": "AC_10",
+    "name": "Maximum Aperture",
+    "desc": "Take optional photo #9 in Episode 1: Chrysalis"
+  },
+  {
+    "id": "AC_11",
+    "name": "Light Leak",
+    "desc": "Take optional photo #10 in Episode 1: Chrysalis"
+  },
+  {
+    "id": "AC_12",
+    "name": "Visionary",
+    "desc": "Take all optional photos in Episode 1: Chrysalis"
+  },
+  {
+    "id": "AC_13",
+    "name": "Out of Time",
+    "desc": "Finish Episode 2: Out of Time"
+  },
+  {
+    "id": "AC_14",
+    "name": "Field Of View",
+    "desc": "Take optional photo #1 in Episode 2: Out of Time"
+  },
+  {
+    "id": "AC_15",
+    "name": "Full Exposure",
+    "desc": "Take optional photo #2 in Episode 2: Out of Time"
+  },
+  {
+    "id": "AC_16",
+    "name": "Processor",
+    "desc": "Take optional photo #3 in Episode 2: Out of Time"
+  },
+  {
+    "id": "AC_17",
+    "name": "Image Stabilizer",
+    "desc": "Take optional photo #4 in Episode 2: Out of Time"
+  },
+  {
+    "id": "AC_18",
+    "name": "Compressed",
+    "desc": "Take optional photo #5 in Episode 2: Out of Time"
+  },
+  {
+    "id": "AC_19",
+    "name": "Pixelated",
+    "desc": "Take optional photo #6 in Episode 2: Out of Time"
+  },
+  {
+    "id": "AC_20",
+    "name": "Dynamic Range",
+    "desc": "Take optional photo #7 in Episode 2: Out of Time"
+  },
+  {
+    "id": "AC_21",
+    "name": "Colorized",
+    "desc": "Take optional photo #8 in Episode 2: Out of Time"
+  },
+  {
+    "id": "AC_22",
+    "name": "Meter Made",
+    "desc": "Take optional photo #9 in Episode 2: Out of Time"
+  },
+  {
+    "id": "AC_23",
+    "name": "Resolution Revolution",
+    "desc": "Take optional photo #10 in Episode 2: Out of Time"
+  },
+  {
+    "id": "AC_24",
+    "name": "Lab Master",
+    "desc": "Take all optional photos in Episode 2: Out of Time"
+  },
+  {
+    "id": "AC_25",
+    "name": "Chaos Theory",
+    "desc": "Finish Episode 3: Chaos Theory"
+  },
+  {
+    "id": "AC_26",
+    "name": "Parallax View",
+    "desc": "Take optional photo #1 in Episode 3: Chaos Theory"
+  },
+  {
+    "id": "AC_27",
+    "name": "Lenscrafted",
+    "desc": "Take optional photo #2 in Episode 3: Chaos Theory"
+  },
+  {
+    "id": "Ac_28",
+    "name": "The Reflex",
+    "desc": "Take optional photo #3 in Episode 3: Chaos Theory"
+  },
+  {
+    "id": "AC_29",
+    "name": "Histogrammar",
+    "desc": "Take optional photo #4 in Episode 3: Chaos Theory"
+  },
+  {
+    "id": "AC_30",
+    "name": "Bokeh",
+    "desc": "Take optional photo #5 in Episode 3: Chaos Theory"
+  },
+  {
+    "id": "AC_31",
+    "name": "Pinholed",
+    "desc": "Take optional photo #6 in Episode 3: Chaos Theory"
+  },
+  {
+    "id": "AC_32",
+    "name": "RAW Strength",
+    "desc": "Take optional photo #7 in Episode 3: Chaos Theory"
+  },
+  {
+    "id": "AC_33",
+    "name": "Viewfinder",
+    "desc": "Take optional photo #8 in Episode 3: Chaos Theory"
+  },
+  {
+    "id": "AC_34",
+    "name": "Optican",
+    "desc": "Take optional photo #9 in Episode 3: Chaos Theory"
+  },
+  {
+    "id": "AC_35",
+    "name": "Flash!",
+    "desc": "Take optional photo #10 in Episode 3: Chaos Theory"
+  },
+  {
+    "id": "AC_36",
+    "name": "Camera Eye",
+    "desc": "Take all optional photos in Episode 3: Chaos Theory"
+  },
+  {
+    "id": "AC_37",
+    "name": "Dark Room",
+    "desc": "Finish Episode 4: Dark Room"
+  },
+  {
+    "id": "AC_38",
+    "name": "Ambient",
+    "desc": "Take optional photo #1 in Episode 4: Dark Room"
+  },
+  {
+    "id": "AC_39",
+    "name": "Time-Lapsed",
+    "desc": "Take optional photo #2 in Episode 4: Dark Room"
+  },
+  {
+    "id": "AC_40",
+    "name": "Balance",
+    "desc": "Take optional photo #3 in Episode 4: Dark Room"
+  },
+  {
+    "id": "AC_41",
+    "name": "Rangefinder",
+    "desc": "Take optional photo #4 in Episode 4: Dark Room"
+  },
+  {
+    "id": "AC_42",
+    "name": "Gamma Value",
+    "desc": "Take optional photo #5 in Episode 4: Dark Room"
+  },
+  {
+    "id": "AC_43",
+    "name": "Dioptric Power",
+    "desc": "Take optional photo #6 in Episode 4: Dark Room"
+  },
+  {
+    "id": "AC_44",
+    "name": "Fisheye",
+    "desc": "Take optional photo #7 in Episode 4: Dark Room"
+  },
+  {
+    "id": "AC_45",
+    "name": "Manually Exposed",
+    "desc": "Take optional photo #8 in Episode 4: Dark Room"
+  },
+  {
+    "id": "AC_46",
+    "name": "Slideshow",
+    "desc": "Take optional photo #9 in Episode 4: Dark Room"
+  },
+  {
+    "id": "AC_47",
+    "name": "Tripod",
+    "desc": "Take optional photo #10 in Episode 4: Dark Room"
+  },
+  {
+    "id": "AC_48",
+    "name": "Shutterbug",
+    "desc": "Take all optional photos in Episode 4: Dark Room"
+  },
+  {
+    "id": "AC_49",
+    "name": "Polarized",
+    "desc": "Finish Episode 5: Polarized"
+  },
+  {
+    "id": "AC_50",
+    "name": "Incandescent",
+    "desc": "Take optional photo #1 in Episode 5: Polarized"
+  },
+  {
+    "id": "AC_51",
+    "name": "Night Vision",
+    "desc": "Take optional photo #2 in Episode 5: Polarized"
+  },
+  {
+    "id": "AC_52",
+    "name": "Framed",
+    "desc": "Take optional photo #3 in Episode 5: Polarized"
+  },
+  {
+    "id": "AC_53",
+    "name": "Camera Obscura",
+    "desc": "Take optional photo #4 in Episode 5: Polarized"
+  },
+  {
+    "id": "AC_54",
+    "name": "Blowup",
+    "desc": "Take optional photo #5 in Episode 5: Polarized"
+  },
+  {
+    "id": "AC_55",
+    "name": "Iris",
+    "desc": "Take optional photo #6 in Episode 5: Polarized"
+  },
+  {
+    "id": "AC_56",
+    "name": "Sensor",
+    "desc": "Take optional photo #7 in Episode 5: Polarized"
+  },
+  {
+    "id": "AC_57",
+    "name": "On Display",
+    "desc": "Take optional photo #8 in Episode 5: Polarized"
+  },
+  {
+    "id": "AC_58",
+    "name": "Light Meter",
+    "desc": "Take optional photo #9 in Episode 5: Polarized"
+  },
+  {
+    "id": "AC_59",
+    "name": "Silhouettes",
+    "desc": "Take optional photo #10 in Episode 5: Polarized"
+  },
+  {
+    "id": "AC_60",
+    "name": "Selfie Awareness",
+    "desc": "Take all optional photos in Episode 5: Polarized"
+  }
+]

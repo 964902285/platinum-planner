@@ -1,0 +1,337 @@
+[
+  {
+    "id": "1",
+    "name": "Follow the Light",
+    "desc": "Take a night course of light education."
+  },
+  {
+    "id": "2",
+    "name": "Nordic Walking",
+    "desc": "Take a walk through the logging area, meet one of the quirky locals."
+  },
+  {
+    "id": "3",
+    "name": "Bright Falls' Finest",
+    "desc": "Call for help."
+  },
+  {
+    "id": "4",
+    "name": "Boob Tube",
+    "desc": "See what's on TV."
+  },
+  {
+    "id": "5",
+    "name": "Under a Thin Layer of Skin",
+    "desc": "Defy the park ranger."
+  },
+  {
+    "id": "6",
+    "name": "Park Ranger",
+    "desc": "Enjoy the sounds and sights of Elderwood National Park."
+  },
+  {
+    "id": "7",
+    "name": "Heavy Metal",
+    "desc": "Survive the bulldozer attack."
+  },
+  {
+    "id": "8",
+    "name": "Iron Horse",
+    "desc": "Encounter a steam engine."
+  },
+  {
+    "id": "9",
+    "name": "Wheels Within Wheels",
+    "desc": "Meet the kidnapper."
+  },
+  {
+    "id": "10",
+    "name": "Medical Opinions",
+    "desc": "Listen to Hartman's recordings."
+  },
+  {
+    "id": "11",
+    "name": "Child of the Elder God",
+    "desc": "Have a rock'n'roll moment without dropping to a low health state."
+  },
+  {
+    "id": "12",
+    "name": "Perchance to Dream",
+    "desc": "Take a moment to reflect on past events."
+  },
+  {
+    "id": "13",
+    "name": "Drink 'Em Both Up",
+    "desc": "Put de lime in de coconut twice."
+  },
+  {
+    "id": "14",
+    "name": "Gatekeeper",
+    "desc": "Cut the power to the transformer yard."
+  },
+  {
+    "id": "15",
+    "name": "The Lady of the Light",
+    "desc": "Discover the secret she guards."
+  },
+  {
+    "id": "16",
+    "name": "Tornado Wrangler",
+    "desc": "Defeat the tornado."
+  },
+  {
+    "id": "17",
+    "name": "Departure",
+    "desc": "Complete the game on Normal difficulty."
+  },
+  {
+    "id": "18",
+    "name": "Hardboiled Writer",
+    "desc": "Complete the game on Hard difficulty."
+  },
+  {
+    "id": "19",
+    "name": "Alan, Wake Up",
+    "desc": "Complete the game on Nightmare difficulty."
+  },
+  {
+    "id": "20",
+    "name": "If It Flies, It Burns",
+    "desc": "Burn 1,000 birds."
+  },
+  {
+    "id": "21",
+    "name": "They're Heeeeeere!",
+    "desc": "Inanimate objects shouldn't move of their own accord. Put a stop to this affront, oh, say, 20 times."
+  },
+  {
+    "id": "22",
+    "name": "The Six-Gun Scribe",
+    "desc": "Defeat 100 Taken with the revolver."
+  },
+  {
+    "id": "23",
+    "name": "Taken Season",
+    "desc": "Defeat 50 Taken with the hunting rifle."
+  },
+  {
+    "id": "24",
+    "name": "It's Not Just a Typewriter Brand",
+    "desc": "Defeat 50 Taken with a shotgun."
+  },
+  {
+    "id": "25",
+    "name": "What Light Through Yonder Window",
+    "desc": "Defeat 50 Taken with the flaregun, the way Shakespeare intended."
+  },
+  {
+    "id": "26",
+    "name": "Thunder and Lightning",
+    "desc": "Defeat 50 Taken with flashbang grenades."
+  },
+  {
+    "id": "27",
+    "name": "Collateral Carnage",
+    "desc": "Defeat 20 Taken with indirect means."
+  },
+  {
+    "id": "28",
+    "name": "Come One, Come All",
+    "desc": "Kill four Taken with a single shot from the flaregun."
+  },
+  {
+    "id": "29",
+    "name": "Sound and Fury",
+    "desc": "Kill four Taken with a single flashbang."
+  },
+  {
+    "id": "30",
+    "name": "Two For the Price of One",
+    "desc": "Kill two Taken with a single shotgun blast."
+  },
+  {
+    "id": "31",
+    "name": "Back! Back, I Say!",
+    "desc": "Save yourself with a flare."
+  },
+  {
+    "id": "32",
+    "name": "Float Like a Butterfly",
+    "desc": "Perform a cinematic dodge."
+  },
+  {
+    "id": "33",
+    "name": "Missed by a Mile",
+    "desc": "Perform a cinematic dodge 20 times."
+  },
+  {
+    "id": "34",
+    "name": "Energized!",
+    "desc": "Use 100 batteries."
+  },
+  {
+    "id": "35",
+    "name": "Let There Be Light",
+    "desc": "Get a generator running."
+  },
+  {
+    "id": "36",
+    "name": "Carny",
+    "desc": "Knock over five can pyramids."
+  },
+  {
+    "id": "37",
+    "name": "Meet the Deadline",
+    "desc": "In ''Mirror Peak,'' make it from the Coal Mine Museum to Cauldron Lake in 30 minutes."
+  },
+  {
+    "id": "38",
+    "name": "An Idyllic Small Town",
+    "desc": "Make it through ''Night Life in Bright Falls'' in one go without dying or restarting even once."
+  },
+  {
+    "id": "39",
+    "name": "Gunless Wonder",
+    "desc": "Make it to Cauldron Lake without firing a single shot in ''On the Road to Cauldron Lake.''"
+  },
+  {
+    "id": "40",
+    "name": "Right of Way",
+    "desc": "Drive over 15 Taken."
+  },
+  {
+    "id": "41",
+    "name": "Finders Keepers",
+    "desc": "Discover 5 hidden chests."
+  },
+  {
+    "id": "42",
+    "name": "Every Nook and Cranny",
+    "desc": "Discover all of the hidden chests."
+  },
+  {
+    "id": "43",
+    "name": "Paging Mr. Wake",
+    "desc": "Find 25 manuscript pages."
+  },
+  {
+    "id": "44",
+    "name": "Picking Up After Yourself",
+    "desc": "Find all of the manuscript pages in Normal mode."
+  },
+  {
+    "id": "45",
+    "name": "Collector's Edition",
+    "desc": "Find all of the manuscript pages in the game, including the ones in Nightmare mode."
+  },
+  {
+    "id": "46",
+    "name": "Damn Good Cup of Coffee",
+    "desc": "Discover 25 coffee thermoses."
+  },
+  {
+    "id": "47",
+    "name": "Hypercaffeinated",
+    "desc": "Discover all coffee thermoses."
+  },
+  {
+    "id": "48",
+    "name": "KBF-FM",
+    "desc": "Listen to all of the radio shows."
+  },
+  {
+    "id": "49",
+    "name": "Couch Potato",
+    "desc": "Watch every single TV show."
+  },
+  {
+    "id": "50",
+    "name": "Bright Falls Aficionado",
+    "desc": "Absorb every bit of local history and culture."
+  },
+  {
+    "id": "51",
+    "name": "A Friend in Need",
+    "desc": "Special 1: Find someone to help you."
+  },
+  {
+    "id": "52",
+    "name": "A Friend Indeed",
+    "desc": "Special 1: Follow the signal to its conclusion."
+  },
+  {
+    "id": "53",
+    "name": "Fast and Furious",
+    "desc": "Special 1: Make it through the final battle in less than 1 minute and 30 seconds."
+  },
+  {
+    "id": "54",
+    "name": "Words Will Never Harm You",
+    "desc": "Special 1: Trigger all of the furnaces in the basement."
+  },
+  {
+    "id": "55",
+    "name": "Run-On Sentence",
+    "desc": "Special 1: Complete the episode without reloading the game or restarting a checkpoint."
+  },
+  {
+    "id": "56",
+    "name": "License Revoked",
+    "desc": "Special 1: Complete the episode without using a single vehicle."
+  },
+  {
+    "id": "57",
+    "name": "Tick Tock",
+    "desc": "Special 1: Discover 10 hidden alarm clocks."
+  },
+  {
+    "id": "58",
+    "name": "Cardboard Companions",
+    "desc": "Special 1: Discover all of the cardboard standees."
+  },
+  {
+    "id": "59",
+    "name": "Ding!",
+    "desc": "Special 2: Complete the elevator ride."
+  },
+  {
+    "id": "60",
+    "name": "Kill Your Darlings",
+    "desc": "Special 2: Defeat the final obstacle between you and your goal."
+  },
+  {
+    "id": "61",
+    "name": "Go Gentle Into That Good Light",
+    "desc": "Special 2: Make it through the approach to the lighthouse without firing a weapon."
+  },
+  {
+    "id": "62",
+    "name": "No Punctuation",
+    "desc": "Special 2: Complete the episode without reloading the game or restarting a checkpoint."
+  },
+  {
+    "id": "63",
+    "name": "Iron Will",
+    "desc": "Special 2: Survive the final encounter without being seriously hurt."
+  },
+  {
+    "id": "64",
+    "name": "Whirlwind",
+    "desc": "Special 2: Make your way past the tornado in under 60 seconds."
+  },
+  {
+    "id": "65",
+    "name": "Licensed Properties",
+    "desc": "Special 2: Discover 10 Night Springs video games."
+  },
+  {
+    "id": "66",
+    "name": "Creative Space",
+    "desc": "Special 2: Discover the secret area."
+  },
+  {
+    "id": "67",
+    "name": "Heartbreaker",
+    "desc": "Special 2: Have some poison poured in your ear."
+  }
+]

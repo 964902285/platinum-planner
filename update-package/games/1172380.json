@@ -1,0 +1,375 @@
+{
+  "appid": "1172380",
+  "name": "《星球大战 绝地：陨落的武士团™》",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "25-35（主线 12-15 + 通关后自由探索补收集与刷战斗数）",
+    "difficulty": 4,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=2447018557",
+    "updatedAt": "2026-12-17",
+    "summary": "本作是三款里最省心的：39 项成就一周目即可白金，没有剧情分支、没有难度锁定、没有通关即绝版的收集品，难度随时可改且不影响成就，还能在设置里关掉按键连打与快速反应事件降低门槛。唯一的不可逆点是不可从星图前往最后一颗星球后回头，但那颗星球本身没有任何收集品，通关后也能重访除它以外的所有星球，所以实际上不存在真正的错过。路线建议：第一遍照主线走，剧情与 BOSS 成就（含四个主线 BOSS、造光剑、解救伍基人）会自然到手；通关后进入自由探索，用 BD-1 的提示和全息地图百分比把博加诺、泽佛、卡希克、达索米尔、伊卢姆的箱子、秘密、刺激剂罐、加密记录、原力回响（75 个）和植物种子扫干净，生态缸、全部光剑形态击中与四只传奇猛兽也在这阶段补；最后通关解锁的「冥想训练」是刷战斗类成就的神器——反弹爆能弹 50、招架 100、精准闪避 100、推下悬崖 25、减速击杀 25、炸药击杀 20 都能在这里反复重置敌人速刷。需要特定触发条件的几项（踢回踢过你的菲莱克角兽、一次光剑投掷砸三人、让两个敌人互撞、切奥格多舌头）没跳就读档/在冥想点重置重来即可，不必重开周目。"
+  },
+  "checkpoints": [
+    {
+      "id": "difficulty-and-qte",
+      "severity": "info",
+      "name": "开坑设置 · 难度不影响成就，可关掉连打事件",
+      "warning": "剧情与所有成就都不受难度影响，也没有难度专属内容，选最高难度不会多奖任何东西。按键连打与快速反应事件一旦手滑失败会打断节奏，但这些都不影响成就解锁。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_6"
+      ],
+      "action": "开局在设置里把难度调到简单（随时可改），并在「设置→游戏玩法」勾选关闭按键连打与快速反应事件、开启自动攀爬。这样既不影响任何成就，又能省去误触重来的麻烦。"
+    },
+    {
+      "id": "point-of-no-return",
+      "severity": "info",
+      "name": "最后一颗星球 · 不可回头，但没有收集品",
+      "warning": "从螳螂号星图选最后一颗星球前无法回头，之后在本周目内不能再返回之前的星球。不过这颗星球本身没有任何箱子、秘密或收集品，通关后也能重访除它以外的所有星球。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_6",
+        "Achievement_GOSCC_2",
+        "Achievement_GOSCC_5"
+      ],
+      "action": "为稳妥起见，仍建议在飞往最后一颗星球前，先用全息地图把各星球探索度扫到接近 100%（该星球在星图上没有箱子与秘密标记，很好认）。万一漏了，通关后自由探索照样能回去补，不必紧张。"
+    },
+    {
+      "id": "collectibles-sweep",
+      "severity": "info",
+      "name": "通关后 · 收集品集中清扫与全息地图百分比",
+      "warning": "箱子与秘密、BD-1 刺激剂罐、加密记录、75 个原力回响、植物种子、全部敌人扫描都分散在五颗星球，部分隐藏区域需要先拿到达索米尔学到的攀爬爪才能进。它们不会错过，但清完要跑不少回头路。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_2",
+        "Achievement_GOSCC_5",
+        "Achievement_GOSCC_31",
+        "Achievement_GOSCC_34",
+        "Achievement_GOSCC_39",
+        "Achievement_GOSCC_37",
+        "Achievement_GOSCC_32"
+      ],
+      "action": "通关后重访各星球，靠 BD-1 对附近可互动物的提示逐个扫描，并把全息地图打开看探索度：顶层是该星球总百分比，悬停子区域能看到更细的百分比，照着缺口找。先做达索米尔拿到攀爬爪，再去清需要它的隐藏点；每颗星球扫到 100% 即可拿齐地图成就。"
+    },
+    {
+      "id": "combat-farm",
+      "severity": "info",
+      "name": "通关后 · 冥想训练刷战斗类成就",
+      "warning": "反弹爆能弹 50、招架 100、精准闪避 100、推下悬崖 25、减速击杀 25、炸药击杀 20 等几个计数成就，靠正常流程边打边攒容易漏尾数，硬刷又费时间。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_18",
+        "Achievement_GOSCC_19",
+        "Achievement_GOSCC_25",
+        "Achievement_GOSCC_26",
+        "Achievement_GOSCC_27",
+        "Achievement_GOSCC_23"
+      ],
+      "action": "通关后解锁「冥想训练」，在这里反复重置敌人速刷：反弹在卡希克精炼厂门口五个风暴兵处最快，打完回冥想点敌人就会重生；推下悬崖找高处把敌人引到边缘；减速与炸药击杀先学对应原力技能再刷。用完回到冥想点重置即可无限刷。"
+    },
+    {
+      "id": "trigger-achievements",
+      "severity": "caution",
+      "name": "特定触发成就 · 条件不对就不跳，需重来一次",
+      "warning": "「以脚还脚」必须先让菲莱克角兽踢中你、再用回旋踢踢回去，直接把它打死不算；「一石三鸟」要把三只敌人聚到一起再投光剑；「神乎其技」要让两个敌人互撞；「舌头卡尔住了?」要在奥格多特定时机切舌头。这几项条件没踩准不会跳杯。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_1",
+        "Achievement_GOSCC_21",
+        "Achievement_GOSCC_28",
+        "Achievement_GOSCC_30",
+        "Achievement_GOSCC_29"
+      ],
+      "action": "先学「回旋踢」「光剑投掷」等对应技能。踢角兽：堆到泽佛的菲莱克处，站它正前方让它冲撞踢你，挨踢后立刻回旋踢。没跳就读档或在冥想点重置重来；角兽会重生，不用重开周目。其余几项同样靠冥想点重置敌人反复尝试。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 主线推进",
+      "goal": "12-15 小时走完剧情。剧情与主线 BOSS 成就（成为船员、博加诺秘寺、两座陵墓、开启秘寺、解救伍基人、击败九妹与戈尔伽拉、造光剑、击败前绝地大师、完成故事）会自然到手。开局先在设置里调低难度、关掉连打事件。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 通关后自由探索补收集",
+      "goal": "重访各星球清扫箱子与秘密、刺激剂罐、加密记录、75 个原力回响、植物种子与敌人扫描，把全息地图探索度刷到 100%；完成生态缸、四只传奇猛兽、招募全部船员、光剑与外观自定义。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 冥想训练刷战斗与特定触发成就",
+      "goal": "通关解锁冥想训练后，反复重置敌人刷反弹 50、招架 100、精准闪避 100、推下 25、减速击杀 25、炸药击杀 20 等计数项；再补踢回角兽、一次投掷砸三人、敌人互撞、切奥格多舌头、全光剑形态击中等特定触发成就。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "Achievement_GOSCC_1",
+      "phase": 3,
+      "category": "normal",
+      "note": "先学「回旋踢」技能，到泽佛找会冲撞的菲莱克角兽，站它正前方让它踢中你（别先把它打死），挨踢后立刻用回旋踢踢回去。没跳就读档或在冥想点重置重来，见下方决策点。",
+      "warning": true,
+      "checkpoint": "trigger-achievements"
+    },
+    {
+      "id": "Achievement_GOSCC_2",
+      "phase": 2,
+      "category": "collectible",
+      "note": "收集所有箱子与秘密（含泽佛的隐藏隔层、达索米尔的秘密、各处遗失的箱子）。BD-1 会对附近可互动物提示，全息地图看探索度缺口，见下方决策点。",
+      "warning": true,
+      "checkpoint": "collectibles-sweep"
+    },
+    {
+      "id": "Achievement_GOSCC_3",
+      "phase": 2,
+      "category": "boss",
+      "note": "击败四只传奇猛兽：博加诺的奥格多、泽佛的狂暴乔塔兽、卡希克精炼厂的白化维伊虫蛛、达索米尔噩梦废墟的纳达克首领。通关后等级高了再打更轻松。"
+    },
+    {
+      "id": "Achievement_GOSCC_4",
+      "phase": 2,
+      "category": "grind",
+      "note": "解锁全部绝地技能。技能点来自经验升级，正常流程加通关后清收集基本够用；不够就在冥想训练里反复刷风暴兵补经验，逐项点满技能树。"
+    },
+    {
+      "id": "Achievement_GOSCC_5",
+      "phase": 2,
+      "category": "collectible",
+      "note": "完成 BD-1 的全部全息地图，即博加诺、泽佛、卡希克、达索米尔、伊卢姆五颗星球探索度都到 100%。打开全息地图看顶层百分比与悬停子区域的细项，照缺口补，见下方决策点。",
+      "warning": true,
+      "checkpoint": "collectibles-sweep"
+    },
+    {
+      "id": "Achievement_GOSCC_6",
+      "phase": 1,
+      "category": "story",
+      "note": "完成剧情故事，主线通关白送。这也是本作唯一接近「主线完成」标志的成就，之后即可进入自由探索。"
+    },
+    {
+      "id": "Achievement_GOSCC_7",
+      "phase": 1,
+      "category": "story",
+      "note": "成为螳螂号船员，序章结束剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_8",
+      "phase": 1,
+      "category": "story",
+      "note": "发现博加诺秘寺（古代密库），主线首次抵达该处白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_9",
+      "phase": 1,
+      "category": "story",
+      "note": "完成泽佛的伊尔拉姆陵墓，主线解谜通关白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_10",
+      "phase": 1,
+      "category": "story",
+      "note": "完成泽佛的麦克楚尔陵墓，主线解谜通关白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_11",
+      "phase": 1,
+      "category": "story",
+      "note": "打开博加诺的古代秘寺（全息仪密库），主线剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_12",
+      "phase": 1,
+      "category": "story",
+      "note": "从帝国监狱解救卡希克的伍基人。救出后还要打完一场对风暴兵与步行机的战斗才跳杯，主线白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_13",
+      "phase": 1,
+      "category": "boss",
+      "note": "击败九妹（玛萨纳·泰德），卡希克第二次造访时在完成树顶 BOSS 战后解锁，主线白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_14",
+      "phase": 2,
+      "category": "collectible",
+      "note": "探索坠毁的猎人级歼星舰，泽佛坠落点的可选区域，从冰滑道进入深处走到出口即可跳杯。建议通关后能力齐全再来，见下方决策点。",
+      "warning": true,
+      "checkpoint": "collectibles-sweep"
+    },
+    {
+      "id": "Achievement_GOSCC_15",
+      "phase": 1,
+      "category": "boss",
+      "note": "在达索米尔击败长着翅膀的怪兽（戈尔伽拉），主线过场战后白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_16",
+      "phase": 1,
+      "category": "story",
+      "note": "在伊卢姆解开水晶洞窟谜题、选好光剑水晶后打造自己的光剑，主线剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_17",
+      "phase": 1,
+      "category": "boss",
+      "note": "击败曾经的绝地大师（塔隆·马利科斯）。伊卢姆之后返回达索米尔，在考杰特陵墓的 BOSS 战解锁，主线白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_18",
+      "phase": 3,
+      "category": "grind",
+      "note": "用反弹的爆能光束弹击败 50 个敌人。反弹要在光束命中前一瞬间轻点格挡，不是长按。卡希克精炼厂门口五个风暴兵处速刷，回冥想点重置，见下方决策点。",
+      "warning": true,
+      "checkpoint": "combat-farm"
+    },
+    {
+      "id": "Achievement_GOSCC_19",
+      "phase": 3,
+      "category": "grind",
+      "note": "招架 100 个敌人。招架要在敌人攻击命中前一瞬间轻点，长按只是格挡。可在序章反复招配电击棍侦察兵，或通关后冥想训练刷，见下方决策点。",
+      "warning": true,
+      "checkpoint": "combat-farm"
+    },
+    {
+      "id": "Achievement_GOSCC_20",
+      "phase": 3,
+      "category": "normal",
+      "note": "只用踢击打败一个敌人。先学「回旋踢」，找一个满血的单身风暴兵，靠闪避接回旋踢反复踢死他，中途不能用光剑或其他方式造成伤害。"
+    },
+    {
+      "id": "Achievement_GOSCC_21",
+      "phase": 3,
+      "category": "normal",
+      "note": "用一次光剑投掷击败 3 个敌人。先在原力技能树买「光剑投掷」，到博加诺的比诺格台地把三只史波克聚到一起再投。没跳就读档或冥想点重置，见下方决策点。",
+      "warning": true,
+      "checkpoint": "trigger-achievements"
+    },
+    {
+      "id": "Achievement_GOSCC_22",
+      "phase": 3,
+      "category": "normal",
+      "note": "用被减速的爆能光束弹击败发射它的敌人。先学原力减速，把风暴兵的子弹减速后用光剑反弹回去打中本人即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_23",
+      "phase": 3,
+      "category": "grind",
+      "note": "用炸药击败 20 个敌人。把敌人引到场景里的爆炸桶/炸药箱旁，用光剑或原力引爆。冥想训练里反复重置刷最快，见下方决策点。",
+      "warning": true,
+      "checkpoint": "combat-farm"
+    },
+    {
+      "id": "Achievement_GOSCC_24",
+      "phase": 3,
+      "category": "normal",
+      "note": "用一个被黑掉的机器人击败敌人。找到场景里的帝国机器人用原力入侵（黑掉），操控它去攻击并击败一个敌人即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_25",
+      "phase": 3,
+      "category": "grind",
+      "note": "精准闪避 100 次攻击。在敌人攻击命中前一瞬间侧闪触发精准闪避，冥想训练里对着风暴兵反复刷，见下方决策点。",
+      "warning": true,
+      "checkpoint": "combat-farm"
+    },
+    {
+      "id": "Achievement_GOSCC_26",
+      "phase": 3,
+      "category": "grind",
+      "note": "把 25 个敌人推下悬崖/边缘。用原力推或踢击把敌人从高处击落，找有深坑的场景刷，回冥想点敌人会重生，见下方决策点。",
+      "warning": true,
+      "checkpoint": "combat-farm"
+    },
+    {
+      "id": "Achievement_GOSCC_27",
+      "phase": 3,
+      "category": "grind",
+      "note": "击败 25 个处于「强化减速」影响下的敌人。先学原力减速的强化分支，把敌人减速后击杀，冥想训练里刷最快，见下方决策点。",
+      "warning": true,
+      "checkpoint": "combat-farm"
+    },
+    {
+      "id": "Achievement_GOSCC_28",
+      "phase": 3,
+      "category": "normal",
+      "note": "让两个敌人相撞并击败其中一个。用原力推把一个敌人撞向另一个，或引诱它们互相攻击。没跳就读档或冥想点重置，见下方决策点。",
+      "warning": true,
+      "checkpoint": "trigger-achievements"
+    },
+    {
+      "id": "Achievement_GOSCC_29",
+      "phase": 3,
+      "category": "normal",
+      "note": "用所有光剑形态（单刃、双刃、双持、十字护手）击中同一个敌人。先在技能树解锁四种形态，找一个耐打的敌人轮流用四种形态各打一下；没跳就读档重来，见下方决策点。",
+      "warning": true,
+      "checkpoint": "trigger-achievements"
+    },
+    {
+      "id": "Achievement_GOSCC_30",
+      "phase": 2,
+      "category": "boss",
+      "note": "切开一只奥格多的舌头。博加诺奥格多 BOSS 张嘴攻击时露出舌头弱点，抓准时机用光剑切中舌头。打错了读档重来，见下方决策点。",
+      "warning": true,
+      "checkpoint": "trigger-achievements"
+    },
+    {
+      "id": "Achievement_GOSCC_31",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到 BD-1 的全部刺激剂罐（8 个），散落在各星球的隐藏处，多数在可选区域如泽佛坠毁歼星舰。靠全息地图与 BD-1 提示找，见下方决策点。",
+      "warning": true,
+      "checkpoint": "collectibles-sweep"
+    },
+    {
+      "id": "Achievement_GOSCC_32",
+      "phase": 2,
+      "category": "collectible",
+      "note": "让螳螂号上的生态缸完全长成。收集并种下全部植物种子（10 颗），之后随流程推进会慢慢长大，全种下并等待即可跳杯，见下方决策点。",
+      "warning": true,
+      "checkpoint": "collectibles-sweep"
+    },
+    {
+      "id": "Achievement_GOSCC_33",
+      "phase": 2,
+      "category": "collectible",
+      "note": "招募所有可以成为螳螂号船员的人。完成对应的 NPC 支线（如卡希克、达索米尔的相关角色）把他们请上船即可，通关后回补也行。"
+    },
+    {
+      "id": "Achievement_GOSCC_34",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到 BD-1 的全部加密记录（19 条），散落在各星球，多数随主线与探索取得。靠 BD-1 提示与全息地图补齐，见下方决策点。",
+      "warning": true,
+      "checkpoint": "collectibles-sweep"
+    },
+    {
+      "id": "Achievement_GOSCC_35",
+      "phase": 2,
+      "category": "normal",
+      "note": "完全自定义光剑：把剑柄、护手、水晶都换成自己选的部件（而非默认）。收集到足够部件后在光剑定制界面逐项更换即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_36",
+      "phase": 2,
+      "category": "normal",
+      "note": "分别自定义卡尔、BD-1 和螳螂号的外观：更换卡尔服装、给 BD-1 换涂装、给螳螂号换船体涂装。这些外观件多来自箱子与收集，通关后集中换。"
+    },
+    {
+      "id": "Achievement_GOSCC_37",
+      "phase": 2,
+      "category": "collectible",
+      "note": "扫描所有敌人种类，用 BD-1 对每种新敌人扫描一次填满数据库。罕见种类（如各类传奇猛兽、特殊赏金猎人）别漏，通关后回补也行，见下方决策点。",
+      "warning": true,
+      "checkpoint": "collectibles-sweep"
+    },
+    {
+      "id": "Achievement_GOSCC_38",
+      "phase": 2,
+      "category": "collectible",
+      "note": "击败各种不同的赏金猎人，主线与达索米尔、卡希克遭遇的赏金猎人 BOSS 全打一遍即可，剧情推进自然完成。"
+    },
+    {
+      "id": "Achievement_GOSCC_39",
+      "phase": 2,
+      "category": "collectible",
+      "note": "发现 75 个原力回响。回响是散落各星球的可互动光点，BD-1 会有提示，通关后按全息地图逐区清扫，见下方决策点。",
+      "warning": true,
+      "checkpoint": "collectibles-sweep"
+    }
+  ]
+}

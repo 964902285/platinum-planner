@@ -1,0 +1,342 @@
+[
+  {
+    "id": "ACH_TUTORIAL",
+    "name": "You are not prepared",
+    "desc": "Finish the tutorial"
+  },
+  {
+    "id": "ACH_AYAHUASKA",
+    "name": "Soul Vine",
+    "desc": "Drink Ayahuasca"
+  },
+  {
+    "id": "ACH_BAD_ENDING",
+    "name": "It's all over, again",
+    "desc": "Finish the Story - Bad Ending"
+  },
+  {
+    "id": "ACH_GOOD_ENDING",
+    "name": "Just, wait for me…",
+    "desc": "Finish the Story - \"Good\" Ending"
+  },
+  {
+    "id": "ACH_GREEDY",
+    "name": "Greedy",
+    "desc": "Complete Story mode on any difficulty with gold sack in backpack"
+  },
+  {
+    "id": "ACH_ENDING_GREENHELL",
+    "name": "Green Hell",
+    "desc": "Finish the game on Green Hell difficulty level"
+  },
+  {
+    "id": "ACH_TRAVEL",
+    "name": "Globetrotter",
+    "desc": "Travel 64 km"
+  },
+  {
+    "id": "ACH_START_FIRE",
+    "name": "I made fire!",
+    "desc": "Start a fire"
+  },
+  {
+    "id": "ACH_WELCOME",
+    "name": "Welcome to the jungle",
+    "desc": "Survive 1 night in the jungle"
+  },
+  {
+    "id": "ACH_SURVIVE_10",
+    "name": "I made it",
+    "desc": "Survive 10 days on King of the Jungle difficulty or higher"
+  },
+  {
+    "id": "ACH_JUST_DIE",
+    "name": "The first step to greatness",
+    "desc": "Die"
+  },
+  {
+    "id": "ACH_CANIBAL",
+    "name": "Tastes like chicken...",
+    "desc": "Eat human meat"
+  },
+  {
+    "id": "ACH_KILL_TRIBE",
+    "name": "Self-defense",
+    "desc": "Kill a tribesman"
+  },
+  {
+    "id": "ACH_1ST_TOOL",
+    "name": "Caveman",
+    "desc": "Craft your first tool"
+  },
+  {
+    "id": "ACH_VEGAN",
+    "name": "Vegan!",
+    "desc": "Survive 25 days solely on mushroom and plant-based food on Welcome to the Jungle difficulty or higher"
+  },
+  {
+    "id": "ACH_PACIFIST",
+    "name": "Pacifist",
+    "desc": "Survive 10 days on King of the Jungle difficulty or higher without killing animals, humans, destroying bee nests and interacting with traps"
+  },
+  {
+    "id": "ACH_WILLSON",
+    "name": "Casted Far Away",
+    "desc": "Find an unexpected friend"
+  },
+  {
+    "id": "ACH_MAX_SKILL",
+    "name": "Making progress",
+    "desc": "Reach Max at any skill"
+  },
+  {
+    "id": "ACH_IRONMAN",
+    "name": "Iron Man",
+    "desc": "Create and wear a full metal armor set"
+  },
+  {
+    "id": "ACH_SAVEGAME",
+    "name": "I'm saved",
+    "desc": "Save your game in a shelter"
+  },
+  {
+    "id": "ACH_FIND_STORYCAVE",
+    "name": "It's all their fault",
+    "desc": "Find the mushroom that started it all"
+  },
+  {
+    "id": "ACH_SANITY_TRIBE",
+    "name": "Am I losing it?",
+    "desc": "Kill a Sanity tribesman"
+  },
+  {
+    "id": "ACH_LEECHES",
+    "name": "Leeches, leeches everywhere",
+    "desc": "Remove 50 leeches from your body"
+  },
+  {
+    "id": "ACH_MAGGOT_WOUND",
+    "name": "Improvise, adapt, survive",
+    "desc": "Let maggots eat your infected wound"
+  },
+  {
+    "id": "ACH_HOME",
+    "name": "Home Sweet Home",
+    "desc": "Build your first shelter"
+  },
+  {
+    "id": "ACH_CURE",
+    "name": "I have it!",
+    "desc": "Find the Cure"
+  },
+  {
+    "id": "ACH_SAFE_WATER",
+    "name": "Fresh Water",
+    "desc": "Drink safe water"
+  },
+  {
+    "id": "ACH_INSOMIA",
+    "name": "I don't need to sleep",
+    "desc": "Get 5 stacks of insomnia"
+  },
+  {
+    "id": "ACH_FIREPLACE_GOING",
+    "name": "Keeper of the flame",
+    "desc": "Keep a single fire burning for over 5 days on Welcome to the jungle difficulty or higher"
+  },
+  {
+    "id": "ACH_TURTLE",
+    "name": "Going back home",
+    "desc": "Make tortoise soup in it's shell"
+  },
+  {
+    "id": "ACH_FISHING",
+    "name": "Gotcha!",
+    "desc": "Catch 9 aquatic animals"
+  },
+  {
+    "id": "ACH_KING_OF_THE_JUNGLE",
+    "name": "King of the jungle",
+    "desc": "Hunt a Rattlesnake, Jaguar, Puma, Caiman and 3 types of arachnids"
+  },
+  {
+    "id": "ACH_SNOWMAN",
+    "name": "Do you want to play with a snowman?",
+    "desc": "Find a snowman package in 3 different locations"
+  },
+  {
+    "id": "ACH_ALL_FIRE_TOOLS",
+    "name": "Pyromaniac",
+    "desc": "Unlock 4 fire starting tools"
+  },
+  {
+    "id": "ACH_CATCH_AT_ONCE",
+    "name": "Mr... I don't feel so good",
+    "desc": "At the same time get leeches, worm, rash, fever, poison, food poisoning, parasites, insomnia, dirt and any wound"
+  },
+  {
+    "id": "ACH_ALL_SICKNESS",
+    "name": "Got to catch them all",
+    "desc": "Experience 12 unique diseases and wounds"
+  },
+  {
+    "id": "ACH_ALL_CHALLENGES",
+    "name": "I'm not afraid of any work",
+    "desc": "Complete 7 Challenges"
+  },
+  {
+    "id": "ACH_FARMER",
+    "name": "Gardener",
+    "desc": "Cultivate 12 different plants"
+  },
+  {
+    "id": "ACH_FULL_MAP",
+    "name": "Cartographer",
+    "desc": "Unlock 60 places on the map"
+  },
+  {
+    "id": "ACH_ALL_READABLE",
+    "name": "Librarian",
+    "desc": "Read 50 collectibles"
+  },
+  {
+    "id": "ACH_GAIN_REPUTATION_800_PLANTING",
+    "name": "Mu'agi Friend",
+    "desc": "Gain 800 trust of the Mu'agi tribe"
+  },
+  {
+    "id": "ACH_GAIN_REPUTATION_800_HUNTING",
+    "name": "Un'garaca Friend",
+    "desc": "Gain 800 trust of the Un'garaca tribe"
+  },
+  {
+    "id": "ACH_GAIN_REPUTATION_800_FISHING",
+    "name": "Habbacu Friend",
+    "desc": "Gain 800 trust of the Habbacu tribe"
+  },
+  {
+    "id": "ACH_BRING_9_KIDS_BACK",
+    "name": "Babysitter",
+    "desc": "Return 9 kids to safety"
+  },
+  {
+    "id": "ACH_HEAL_10_TRIBES",
+    "name": "Molineria-man",
+    "desc": "Heal a Tribe Member"
+  },
+  {
+    "id": "ACH_BURN_10_CORPSES",
+    "name": "Rest in peace",
+    "desc": "Burn 10 Tribe Members' corpses"
+  },
+  {
+    "id": "ACH_BURN_10_TRASHES",
+    "name": "Cleaning volunteer",
+    "desc": "Burn 10 Toxic Waste Piles"
+  },
+  {
+    "id": "ACH_HELP_5_FISHERMEN",
+    "name": "Fishing in troubled waters",
+    "desc": "Help 5 Tribe Fishermen"
+  },
+  {
+    "id": "ACH_REBUILD_10_TOTEMS",
+    "name": "Handyman",
+    "desc": "Rebuild 10 Tribe Totems"
+  },
+  {
+    "id": "ACH_FREE_9_WOMEN",
+    "name": "Cage opener",
+    "desc": "Free 9 Tribe Women"
+  },
+  {
+    "id": "ACH_FIND_5_MAPS",
+    "name": "Map Collector",
+    "desc": "Find 5 maps"
+  },
+  {
+    "id": "ACH_COMPLETE_SOA3_STORY",
+    "name": "This is how it began",
+    "desc": "Complete the Spirits of Amazonia story"
+  },
+  {
+    "id": "RAPORT_BACK_TO_THE_BASE",
+    "name": "This is Jake Higgins...",
+    "desc": "Report back to base"
+  },
+  {
+    "id": "COMPLETE_MUAGI_TRIAL",
+    "name": "The Ritual of Mu'agi",
+    "desc": "Complete the Mu'agi Trial"
+  },
+  {
+    "id": "COMPLETE_HABBAKU_TRIAL",
+    "name": "The Ritual of Habbacu",
+    "desc": "Complete the Habbacu Trial"
+  },
+  {
+    "id": "COMPLETE_UNGARACA_TRIAL",
+    "name": "The Ritual of Un'garaca",
+    "desc": "Complete the Un'garaca Trial"
+  },
+  {
+    "id": "REACH_YABAHUACA_VILLAGE",
+    "name": "Are we there yet?",
+    "desc": "Reach the Yabahuaca village"
+  },
+  {
+    "id": "PASS_YABAHUACA_TRIAL",
+    "name": "Work hard, play hard",
+    "desc": "Complete the Yabahuaca Trial"
+  },
+  {
+    "id": "DISCOVER_VILLAGE_MUAGI",
+    "name": "Oyohua Mu'agi",
+    "desc": "Discover the Mu'agi Village"
+  },
+  {
+    "id": "DISCOVER_VILLAGE_HABBAKU",
+    "name": "Oyohua Habbacu",
+    "desc": "Discover the Habbacu Village"
+  },
+  {
+    "id": "DISCOVER_VILLAGE_UNGARACA",
+    "name": "Oyohua Un'garaca",
+    "desc": "Discover the Un'garaca Village"
+  },
+  {
+    "id": "COMPLETE_ALL_MUAGI_LEGENDS",
+    "name": "The Legends of Mu'agi",
+    "desc": "Complete all Mu'agi Legends"
+  },
+  {
+    "id": "COMPLETE_ALL_UNGARACA_LEGENDS",
+    "name": "The Legends of Un'garaca",
+    "desc": "Complete all Un'garaca Legends"
+  },
+  {
+    "id": "COMPLETE_ALL_HABBAKU_LEGENDS",
+    "name": "The Legends of Habbacu",
+    "desc": "Complete all Habbacu Legends"
+  },
+  {
+    "id": "COMPLETE_ALL_SOA_ACHIEVEMENTS",
+    "name": "Thats the spirit!",
+    "desc": "Complete all Spirits of Amazonia achievements"
+  },
+  {
+    "id": "ACH_NEW_FRIEND",
+    "name": "A new friend",
+    "desc": "Put an animal into Animal Pen"
+  },
+  {
+    "id": "ACH_EMOTIONAL_SUPPORT",
+    "name": "Emotional support",
+    "desc": "Pet an animal"
+  },
+  {
+    "id": "ACH_CIRCLE_OF_LIFE",
+    "name": "Circle of Life",
+    "desc": "Breed an animal"
+  }
+]

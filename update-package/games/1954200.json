@@ -1,0 +1,369 @@
+{
+  "appid": "1954200",
+  "name": "Kena: Bridge of Spirits",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "22-32（首遍任意难度约 12-15h + 收集 5-8h + 大师难度二周目约 8-10h）",
+    "difficulty": 6,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.powerpyx.com/kena-bridge-of-spirits-trophy-guide-roadmap/",
+    "updatedAt": "2026-12-17",
+    "summary": "本作一半是剧情白送、四分之一是收集、四分之一是战斗挑战，白金门槛集中在两点：全收集 210 件 + 大师难度通关，最少 2 遍（无 NG+，大师难度首遍锁定必须新档二周目）。会不会翻车？唯一的「错过」是 9 个战斗成就——主线外敌人极少且不刷新，一次错过当场就没了；但完全不用慌，通关后自由探索能补收集，而且你本来就要打一遍大师难度，漏的战斗成就第二遍顺手补即可；更稳的做法是在遗忘森林、农田、村之心、拿到冲刺后的村庄这几处手动存档，战斗成就没跳就读档回到战斗前重来。收集品 210 件（100 腐灵/51 帽子/24 花神社/13 诅咒箱/12 冥想点/10 灵魂信物）通关后回标题选「继续」会回到终局动画前，所有区域开放随意补，地图有分区计数（冥想点除外），没有绝版。最硬的是大师难度「灵魂向导大师」：受击会掉勇气、敌人更凶、两三下就死，1.06 后存档漏洞已封，必须实打实新档从头打到尾，留到最后做；记得有随机重置技能点的 BUG，攒够点数立刻花掉，否则可能锁掉「灵魂向导好手」。难度不影响其它成就，首遍放心选故事模式。"
+  },
+  "checkpoints": [
+    {
+      "id": "combat-missables",
+      "severity": "caution",
+      "name": "9 个战斗成就 · 敌人不刷新，靠存档/二周目补",
+      "warning": "一箭三雕、压倒性攻击、快速攻击、弓箭大师、神射手、正中眉心、物归原主、三重威胁、三连击这 9 个战斗成就需要特定操作命中多名敌人，而主线外敌人极少且被击杀后不刷新，当场没做到就是错过。但它们并非绝版：可在遗忘森林、农田、村之心、拿到冲刺后的村庄手动存档，没跳就读档回到战斗前重来；实在漏了，第二遍大师难度通关时敌人重置可再做。",
+      "beforeAchievements": [
+        "ACH_CHALLENGE_ARROW",
+        "ACH_CHALLENGE_MOTH",
+        "ACH_CHALLENGE_CRIT",
+        "ACH_CHALLENGE_MULTISHOT",
+        "ACH_CHALLENGE_BOMB",
+        "ACH_CHALLENGE_SHIELD_STICKS",
+        "ACH_CHALLENGE_MAGE_BOMB",
+        "ACH_CHALLENGE_PARRY_KILL",
+        "ACH_CHALLENGE_DASH_KILL"
+      ],
+      "action": "首遍边推边做 9 个战斗成就，在遗忘森林、农田、村之心、拿冲刺后的村庄各存一个手动档；某个成就没跳立刻读档回到对应战斗重来（例如净化小屋后三个小怪可反复 SL 刷三连击/一箭三雕，飞蛾怪可用炸弹，法师用其自身炸弹）。漏掉的统一放到大师难度二周目补。详见各成就 note。"
+    },
+    {
+      "id": "master-difficulty",
+      "severity": "info",
+      "name": "大师难度 · 首遍锁定，必须新档二周目",
+      "warning": "「灵魂向导大师」要求以最高难度通关，而大师难度首遍不可用，必须先任意难度通关一遍才解锁；本作没有 NG+，必须开全新存档从头打。1.06 及以后版本的存档漏洞已封死，只能实打实打。受击会掉勇气、敌人两三下就能打死你，是白金最硬的一环。",
+      "beforeAchievements": [
+        "ACH_DIFFICULTY_MASTER"
+      ],
+      "action": "把大师难度留到最后一遍：首遍故事模式推剧情+收集，通关后新开一档选大师难度从头打到尾。路上激活所有冥想点、优先升级有用技能，收集品带来的属性加成会让二周目轻松些。大师难度下勤练闪避与招架（敌人出手前一刻招架），漏掉的战斗成就也在这一遍补。"
+    },
+    {
+      "id": "collectibles",
+      "severity": "info",
+      "name": "全收集 210 件 · 通关后自由探索补齐",
+      "warning": "白金需要集齐 210 件收集品：100 腐灵、51 帽子、24 花神社、13 诅咒箱、12 冥想点、10 灵魂信物。部分收集品首次到访某区域时拿不到（需后期能力），通关后回标题选「继续」会回到终局动画前，所有区域开放自由探索，地图有分区计数（冥想点除外），没有任何绝版。这是纯收集提醒，不涉及错过。",
+      "beforeAchievements": [
+        "ACH_ROT_ALL",
+        "ACH_HATS_ALL",
+        "ACH_CHESTS_ALL",
+        "ACH_JIZO_ALL",
+        "ACH_MEDITATION_ALL",
+        "ACH_MAIL_ALL"
+      ],
+      "action": "首遍顺路拿，通关后对照收集攻略按区域清空：追腐灵/帽子/诅咒箱/灵魂信物/花神社，冥想点图里不计数要自己点过一遍。有「全腐灵」和「全冥想点」偶发不弹杯的报告（只影响部分玩家），若真遇到先重启游戏再核对一遍清单。"
+    },
+    {
+      "id": "skill-points",
+      "severity": "info",
+      "name": "技能点随机重置 BUG · 攒够就花",
+      "warning": "有技能点被随机重置的 BUG 报告，可能导致买不齐所有能力升级、锁掉「灵魂向导好手」。正常途径（剧情+收集）给的点数足够点满全部技能，但一旦被 BUG 清掉就麻烦。这是机制/故障提醒，不涉及错过窗口。",
+      "beforeAchievements": [
+        "ACH_ABILITY_ALL"
+      ],
+      "action": "每攒够一个新技能的点数就立刻买掉，别囤着大笔点数；若发现点数异常归零，读档回到花掉之前。全部能力升级买齐即跳「灵魂向导好手」。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 第一遍（故事模式，剧情+战斗成就+顺路收集）",
+      "goal": "选最低难度故事模式通关：剧情/能力/遗物/BOSS 类成就自动白送；边推边做 9 个战斗成就（在关键区域手动存档，没跳就读档重来）；技能点攒够就花。收集品顺路拿，拿不到的等通关后补。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 通关后自由探索（补全收集）",
+      "goal": "通关后回标题选「继续」回到终局前，所有区域开放：对照攻略集齐 210 件收集品（100 腐灵/51 帽子/24 花神社/13 诅咒箱/12 冥想点/10 灵魂信物），解全部收集成就；补拍照片模式截图。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 第二遍（大师难度新档通关 + 补漏）",
+      "goal": "开全新存档选大师难度从头打到尾解「灵魂向导大师」；勤闪避招架、激活冥想点、点满技能；顺手补第一遍漏掉的战斗成就，全部完成后白金。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ACH_ABILITY_BOW",
+      "phase": 1,
+      "category": "story",
+      "note": "林中猎人：学会弓能力。剧情早期自动解锁，白送。"
+    },
+    {
+      "id": "ACH_ABILITY_BOMB",
+      "phase": 1,
+      "category": "story",
+      "note": "驾驭威力：学会炸弹能力。剧情推进自动解锁，白送。"
+    },
+    {
+      "id": "ACH_ABILITY_DASH",
+      "phase": 1,
+      "category": "story",
+      "note": "成功穿越：学会冲刺能力。剧情后期解锁，之后建议在该村庄存档方便刷战斗成就。"
+    },
+    {
+      "id": "ACH_HERO_ROT",
+      "phase": 1,
+      "category": "story",
+      "note": "找到朋友：第一个腐灵加入队伍。游戏第一个解锁的成就，剧情白送。"
+    },
+    {
+      "id": "ACH_LOCATION_VILLAGE",
+      "phase": 1,
+      "category": "story",
+      "note": "废墟：发现村庄。剧情白送。"
+    },
+    {
+      "id": "ACH_LOCATION_FOREST",
+      "phase": 1,
+      "category": "story",
+      "note": "置身林中：发现森林。剧情白送。"
+    },
+    {
+      "id": "ACH_LOCATION_FARM",
+      "phase": 1,
+      "category": "story",
+      "note": "广阔田野：发现农场。剧情白送。"
+    },
+    {
+      "id": "ACH_LOCATION_MOUNTAIN",
+      "phase": 1,
+      "category": "story",
+      "note": "孤独之路：到达山神社。剧情白送。"
+    },
+    {
+      "id": "ACH_RELIC_KNIFE",
+      "phase": 1,
+      "category": "story",
+      "note": "太郎的恐惧：找到太郎的刀遗物。留守山区域后期剧情自动到手，白送。"
+    },
+    {
+      "id": "ACH_RELIC_LANTERN",
+      "phase": 1,
+      "category": "story",
+      "note": "太郎的悔恨：找到太郎的灯笼遗物。遗忘森林的灯笼山洞区域自动到手，白送。"
+    },
+    {
+      "id": "ACH_RELIC_FOOD_OFFERING",
+      "phase": 1,
+      "category": "story",
+      "note": "太郎的爱：找到太郎的食物供品遗物。遗忘森林区域自动到手，白送。"
+    },
+    {
+      "id": "ACH_RELIC_OX",
+      "phase": 1,
+      "category": "story",
+      "note": "阿迪拉的爱：找到阿迪拉的牛遗物。农田区域自动到手，白送。"
+    },
+    {
+      "id": "ACH_RELIC_HAMMER",
+      "phase": 1,
+      "category": "story",
+      "note": "阿迪拉的恐惧：找到阿迪拉的锤子遗物。农田区域自动到手，白送。"
+    },
+    {
+      "id": "ACH_RELIC_VILLAGE_HEART",
+      "phase": 1,
+      "category": "story",
+      "note": "阿迪拉的悔恨：找到阿迪拉的村之心遗物。村之心区域自动到手，白送。"
+    },
+    {
+      "id": "ACH_RELIC_VILLAGE_CREST",
+      "phase": 1,
+      "category": "story",
+      "note": "杜士的爱：找到杜士的村徽遗物。剧情后期村庄区域自动到手，白送。"
+    },
+    {
+      "id": "ACH_RELIC_INCENSE",
+      "phase": 1,
+      "category": "story",
+      "note": "杜士的恐惧：找到杜士的熏香遗物。剧情后期村庄区域自动到手，白送。"
+    },
+    {
+      "id": "ACH_RELIC_HARPOON",
+      "phase": 1,
+      "category": "story",
+      "note": "杜士的悔恨：找到杜士的鱼叉遗物。剧情后期村庄区域自动到手，白送。"
+    },
+    {
+      "id": "ACH_BOSS_TARO",
+      "phase": 1,
+      "category": "story",
+      "note": "灵魂向导：击败腐化的太郎。对应剧情 BOSS 战胜利白送。"
+    },
+    {
+      "id": "ACH_BOSS_WOODSMITH",
+      "phase": 1,
+      "category": "story",
+      "note": "沉重之锤：击败腐化的木匠。开战先向中间雕像扔炸弹、用弓射发光点引爆，趁虚弱输出，重复至 BOSS 瘫痪；躲开地上火圈。剧情白送。"
+    },
+    {
+      "id": "ACH_BOSS_TOSHI",
+      "phase": 1,
+      "category": "story",
+      "note": "独行的领袖：击败腐化的杜士。剧情 BOSS 战胜利白送。"
+    },
+    {
+      "id": "ACH_BOSS_ROT_GOD",
+      "phase": 1,
+      "category": "story",
+      "note": "重建平衡：击败腐化的腐灵神（最终 BOSS）。通关剧情白送；注意终局抓人+炸弹可能触发卡位 BUG，卡住就读档重打。"
+    },
+    {
+      "id": "ACH_CHALLENGE_ARROW",
+      "phase": 1,
+      "category": "missable",
+      "note": "一箭三雕：一支腐灵箭矢命中 3 名敌人。找三个小怪站成一列的战斗（净化小屋后三个小怪），用腐灵箭矢串射；敌人不刷新，没成就就读档重来。见 checkpoint combat-missables。",
+      "warning": true,
+      "checkpoint": "combat-missables"
+    },
+    {
+      "id": "ACH_CHALLENGE_MOTH",
+      "phase": 1,
+      "category": "missable",
+      "note": "压倒性攻击：用炸弹摧毁飞蛾怪。在战士之路开战故意点错灯刷出飞蛾怪，用炸弹炸掉；飞蛾怪数量有限，失败读档。见 checkpoint combat-missables。",
+      "warning": true,
+      "checkpoint": "combat-missables"
+    },
+    {
+      "id": "ACH_CHALLENGE_CRIT",
+      "phase": 1,
+      "category": "missable",
+      "note": "快速攻击：3 秒内命中 3 个致命暴击点。找能稳定打出三处弱点/暴击的战斗，快速连点完成；没跳就读档重来。见 checkpoint combat-missables。",
+      "warning": true,
+      "checkpoint": "combat-missables"
+    },
+    {
+      "id": "ACH_CHALLENGE_MULTISHOT",
+      "phase": 1,
+      "category": "missable",
+      "note": "弓箭大师：一记多重射击命中 3 名敌人。升级多重射击后，对三个聚在一起的小怪放一次；敌人不刷新，失败读档。见 checkpoint combat-missables。",
+      "warning": true,
+      "checkpoint": "combat-missables"
+    },
+    {
+      "id": "ACH_CHALLENGE_BOMB",
+      "phase": 1,
+      "category": "missable",
+      "note": "神射手：射中空中的炸弹摧毁敌人。等敌人抛出炸弹尚未落地时用弓射爆，炸到敌人即可；多试几次，失败读档。见 checkpoint combat-missables。",
+      "warning": true,
+      "checkpoint": "combat-missables"
+    },
+    {
+      "id": "ACH_CHALLENGE_SHIELD_STICKS",
+      "phase": 1,
+      "category": "missable",
+      "note": "正中眉心：不破坏盾牌的情况下摧毁带盾树枝怪。绕到其背后（背后无盾）用快速攻击击杀，可先用腐灵绑住它或绕后；也可用弓射背后。见 checkpoint combat-missables。",
+      "warning": true,
+      "checkpoint": "combat-missables"
+    },
+    {
+      "id": "ACH_CHALLENGE_MAGE_BOMB",
+      "phase": 1,
+      "category": "missable",
+      "note": "物归原主：用法师自己的炸弹摧毁法师。法师数量少（遗忘森林净化全部花神社后的小 BOSS、村之心洞穴等），引它扔炸弹再让炸弹炸到它自己；失败读档。见 checkpoint combat-missables。",
+      "warning": true,
+      "checkpoint": "combat-missables"
+    },
+    {
+      "id": "ACH_CHALLENGE_PARRY_KILL",
+      "phase": 1,
+      "category": "missable",
+      "note": "三重威胁：一次招架摧毁 3 名敌人。把三个小怪引到一起，在它们同时出手时精准招架反杀；失败读档回到战斗前。见 checkpoint combat-missables。",
+      "warning": true,
+      "checkpoint": "combat-missables"
+    },
+    {
+      "id": "ACH_CHALLENGE_COMBAT_ACTIONS",
+      "phase": 1,
+      "category": "normal",
+      "note": "腐灵指挥官：在一次战斗中使用 5 次腐灵行动。指腐灵伙伴的指令/能力（如束缚、协同攻击）累计 5 次，任何一场敌人够多的战斗都能完成，不属于 9 个易错过战斗成就。"
+    },
+    {
+      "id": "ACH_CHALLENGE_DASH_KILL",
+      "phase": 1,
+      "category": "missable",
+      "note": "三连击：一次冲刺攻击摧毁 3 名敌人。三个小怪排成一列时用冲刺贯穿；净化小屋后的三小怪处可 SL 反复刷，失败读档。见 checkpoint combat-missables。",
+      "warning": true,
+      "checkpoint": "combat-missables"
+    },
+    {
+      "id": "ACH_ROT_ALL",
+      "phase": 2,
+      "category": "collectible",
+      "note": "翻遍每块石头：找到全部 100 只腐灵。通关后自由探索对照收集攻略逐区清；地图有分区计数。偶发全收集不弹杯，若遇到重启游戏核对。见 checkpoint collectibles。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "ACH_HATS_ALL",
+      "phase": 2,
+      "category": "collectible",
+      "note": "帽子收藏家：收集 50 顶腐灵帽（全图共 51 顶，任选 50）。通关后自由探索照攻略收集；帽子无需花钱购买。见 checkpoint collectibles。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "ACH_CHESTS_ALL",
+      "phase": 2,
+      "category": "collectible",
+      "note": "诅咒收藏家：开启全部 13 个诅咒箱。部分需后期能力/净化才能到，通关后自由探索补齐。见 checkpoint collectibles。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "ACH_ABILITY_ALL",
+      "phase": 1,
+      "category": "normal",
+      "note": "灵魂向导好手：解锁所有能力升级项目。技能点来自剧情+收集，攒够就立刻买（防止随机重置 BUG 清光），全部点满即跳；见 checkpoint skill-points。",
+      "warning": true,
+      "checkpoint": "skill-points"
+    },
+    {
+      "id": "ACH_JIZO_FIRST",
+      "phase": 1,
+      "category": "normal",
+      "note": "完好如新：恢复第一座花神社。游戏早期第一座花神社净化时白送。"
+    },
+    {
+      "id": "ACH_JIZO_ALL",
+      "phase": 2,
+      "category": "collectible",
+      "note": "复原大师：恢复全部 24 座花神社。很多法师/敌人与花神社绑定，恢复后还能刷技能点；通关后自由探索逐区清点。见 checkpoint collectibles。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "ACH_MEDITATION_ALL",
+      "phase": 2,
+      "category": "collectible",
+      "note": "禅学大师：在所有冥想地点冥想。地图不追踪冥想点，需自己对照攻略点过一遍；大师难度二周目路上顺手激活也行。偶发不弹杯，重启游戏核对。见 checkpoint collectibles。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "ACH_MAIL_ALL",
+      "phase": 2,
+      "category": "collectible",
+      "note": "最后一站：递送全部 10 个灵魂信物。按攻略找到所有灵魂信物并送达，通关后自由探索补。见 checkpoint collectibles。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "ACH_PHOTO_MODE",
+      "phase": 2,
+      "category": "normal",
+      "note": "笑一笑：在照片模式中拍一张照片。随时打开照片模式拍一张即可，白送。"
+    },
+    {
+      "id": "ACH_DIFFICULTY_MASTER",
+      "phase": 3,
+      "category": "normal",
+      "note": "灵魂向导大师：以大师难度通关游戏。大师难度首遍锁定，需通关一次后开新档选它；无 NG+，1.06 后漏洞已封，必须实打实打完。留到最后一遍，勤闪避招架。见 checkpoint master-difficulty。",
+      "warning": true,
+      "checkpoint": "master-difficulty"
+    }
+  ]
+}

@@ -1,22 +1,602 @@
 {
   "appid": "282070",
   "name": "This War of Mine",
-  "curated": false,
-  "phases": [],
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 6,
+    "estimatedHours": "50-75（本体 20-25 + 五个剧情 DLC 各 4-12 + 多周目与存读档补漏）",
+    "difficulty": 7,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": false,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=2522402105",
+    "updatedAt": "2026-12-18",
+    "summary": "这不是一款能一遍白金的游戏：本体加五个剧情 DLC 共 59 个成就，且大量成就绑定互斥结局、随机事件和需要反复读档的身心状态，至少要跑六遍以上的不同剧本。最重要的一条技巧先记住：存档在游戏目录下 remote 文件夹的 storiessavedgames 与 storiessavedgames.alt 两个文件，复制备份即可回溯——几乎所有「熬过危机全员存活」「把人从崩溃救回来」「凑齐多种结局」的成就都靠它省时间，不做备份就得一遍遍重开。路线建议：先本体走一两遍拿生存与建造类成就，顺手用自定义地图在狙击中心救人攒够 8 颗钻石完成「逃离」；再做慈善包（买下即送一个，十个涂鸦跨局慢慢找）和「孩子们」（教技能、造玩具、养心情，纯耗时）；四段剧情 DLC 各有坑——父亲的承诺一遍可全拿；最后的广播要诚实与撒谎各走一遍；余烬黯燃最狠，四种结局加多样品线，务必第 19/20 天备份存档反复回溯；妄想欢庆的书稿位置每局随机、还有两件只能找商人换，第 20 天选独自离开、第 35 天选一起离开各对应一组成就，同样靠备份存档一轮拿全。本作没有真正永久锁死的成就，翻车都能靠备份或另开剧本补救，代价只是时间。"
+  },
+  "checkpoints": [
+    {
+      "id": "save-scumming-basics",
+      "severity": "info",
+      "name": "通用技巧 · 先学会备份存档，这是全成就的地基",
+      "warning": "本作大量成就依赖随机事件（谁生病、谁来袭击、商人货品、角色伤势）和互斥选项，硬打一遍几乎不可能全拿。不做备份的代价是同一剧本反复从头养几十天，非常耗时。",
+      "beforeAchievements": [
+        "SURVIVED_THE_WAR",
+        "CURE_ILL_DWELLER"
+      ],
+      "action": "到 Steam 安装目录下的 userdata/你的账号数字/282070/remote/，复制 storiessavedgames 和 storiessavedgames.alt 两个文件即完成备份，把备份覆盖回去就是读档。想刷随机结果，就在每天开始前的存档点回溯；关键剧情（第 19/20 天、第 20/35 天）务必先存一份再推进。"
+    },
+    {
+      "id": "health-and-mood",
+      "severity": "caution",
+      "name": "伤病与心情 · 需要特定状态，靠读档反复刷",
+      "warning": "「起死回生」「伤口愈合」「绝望的边缘」「忘却悲伤」「美好的日子」都要求角色处于非常具体的状态（病入膏肓治愈到小病、致命伤治到轻伤、崩溃安慰回正常等），这些状态是随机且单向恶化的，错过窗口就得等下一局或读档。角色一旦死亡，本局就无法再完成。",
+      "beforeAchievements": [
+        "CURE_ILL_DWELLER",
+        "SAVE_WOUNDED_DWELLER",
+        "CURE_DWELLER_BROKEN_STATUS",
+        "NO_MORE_TEARS",
+        "BETTER_DAYS"
+      ],
+      "action": "先在每天开始前备份存档，刷出目标状态：让怕冷的角色低温守夜刷病、去狙击中心挨致命伤、做坏事压低心情，脸不对就读档重来。病入膏肓时喝药加睡觉升温、致命伤先备好绷带、崩溃时由同伴每天安慰加喂饱，孩子心情同理，稳住后跳成就。"
+    },
+    {
+      "id": "no-death-survival",
+      "severity": "caution",
+      "name": "全员存活 · 熬冬、犯罪潮、第七天与战争结束",
+      "warning": "「熬过严冬」「坚守阵地」「第7天」「我们做到了」都要求初始成员在关键节点前零死亡，而疾病、饥饿、强盗和狙击随时可能带走一人。有些人还容易生病或受伤，不提前准备很容易断人。",
+      "beforeAchievements": [
+        "SURVIVED_7_DAYS_NO_CASUALITIES",
+        "SURVIVE_WINTER_ALL_INIT_DWELLER",
+        "SURVIVE_BANDITS_ATTACK_ALL_INIT_DWELLERS",
+        "SURVIVE_WAR_ALL_INIT_DWELLERS"
+      ],
+      "action": "提前建两个一级火炉或一个二级火炉并备足柴、补好三个洞口、造防盗门、夜里安排两人守卫、家里常备武器。谁要死就在那天开始前读档重来，或干脆把病重角色送走再按成就需要补回。熬冬、犯罪潮、停战当天分别确认全员存活。"
+    },
+    {
+      "id": "diamonds-escape",
+      "severity": "info",
+      "name": "逃离与遍寻四方 · 钻石和地图都靠自定义剧本凑",
+      "warning": "「逃离」要和码头的克莱尔交易偷渡，需 8 颗钻石，正常一局很难攒够；「遍寻四方」要走遍所有地图，一张剧本未必刷得齐。两者都不可能错过，只是需要专门规划。",
+      "beforeAchievements": [
+        "ESCAPE",
+        "VISIT_ALL_LOCATIONS_FROM_TIMELINE"
+      ],
+      "action": "开自定义剧本把「狙击中心」事件加进来，救下父亲可得 5 颗钻石，加油站再翻 3 颗就够 8 颗，去码头交易克莱尔逃离。地图没走全就换剧本继续，进度跨局累计，不必逼自己在一张图里全跑完。"
+    },
+    {
+      "id": "graffiti-collectibles",
+      "severity": "info",
+      "name": "涂鸦与放大镜 · 跨局收集，不必一次完成",
+      "warning": "「街头艺术」要收集十个涂鸦、「生命的痕迹」要看完一个地图里所有放大镜故事。涂鸦必须角色走到跟前亮一下才算，进图不算；涂鸦进度可跨局累计，但有些人反馈要同一角色看完、或新开一局重看一次才跳。",
+      "beforeAchievements": [
+        "DLC_WAR_CHILD_GRAFFITI_COMPLETED",
+        "STORYITEM_FROM_5_LOCATIONS"
+      ],
+      "action": "装上 War Child 慈善包后按地点逐个找涂鸦（废弃小屋二楼、汽修店锯开的二楼门后、被炮击的小屋、公寓废墟一楼右房、仓库地下室、半毁房屋二楼、医院四楼右房、超市前墙、妓院二楼墙等），右下角可看进度。放大镜故事只要看到图标就点开，一局看不全就换局继续。"
+    },
+    {
+      "id": "fading-embers-endings",
+      "severity": "caution",
+      "name": "余烬黯燃 · 四种结局与全藏品，第 19/20 天备份反复回溯",
+      "warning": "这一段是全游戏最坑的：「完整结局」要触发商人、上校、孤儿院加火车站组合出的四种结局，正常得通关四遍；「守护者」要在柱子塌前收齐所有藏品；「门卫」要让佐兰从抵达博物馆一直守到结局；「让世界燃尽」要把三十件藏品一天内全当燃料、时间卡不住就失败。任一环节没备份就要从头再养二十多天。",
+      "beforeAchievements": [
+        "STORIES_ALL_WS3_ENDINGS",
+        "STORIES_EVERYTHING_SECURED",
+        "STORIES_NO_HERITAGE_BURNED",
+        "STORIES_BURNED_A_LOT"
+      ],
+      "action": "第 19/20 天、还没有交付画作/文件/孤儿院任务时先复制存档。回溯分别走商人合作、上校合作、商人加火车站、上校加火车站四种组合凑齐四结局；最后一天记得去仓库找厨子拿轰炸消息，否则不触发结局。柱子一提示危险就加固，藏品优先捡齐；烧藏品前再存一份，一天没烧完就读档重试。"
+    },
+    {
+      "id": "last-broadcast-routes",
+      "severity": "caution",
+      "name": "最后的广播 · 诚实与撒谎各走一遍，两个结局互斥",
+      "warning": "「继承人」（说真话）和「悔意」（撒谎）是两个互斥结局，同一局只能拿一个；「你是个骗子」「诚实」都要求对马利克分别撒谎和说真话至少两次，一局里两头都做也不稳。新闻播报条数够不够也影响「马利的职责」。",
+      "beforeAchievements": [
+        "STORIES_HEIR",
+        "STORIES_REMORSE",
+        "STORIES_A_LIAR",
+        "STORIES_THRUTHFUL",
+        "STORIES_MALIK_ON_DUTY"
+      ],
+      "action": "至少走两遍：一遍全程说真话，在酒厂炮击时告诉马利克真相，他遇害后儿子回来，去音乐俱乐部找齐零件修好广播台拿「继承人」；另一遍全程撒谎，马利克被叛军带走后完成佛兰克请求、修好广播台拿「悔意」。两遍都顺手把 28 条新闻播完（约第 24 条跳杯）、播报炮击当晚去贫民窟让阿德姆回来，卷烟累计 100 根。"
+    },
+    {
+      "id": "forget-celebrations-plan",
+      "severity": "caution",
+      "name": "妄想欢庆 · 书稿随机刷新，第 20 天与第 35 天两个选择各管一组成就",
+      "warning": "书稿共 11 件，位置每局随机、部分锁在柜子或铁栏后、还有两件只能向特定商人换取，必须带撬棍和锯片逐箱翻找；四件结局成就分成两组：第 20 天选「独自离开」对应「速写人生」和「幸存于柏格伦」，选「继续等待」到第 35 天带伙伴离开对应「最后一章」和「携手逃亡」。不备份存档就得通关两遍，且书稿没集齐时选项直接关系到手。",
+      "beforeAchievements": [
+        "LASTDLC_WITNESS_SURVIVED",
+        "LASTDLC_COMPLETED_IN_A_RUSH",
+        "LASTDLC_LIFES_WORK_COMPLETED",
+        "LASTDLC_TOGETHER_WE_STAND"
+      ],
+      "action": "玩这 DLC 前先关掉所有模组（会打断书稿刷新）。家里右下角铁柜固定有一件，仰慕者桑德拉上门讨绷带给一件，其余八件靠卡蒂亚在书桌回忆定位后逐图搜刮、两件找地图商人换。第 20 天前集齐书稿并备份存档：先选独自离开拿「速写人生」加「幸存于柏格伦」，再读档选继续等待、熬过犯罪潮和寒冬到第 35 天带伙伴离开，拿「最后一章」和「携手逃亡」。"
+    },
+    {
+      "id": "children-dlc-grind",
+      "severity": "info",
+      "name": "孩子们 DLC · 教技能与养心情，纯耗时",
+      "warning": "「生命的课堂」要把孩子能学的技能全教一遍，标准剧本往往没等教完战争就结束了；「我们的游乐场」要造三种玩具、「每个人都需要明白」要用教会的技能做五件东西。这些都不涉及错过，只是数量多、节奏慢。",
+      "beforeAchievements": [
+        "THE_SCHOOL_OF_LIFE",
+        "OUR_OWN_PLAYGROUND",
+        "EVERYBODY_GOT_TO_LEARN",
+        "BOND_FOR_LIFE",
+        "OUR_FUTURE"
+      ],
+      "action": "开自定义剧本把战争天数拉长到 40 天左右再教，按工作台逐项教孩子做柴、过滤水、做饭、绷带、卷烟、种菜等技能，再让他照做五件。玩具造跳绳、踢球、秋千、玩具箱凑三种；同一个大人连续五天以上和孩子说话、喂食、玩耍即可建立亲密关系。孩子活到战争结束拿「我们的未来」。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 本体首周目（生存与建造基础）",
+      "goal": "搜刮完家、造床造炉造收音机、满足嗜好与舒适家园、活到第七天和战争结束；顺手完成加强警备、黄金佳酿、第一滴血等一次性成就。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 本体进阶与补漏",
+      "goal": "备份存档刷伤病与心情状态、确保熬冬和犯罪潮全员存活；用自定义地图攒 8 钻石完成逃离，跨局走遍所有地图与放大镜。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 慈善包与「孩子们」DLC",
+      "goal": "买下 War Child 慈善包解锁「帮助孩子」，跨局找齐十个涂鸦；开长天数自定义剧本教孩子技能、造玩具、养心情、建立关系并让他活到战争结束。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 剧情 DLC「父亲的承诺」",
+      "goal": "跟着玛利克的剧情到教堂了解真相、造吊桥回老公寓、在医院处理连帽衫与医生事件，一遍可全拿四个成就。"
+    },
+    {
+      "id": 5,
+      "name": "阶段五 · 剧情 DLC「最后的广播」",
+      "goal": "诚实与撒谎各走一遍拿继承人、悔意两个互斥结局，两遍都播完新闻、让阿德姆回来、卷烟累计 100 根。"
+    },
+    {
+      "id": 6,
+      "name": "阶段六 · 剧情 DLC「余烬黯燃」",
+      "goal": "第 19/20 天备份存档反复回溯，凑齐四种结局；收齐藏品、加固柱子、让佐兰守卫到底、把藏品当燃料并修好卡车。"
+    },
+    {
+      "id": 7,
+      "name": "阶段七 · 剧情 DLC「妄想欢庆」收尾",
+      "goal": "关模组、集齐随机书稿，第 20 天备份后分别走独自离开与等待到第 35 天两条线，一次拿齐凯蒂亚的四件结局成就。"
+    }
+  ],
   "achievements": [
     {
-      "id": "STIMULANTS_FOR_ALL_DWELLERS",
-      "phase": 0,
+      "id": "SURVIVED_THE_WAR",
+      "phase": 1,
+      "category": "story",
+      "note": "后记·战争结束：任意剧本下至少活一人到停战日即可，跟着主线自然解锁。"
+    },
+    {
+      "id": "SURVIVED_7_DAYS_NO_CASUALITIES",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "日记·第7天：初始成员全部活到第七天。前期备好食物和守卫，有人要死就那天开始前读档重来。",
+      "warning": true,
+      "checkpoint": "no-death-survival"
+    },
+    {
+      "id": "SURVIVED_WINTER_DAY",
+      "phase": 1,
+      "category": "story",
+      "note": "日记·积雪：入冬下雪的第二天自动跳杯，只要活到那时即可；想快点拿到就反复开局直到第一天就下雪。"
+    },
+    {
+      "id": "GET_ALL_SHELTER_ITEMS",
+      "phase": 1,
+      "category": "normal",
+      "note": "日记·家徒四壁：把避难所里所有物资搜刮干净，包括上锁的柜子，开局第一天就能做。"
+    },
+    {
+      "id": "USE_RADIO_3_TIMES",
+      "phase": 1,
+      "category": "normal",
+      "note": "字条·神奇的广播：在工作台造出收音机并收听新闻，约第二次收听时跳杯。"
+    },
+    {
+      "id": "CRAFT_ALCOHOL_WITH_MOONSHINE_STILL",
+      "phase": 1,
+      "category": "normal",
+      "note": "字条·黄金佳酿：在一级工作台造私酒蒸馏器并酿一次酒即可。"
+    },
+    {
+      "id": "DOUBLE_GUARD_AT_NIGHT",
+      "phase": 1,
+      "category": "normal",
+      "note": "字条·加强警备：同一晚安排两个人守夜，第二天跳杯。"
+    },
+    {
+      "id": "CURE_ILL_DWELLER",
+      "phase": 2,
+      "category": "normal",
+      "note": "日记·起死回生：把成员从病入膏肓治到小病。让怕冷的人低温守夜刷重病，到病危时喝药、睡觉、加柴升温，脸不对就读档重来。",
+      "warning": true,
+      "checkpoint": "health-and-mood"
+    },
+    {
+      "id": "SAVE_WOUNDED_DWELLER",
+      "phase": 2,
+      "category": "normal",
+      "note": "日记·伤口愈合：把致命伤治到轻伤。推荐去狙击中心挨一枪后立刻回家，提前备好绷带，包扎加卧床，或去医院找护士蹭绷带。",
+      "warning": true,
+      "checkpoint": "health-and-mood"
+    },
+    {
+      "id": "CURE_DWELLER_BROKEN_STATUS",
+      "phase": 2,
+      "category": "normal",
+      "note": "日记·绝望的边缘：把成员从崩溃安慰回悲伤。先让他做坏事压心情，崩溃后由扎拉塔一类同伴每天安慰并灌酒，再带他去做好事事件。",
+      "warning": true,
+      "checkpoint": "health-and-mood"
+    },
+    {
+      "id": "BEDS_FOR_ALL_DWELLERS",
+      "phase": 1,
+      "category": "normal",
+      "note": "日记·青年旅社开业：为家里除外出搜刮者外的每个人造一张床，不足人数即可。"
+    },
+    {
+      "id": "WARM_MEAL_FOR_ALL_DWELLERS",
+      "phase": 1,
+      "category": "normal",
+      "note": "日记·久违的美食：用炉子做一顿热饭让在场每个人都吃到，注意食物要够。"
+    },
+    {
+      "id": "SURVIVE_FIGHT_WITH_ARMED_ENEMY",
+      "phase": 1,
+      "category": "normal",
+      "note": "日记·第一滴血：夜间搜刮时进入一次战斗状态即可，打不打伤对方都行，随便打个人再跑到出口也算。"
+    },
+    {
+      "id": "ACHIEVE_COMFORT_LEVEL",
+      "phase": 1,
+      "category": "normal",
+      "note": "字条·舒适家园：打开家中物品栏看右侧橙色提示，补齐床、扶手椅、收音机、十本书、补洞和帮助邻居即可。"
+    },
+    {
+      "id": "STORYITEM_FROM_5_LOCATIONS",
+      "phase": 2,
+      "category": "collectible",
+      "note": "日记·生命的痕迹：看完一个地图里所有带放大镜图标的故事物品，如被炮击的小屋、废弃小屋、公寓废墟、学校、教堂等各有一两处。",
+      "warning": true,
+      "checkpoint": "graffiti-collectibles"
+    },
+    {
+      "id": "SURVIVE_WINTER_ALL_INIT_DWELLER",
+      "phase": 2,
+      "category": "normal",
+      "note": "日记·熬过严冬：初始成员全部活过整个寒冬。备足柴火和火炉、保持室内温度，谁撑不住就那天开始前读档。",
+      "warning": true,
+      "checkpoint": "no-death-survival"
+    },
+    {
+      "id": "SURVIVE_WAR_ALL_INIT_DWELLERS",
+      "phase": 2,
+      "category": "ending",
+      "note": "后记·我们做到了：所有初始成员都活到停战日。全程靠备份存档兜底，任一人在停战前死亡就读档。",
+      "warning": true,
+      "checkpoint": "no-death-survival"
+    },
+    {
+      "id": "VISIT_ALL_LOCATIONS_FROM_TIMELINE",
+      "phase": 2,
+      "category": "collectible",
+      "note": "日记·遍寻四方：走遍剧本时间线上所有可搜索地点，一张图刷不齐就换剧本继续，进度跨局累计。",
+      "warning": true,
+      "checkpoint": "diamonds-escape"
+    },
+    {
+      "id": "SURVIVE_BANDITS_ATTACK_ALL_INIT_DWELLERS",
+      "phase": 2,
+      "category": "normal",
+      "note": "日记·坚守阵地：度过犯罪潮且无人死亡。补三个洞、造防盗门、留人守卫并在家备好武器枪弹，被打崩就读档重来。",
+      "warning": true,
+      "checkpoint": "no-death-survival"
     },
     {
       "id": "STIMULANTS_FOR_ALL_DWELLERS",
-      "phase": 0,
+      "phase": 1,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "字条·战火中的放纵：备够烟、酒等嗜好品满足所有成员一天的消耗，第二天跳杯。"
+    },
+    {
+      "id": "DLC_WAR_CHILD_UNLOCKED",
+      "phase": 3,
+      "category": "dlc",
+      "note": "字条·帮助孩子：购买并启用 War Child 慈善包后开一局游戏即可，属于买下就送的成就。"
+    },
+    {
+      "id": "DLC_WAR_CHILD_GRAFFITI_COMPLETED",
+      "phase": 3,
+      "category": "collectible",
+      "note": "字条·街头艺术：装好慈善包后收集全部十处涂鸦，角色要走到跟前亮一下才算，可跨局累计，右下角能看进度。",
+      "warning": true,
+      "checkpoint": "graffiti-collectibles"
+    },
+    {
+      "id": "THE_SCHOOL_OF_LIFE",
+      "phase": 3,
+      "category": "grind",
+      "note": "字条·生命的课堂：把孩子能学的技能全教一遍。开 40 天左右的自定义剧本慢慢教，教到没新东西可教为止。",
+      "warning": true,
+      "checkpoint": "children-dlc-grind"
+    },
+    {
+      "id": "OUR_FUTURE",
+      "phase": 3,
+      "category": "story",
+      "note": "日记·我们的未来：至少一个孩子活到战争结束，全程保证吃饭保暖别让他死。",
+      "warning": true,
+      "checkpoint": "children-dlc-grind"
+    },
+    {
+      "id": "AVOID_THE_WORST",
+      "phase": 3,
+      "category": "normal",
+      "note": "字条·对抗暴行：家里有孩子时安排人守夜，成功击退强盗且孩子不受伤。有孩子的剧本常在第二天夜袭，马林孩子剧本可能第一天就来。",
+      "warning": true,
+      "checkpoint": "health-and-mood"
+    },
+    {
+      "id": "BETTER_DAYS",
+      "phase": 3,
+      "category": "normal",
+      "note": "字条·美好的日子：让孩子心情保持在「满足」，多说话、多玩玩具、吃饱穿暖，孩子自言自语找到大甲虫时跳杯。",
+      "warning": true,
+      "checkpoint": "health-and-mood"
+    },
+    {
+      "id": "BOND_FOR_LIFE",
+      "phase": 3,
+      "category": "normal",
+      "note": "日记·新伙伴：让孩子与同一位大人建立亲密关系，连续五天以上由这个人说话、喂食、玩耍或一起睡觉即可。",
+      "warning": true,
+      "checkpoint": "children-dlc-grind"
+    },
+    {
+      "id": "EVERYBODY_GOT_TO_LEARN",
+      "phase": 3,
+      "category": "grind",
+      "note": "字条·每个人都需要明白：让孩子用学到的技能做出五件东西，最简单是做五份柴、五份饭或五个过滤器。",
+      "warning": true,
+      "checkpoint": "children-dlc-grind"
+    },
+    {
+      "id": "OUR_OWN_PLAYGROUND",
+      "phase": 3,
+      "category": "normal",
+      "note": "日记·我们的游乐场：造出三种玩具（开局送的不算），孩子可造跳绳和踢球，大人可造秋千和玩具箱，跨局累计三种即可。",
+      "warning": true,
+      "checkpoint": "children-dlc-grind"
+    },
+    {
+      "id": "NO_MORE_TEARS",
+      "phase": 3,
+      "category": "normal",
+      "note": "字条·忘却悲伤：把孩子从崩溃安慰回正常以上。先送走监护人再送走一人逼他崩溃，剩下的每天安慰加喂饱，逃跑就读档。",
+      "warning": true,
+      "checkpoint": "health-and-mood"
+    },
+    {
+      "id": "ESCAPE",
+      "phase": 2,
+      "category": "ending",
+      "note": "后记·逃离：和码头克莱尔交易偷渡，需要 8 颗钻石。开自定义剧本加狙击中心事件，救父亲得 5 颗、加油站再翻 3 颗即可凑齐。",
+      "warning": true,
+      "checkpoint": "diamonds-escape"
+    },
+    {
+      "id": "STORIES_THE_TRUTH",
+      "phase": 4,
+      "category": "story",
+      "note": "日记·真相：父亲的承诺剧情，顺着主线到教堂了解关于女儿的真相即可。"
+    },
+    {
+      "id": "STORIES_HOME_SHELLED_HOME",
+      "phase": 4,
+      "category": "story",
+      "note": "日记·被炮轰的家园：在工作台造出临时吊桥即可，剧情推到回老公寓时自然完成。"
+    },
+    {
+      "id": "STORIES_COMPASSION",
+      "phase": 4,
+      "category": "story",
+      "note": "日记·同情心：医院三楼和拿连帽衫的女子对话，别拿走衣服，与二楼护士和门前保安对话后把衣服丢回女子身边即可。"
+    },
+    {
+      "id": "STORIES_THE_DOCTOR",
+      "phase": 4,
+      "category": "story",
+      "note": "日记·医生：和医院保安对话后去玩具店废墟，在三个军人发现医生前先解决他们，再和医生对话。跟踪剧情支线可一局完成。"
+    },
+    {
+      "id": "STORIES_MALIK_ON_DUTY",
+      "phase": 5,
+      "category": "grind",
+      "note": "字条·Malik的职责：收听并播报全部 28 条新闻，约第 24 条时跳杯，两遍诚实与撒谎路线都能顺手做。",
+      "warning": true,
+      "checkpoint": "last-broadcast-routes"
+    },
+    {
+      "id": "STORIES_A_LIAR",
+      "phase": 5,
+      "category": "story",
+      "note": "日记·你是个骗子：在撒谎路线里对马利克至少撒谎两次，和「诚实」分两遍走更稳。",
+      "warning": true,
+      "checkpoint": "last-broadcast-routes"
+    },
+    {
+      "id": "STORIES_THRUTHFUL",
+      "phase": 5,
+      "category": "story",
+      "note": "日记·诚实：在诚实路线里对马利克至少讲两次真话，和「你是个骗子」分开做。",
+      "warning": true,
+      "checkpoint": "last-broadcast-routes"
+    },
+    {
+      "id": "STORIES_HEIR",
+      "phase": 5,
+      "category": "ending",
+      "note": "后记·继承人：诚实结局。酒厂炮击时告诉马利克真相，他遇害后儿子阿德姆回来，去音乐俱乐部找齐零件修好广播台完成游戏。",
+      "warning": true,
+      "checkpoint": "last-broadcast-routes"
+    },
+    {
+      "id": "STORIES_REMORSE",
+      "phase": 5,
+      "category": "ending",
+      "note": "后记·悔意：撒谎结局。酒厂炮击时对马利克撒谎，他被叛军带走后完成佛兰克请求拿到广播台零件，修好广播台完成游戏。",
+      "warning": true,
+      "checkpoint": "last-broadcast-routes"
+    },
+    {
+      "id": "STORIES_BACK_HOME",
+      "phase": 5,
+      "category": "story",
+      "note": "字条·他回来了：播报酒厂炮击事件的当晚去贫民窟，马利克会被杀或绑架、阿德姆会回来，对话即跳杯。",
+      "warning": true,
+      "checkpoint": "last-broadcast-routes"
+    },
+    {
+      "id": "STORIES_ROLL_UP_MASTER",
+      "phase": 5,
+      "category": "grind",
+      "note": "字条·卷烟大师：在最后的广播剧本里累计制作 100 根香烟，多局累计也算，边玩边卷即可。",
+      "warning": true,
+      "checkpoint": "last-broadcast-routes"
+    },
+    {
+      "id": "STORIES_TITO_QUEST_DONE",
+      "phase": 6,
+      "category": "story",
+      "note": "日记·好邻居：完成蒂托的请求，第一次给 6 个柴，过一阵再给一个肉，同时可拿到他的藏品。"
+    },
+    {
+      "id": "STORIES_ALL_WS3_ENDINGS",
+      "phase": 6,
+      "category": "ending",
+      "note": "后记·完整结局：触发商人、上校、孤儿院加火车站组合出的四种结局。第 19/20 天备份存档后反复回溯，别先交付画作和文件。",
+      "warning": true,
+      "checkpoint": "fading-embers-endings"
+    },
+    {
+      "id": "STORIES_NO_HERITAGE_BURNED",
+      "phase": 6,
+      "category": "story",
+      "note": "日记·门卫：收齐藏品后选与商人或上校合作，让博物馆门卫佐兰从抵达当天一直守到结局，中途别让他死。",
+      "warning": true,
+      "checkpoint": "fading-embers-endings"
+    },
+    {
+      "id": "STORIES_EVERYTHING_REINFORCED",
+      "phase": 6,
+      "category": "normal",
+      "note": "字条·加固柱子：搬进博物馆后每遇到炮击就加固一次柱子，把所有柱子都加固到位即可。",
+      "warning": true,
+      "checkpoint": "fading-embers-endings"
+    },
+    {
+      "id": "STORIES_BURNED_A_LOT",
+      "phase": 6,
+      "category": "normal",
+      "note": "字条·让世界燃尽：把三十件藏品都当燃料烧掉，一天时间刚好够、手慢要两天。动手前备份存档，跳杯后读档回退。",
+      "warning": true,
+      "checkpoint": "fading-embers-endings"
+    },
+    {
+      "id": "STORIES_ORPHANAGE_QUEST_DONE",
+      "phase": 6,
+      "category": "story",
+      "note": "日记·无辜的孩子们：完成孤儿院任务，先救人，再给 10 个柴和童话故事集，最后和火车站的人交易。"
+    },
+    {
+      "id": "STORIES_TRUCK_FIXED",
+      "phase": 6,
+      "category": "normal",
+      "note": "字条·卡车就绪：修好卡车，包括去加油站找汽油、去车库偷或换卡车零件。"
+    },
+    {
+      "id": "STORIES_COLONEL_QUEST_DONE",
+      "phase": 6,
+      "category": "story",
+      "note": "字条·上校：把上校要的画作交到军队基地。想凑多结局就先备份存档再交，别急着第一次就交。",
+      "warning": true,
+      "checkpoint": "fading-embers-endings"
+    },
+    {
+      "id": "STORIES_PASER_QUEST_DONE",
+      "phase": 6,
+      "category": "story",
+      "note": "字条·商人：把诉讼文件交给商人塔拉斯。和上校路线互斥，配合第 19 天备份存档分别走。",
+      "warning": true,
+      "checkpoint": "fading-embers-endings"
+    },
+    {
+      "id": "STORIES_PITA_IN_MUSEUM",
+      "phase": 6,
+      "category": "story",
+      "note": "日记·亲爱的鲁本：和鲁本一起搬到博物馆且不能让他死。第一天搜光家里、造炉子做两份饭，第五天起连喂两天药，第七天就能搬家；也可读档让他不死当天就搬。",
+      "warning": true,
+      "checkpoint": "fading-embers-endings"
+    },
+    {
+      "id": "STORIES_EVERYTHING_SECURED",
+      "phase": 6,
+      "category": "collectible",
+      "note": "日记·守护者：收齐全部藏品，包括安娜家、蒂托家和研究所里的两件，且要在柱子倒塌前拿到，提示危险就先加固。",
+      "warning": true,
+      "checkpoint": "fading-embers-endings"
+    },
+    {
+      "id": "STORIES_CAR_MECHANIC_TRICKED",
+      "phase": 6,
+      "category": "normal",
+      "note": "日记·愚弄乌鸦：不交安娜的项链也拿到卡车零件。和修车工对话后再对话，趁他检查爱车时拿走他房间里的零件，拿完就跑。"
+    },
+    {
+      "id": "NEW_LIFE",
+      "phase": 2,
+      "category": "ending",
+      "note": "后记·新生命：利维亚以好结局或普通结局活到战争结束，别走坏结局，她死后就读档。",
+      "warning": true,
+      "checkpoint": "no-death-survival"
+    },
+    {
+      "id": "LASTDLC_WITNESS_SURVIVED",
+      "phase": 7,
+      "category": "story",
+      "note": "Forget Celebrations·幸存于柏格伦：以任意形式通关卡蒂亚剧本即可，第 20 天选独自离开时会和「速写人生」一起跳。",
+      "warning": true,
+      "checkpoint": "forget-celebrations-plan"
+    },
+    {
+      "id": "LASTDLC_TOGETHER_WE_STAND",
+      "phase": 7,
+      "category": "ending",
+      "note": "Forget Celebrations·携手逃亡：第 20 天选继续等待，熬过犯罪潮和寒冬到第 35 天，和伙伴一起离开，与「最后一章」同时跳。",
+      "warning": true,
+      "checkpoint": "forget-celebrations-plan"
+    },
+    {
+      "id": "LASTDLC_LIFES_WORK_COMPLETED",
+      "phase": 7,
+      "category": "ending",
+      "note": "Forget Celebrations·最后一章：第 35 天离开的结局，前提是书稿集齐并且第 20 天选了继续等待，和「携手逃亡」同时拿。",
+      "warning": true,
+      "checkpoint": "forget-celebrations-plan"
+    },
+    {
+      "id": "LASTDLC_COMPLETED_IN_A_RUSH",
+      "phase": 7,
+      "category": "ending",
+      "note": "Forget Celebrations·速写人生：第 20 天前集齐全部书稿，当天与诺拉克对话选让卡蒂亚独自离开，立刻触发结局跳杯。",
+      "warning": true,
+      "checkpoint": "forget-celebrations-plan"
     }
   ]
 }

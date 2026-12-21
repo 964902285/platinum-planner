@@ -1,0 +1,332 @@
+[
+  {
+    "id": "chaos1",
+    "name": "(Just) Causin' Chaos",
+    "desc": "Get 1,000 Chaos."
+  },
+  {
+    "id": "chaos2",
+    "name": "Chaos is My Middle Name",
+    "desc": "Get 100,000 Chaos."
+  },
+  {
+    "id": "chaos3",
+    "name": "Chaos Millionaire",
+    "desc": "Get 1,000,000 Chaos."
+  },
+  {
+    "id": "ach_pacifist",
+    "name": "...Without Bullets!",
+    "desc": "Destroy every Chaos Object in a Military Base without weapons, grenades, or planted explosives."
+  },
+  {
+    "id": "ach_that_was_supposed_to_be_a_western",
+    "name": "This was Supposed to be a Western",
+    "desc": "Destroy all Chaos Objects in a Base without leaving your vehicle."
+  },
+  {
+    "id": "ach_and_some_of_us_are_just_better",
+    "name": "Bragging Rights",
+    "desc": "Beat another player's score in a Challenge."
+  },
+  {
+    "id": "ach_just_a_taste",
+    "name": "Getting it in Gear",
+    "desc": "Earn at least 3 Gears in a Challenge."
+  },
+  {
+    "id": "ach_you_call_that_a_challenge",
+    "name": "You've Got Gear",
+    "desc": "Earn 5 Gears in a Challenge."
+  },
+  {
+    "id": "ach_dilettante",
+    "name": "A Real Gear-Getter",
+    "desc": "Earn at least 3 Gears in one Challenge of every type."
+  },
+  {
+    "id": "ach_simply_the_best",
+    "name": "All the Gears",
+    "desc": "Earn 5 Gears in every Challenge."
+  },
+  {
+    "id": "ach_by_land_by_sea_by_air",
+    "name": "Earth, Wind and Sea",
+    "desc": "Unlock Rebel Drops for at least one land vehicle, one air vehicle, and one sea vehicle."
+  },
+  {
+    "id": "ach_no_more_to_conquer",
+    "name": "Caught 'Em All!",
+    "desc": "Collect every vehicle available by bringing them to Mario's Rebel Garages."
+  },
+  {
+    "id": "ach_yeehaw",
+    "name": "Consummate Daredevil",
+    "desc": "Launch a land vehicle off of every Daredevil Jump in Medici."
+  },
+  {
+    "id": "ach_tomb_raider",
+    "name": "Tomb Raider",
+    "desc": "Pay your respects at every Ancient Tomb."
+  },
+  {
+    "id": "ach_for_my_dead_homies",
+    "name": "Remember the Fallen",
+    "desc": "Light a candle at every Rebel Shrine."
+  },
+  {
+    "id": "ach_dear_diary",
+    "name": "Diary of the Madman",
+    "desc": "Gather all of Di Ravello's tapes."
+  },
+  {
+    "id": "ach_old_school_cool",
+    "name": "Old School Cool",
+    "desc": "Find every vintage weapon and vehicle part."
+  },
+  {
+    "id": "ach_seasoned_explorer",
+    "name": "No Stone Unturned",
+    "desc": "Find every collectible strewn across Medici."
+  },
+  {
+    "id": "ach_i_can_see_my_house_from_here",
+    "name": "Top of the World",
+    "desc": "Stand on foot at the highest point of Medici."
+  },
+  {
+    "id": "ach_feat_fetish",
+    "name": "Feat Fetish",
+    "desc": "Perform every Feat."
+  },
+  {
+    "id": "ach_i_can_show_you_the_world",
+    "name": "My Little Rocket Man",
+    "desc": "Tether an enemy to a launched gas cannister. Adeo, amico!"
+  },
+  {
+    "id": "ach_rocket_man",
+    "name": "You're Outta Here!",
+    "desc": "Plant a Booster Explosive on an enemy soldier. Then send them flying."
+  },
+  {
+    "id": "ach_bakers_dozen",
+    "name": "Baker's Dozen",
+    "desc": "Liberate 13 settlements."
+  },
+  {
+    "id": "ach_provincial",
+    "name": "Vive le Revolution",
+    "desc": "Liberate a Province."
+  },
+  {
+    "id": "ach_hope_springs_eternal",
+    "name": "Hope Springs Eternal",
+    "desc": "Completely liberate Insula Fonte."
+  },
+  {
+    "id": "ach_taming_the_dragon",
+    "name": "Taming the Dracon",
+    "desc": "Completely liberate Insula Dracon."
+  },
+  {
+    "id": "ach_heart_of_stone",
+    "name": "Heart of Stone",
+    "desc": "Completely liberate Insula Striate."
+  },
+  {
+    "id": "ach_fully_stocked",
+    "name": "Unlocked and Fully Loaded",
+    "desc": "Unlock every weapon and vehicle available in the Rebel Drop menu."
+  },
+  {
+    "id": "ach_clear_skies",
+    "name": "Take That, You Pipeline Jerks",
+    "desc": "Disable the FOW in Insula Fonte."
+  },
+  {
+    "id": "ach_back_in_the_saddle",
+    "name": "Enjoy Your Homecoming",
+    "desc": "Complete Story Mission: Welcome Home."
+  },
+  {
+    "id": "ach_getting_out_alive",
+    "name": "What a Disaster",
+    "desc": "Complete Story Mission: A Terrible Reaction."
+  },
+  {
+    "id": "ach_the_true_power_of_bavarium",
+    "name": "The Power of Bavarium",
+    "desc": "Complete Story Mission: A Long and Dangerous Road."
+  },
+  {
+    "id": "ach_freedom_reigns",
+    "name": "These Mines are the Pits",
+    "desc": "Complete Story Mission: The Great Escape."
+  },
+  {
+    "id": "ach_you_want_a_war",
+    "name": "F!#& YOU, MISSILE",
+    "desc": "Complete Story Mission: Missile Cowboy."
+  },
+  {
+    "id": "ach_finally_on_the_offensive",
+    "name": "Finally on the Offensive",
+    "desc": "Complete Story Mission: Tangled Up In Blue."
+  },
+  {
+    "id": "ach_knowing_the_cost_of_war",
+    "name": "Mistakes and Triumphs",
+    "desc": "Complete Story Mission: The Shatterer of Worlds."
+  },
+  {
+    "id": "ach_one_hundred_percent",
+    "name": "Winner Takes All, Again",
+    "desc": "100% Just Cause 3."
+  },
+  {
+    "id": "ach_sanctuary",
+    "name": "Forgive Me, Father...",
+    "desc": "Take sanctuary in a monastery to clear Heat Level 5."
+  },
+  {
+    "id": "ach_beat_that",
+    "name": "Can't Touch This",
+    "desc": "Call-Out another player in a Feat."
+  },
+  {
+    "id": "ach_first_time_modder",
+    "name": "MOD Initiate",
+    "desc": "Unlock your first Gear MOD, and then activate it."
+  },
+  {
+    "id": "ach_gear_head",
+    "name": "MOD Specialist",
+    "desc": "Unlock every Gear MOD in a single category."
+  },
+  {
+    "id": "ach_knowing_your_options",
+    "name": "MOD Tinkerer",
+    "desc": "Have every Gear MOD active for at least 1 minute each."
+  },
+  {
+    "id": "ach_mm400",
+    "name": "Son of Medici",
+    "desc": "Complete Story Mission: Son of Medici."
+  },
+  {
+    "id": "ach_answered_the_bell",
+    "name": "Anything You Can Do...",
+    "desc": "Beat a score you were Called-Out on."
+  },
+  {
+    "id": "ach_encounter_first",
+    "name": "First Encounter",
+    "desc": "Complete an Encounter."
+  },
+  {
+    "id": "ach_encounter_resupply_points",
+    "name": "Supply and Demand",
+    "desc": "Unlock 10 Resupply Points by completing Encounters."
+  },
+  {
+    "id": "ach_encounter_priests",
+    "name": "Three Holy Hideaways",
+    "desc": "Unlock 3 Heat-Clearing Priests by completing Encounters."
+  },
+  {
+    "id": "ach_boostwingsuit_out_of_water",
+    "name": "Like a Fish... in the Air!",
+    "desc": "Use the Bavarium Wingsuit to take off from water."
+  },
+  {
+    "id": "ach_missile_evaded",
+    "name": "Look at the Sly Fox",
+    "desc": "Use the Barrel Roll to evade 10 incoming missiles."
+  },
+  {
+    "id": "ach_dlc1_completed",
+    "name": "My Name is Eden",
+    "desc": "Beat the last mission of the Sky Fortress Expansion and complete the story arc."
+  },
+  {
+    "id": "ach_dlc1_mission2boss_completed",
+    "name": "Break a Leg!",
+    "desc": "Defeat the \"Old Friend\" (Boss at the end of \"Taking Control\")."
+  },
+  {
+    "id": "ach_dlc1_all_drone_types_defeated",
+    "name": "Stock-Keeping",
+    "desc": "Defeat 1 of each Drone type."
+  },
+  {
+    "id": "ach_dlc1_1gear_per_challenge",
+    "name": "Quite the Connoisseur",
+    "desc": "Earn at least 1 Gear in all Challenges of the Sky Fortress Expansion."
+  },
+  {
+    "id": "ach_dlc1_5gear_per_challenge",
+    "name": "A True Master",
+    "desc": "Earn 5 Gears in all Challenges of the Sky Fortress Expansion."
+  },
+  {
+    "id": "ach_dlc2_completed",
+    "name": "In the Heart of Darkness",
+    "desc": "Beat the last mission of the Mech Land Assault Expansion and complete the story arc."
+  },
+  {
+    "id": "ach_dlc2_1gear_per_challenge",
+    "name": "Certified eDEN Mech Operator",
+    "desc": "Earn at least 1 Gear in all Challenges of the Mech Land Assault Expansion."
+  },
+  {
+    "id": "ach_dlc2_5gear_per_challenge",
+    "name": "eDEN Employee of the Year",
+    "desc": "Earn 5 Gears in all Challenges of the Mech Land Assault Expansion."
+  },
+  {
+    "id": "ach_dlc2_mech_hijack",
+    "name": "One Mech of a Ride",
+    "desc": "Hijack your first Mech."
+  },
+  {
+    "id": "ach_dlc2_liberate_detention_camps",
+    "name": "Free Birds",
+    "desc": "Liberate 3 Detention Camps."
+  },
+  {
+    "id": "ach_dlc2_mech_signature_move",
+    "name": "This Is Not A Fireball",
+    "desc": "Destroy 30 enemy vehicles using the Mech's Force Pulse."
+  },
+  {
+    "id": "ach_dlc3_completed",
+    "name": "One Last Score",
+    "desc": "Beat the last mission of the Bavarium Sea Heist expansion and complete the story arc."
+  },
+  {
+    "id": "ach_dlc3_rocket_boat_defeat_helicopters",
+    "name": "Loochador Master",
+    "desc": "Defeat 5 enemy helicopters with the Rocket Boat."
+  },
+  {
+    "id": "ach_dlc3_rocket_boat_defeat_vehicles",
+    "name": "The Flying Medician",
+    "desc": "Defeat 10 enemy vehicles while in the air with the Rocket Boat."
+  },
+  {
+    "id": "ach_dlc3_get_the_rocket_boat",
+    "name": "I Should Buy A Boat",
+    "desc": "Get the Rocket Boat, also known as \"The Loochador\"."
+  },
+  {
+    "id": "ach_dlc3_lightning_gun_defeat_helicopters",
+    "name": "Lightning Bolt!",
+    "desc": "Defeat 1 enemy helicopter using the eDEN Spark."
+  },
+  {
+    "id": "ach_dlc3_lightning_gun_defeat_enemies",
+    "name": "Staying Power",
+    "desc": "Defeat 10 enemies with the same eDEN Spark strike."
+  }
+]

@@ -1,0 +1,655 @@
+{
+  "appid": "409710",
+  "name": "《生化奇兵：传承版》",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "18-28（首遍救人全收集 12-16 + 二周目生存者硬核 6-12）",
+    "difficulty": 7,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": false,
+    "source": "https://www.trueachievements.com/game/BioShock-Remastered/achievements",
+    "updatedAt": "2026-12-18",
+    "summary": "本作全成就最大的坑是善恶抉择互斥：「小妹妹拯救者」要求全程不采集任何一个小妹妹（全救），而「成为大老爹」要求至少采集一个小妹妹变成大老爹，二者同一周目绝无可能同时拿到，因此最少要打两遍。好消息是线性流程里、打最终 BOSS 之前可以坐潜水船自由回到之前任何区域（欢迎来到极乐城除外），所以小妹妹、研究照片、录音日记这类漏了都能在终局前回头补；但一旦打完最终 BOSS 就结束，没有章节选择、没有二周目继承，终局后才想起来的遗漏只能再开一周目。建议首遍普通难度走「全救」路线，把研究、破解、发明、武器升级、录音日记一次性做满，顺手完成三个小妹妹专项任务（我的单人小队／闪电般的转折／残酷的世界）的救人条件；二周目直接选生存者难度，采集至少一个小妹妹拿「成为大老爹」，并把「不用重生舱」「只造成扳钳／质体／破解伤害」这类硬核条件叠在同一遍做完。要注意「小妹妹拯救者」在部分版本有弹出故障——打最终 BOSS 前务必手动存档，没跳就读档重打最终战；难度切换的取巧打法也建议存档后再试。"
+  },
+  "checkpoints": [
+    {
+      "id": "two-playthroughs",
+      "severity": "info",
+      "name": "开坑规划 · 善恶抉择互斥，注定要两遍",
+      "warning": "「小妹妹拯救者」要求全救不采集，「成为大老爹」要求至少采集一个小妹妹，二者同一周目无法同时达成。游戏没有二周目继承，也没有章节选择，硬核难度成就又必须重开，所以首白一定要规划两遍，别指望一遍全拿。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_130",
+        "ACHIEVEMENT_135"
+      ],
+      "action": "第一遍普通难度全救小妹妹，拿「小妹妹拯救者」并把研究／破解／发明／武器／录音日记等收集型成就一次做满；第二遍生存者难度，采集至少一个小妹妹拿「成为大老爹」，同时叠「不用重生舱」和「扳钳闯关」。把硬核条件尽量塞进同一遍，减少第三遍的可能。"
+    },
+    {
+      "id": "little-sister-choice",
+      "severity": "caution",
+      "name": "小妹妹抉择 · 终局前可回头，最终战后无法补救",
+      "warning": "每打败一只大老爹就要对它的小妹妹做「采集」或「解救」的选择。「小妹妹拯救者」要求一个都不采集。打最终 BOSS 之前可以坐潜水船回之前的区域补没处理的小妹妹（欢迎来到极乐城关卡除外），暂停菜单会显示每区剩余的大老爹和小妹妹数量；但一旦通关就结束，没有回头路。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_130",
+        "ACHIEVEMENT_134",
+        "ACHIEVEMENT_135"
+      ],
+      "action": "每区看完暂停菜单的剩余图标再离开，全救路线一律选「解救」。错过的小妹妹在打最终 BOSS 前坐潜水船回对应区域处理。做选择前手动存一次档，手滑按错能读档重来。"
+    },
+    {
+      "id": "savior-pop",
+      "severity": "caution",
+      "name": "最终 BOSS · 「小妹妹拯救者」有弹出故障",
+      "warning": "社区大量反馈「小妹妹拯救者」在全救通关后不一定立刻弹出，部分版本只有在生存者难度完成最终 BOSS 才认定；还有玩家反映需要重打一次最终战才跳。这是成就判定的已知故障，不是路线错误。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_130",
+        "ACHIEVEMENT_200"
+      ],
+      "action": "打最终 BOSS（阿特拉斯／方丹）之前手动存档并留一份备份。若全救通关后没跳，读档把难度切到生存者再重打最终战，或者干脆在二周目生存者难度完成最终 BOSS 时一并解锁。别在没备份的情况下反复打最终战。"
+    },
+    {
+      "id": "cohen",
+      "severity": "caution",
+      "name": "欢乐之城 · 科恩的房间与「讽刺」不可错过后补",
+      "warning": "「找到科恩的房间」要求先别杀桑德·科恩，等欢乐之城剧情后回墨丘利公寓找他；提前杀死他就永远进不去房间。「讽刺」要给科恩的尸体拍照，也需要他活着走到那一步。这两条一旦顺序错了，只能读档或重开周目。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_137",
+        "ACHIEVEMENT_138",
+        "ACHIEVEMENT_26"
+      ],
+      "action": "欢乐之城全程留科恩一命，完成他的「杰作选集」（保住所有展品和 splicing 的表演者）后离开。之后回墨丘利公寓他的房间，屋内两名舞者被解决后他会现身开打，进房即可拿「找到科恩的房间」；打死他后对着尸体拍一张研究照拿「讽刺」。动手前先存档。"
+    },
+    {
+      "id": "difficulty-stacking",
+      "severity": "info",
+      "name": "难度成就 · 生存者一遍叠满",
+      "warning": "「真的很厉害」（生存者通关）、「人类有权选择」（生存者通关，与上一条同时弹）、「我选择了化不可能为可能」（生存者不用重生舱通关）、「钢筋铁骨」（困难不用重生舱通关）都与难度绑定。通关类难度只会判定当前难度，选低了就得重打。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_133",
+      "ACHIEVEMENT_142",
+        "ACHIEVEMENT_141",
+        "ACHIEVEMENT_200"
+      ],
+      "action": "二周目直接选生存者难度并全程不进重生舱，一次通关即可同时拿下生存者通关两条与生存者无重生舱一条；「钢筋铁骨」的困难无重生舱通常会在生存者遍一并满足（更高难度向上兼容），若没跳再单独补一遍困难无重生舱。想用最终 BOSS 抽 ADAM 时切难度的取巧打法，务必先存档。"
+    },
+    {
+      "id": "wrench-only",
+      "severity": "info",
+      "name": "扳钳闯关 · 全程只靠扳钳／质体／破解造成伤害",
+      "warning": "「扳钳闯关」要求整周目对所有敌人只造成扳钳、质体、破解三类伤害，不能用枪械、不能靠大老爹或炮台误伤补刀。规则从开局算到通关，中途破例就得重开。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_1155"
+      ],
+      "action": "把这条和生存者无重生舱遍合并：整遍只用扳钳近战、电击／虫害等质体和破解目标，武器只作为摆设别开火。部分 BOSS 战靠环境（水中电击）和质体磨血，耐心一点即可；一旦不小心开枪就读档或重开该遍。"
+    },
+    {
+      "id": "research-photos",
+      "severity": "caution",
+      "name": "研究照片 · 每类都要最高级，漏一类就白拍",
+      "warning": "研究类成就要求给每一类研究对象都拍到「最高等级」研究照：「研究专家」完成全部研究、「摄影大师」每类至少一张、「优秀毕业生」每个目标最高级、「高质量研究照片」要求单张最高级。同一类反复拍升级，只拍低等级不算完成。小妹妹和几种 splicer／大老爹都要覆盖。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_115",
+        "ACHIEVEMENT_114",
+        "ACHIEVEMENT_1116",
+        "ACHIEVEMENT_116"
+      ],
+      "action": "首遍拿到研究相机后，遇到每一类新敌人都连续拍到照片等级封顶（画面会给最高级提示）再往下走，尤其别漏小妹妹和只在特定关卡出现的钢钻型／铆钉型等。参考研究目标清单逐类核对，漏掉的类别在终局前坐潜水船回对应区域补拍。"
+    },
+    {
+      "id": "all-diaries",
+      "severity": "caution",
+      "name": "录音日记 · 单次通关集齐",
+      "warning": "「历史学家」要求找到所有录音日记，「黑匣子回收」更要求「在单次通关中」收集所有报纸和日志。终局前可以回头补，但一旦通关再补就得重开一周目。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_132",
+        "ACHIEVEMENT_1156"
+      ],
+      "action": "首遍边推边对照录音日记位置攻略逐个收集，别跳对话区域。打最终 BOSS 之前用暂停菜单和攻略核对总数，缺的去对应区域补，确保在同一遍内集齐后再通关。"
+    },
+    {
+      "id": "collectibles-409710",
+      "severity": "info",
+      "name": "收集与肝度项 · 首遍顺手做满，别拖到终局后",
+      "warning": "武器全部升满、发明 100 件、模块 53 个、累计破解 50 次、买满栏位、老虎机头奖等都是累计或花钱项目，不存在「错过」，但都很耗时间和资源。终局后游戏结束、无法回头，这些必须在打最终 BOSS 之前做完。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_103",
+        "ACHIEVEMENT_128",
+        "ACHIEVEMENT_131",
+        "ACHIEVEMENT_124"
+      ],
+      "action": "首遍就把武器升级件全装、买齐弹药配方后在制造机刷满发明次数、破解可重置的贩卖机刷次数、靠解救小妹妹攒亚当买满栏位。终局前核对一遍进度，缺的坐潜水船回对应区域补齐再通关。"
+    },
+    {
+      "id": "little-sister-challenges",
+      "severity": "caution",
+      "name": "三个小妹妹专项 · 各有救人＋限时＋收集条件",
+      "warning": "「我的单人小队」「闪电般的转折」「残酷的世界」各有一组独立成就（救援人员／救援专家／收集家／和平主义或硬汉等），其中「残酷的世界－救援专家」明确要求中等或更高难度、15 分钟内救出，「残酷的世界－硬汉」要求中等以上只用扳钳。低难度做这些限时项不生效。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_143",
+        "ACHIEVEMENT_148",
+        "ACHIEVEMENT_152",
+        "ACHIEVEMENT_154"
+      ],
+      "action": "首遍就选普通（中等）或以上难度，遇到这三个小妹妹时按攻略逐个满足：救人、计时内完成、收齐该关收藏品／玫瑰、给摩天轮充电 9 次、不摧毁任何炮台、只用扳钳等。做之前手动存档，一个场景通常能靠读档分别完成同组的多项条件。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑规划",
+      "goal": "确定走两遍路线：首遍普通难度全救小妹妹并做满收集，二周目生存者难度采集＋硬核通关。备好录音日记与研究目标位置攻略。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 首遍（普通难度 · 全救 ＋ 全收集）",
+      "goal": "12-16 小时。全程解救小妹妹，拿「小妹妹拯救者」；研究拍照刷到全类别最高级；破解五类机器、发明 100 件以上、买满质体／模块栏位、武器升满；集齐录音日记与报纸日志；完成三个小妹妹专项的救人／限时／收集条件；留科恩一命拿他的房间与「讽刺」。终局前回头核对所有遗漏。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 二周目（生存者难度 · 硬核通关）",
+      "goal": "6-12 小时。生存者难度、不用重生舱、只对敌人造成扳钳／质体／破解伤害，一遍叠掉难度与「扳钳闯关」成就；采集至少一个小妹妹拿「成为大老爹」。最终 BOSS 前存档以防「小妹妹拯救者」不弹出。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ACHIEVEMENT_7",
+      "phase": 2,
+      "category": "story",
+      "note": "剧情白送：通过「欢迎来到极乐城」关卡即可解锁。"
+    },
+    {
+      "id": "ACHIEVEMENT_20",
+      "phase": 2,
+      "category": "boss",
+      "note": "剧情 BOSS：击败斯坦曼医生，主线推进自动解锁。"
+    },
+    {
+      "id": "ACHIEVEMENT_22",
+      "phase": 2,
+      "category": "boss",
+      "note": "剧情 BOSS：击败皮吉·威尔金斯，主线推进自动解锁。"
+    },
+    {
+      "id": "ACHIEVEMENT_55",
+      "phase": 2,
+      "category": "boss",
+      "note": "剧情 BOSS：击败阿特拉斯，主线推进自动解锁。"
+    },
+    {
+      "id": "ACHIEVEMENT_24",
+      "phase": 2,
+      "category": "story",
+      "note": "剧情白送：在阿卡迪亚用质体让森林重新生长，恢复该区域生态即可。"
+    },
+    {
+      "id": "ACHIEVEMENT_26",
+      "phase": 2,
+      "category": "missable",
+      "note": "欢乐之城：完成桑德·科恩的「杰作选集」，保住全部展品与表演者、看完他的演出。别提前杀死科恩，否则相关流程中断。",
+      "warning": true,
+      "checkpoint": "cohen"
+    },
+    {
+      "id": "ACHIEVEMENT_28",
+      "phase": 2,
+      "category": "boss",
+      "note": "剧情 BOSS：击败最终 BOSS 安德鲁·莱恩，通关白送。"
+    },
+    {
+      "id": "ACHIEVEMENT_103",
+      "phase": 2,
+      "category": "grind",
+      "note": "把所有武器都升到最高级。武器升级站分布在各关，升级件数量刚好够全部武器满级；对照升级件位置攻略逐一安装。",
+      "warning": true,
+      "checkpoint": "collectibles-409710"
+    },
+    {
+      "id": "ACHIEVEMENT_97",
+      "phase": 2,
+      "category": "normal",
+      "note": "在任意武器升级站给一把武器装一个升级件即可，主线初期自然完成。"
+    },
+    {
+      "id": "ACHIEVEMENT_111",
+      "phase": 2,
+      "category": "collectible",
+      "note": "研究成就：完成对「钢钻型」（Bouncer 类大老爹）的研究，用研究相机对它连续拍到最高等级。见下方研究照片决策点。",
+      "warning": true,
+      "checkpoint": "research-photos"
+    },
+    {
+      "id": "ACHIEVEMENT_114",
+      "phase": 2,
+      "category": "collectible",
+      "note": "研究成就：为每一个研究类别至少拍一张照片。类别包括各类 splicer、大老爹和小妹妹，逐类拍到即可。见下方研究照片决策点。",
+      "warning": true,
+      "checkpoint": "research-photos"
+    },
+    {
+      "id": "ACHIEVEMENT_118",
+      "phase": 2,
+      "category": "normal",
+      "note": "破解成就：成功破解任意一台机器一次，教学阶段即可完成。"
+    },
+    {
+      "id": "ACHIEVEMENT_104",
+      "phase": 2,
+      "category": "collectible",
+      "note": "研究成就：完成对「残暴修补者」（Thuggish Splicer）的研究，用研究相机拍到最高等级。",
+      "warning": true,
+      "checkpoint": "research-photos"
+    },
+    {
+      "id": "ACHIEVEMENT_106",
+      "phase": 2,
+      "category": "collectible",
+      "note": "研究成就：完成对「蜘蛛修补者」（Spider Splicer）的研究，用研究相机拍到最高等级。",
+      "warning": true,
+      "checkpoint": "research-photos"
+    },
+    {
+      "id": "ACHIEVEMENT_107",
+      "phase": 2,
+      "category": "collectible",
+      "note": "研究成就：完成对「幽影修补者」（Houdini Splicer）的研究，用研究相机拍到最高等级。",
+      "warning": true,
+      "checkpoint": "research-photos"
+    },
+    {
+      "id": "ACHIEVEMENT_105",
+      "phase": 2,
+      "category": "collectible",
+      "note": "研究成就：完成对「铅弹修补者」（Leadhead Splicer）的研究，用研究相机拍到最高等级。",
+      "warning": true,
+      "checkpoint": "research-photos"
+    },
+    {
+      "id": "ACHIEVEMENT_108",
+      "phase": 2,
+      "category": "collectible",
+      "note": "研究成就：完成对「硝化修补者」（Nitro Splicer）的研究，用研究相机拍到最高等级。",
+      "warning": true,
+      "checkpoint": "research-photos"
+    },
+    {
+      "id": "ACHIEVEMENT_110",
+      "phase": 2,
+      "category": "collectible",
+      "note": "研究成就：完成对「铆钉」型（Rosie 大老爹）的研究，用研究相机拍到最高等级。",
+      "warning": true,
+      "checkpoint": "research-photos"
+    },
+    {
+      "id": "ACHIEVEMENT_113",
+      "phase": 2,
+      "category": "collectible",
+      "note": "研究成就：完成对小妹妹的研究，用研究相机对着小妹妹拍到最高等级。首遍全救路线接触小妹妹机会多，顺手拍满。",
+      "warning": true,
+      "checkpoint": "research-photos"
+    },
+    {
+      "id": "ACHIEVEMENT_116",
+      "phase": 2,
+      "category": "collectible",
+      "note": "研究成就：拍出一张最高等级的研究照片。拍同一个目标多张、角度清晰会让等级提升，出现最高级提示即达成。",
+      "warning": true,
+      "checkpoint": "research-photos"
+    },
+    {
+      "id": "ACHIEVEMENT_119",
+      "phase": 2,
+      "category": "normal",
+      "note": "破解成就：成功破解一台安保机器人，主线中把机器人破解成友方即可。"
+    },
+    {
+      "id": "ACHIEVEMENT_121",
+      "phase": 2,
+      "category": "normal",
+      "note": "破解成就：成功破解一台机枪炮台，让它转为友方。"
+    },
+    {
+      "id": "ACHIEVEMENT_120",
+      "phase": 2,
+      "category": "normal",
+      "note": "破解成就：成功破解一台安保摄像头。"
+    },
+    {
+      "id": "ACHIEVEMENT_122",
+      "phase": 2,
+      "category": "normal",
+      "note": "破解成就：成功破解一台自动贩卖机，破解后商品变便宜。"
+    },
+    {
+      "id": "ACHIEVEMENT_123",
+      "phase": 2,
+      "category": "normal",
+      "note": "破解成就：成功破解一个保险柜。"
+    },
+    {
+      "id": "ACHIEVEMENT_129",
+      "phase": 2,
+      "category": "collectible",
+      "note": "发明成就：发明出所有可用的弹药种类。先在采集者花园买齐弹药配方，再在制造机逐个制作一遍。",
+      "warning": true,
+      "checkpoint": "collectibles-409710"
+    },
+    {
+      "id": "ACHIEVEMENT_133",
+      "phase": 3,
+      "category": "ending",
+      "note": "难度成就：在最高难度「生存者」下通关游戏。二周目选生存者完成最终 BOSS 即可，与「人类有权选择」同时弹出。见下方难度成就决策点。",
+      "warning": true,
+      "checkpoint": "difficulty-stacking"
+    },
+    {
+      "id": "ACHIEVEMENT_125",
+      "phase": 2,
+      "category": "normal",
+      "note": "发明成就：成功发明至少一件物品，开局在制造机做一件即可。"
+    },
+    {
+      "id": "ACHIEVEMENT_30",
+      "phase": 2,
+      "category": "story",
+      "note": "剧情白送：解除方丹的精神控制，主线终段自动解锁。"
+    },
+    {
+      "id": "ACHIEVEMENT_96",
+      "phase": 2,
+      "category": "normal",
+      "note": "在任意一个质体或模块栏位轨道上买一格栏位，采集者花园处完成。"
+    },
+    {
+      "id": "ACHIEVEMENT_117",
+      "phase": 2,
+      "category": "collectible",
+      "note": "研究成就：至少给修补者（Splicer）拍一张照片，拿研究相机拍一次即可。",
+      "warning": true,
+      "checkpoint": "research-photos"
+    },
+    {
+      "id": "ACHIEVEMENT_134",
+      "phase": 2,
+      "category": "missable",
+      "note": "采集或解救游戏中所有的小妹妹。无论全救还是全采，把遇到的每个小妹妹都处理掉即可；首遍全救路线自然会与「小妹妹拯救者」一起拿到。终局前可回头补，通关后不行。",
+      "warning": true,
+      "checkpoint": "little-sister-choice"
+    },
+    {
+      "id": "ACHIEVEMENT_72",
+      "phase": 2,
+      "category": "grind",
+      "note": "在某一个质体或模块轨道买满全部栏位。钱要花在单一轨道上，别分散买。",
+      "warning": true,
+      "checkpoint": "collectibles-409710"
+    },
+    {
+      "id": "ACHIEVEMENT_94",
+      "phase": 2,
+      "category": "grind",
+      "note": "买齐全部四个质体／模块轨道里的所有栏位，比「单领域大师」更费钱。建议破解贩卖机压低价格、靠解救小妹妹攒亚当。",
+      "warning": true,
+      "checkpoint": "collectibles-409710"
+    },
+    {
+      "id": "ACHIEVEMENT_98",
+      "phase": 2,
+      "category": "normal",
+      "note": "武器升级成就：把一把武器升到最高级。是「武器大师」的逐级前置之一。"
+    },
+    {
+      "id": "ACHIEVEMENT_99",
+      "phase": 2,
+      "category": "normal",
+      "note": "武器升级成就：把两把武器升到最高级，逐级累计解锁。"
+    },
+    {
+      "id": "ACHIEVEMENT_100",
+      "phase": 2,
+      "category": "normal",
+      "note": "武器升级成就：把三把武器升到最高级，逐级累计解锁。"
+    },
+    {
+      "id": "ACHIEVEMENT_101",
+      "phase": 2,
+      "category": "normal",
+      "note": "武器升级成就：把四把武器升到最高级，逐级累计解锁。"
+    },
+    {
+      "id": "ACHIEVEMENT_102",
+      "phase": 2,
+      "category": "normal",
+      "note": "武器升级成就：把五把武器升到最高级，逐级累计解锁。"
+    },
+    {
+      "id": "ACHIEVEMENT_135",
+      "phase": 3,
+      "category": "missable",
+      "note": "采集至少一个小妹妹，让主角变成大老爹。与「小妹妹拯救者」互斥，只能放在二周目采集路线里拿。",
+      "warning": true,
+      "checkpoint": "two-playthroughs"
+    },
+    {
+      "id": "ACHIEVEMENT_136",
+      "phase": 2,
+      "category": "grind",
+      "note": "在老虎机摇到头奖。需要攒一批硬币反复摇，靠解救小妹妹和破解贩卖机攒钱换币，机率成就耐心刷。",
+      "warning": true,
+      "checkpoint": "collectibles-409710"
+    },
+    {
+      "id": "ACHIEVEMENT_137",
+      "phase": 2,
+      "category": "missable",
+      "note": "给桑德·科恩的尸体拍一张照片（「讽刺」）。必须先留科恩活到欢乐之城后续，回墨丘利公寓引发他现身并打死后再拍。见下方科恩决策点。",
+      "warning": true,
+      "checkpoint": "cohen"
+    },
+    {
+      "id": "ACHIEVEMENT_138",
+      "phase": 2,
+      "category": "missable",
+      "note": "进入桑德·科恩在墨丘利公寓的私人房间。别提前杀他，完成他的演出后回公寓触发，他现身开打后房间开放。见下方科恩决策点。",
+      "warning": true,
+      "checkpoint": "cohen"
+    },
+    {
+      "id": "ACHIEVEMENT_139",
+      "phase": 2,
+      "category": "normal",
+      "note": "用电流攻击水中的敌人（「水中电疗」）。主线中有积水区域，对站在水里的 splicer 放电即可，流程中很容易顺手完成。"
+    },
+    {
+      "id": "ACHIEVEMENT_132",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到所有录音日记。对照位置攻略逐关收集，终局前坐潜水船回头补齐；通关后补就得重开。见下方录音日记决策点。",
+      "warning": true,
+      "checkpoint": "all-diaries"
+    },
+    {
+      "id": "ACHIEVEMENT_124",
+      "phase": 2,
+      "category": "grind",
+      "note": "累计成功破解 50 次。流程中破解各类机器会自然累积，不够就反复破解可重置的自动贩卖机刷次数。",
+      "warning": true,
+      "checkpoint": "collectibles-409710"
+    },
+    {
+      "id": "ACHIEVEMENT_130",
+      "phase": 2,
+      "category": "missable",
+      "note": "全程不采集任何小妹妹完成游戏（全救）。与「成为大老爹」互斥，必须放在首遍全救路线。打最终 BOSS 前手动存档，防止成就不弹出。见下方小妹妹抉择与弹出故障决策点。",
+      "warning": true,
+      "checkpoint": "savior-pop"
+    },
+    {
+      "id": "ACHIEVEMENT_128",
+      "phase": 2,
+      "category": "grind",
+      "note": "累计发明至少 100 件物品。买齐配方后在制造机连续制作，弹药和补给都算，流程中顺手刷满。",
+      "warning": true,
+      "checkpoint": "collectibles-409710"
+    },
+    {
+      "id": "ACHIEVEMENT_131",
+      "phase": 2,
+      "category": "collectible",
+      "note": "在躯体、工程、战斗三个领域收集或发明共 53 个模块。对照模块清单逐关找、买、发明，漏的终局前回头补。",
+      "warning": true,
+      "checkpoint": "collectibles-409710"
+    },
+    {
+      "id": "ACHIEVEMENT_115",
+      "phase": 2,
+      "category": "collectible",
+      "note": "完成所有研究，即每一类研究对象都拍到研究完成。见下方研究照片决策点，逐类拍满别留缺口。",
+      "warning": true,
+      "checkpoint": "research-photos"
+    },
+    {
+      "id": "ACHIEVEMENT_141",
+      "phase": 3,
+      "category": "ending",
+      "note": "在「困难」难度下不使用重生舱通关游戏。生存者无重生舱那遍通常一并满足；若未跳再单独打一遍困难无重生舱。见下方难度成就决策点。",
+      "warning": true,
+      "checkpoint": "difficulty-stacking"
+    },
+    {
+      "id": "ACHIEVEMENT_142",
+      "phase": 3,
+      "category": "ending",
+      "note": "在「生存者」难度下不使用重生舱通关游戏。与二周目硬核通关同一遍完成，死了就读档重来，别用重生舱复活。见下方难度成就决策点。",
+      "warning": true,
+      "checkpoint": "difficulty-stacking"
+    },
+    {
+      "id": "ACHIEVEMENT_143",
+      "phase": 2,
+      "category": "missable",
+      "note": "「我的单人小队」任务中救出小妹妹。首遍选解救即可，救之前存档方便做同组其他条件。见下方三个小妹妹专项决策点。",
+      "warning": true,
+      "checkpoint": "little-sister-challenges"
+    },
+    {
+      "id": "ACHIEVEMENT_144",
+      "phase": 2,
+      "category": "missable",
+      "note": "「我的单人小队」任务中 3 分钟内救出小妹妹。计时从接手开始，路线熟悉后读档重试很快。",
+      "warning": true,
+      "checkpoint": "little-sister-challenges"
+    },
+    {
+      "id": "ACHIEVEMENT_145",
+      "phase": 2,
+      "category": "collectible",
+      "note": "「我的单人小队」任务中找到所有收藏品。对照该关收藏品攻略逐个拿齐再救小妹妹。",
+      "warning": true,
+      "checkpoint": "little-sister-challenges"
+    },
+    {
+      "id": "ACHIEVEMENT_146",
+      "phase": 2,
+      "category": "missable",
+      "note": "「我的单人小队」任务中不摧毁任何机枪炮台救出小妹妹。全程别打炮台，靠潜行或破解绕开。",
+      "warning": true,
+      "checkpoint": "little-sister-challenges"
+    },
+    {
+      "id": "ACHIEVEMENT_147",
+      "phase": 2,
+      "category": "missable",
+      "note": "「闪电般的转折」任务中救出小妹妹，选解救即可。",
+      "warning": true,
+      "checkpoint": "little-sister-challenges"
+    },
+    {
+      "id": "ACHIEVEMENT_148",
+      "phase": 2,
+      "category": "missable",
+      "note": "「闪电般的转折」任务中 4 分钟内救出小妹妹。先摸清路线再读档冲时间。",
+      "warning": true,
+      "checkpoint": "little-sister-challenges"
+    },
+    {
+      "id": "ACHIEVEMENT_149",
+      "phase": 2,
+      "category": "collectible",
+      "note": "「闪电般的转折」任务中找到所有可收集的玫瑰，照攻略把玫瑰全拿齐。",
+      "warning": true,
+      "checkpoint": "little-sister-challenges"
+    },
+    {
+      "id": "ACHIEVEMENT_150",
+      "phase": 2,
+      "category": "missable",
+      "note": "「闪电般的转折」任务中为摩天轮充电 9 次，按互动提示反复充至 9 次即可。",
+      "warning": true,
+      "checkpoint": "little-sister-challenges"
+    },
+    {
+      "id": "ACHIEVEMENT_151",
+      "phase": 2,
+      "category": "missable",
+      "note": "「残酷的世界」任务中救出小妹妹，选解救即可。",
+      "warning": true,
+      "checkpoint": "little-sister-challenges"
+    },
+    {
+      "id": "ACHIEVEMENT_152",
+      "phase": 2,
+      "category": "missable",
+      "note": "「残酷的世界」任务中在中等或更高难度、15 分钟之内救出小妹妹。首遍务必选普通（中等）以上，否则不生效。",
+      "warning": true,
+      "checkpoint": "little-sister-challenges"
+    },
+    {
+      "id": "ACHIEVEMENT_153",
+      "phase": 2,
+      "category": "collectible",
+      "note": "「残酷的世界」任务中找到所有收藏品，对照该关攻略逐个拿齐。",
+      "warning": true,
+      "checkpoint": "little-sister-challenges"
+    },
+    {
+      "id": "ACHIEVEMENT_154",
+      "phase": 2,
+      "category": "missable",
+      "note": "「残酷的世界」任务中在中等或更高难度下只用扳钳救出小妹妹，全程别用枪和质体伤害。见下方三个小妹妹专项决策点。",
+      "warning": true,
+      "checkpoint": "little-sister-challenges"
+    },
+    {
+      "id": "ACHIEVEMENT_200",
+      "phase": 3,
+      "category": "ending",
+      "note": "难度成就：在「生存者」难度下完成游戏。与「真的很厉害」同一遍生存者通关时一起弹出。",
+      "warning": true,
+      "checkpoint": "difficulty-stacking"
+    },
+    {
+      "id": "ACHIEVEMENT_1156",
+      "phase": 2,
+      "category": "collectible",
+      "note": "在单次通关中收集所有报纸和日志。终局前对照攻略集齐，别留到通关后。见下方录音日记决策点。",
+      "warning": true,
+      "checkpoint": "all-diaries"
+    },
+    {
+      "id": "ACHIEVEMENT_1116",
+      "phase": 2,
+      "category": "collectible",
+      "note": "为每个研究目标都拍一张最高等级的研究照片。比「摄影大师」更严格，每一类都要封顶。见下方研究照片决策点。",
+      "warning": true,
+      "checkpoint": "research-photos"
+    },
+    {
+      "id": "ACHIEVEMENT_1155",
+      "phase": 3,
+      "category": "ending",
+      "note": "通关全程只对敌人造成扳钳、质体、破解三类伤害。与生存者无重生舱遍合并，中途开枪就得重来。见下方扳钳闯关决策点。",
+      "warning": true,
+      "checkpoint": "wrench-only"
+    }
+  ]
+}

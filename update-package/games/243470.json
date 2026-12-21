@@ -1,0 +1,431 @@
+{
+  "appid": "243470",
+  "name": "Watch_Dogs™",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "40-60（本体主线约 20h，全支线/收集约 20-30h，Bad Blood DLC 另加 8-12h；在线合约与好友互刷耗时不定）",
+    "difficulty": 7,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3421376884",
+    "updatedAt": "2026-12-17",
+    "summary": "49 个成就＝本体 39 个 + Bad Blood（T-Bone）DLC 10 个，一周目就能全清：主线五幕看完后开放世界全部保留，随时回头补支线、收集和线上，没有互斥结局和二周目。真正卡人的不是操作而是线上成就——本作有 6 个在线合约成就（Hackification 入侵、Piggyback 跟踪、Superhighway 竞速、Stealth Cookie 潜行跟踪、Traced 被跟踪、T-Bone Tag Team 合作），而且 Steam 版看门狗存在无法连接育碧服务器的已知问题，手机「在线游戏」里若显示不出育碧账号名就进不去，需要先解决连接（换育碧版验证或找客服申诉）才有得刷；Superhighway 还必须删掉育碧好友、靠匹配撞车互刷，Traced 要加好友互刷。这是本作白金最大的不确定点，服务器状态直接决定能不能全成就。本体侧难点是「Disk Space Full」偷歌：要拦路过的车用听歌 App 识别，23 首里几首只能靠黑路人才出，纯看脸；「Freeware」要点满技能树，需升到 50 级、打完 15 个帮派据点并把西洋棋 1-10 关全三星。收集数量提前心里有数：46 个收尾人合约、18 个罪犯车队、15 个帮派据点、30 个隐私入侵、16 个 ctOS 缺口、14 座 ctOS 塔、100 个热门景点、8 支抛弃式手机。没有永久错过的成就，但收尾人合约别只反复刷同一个，否则最后一个罪犯车队可能刷不出来。"
+  },
+  "checkpoints": [
+    {
+      "id": "online-contracts",
+      "severity": "caution",
+      "name": "在线合约 · Steam 版连接问题与好友互刷",
+      "warning": "全作最大不确定点，涉及 6 个成就：本体的 Hackification（线上入侵 10 名敌方收尾人）、Piggyback（线上跟踪 10 次）、Superhighway（10 场公开线上竞速）、Stealth Cookie（不被发现完成 1 次线上跟踪）、Traced（被跟踪 5 次），以及 DLC 的 T-Bone Tag Team（10 次合作任务）。指南明确写着「Steam 版看门狗有无法游玩在线合约的问题」，手机「在线游戏」里要能显示育碧账户名才能玩，否则需要先换育碧版验证或向育碧客服发工单解决授权。这不是永久错过（服务器正常就能补），但完全依赖外部服务器与匹配，代价远高于普通成就，所以单列。",
+      "beforeAchievements": [
+        "WatchDogs_Ach_32",
+        "WatchDogs_Ach_33",
+        "WatchDogs_Ach_34",
+        "WatchDogs_Ach_36",
+        "WatchDogs_Ach_38",
+        "WatchDogs_Ach_47"
+      ],
+      "action": "进游戏后先确认手机「在线游戏」能显示育碧账号名；若不行，按社区指南的方法一（买育碧标准版进一次在线合约激活授权、2 小时内退款）或方法二（发客服工单）解决，再回来刷。在线合约在完成本体 1-5「打开你的世界」后开放，DLC 合约在完成 1-2 后开放。Superhighway 要删掉育碧好友、靠匹配撞车互刷；Traced 反过来要加育碧好友让对方跟踪你 5 次；Tag Team 和好友一起刷在线合约会顺带解锁。跟踪类若连不上好友，可退出「选择好友跟踪」界面再进重试。"
+    },
+    {
+      "id": "song-sneak",
+      "severity": "info",
+      "name": "Disk Space Full · 23 首偷歌看脸",
+      "warning": "本体最玄学的收集成就：要用偷歌 App 在路边拦正在放歌的车，识别并解锁全部 23 首歌曲。几首歌（Blvck and White、Dark Steering、Ms. Crumby）只能靠黑路人手机解锁，其余按主线进度逐步开放，前期根本收集不全。不是永久错过，纯粹耗时加运气，很多人卡在这一条。",
+      "beforeAchievements": [
+        "WatchDogs_Ach_30"
+      ],
+      "action": "先在设置里关掉音效和语音，再去路边拦正在放歌的车，用偷歌 App 识别；不是未解锁的歌就一直等到换歌。按社区列的 23 首清单逐个勾，注意 Blvck and White、Dark Steering、Ms. Crumby 要主动黑路人手机才出；有条件的话在开放世界多开车巡逻、多拦车，比定点死等快。"
+    },
+    {
+      "id": "skill-tree-grind",
+      "severity": "info",
+      "name": "Freeware · 点满技能树",
+      "warning": "要点亮技能树所有技能，硬性前置是升到 50 级、打完 15 个帮派据点、并把西洋棋 1 至 10 关全部拿到三星。等级与据点是长线活，西洋棋三星容易被忽略，属于「后期才发现差得远」的典型耗时成就，不涉及错过。",
+      "beforeAchievements": [
+        "WatchDogs_Ach_37",
+        "WatchDogs_Ach_3"
+      ],
+      "action": "把帮派据点 15 个全打（也是 Basest Base 成就），合成经验尽快升到 50 级；西洋棋在咖啡厅玩，1-10 关每关都要打到三星，别只通关就走。技能点攒够后回技能树一次点满。"
+    },
+    {
+      "id": "contract-farming",
+      "severity": "info",
+      "name": "刷合约的隐藏陷阱 · 车队刷新与炸弹车",
+      "warning": "几个计数成就有联动坑：End Line 要求完成 40 个收尾人合约（共 46 个），指南提醒别只反复刷同一个合约，否则最后一个罪犯车队可能永远刷不出来、导致 Road Rage（18 个罪犯车队）卡死；DLC 的 T-Bone Negative Eugenics（遥控车一次炸死 4 人）要先完成 15 个私人军队合约才能给遥控车加装炸弹，需提前规划。另有一批成就是跨系统累计，前期顺手做即可，不必刻意刷。",
+      "beforeAchievements": [
+        "WatchDogs_Ach_2",
+        "WatchDogs_Ach_6",
+        "WatchDogs_Ach_49"
+      ],
+      "action": "收尾人合约尽量轮换着做、别死刷一个，保证 18 个罪犯车队都能正常刷出；遥控车炸弹解锁后，到 DLC 第 2 章任务 1 回托比亚斯家、桥底大批收尾人涌来的时机，直接开遥控车冲进人群引爆，一次凑 4 杀；私人军队合约趁早刷满 15 个解锁炸弹改装。"
+    },
+    {
+      "id": "bad-blood-dlc",
+      "severity": "info",
+      "name": "Bad Blood（T-Bone）DLC · 10 个成就",
+      "warning": "T-Bone 前缀的 10 个成就来自 Bad Blood DLC，需拥有季票或单独 DLC。DLC 主线 3 章流程必得 3 个成就；其余为支线调查、29 次驾车任务、三类各 20 个合约、遥控车炸 4 人，以及 10 次多人合作任务（Tag Team，同样受上面的在线连接问题影响）。没有互斥或错过点，但 DLC 合约与本体共用在线连接。",
+      "beforeAchievements": [
+        "WatchDogs_Ach_40",
+        "WatchDogs_Ach_41",
+        "WatchDogs_Ach_42",
+        "WatchDogs_Ach_43",
+        "WatchDogs_Ach_44",
+        "WatchDogs_Ach_45",
+        "WatchDogs_Ach_46",
+        "WatchDogs_Ach_47",
+        "WatchDogs_Ach_48",
+        "WatchDogs_Ach_49"
+      ],
+      "action": "先打 DLC 三章主线拿流程成就；遥控车炸弹要先做满 15 个私人军队合约解锁改装，再到 2-1 桥底大批敌人处一次炸死 4 人。驾车任务 29 次可重复刷同一个；支线调查完成 5 个后各自解锁最后任务；三类合约各 20 次可反复做同一个，Tag Team 则需在在线合作里和好友一起刷。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "本体主线 · 一周目",
+      "goal": "推完五章主线并看完结局，随剧情拿到 6 个主线成就；在线合约需先完成 1-5「打开你的世界」才开放。"
+    },
+    {
+      "id": 2,
+      "name": "本体支线与收集",
+      "goal": "清完所有调查/合约/据点/车队、ctOS 塔与缺口、隐私入侵、热门景点、偷歌与技能树；解决在线合约成就。"
+    },
+    {
+      "id": 3,
+      "name": "Bad Blood DLC",
+      "goal": "购入 DLC 后打完 T-Bone 三章主线，清掉支线调查、驾车任务、三类合约、遥控车与多人合作成就。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "WatchDogs_Ach_1",
+      "phase": 1,
+      "category": "story",
+      "note": "Hello World：撂倒莫里斯，主线流程必得。"
+    },
+    {
+      "id": "WatchDogs_Ach_8",
+      "phase": 1,
+      "category": "story",
+      "note": "Family Man：完成第 1 章，主线流程必得。"
+    },
+    {
+      "id": "WatchDogs_Ach_9",
+      "phase": 1,
+      "category": "story",
+      "note": "Who Is Raymond Kenney?：完成第 2 章，主线流程必得。"
+    },
+    {
+      "id": "WatchDogs_Ach_10",
+      "phase": 1,
+      "category": "story",
+      "note": "One Down, One to Go：完成第 3 章，主线流程必得。"
+    },
+    {
+      "id": "WatchDogs_Ach_11",
+      "phase": 1,
+      "category": "story",
+      "note": "Vengeance：完成第 4 章，主线流程必得。"
+    },
+    {
+      "id": "WatchDogs_Ach_12",
+      "phase": 1,
+      "category": "story",
+      "note": "Log Off：完成第 5 章，主线流程必得。"
+    },
+    {
+      "id": "WatchDogs_Ach_2",
+      "phase": 2,
+      "category": "grind",
+      "note": "End of Line：完成 40 个收尾人合约，全图共 46 个。别只反复刷同一个，否则最后一个罪犯车队可能刷不出来。"
+    },
+    {
+      "id": "WatchDogs_Ach_3",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Basest Base：完成所有 15 个帮派据点，随游玩进度陆续出现。"
+    },
+    {
+      "id": "WatchDogs_Ach_4",
+      "phase": 2,
+      "category": "collectible",
+      "note": "They Call Him The Vigilante：完成全部 5 类调查（贩卖人口/军火交易/QR 码/失踪人口等），每类最后一个任务需先完成该类前 10 个才解锁。"
+    },
+    {
+      "id": "WatchDogs_Ach_5",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Peephole：完成全部 30 个隐私入侵，解开 ctOS 塔后才会在地图显示。"
+    },
+    {
+      "id": "WatchDogs_Ach_6",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Road Rage：完成全部 18 个罪犯车队；车队不出现时去多打收尾人合约。"
+    },
+    {
+      "id": "WatchDogs_Ach_7",
+      "phase": 2,
+      "category": "grind",
+      "note": "Enforcer：用犯罪侦测系统撂倒 20 位已确认罪犯，在芝加哥漫游时随机刷新。"
+    },
+    {
+      "id": "WatchDogs_Ach_13",
+      "phase": 2,
+      "category": "grind",
+      "note": "Hard Crash：执行 10 次车辆破坏，可用路障、蒸汽管线或榴弹发射器打行驶中的车。"
+    },
+    {
+      "id": "WatchDogs_Ach_14",
+      "phase": 2,
+      "category": "grind",
+      "note": "Communication Fail：用非致命撂倒阻止 10 位平民报警，干扰通讯或抢手机均可。"
+    },
+    {
+      "id": "WatchDogs_Ach_15",
+      "phase": 2,
+      "category": "grind",
+      "note": "Bookmarked：标记 100 名敌人，按 Z 拿手机或用 ctOS 扫描即可。"
+    },
+    {
+      "id": "WatchDogs_Ach_16",
+      "phase": 2,
+      "category": "normal",
+      "note": "Power Cycle：参与 5 种不同城市小游戏（骗局/扑克/喝酒比赛/西洋棋/拉霸）。"
+    },
+    {
+      "id": "WatchDogs_Ach_17",
+      "phase": 2,
+      "category": "normal",
+      "note": "Magic Smoke：单次专注力期间击杀 4 名敌人，按 Ctrl 开专注后集中处理。"
+    },
+    {
+      "id": "WatchDogs_Ach_18",
+      "phase": 2,
+      "category": "grind",
+      "note": "Escape Loop：逃离 15 次警方追捕，梅德麦尔河边开船跑路是常用刷点，注意等扫描完成再跑。"
+    },
+    {
+      "id": "WatchDogs_Ach_19",
+      "phase": 2,
+      "category": "normal",
+      "note": "Free Radical：逃离一次 5 级警方追捕，主线 1-9 和 4-2 会自然升到 5 级。"
+    },
+    {
+      "id": "WatchDogs_Ach_20",
+      "phase": 2,
+      "category": "grind",
+      "note": "White Rabbit Object：逃离 15 次警方扫描，梅德麦尔河边开枪引警报后开船跑，记得干扰通讯。"
+    },
+    {
+      "id": "WatchDogs_Ach_21",
+      "phase": 2,
+      "category": "normal",
+      "note": "Scanproof：逃离一次 5 级警方扫描，做个逃跑类收尾人合约到 4 级白名后再杀几人升 5 级。"
+    },
+    {
+      "id": "WatchDogs_Ach_22",
+      "phase": 2,
+      "category": "grind",
+      "note": "Hardware Fail：射爆 15 辆不同车的轮胎，静止或行驶中均可。"
+    },
+    {
+      "id": "WatchDogs_Ach_23",
+      "phase": 2,
+      "category": "normal",
+      "note": "Black Hat Trick：用一颗土制炸药同时炸死 3 名敌人，可与 Magic Smoke 一起做。"
+    },
+    {
+      "id": "WatchDogs_Ach_24",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Revoking Client Privileges：完成贩卖人口调查的最后任务，该调查共 11 个任务，做完前 10 个解锁最后一个。"
+    },
+    {
+      "id": "WatchDogs_Ach_25",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Saturday Night Special：完成军火交易调查的最后任务，共 10 个，主线 2-4 后可全收集。"
+    },
+    {
+      "id": "WatchDogs_Ach_26",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Sanity Check：收集全部 8 支抛弃式手机，主线 3-1 后可全收集。"
+    },
+    {
+      "id": "WatchDogs_Ach_27",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Read-only：完成 QR 码调查的最后任务，二维码共 17 个，前期无法全收集，主线推进后再补。"
+    },
+    {
+      "id": "WatchDogs_Ach_28",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Darkness Looms：完成失踪人口调查的最后任务，共 7 个，前期无法全收集。"
+    },
+    {
+      "id": "WatchDogs_Ach_29",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Geolocated：在全部 100 个热门景点打卡，用手机的景点 App 定位，较易漏的是地图右侧灯塔。"
+    },
+    {
+      "id": "WatchDogs_Ach_30",
+      "phase": 2,
+      "category": "grind",
+      "note": "Disk Space Full：用偷歌 App 解锁全部 23 首歌曲，几首只能靠黑路人手机出，最看脸的一条。",
+      "warning": true,
+      "checkpoint": "song-sneak"
+    },
+    {
+      "id": "WatchDogs_Ach_31",
+      "phase": 2,
+      "category": "normal",
+      "note": "Social Lubricant：喝酒比赛在等级 10 打败全部 3 个对手，位置在收容区、环状线区、波尼。"
+    },
+    {
+      "id": "WatchDogs_Ach_32",
+      "phase": 2,
+      "category": "online",
+      "note": "Hackification：线上骇入并成功入侵 10 名敌方收尾人。需先完成 1-5，依赖育碧服务器连接。",
+      "warning": true,
+      "checkpoint": "online-contracts"
+    },
+    {
+      "id": "WatchDogs_Ach_33",
+      "phase": 2,
+      "category": "online",
+      "note": "Piggyback：线上跟踪并成功观察 10 名敌方收尾人，建议匹配，跟好友撞车较费时。",
+      "warning": true,
+      "checkpoint": "online-contracts"
+    },
+    {
+      "id": "WatchDogs_Ach_34",
+      "phase": 2,
+      "category": "online",
+      "note": "Superhighway：完成 10 场公开线上竞速，需删掉育碧好友靠匹配撞车互刷。",
+      "warning": true,
+      "checkpoint": "online-contracts"
+    },
+    {
+      "id": "WatchDogs_Ach_35",
+      "phase": 2,
+      "category": "collectible",
+      "note": "System Mangler：完成全部 16 个 ctOS 破解（缺口）。"
+    },
+    {
+      "id": "WatchDogs_Ach_36",
+      "phase": 2,
+      "category": "online",
+      "note": "Stealth Cookie：不被发现完成一次线上跟踪，成功跟踪 1 次后解锁。",
+      "warning": true,
+      "checkpoint": "online-contracts"
+    },
+    {
+      "id": "WatchDogs_Ach_37",
+      "phase": 2,
+      "category": "grind",
+      "note": "Freeware：点亮技能树所有技能，需升到 50 级、打完 15 个帮派据点并把西洋棋 1-10 关全三星。",
+      "warning": true,
+      "checkpoint": "skill-tree-grind"
+    },
+    {
+      "id": "WatchDogs_Ach_38",
+      "phase": 2,
+      "category": "online",
+      "note": "Traced：被跟踪 5 次，加育碧好友让好友跟踪你即可。",
+      "warning": true,
+      "checkpoint": "online-contracts"
+    },
+    {
+      "id": "WatchDogs_Ach_39",
+      "phase": 2,
+      "category": "collectible",
+      "note": "Clear Signals：解开全部 ctOS 塔，共 13+1 座，主线 3-1 解锁其中 1 座。"
+    },
+    {
+      "id": "WatchDogs_Ach_40",
+      "phase": 3,
+      "category": "dlc",
+      "note": "T-Bone: Friends in Need：Bad Blood DLC 第 1 章，流程必得。",
+      "warning": true,
+      "checkpoint": "bad-blood-dlc"
+    },
+    {
+      "id": "WatchDogs_Ach_41",
+      "phase": 3,
+      "category": "dlc",
+      "note": "T-Bone: No Easy Fix：Bad Blood DLC 第 2 章，流程必得。",
+      "warning": true,
+      "checkpoint": "bad-blood-dlc"
+    },
+    {
+      "id": "WatchDogs_Ach_42",
+      "phase": 3,
+      "category": "dlc",
+      "note": "T-Bone: Pest Control：Bad Blood DLC 第 3 章，流程必得。",
+      "warning": true,
+      "checkpoint": "bad-blood-dlc"
+    },
+    {
+      "id": "WatchDogs_Ach_43",
+      "phase": 3,
+      "category": "dlc",
+      "note": "T-Bone: Mob Ruled：完成 20 个芝加哥南方社团合约，可反复做同一个。",
+      "warning": true,
+      "checkpoint": "bad-blood-dlc"
+    },
+    {
+      "id": "WatchDogs_Ach_44",
+      "phase": 3,
+      "category": "dlc",
+      "note": "T-Bone: Second Amendment：完成 20 个私人军队合约，可找好友重复做在线任务。",
+      "warning": true,
+      "checkpoint": "bad-blood-dlc"
+    },
+    {
+      "id": "WatchDogs_Ach_45",
+      "phase": 3,
+      "category": "dlc",
+      "note": "T-Bone: Unfixable：完成 20 个收尾人合约，可反复做同一个。",
+      "warning": true,
+      "checkpoint": "bad-blood-dlc"
+    },
+    {
+      "id": "WatchDogs_Ach_46",
+      "phase": 3,
+      "category": "dlc",
+      "note": "T-Bone: Full Circuit：完成 29 次驾车任务，可重复刷同一个任务。",
+      "warning": true,
+      "checkpoint": "bad-blood-dlc"
+    },
+    {
+      "id": "WatchDogs_Ach_47",
+      "phase": 3,
+      "category": "dlc",
+      "note": "T-Bone: Tag Team：完成 10 次多人合作任务，需在线连接并与好友一起刷。",
+      "warning": true,
+      "checkpoint": "online-contracts"
+    },
+    {
+      "id": "WatchDogs_Ach_48",
+      "phase": 3,
+      "category": "dlc",
+      "note": "T-Bone: Looking For Trouble：完成 DLC 全部支线调查（猎杀狐狸、戴夫们的会议），各完成 5 个后解锁最后任务。",
+      "warning": true,
+      "checkpoint": "bad-blood-dlc"
+    },
+    {
+      "id": "WatchDogs_Ach_49",
+      "phase": 3,
+      "category": "dlc",
+      "note": "T-Bone: Negative Eugenics：遥控车一次炸死 4 人；先做满 15 个私人军队合约解锁炸弹，再到 2-1 桥底大批敌人处引爆。",
+      "warning": true,
+      "checkpoint": "contract-farming"
+    }
+  ]
+}

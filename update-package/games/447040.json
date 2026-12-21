@@ -1,134 +1,459 @@
 {
   "appid": "447040",
   "name": "Watch_Dogs® 2",
-  "curated": false,
-  "phases": [],
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "30-50（本体主线约 20h，支线/收集约 10-20h；纯单人成就约 40h，在线成就耗时看匹配）",
+    "difficulty": 6,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3351218782",
+    "updatedAt": "2026-12-17",
+    "summary": "55 个成就＝本体 45 个 + DLC 5 个（人类条件 4 个、决不妥协 1 个）。要拿全成就必须拥有「人类条件」和「决不妥协」两个 DLC（或季票/黄金版），否则 5 个 DLC 成就无解。游戏没有难度相关成就，选简单即可，一周目通关后开放世界照常保留、随时补漏。难度主要来自 6 个强制在线成就和 1 个可选在线：帮派之一、天生杀手、拜托马可仕别伤了他们、携手合作、当个菜鸟这 5 个还算好解（赏金猎人模式玩的人不少，部分可用私人派对解决），但「最终决战」要求决斗模式 2v2 拿最多连胜（四连胜以上），如今匹配困难、平衡性差，是全作公认最折磨的一条，社区有人匹配不到人甚至用修改器才解出——这是白金的最大不确定点，且必须在队伍里连胜场次最高才算数。没有永久错过的成就，单人侧基本是清单式勾选：约 20 个主线行动成就流程必得，加上摸狗、自拍、买车、收集 24 个重要数据、拍 25 张侦察姬照片等杂项。几个小坑提前知道：飞跃羚羊（单次跳跃 140 公尺）坐标要求苛刻，呕发事件（拍路人呕吐）纯看脸，研究员要优先拿无人机与帕罗奥图数据否则部分点够不着。没有二周目和互斥结局。"
+  },
+  "checkpoints": [
+    {
+      "id": "online-achievements",
+      "severity": "caution",
+      "name": "在线成就 · 六个强制 + 决斗四连胜",
+      "warning": "全作最大坎，共 6 个强制在线成就：帮派之一（5 次 DedSec 事件）、天生杀手（赏金猎人解决 1 名猎人）、拜托马可仕别伤了他们（赏金猎人解决 5 名逃犯）、携手合作（完成 1 次在线合作行动）、当个菜鸟（入侵另一名黑客），以及最狠的最终决战（决斗模式 2v2 连胜奖励最多）。前 5 个相对好办：赏金猎人玩的人还不算少，帮派之一可开 4 人私人派对刷出病毒/装甲货车事件。但最终决战要决斗模式四连胜以上、且你在队伍里连胜场次最高（与队友相同也算），如今匹配困难、进攻方平衡性差，社区指南作者称自己匹配不上几乎靠修改器才解出，属于高度依赖服务器与运气的成就。不是永久错过，但代价远大于普通成就。",
+      "beforeAchievements": [
+        "WatchDogs2_Ach_22",
+        "WatchDogs2_Ach_23",
+        "WatchDogs2_Ach_24",
+        "WatchDogs2_Ach_25",
+        "WatchDogs2_Ach_27",
+        "WatchDogs2_Ach_56"
+      ],
+      "action": "先做前 5 个：手机「多人连接」选赏金猎人，开启悬赏等猎人过来用炸药解决（天生杀手）；选寻找目标解决 5 名不同逃犯（拜托马可仕，注意不能同一个玩家杀 5 次）；地图紫色图标选一个做且需有人加入你的游戏（携手合作）；多人连接选连接入侵找目标入侵（当个菜鸟）；帮派之一遇不到就在多人连接开 4 人私人派对，地图会刷出病毒事件，完成 5 次。最终决战：进决斗模式 2v2 尽量拿四连胜，务必保证自己的连胜数是全队最高；快输时按 Alt+F4 或任务管理器强退可保留连胜次数（正常退出算逃跑会中断），匹配等待时可顺手收集技能点（决斗中不能快速移动）。优先选抢硬盘、下载数据模式，避开难赢的服务器攻防；善用无人机看点和投放炸药技能。"
+    },
+    {
+      "id": "dlc-operations",
+      "severity": "info",
+      "name": "DLC 成就 · 需人类条件与决不妥协",
+      "warning": "5 个 DLC 成就里，不是送比萨的、你的生命评价、奈米般的胜利来自「人类条件」，升得真快来自「决不妥协」，还有获取奖赏也需要人类条件 DLC。没有这两个 DLC 就永远缺 5 个成就，所以开打前先确认已拥有季票或黄金版（注意豪华版不含季票）。其中获取奖赏较特殊：要做完一组随机刷新的委托任务才会解锁最终委托「All You Can Eat」，完成后才弹成就，属于流程隐藏而非错过。",
+      "beforeAchievements": [
+        "WatchDogs2_Ach_51",
+        "WatchDogs2_Ach_52",
+        "WatchDogs2_Ach_53",
+        "WatchDogs2_Ach_54",
+        "WatchDogs2_Ach_55"
+      ],
+      "action": "先备齐「人类条件」和「决不妥协」DLC。奈米般的胜利要打完主线黑客战争后才触发，建议留到最后；你的生命评价建议先点出「大规模载具骇入」技能再做，逃通缉那段会轻松很多。获取奖赏：反复做委托任务，注意扳手结尾台词——当他报出虎克的真实姓名时说明最终委托已解锁，此时只能玩这一个任务，做完即弹成就。"
+    },
+    {
+      "id": "collectibles-grind",
+      "severity": "info",
+      "name": "收集与购买 · 24 数据 / 25 照片 / 25 辆车",
+      "warning": "单人侧的耗时项主要三块：研究员要收集全部 24 个重要数据，部分点位要先解锁无人机跳跃者弹簧与加速才够得着（海角堡要解网络绕接、观景点要骑摩托）；业余摄影师要拍 25 张侦察姬景点，个别景点是活人（婚礼白天、僵尸夜间）需挑时间；一人车队要在汽车经销店买 25 辆车，约需 30 万以上资金，得先攒钱。这些都不会错过，越早规划越顺。",
+      "beforeAchievements": [
+        "WatchDogs2_Ach_12",
+        "WatchDogs2_Ach_28",
+        "WatchDogs2_Ach_29"
+      ],
+      "action": "研究员优先解锁无人机和帕罗奥图区域的数据，技能界面会标出大致位置，快速移动过去按 V 开黑客模式拿；卡住的点回头补技能再来。业余摄影师打开侦察姬会显示最近的未完成景点，凑满 25 张即可，活人景点按白天/夜晚分头去做。一人车队攒够 30 万后去「全都买车行」专挑 2 万以下的车买，别去精英车行，顺便多捡路上的钱袋。"
+    },
+    {
+      "id": "tricky-feats",
+      "severity": "info",
+      "name": "看脸与技巧成就 · 飞跃 / 呕吐 / 自拍 / 宠物",
+      "warning": "几条成就靠地点或运气，不涉及错过但容易卡：飞跃羚羊要求单次跳跃 140 公尺，地点要求苛刻；呕发事件要拍到路人呕吐，纯随机刷新；乱入好好玩要自拍时路人入镜摆姿势；狗狗乐园找一只狗摸 10 次即可（不必找 10 只，敌人的狗不算）；难忘的驾驶回忆指定在集装箱里的特殊载具，要用无人机或吊车弄出来。",
+      "beforeAchievements": [
+        "WatchDogs2_Ach_16",
+        "WatchDogs2_Ach_20",
+        "WatchDogs2_Ach_8",
+        "WatchDogs2_Ach_7",
+        "WatchDogs2_Ach_9"
+      ],
+      "action": "飞跃羚羊到科伊特塔附近的倒 U 形弯开莎哟娜拉反复冲，或去金门大桥附近跳跃点用摩托加速冲过缺口；呕发事件在朗达餐厅右边垃圾桶附近蹲守（有人固定在那吐）或杰克伦敦广场酒吧附近找摇晃的人，多开几次/换时间；乱入好好玩用相机对着路人自拍，等他们摆姿势再拍；狗狗乐园找一只街狗连摸 10 次；难忘的驾驶回忆去奥克兰港口集装箱，用无人机把车控出来再坐上去。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "本体主线 · 一周目",
+      "goal": "推完序章到「启动世纪之骇」的全部主线行动，流程必得约 20 个行动/剧情成就；序章后即可自由活动开始补杂项。"
+    },
+    {
+      "id": 2,
+      "name": "本体支线 · 收集与技巧",
+      "goal": "清掉竞赛类、收集类、购买类、技巧类杂项成就（数据/照片/买车/飞跃/摸狗等），把非在线成就全部拿下。"
+    },
+    {
+      "id": 3,
+      "name": "在线行动与 DLC",
+      "goal": "备齐两个 DLC 完成 5 个 DLC 成就，并攻下 6 个在线成就（含最难的决斗四连胜）。"
+    }
+  ],
   "achievements": [
     {
-      "id": "WatchDogs2_Ach_54",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "WatchDogs2_Ach_1",
+      "phase": 1,
+      "category": "story",
+      "note": "我是谁：序章黑入布鲁姆服务器抹除旧身份，流程必得。"
     },
     {
-      "id": "WatchDogs2_Ach_28",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "WatchDogs2_Ach_2",
+      "phase": 1,
+      "category": "story",
+      "note": "把你他妈的裤子穿上：派对狂欢后到服装店买几件裤子，任务指引会带你去。"
     },
     {
-      "id": "WatchDogs2_Ach_31",
-      "phase": 0,
+      "id": "WatchDogs2_Ach_3",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "恐吓者：从 3D 打印机买一把双手武器（如突击步枪），手枪不算。"
     },
     {
-      "id": "WatchDogs2_Ach_53",
-      "phase": 0,
+      "id": "WatchDogs2_Ach_4",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "潮流上身：买到「鳄鱼脚－靠北国度」鞋子，在斯坦福大学东边的朴料商店。"
     },
     {
-      "id": "WatchDogs2_Ach_52",
-      "phase": 0,
+      "id": "WatchDogs2_Ach_5",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "DedSec-A-Roni：搭乘一次电缆车，地面有轨道处靠近按 E 即可（不是电车）。"
     },
     {
-      "id": "WatchDogs2_Ach_34",
-      "phase": 0,
+      "id": "WatchDogs2_Ach_6",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "只有上帝可以批判我：从奴歌区域的贩卖机买一件 T 恤，快速传送过去即可。"
     },
     {
-      "id": "WatchDogs2_Ach_32",
-      "phase": 0,
+      "id": "WatchDogs2_Ach_7",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "狗狗乐园：抚摸 10 只狗，找同一只连摸 10 次也算，敌人的狗不算。",
+      "warning": true,
+      "checkpoint": "tricky-feats"
     },
     {
-      "id": "WatchDogs2_Ach_26",
-      "phase": 0,
+      "id": "WatchDogs2_Ach_8",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "乱入好好玩：用相机自拍时被路人乱入镜头，等路人摆姿势时抓拍。",
+      "warning": true,
+      "checkpoint": "tricky-feats"
     },
     {
-      "id": "WatchDogs2_Ach_17",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "WatchDogs2_Ach_9",
+      "phase": 2,
+      "category": "collectible",
+      "note": "难忘的驾驶回忆：驾驶一辆独特的特殊载具，奥克兰港口集装箱里有一辆，用无人机或吊车弄出来坐上去。",
+      "warning": true,
+      "checkpoint": "tricky-feats"
     },
     {
-      "id": "WatchDogs2_Ach_20",
-      "phase": 0,
+      "id": "WatchDogs2_Ach_10",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "我行我素：劫持一艘有人操纵的船，开快艇追上用黑入让它停下再登船按 E。"
     },
     {
-      "id": "WatchDogs2_Ach_33",
-      "phase": 0,
+      "id": "WatchDogs2_Ach_11",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "代步工具：劫持一辆公交车，靠近按 E，别让司机先下车。"
+    },
+    {
+      "id": "WatchDogs2_Ach_12",
+      "phase": 2,
+      "category": "collectible",
+      "note": "研究员：收集全部 24 个重要数据，部分点需先解锁无人机弹簧/加速、骑马或解网络绕接，优先拿无人机与帕罗奥图的数据。",
+      "warning": true,
+      "checkpoint": "collectibles-grind"
+    },
+    {
+      "id": "WatchDogs2_Ach_13",
+      "phase": 2,
+      "category": "normal",
+      "note": "犯罪高手：从 5 星通缉中逃脱，可在支线「情况紧急」里达成五星后开虚空冲撞者跑，或达成五星后回黑客空间消星（须退出在线模式）。"
+    },
+    {
+      "id": "WatchDogs2_Ach_14",
+      "phase": 2,
+      "category": "normal",
+      "note": "微旅行！：驾驶伊雷克汽车的梅伦格达行驶 4 公里，快速移动到伽利略门口会刷一辆，一直开到跳成就。"
+    },
+    {
+      "id": "WatchDogs2_Ach_15",
+      "phase": 1,
+      "category": "story",
+      "note": "偷偷打你：匿踪击倒 30 名敌人，流程中从背后按 F 即可，多在主线里重试。"
     },
     {
       "id": "WatchDogs2_Ach_16",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "飞跃羚羊：驾驶车辆达成 140 公尺长距离跳跃，科伊特塔附近倒 U 形弯开莎哟娜拉反复冲，或金门大桥跳跃点用摩托加速冲缺口。",
+      "warning": true,
+      "checkpoint": "tricky-feats"
     },
     {
-      "id": "WatchDogs2_Ach_25",
-      "phase": 0,
+      "id": "WatchDogs2_Ach_17",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "水上新体验：进行一场帆船竞赛，先在北部帆船商店买帆船，再完成任意一场（不论输赢但要玩完）。"
     },
     {
-      "id": "WatchDogs2_Ach_30",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "WatchDogs2_Ach_18",
+      "phase": 1,
+      "category": "story",
+      "note": "机器人偶：黑入一名机器人，主线「甜蜜家庭」解锁技能后流程必得。"
     },
     {
-      "id": "WatchDogs2_Ach_27",
-      "phase": 0,
+      "id": "WatchDogs2_Ach_19",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "功到自然成：搭上车辆连续做出三次飞车跳跃，找跳板多的地方连续飞三次，可与摩托车竞赛一起做。"
+    },
+    {
+      "id": "WatchDogs2_Ach_20",
+      "phase": 2,
+      "category": "normal",
+      "note": "“呕”发事件：拍下一张某人正在呕吐的照片，朗达餐厅右边垃圾桶附近有人固定在那吐，或杰克伦敦广场酒吧附近蹲守摇晃的人，多换时间刷新。",
+      "warning": true,
+      "checkpoint": "tricky-feats"
+    },
+    {
+      "id": "WatchDogs2_Ach_21",
+      "phase": 2,
+      "category": "normal",
+      "note": "让我来开：站在车顶黑入车辆并移动 200 公尺，需先有「骇入车辆」技能，找高速公路一直按 C 前进。"
+    },
+    {
+      "id": "WatchDogs2_Ach_22",
+      "phase": 3,
+      "category": "online",
+      "note": "帮派之一：完成 5 次 DedSec 事件（病毒或装甲货车），遇不到可在多人连接里开 4 人私人派对，地图就会刷出病毒事件。",
+      "warning": true,
+      "checkpoint": "online-achievements"
     },
     {
       "id": "WatchDogs2_Ach_23",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 3,
+      "category": "online",
+      "note": "天生杀手：赏金猎人模式开启悬赏，等猎人进来后用炸药/榴弹枪解决 1 名猎人。",
+      "warning": true,
+      "checkpoint": "online-achievements"
     },
     {
       "id": "WatchDogs2_Ach_24",
-      "phase": 0,
+      "phase": 3,
+      "category": "online",
+      "note": "拜托马可仕，别伤了他们：赏金猎人模式选寻找目标，亲自解决 5 名逃犯（不能同一玩家杀 5 次，队友或警察杀的不算）。",
+      "warning": true,
+      "checkpoint": "online-achievements"
+    },
+    {
+      "id": "WatchDogs2_Ach_25",
+      "phase": 3,
+      "category": "online",
+      "note": "携手合作：成功完成一次在线多人合作行动，选地图紫色图标行动并等有人加入你的游戏，完成即可。",
+      "warning": true,
+      "checkpoint": "online-achievements"
+    },
+    {
+      "id": "WatchDogs2_Ach_26",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "喂食狂欢：对海特－艾许伯里地区装扮成甜甜圈的人使用「报警」黑入能力，需先解锁报警技能，位置可在侦察姬里查到。"
+    },
+    {
+      "id": "WatchDogs2_Ach_27",
+      "phase": 3,
+      "category": "online",
+      "note": "当个菜鸟：成功入侵另一名黑客，在多人连接里选连接入侵找目标即可，部分好友间也能完成。",
+      "warning": true,
+      "checkpoint": "online-achievements"
+    },
+    {
+      "id": "WatchDogs2_Ach_28",
+      "phase": 2,
+      "category": "collectible",
+      "note": "业余摄影师：拍摄 25 张侦察姬景点照片，打开侦察姬显示最近的未完成景点，活人景点按白天/夜晚分头做。",
+      "warning": true,
+      "checkpoint": "collectibles-grind"
+    },
+    {
+      "id": "WatchDogs2_Ach_29",
+      "phase": 2,
+      "category": "grind",
+      "note": "一人车队：在汽车经销店购买 25 辆车，约需 30 万以上资金，去「全都买车行」挑 2 万以下的车，多捡钱袋攒钱。",
+      "warning": true,
+      "checkpoint": "collectibles-grind"
+    },
+    {
+      "id": "WatchDogs2_Ach_30",
+      "phase": 2,
+      "category": "normal",
+      "note": "改良我的电动卡丁车：取得所有电动卡丁车升级，完成主线「网络车神」后解锁的支线电动卡丁车挑战，跑完拿到最后一个升级即可（不必拿冠军）。"
+    },
+    {
+      "id": "WatchDogs2_Ach_31",
+      "phase": 2,
+      "category": "normal",
+      "note": "程序逍遥游：买下 App 商店全部 App，序章结束后即可，总共只要十几块，非常简单。"
+    },
+    {
+      "id": "WatchDogs2_Ach_32",
+      "phase": 2,
+      "category": "normal",
+      "note": "遨游四方：参加一场无人机竞赛，拥有无人机后在绿底无人机标志处对话解锁，完成任意一场即可（不必拿金牌）。"
+    },
+    {
+      "id": "WatchDogs2_Ach_33",
+      "phase": 2,
+      "category": "normal",
+      "note": "绝不停止：参加一场摩托车竞赛，到绿底摩托车标志处参加任意赛道即可。"
+    },
+    {
+      "id": "WatchDogs2_Ach_34",
+      "phase": 1,
+      "category": "story",
+      "note": "狡猾的狐狸：完成支线行动「暗影」，隆巴德街东边酒吧和人对话接到「不祥征兆」后完成，里面会出现一代主角艾登·皮尔斯。"
+    },
+    {
+      "id": "WatchDogs2_Ach_35",
+      "phase": 1,
+      "category": "story",
+      "note": "加入高空炒饭俱乐部：完成主线行动「黑入世界」，流程必得。"
+    },
+    {
+      "id": "WatchDogs2_Ach_36",
+      "phase": 1,
+      "category": "story",
+      "note": "收拾残局：完成主线行动「镜中世界」，流程必得。"
+    },
+    {
+      "id": "WatchDogs2_Ach_37",
+      "phase": 1,
+      "category": "story",
+      "note": "宝贝，你的钱在我这：完成主线行动「无利可图」，流程必得。"
+    },
+    {
+      "id": "WatchDogs2_Ach_38",
+      "phase": 1,
+      "category": "story",
+      "note": "驾驭骑士：完成主线行动「网络车神」，流程必得。"
+    },
+    {
+      "id": "WatchDogs2_Ach_39",
+      "phase": 1,
+      "category": "story",
+      "note": "没有地方像 HAUM 一样：完成主线行动「甜蜜的家庭」，流程必得。"
+    },
+    {
+      "id": "WatchDogs2_Ach_41",
+      "phase": 1,
+      "category": "story",
+      "note": "告密者：完成主线行动「铩羽奴歌」，流程必得。"
+    },
+    {
+      "id": "WatchDogs2_Ach_42",
+      "phase": 1,
+      "category": "story",
+      "note": "奉公守法：完成行动「情况紧急」，流程/支线必得。"
+    },
+    {
+      "id": "WatchDogs2_Ach_43",
+      "phase": 1,
+      "category": "story",
+      "note": "催眠：完成主线行动「尽收眼底」，流程必得。"
+    },
+    {
+      "id": "WatchDogs2_Ach_44",
+      "phase": 1,
+      "category": "story",
+      "note": "老派正义：完成主线行动「以眼还眼」，流程必得。"
+    },
+    {
+      "id": "WatchDogs2_Ach_45",
+      "phase": 1,
+      "category": "story",
+      "note": "大搞破坏：完成主线行动「黑客战争」，流程必得。"
+    },
+    {
+      "id": "WatchDogs2_Ach_46",
+      "phase": 1,
+      "category": "story",
+      "note": "每一句话都很重要：完成主线行动「控制盲从者」，流程必得。"
+    },
+    {
+      "id": "WatchDogs2_Ach_47",
+      "phase": 1,
+      "category": "story",
+      "note": "小小蜘蛛：完成主线行动「机器人大战」，流程必得。"
+    },
+    {
+      "id": "WatchDogs2_Ach_48",
+      "phase": 1,
+      "category": "story",
+      "note": "你上贼船啦！：完成主线行动「上海风云」，流程必得。"
+    },
+    {
+      "id": "WatchDogs2_Ach_49",
+      "phase": 2,
+      "category": "normal",
+      "note": "再“揭”再厉：完成支线行动「黑入 Ubisoft」，快速移动到海边服装店黑入 LIQUORS 招牌下行销主任的手机接到任务。"
+    },
+    {
+      "id": "WatchDogs2_Ach_50",
+      "phase": 1,
+      "category": "story",
+      "note": "黑入世界：启动世纪之骇，主线终章流程必得。"
+    },
+    {
+      "id": "WatchDogs2_Ach_51",
+      "phase": 3,
+      "category": "dlc",
+      "note": "不是送比萨的：完成「人类条件」DLC 行动「不好的药」，里面有 1 代 NPC 约尔迪·秦。",
+      "warning": true,
+      "checkpoint": "dlc-operations"
+    },
+    {
+      "id": "WatchDogs2_Ach_52",
+      "phase": 3,
+      "category": "dlc",
+      "note": "你的生命评价：完成「人类条件」DLC 行动「自动操控」，建议先点出「大规模载具骇入」技能再做。",
+      "warning": true,
+      "checkpoint": "dlc-operations"
+    },
+    {
+      "id": "WatchDogs2_Ach_53",
+      "phase": 3,
+      "category": "dlc",
+      "note": "奈米般的胜利：完成「人类条件」DLC 行动「刻薄的进展」，需打完主线「黑客战争」后触发。",
+      "warning": true,
+      "checkpoint": "dlc-operations"
+    },
+    {
+      "id": "WatchDogs2_Ach_54",
+      "phase": 3,
+      "category": "dlc",
+      "note": "获取奖赏：完成「人类条件」DLC 行动「脱身」，需做完一组随机委托解锁最终委托「All You Can Eat」；扳手报出虎克真实姓名时说明已解锁。",
+      "warning": true,
+      "checkpoint": "dlc-operations"
+    },
+    {
+      "id": "WatchDogs2_Ach_55",
+      "phase": 3,
+      "category": "dlc",
+      "note": "升得真快：完成「决不妥协」DLC 行动「莫斯科布局」，流程必得。",
+      "warning": true,
+      "checkpoint": "dlc-operations"
     },
     {
       "id": "WatchDogs2_Ach_56",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 3,
+      "category": "online",
+      "note": "最终决战：决斗模式 2v2 拿最多连胜奖励（需四连胜以上且你连胜数全队最高，与队友相同也算）。匹配困难、平衡性差，是全作最难；快输时 Alt+F4 强退可保留连胜，优先抢硬盘/下载数据模式，善用无人机。",
+      "warning": true,
+      "checkpoint": "online-achievements"
     }
   ]
 }

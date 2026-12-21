@@ -1,0 +1,297 @@
+[
+  {
+    "id": "FIRST_TAKEDOWN",
+    "name": "First Takedown",
+    "desc": "Perform your first Takedown. Civilians don't count, so be nice."
+  },
+  {
+    "id": "OPPORTUNIST",
+    "name": "Opportunist",
+    "desc": "Perform 50 takedowns within the same playthrough. (Civilians don't count)."
+  },
+  {
+    "id": "FIRST_HACK",
+    "name": "First Hack",
+    "desc": "Perform your first Hack successfully."
+  },
+  {
+    "id": "HAX0R1",
+    "name": "Hax0r1!",
+    "desc": "Successfully hack at least 50 devices within the same playthrough."
+  },
+  {
+    "id": "TRANSHUMANISM",
+    "name": "Transhumanist",
+    "desc": "Fully upgrade your first augmentation of choice."
+  },
+  {
+    "id": "CONSCIOUSNESS_IS_OVERRATED",
+    "name": "Consciousness is Over-rated",
+    "desc": "Knock out at least 100 enemies in a single playthrough."
+  },
+  {
+    "id": "UP_THE_ANTE",
+    "name": "Up the Ante!",
+    "desc": "Upgrade your first weapon of choice."
+  },
+  {
+    "id": "TROOPER",
+    "name": "Trooper",
+    "desc": "Complete Deus Ex: Human Revolution - Director's Cut."
+  },
+  {
+    "id": "LEGEND",
+    "name": "Legend",
+    "desc": "Complete Deus Ex: Human Revolution - Director's Cut at its hardest setting without ever changing the difficulty."
+  },
+  {
+    "id": "DEUS_EX_MACHINA",
+    "name": "Deus Ex Machina",
+    "desc": "Experience all the different endings that Deus Ex: Human Revolution - Director's Cut has to offer."
+  },
+  {
+    "id": "PACIFIST",
+    "name": "Pacifist",
+    "desc": "Complete Deus Ex: Human Revolution - Director's Cut without anyone dying by your hand. (Boss fights don't count)."
+  },
+  {
+    "id": "FOXIEST_OF_THE_HOUND",
+    "name": "Foxiest of the Hounds",
+    "desc": "Complete Deus Ex: Human Revolution - Director's Cut without setting off any alarms."
+  },
+  {
+    "id": "DOCTORATE",
+    "name": "Doctorate",
+    "desc": "Read all 29 XP books within a single playthrough."
+  },
+  {
+    "id": "LESSER_EVIL",
+    "name": "Lesser Evil",
+    "desc": "Deal with Mr. Carella's indiscretion."
+  },
+  {
+    "id": "MOTHERLY_TIES",
+    "name": "Motherly Ties",
+    "desc": "Put a grieving mother's doubts to rest."
+  },
+  {
+    "id": "CLOAK_AND_DAGGERS",
+    "name": "Cloak & Daggers",
+    "desc": "Deal with the man in the shadows."
+  },
+  {
+    "id": "SMASH_THE_STATE",
+    "name": "Smash the State",
+    "desc": "Help Officer Nicholas take out the trash."
+  },
+  {
+    "id": "ACQUAINTANCES_FORGOTTEN",
+    "name": "Acquaintances Forgotten",
+    "desc": "Follow Pritchard's lead to uncover the truth."
+  },
+  {
+    "id": "BAR_TAB",
+    "name": "Bar Tab",
+    "desc": "Help the Hive Bartender settle a tab."
+  },
+  {
+    "id": "ROTTEN_BUSINESS",
+    "name": "Rotten Business",
+    "desc": "Help a lady in the oldest of professions clean house."
+  },
+  {
+    "id": "PAYBACK",
+    "name": "Shanghai Justice",
+    "desc": "It may take some sleuthing, but justice must be served."
+  },
+  {
+    "id": "CORPORATE_WARFARE",
+    "name": "Corporate Warfare",
+    "desc": "Protect a client's interests by performing a less-than-hostile takeover."
+  },
+  {
+    "id": "TALION_AD",
+    "name": "Talion A.D.",
+    "desc": "Descend into the bowels of an urban jungle and confront a warrior-priest."
+  },
+  {
+    "id": "GUN_NUT",
+    "name": "Gun Nut",
+    "desc": "Fully upgrade one of your weapons."
+  },
+  {
+    "id": "THE_BULL",
+    "name": "The Bull",
+    "desc": "You defeated Lawrence Barrett, elite member of a secret mercenary hit squad."
+  },
+  {
+    "id": "THE_MANTIS",
+    "name": "The Mantis",
+    "desc": "You defeated Yelena Federova, elite member of a secret mercenary hit squad."
+  },
+  {
+    "id": "THE_SNAKE",
+    "name": "The Snake",
+    "desc": "You defeated Jaron Namir, Leader of Belltower's Elite Special Operations Unit."
+  },
+  {
+    "id": "THE_END",
+    "name": "The End",
+    "desc": "You defeated Zhao Yun Ru and by doing so, destroyed the Hyron Project."
+  },
+  {
+    "id": "OLD_SCHOOL",
+    "name": "Old School Gamer",
+    "desc": "You found all the hidden story items in Megan's Office. Point-and-Click much?"
+  },
+  {
+    "id": "UNFORSEEN_CONSEQUENCE",
+    "name": "Unforeseen Consequence",
+    "desc": "You convinced Zeke Sanders to let his hostage go."
+  },
+  {
+    "id": "THE_DESK_JOB",
+    "name": "The Desk Job",
+    "desc": "You convinced Wayne Haas to let you into the morgue."
+  },
+  {
+    "id": "YES_BOSS",
+    "name": "Yes Boss",
+    "desc": "You had an argument with your boss, David Sarif, and won."
+  },
+  {
+    "id": "DARKER_SHADES",
+    "name": "Darker Shades",
+    "desc": "You convinced a fast-talking bartender to let you see Tong Si Hung."
+  },
+  {
+    "id": "THE_THROWDOWN",
+    "name": "The Throwdown",
+    "desc": "You convinced the smooth-talking politician Bill Taggart to tell the truth in public."
+  },
+  {
+    "id": "THE_LAST_STRAW",
+    "name": "The Last Straw",
+    "desc": "You talked Doctor Isaias Sandoval out of suicide."
+  },
+  {
+    "id": "THE_FINAL_COUNTDOWN",
+    "name": "The Final Countdown",
+    "desc": "You pointed out the flaws in his logic to millionaire Hugh Darrow."
+  },
+  {
+    "id": "THE_D_PROJECT",
+    "name": "The D Project",
+    "desc": "You watched the entire credit list and saw the surprise at the end."
+  },
+  {
+    "id": "GOOD_SOUL",
+    "name": "Good Soul",
+    "desc": "Against all odds, you saved Faridah Malik's life."
+  },
+  {
+    "id": "HANGAR18",
+    "name": "Hangar 18",
+    "desc": "You found and read the secret message. Now you know too much..."
+  },
+  {
+    "id": "SENTIMENTAL_VALUE",
+    "name": "Sentimental Value",
+    "desc": "You kept Megan's bracelet for yourself. Apparently, letting go really is the hardest part."
+  },
+  {
+    "id": "THE_TAKE",
+    "name": "The Take",
+    "desc": "Greedy bastard. You accepted O'Malley's blood money and let him go."
+  },
+  {
+    "id": "GUARDIAN_ANGEL",
+    "name": "Guardian Angel",
+    "desc": "You paid poor Jaya's debt in full. How very... humane... of you."
+  },
+  {
+    "id": "LUCKY_GUESS",
+    "name": "Lucky Guess",
+    "desc": "Maybe next time, Jacob will use a more complex code when arming a bomb."
+  },
+  {
+    "id": "KEVORKIAN_COMPLEX",
+    "name": "Kevorkian Complex",
+    "desc": "You granted a dying man his final request."
+  },
+  {
+    "id": "THE_FALL",
+    "name": "The Fall",
+    "desc": "You sent Diamond Chan on the trip of a lifetime."
+  },
+  {
+    "id": "ACE_ATTORNEY",
+    "name": "Super Sleuth",
+    "desc": "You really nailed your case against Lee Hong."
+  },
+  {
+    "id": "LADIES_MAN",
+    "name": "Ladies Man",
+    "desc": "You convinced Mengyao to spill the beans on the mysterious Hyron Project."
+  },
+  {
+    "id": "BALLS",
+    "name": "Balls",
+    "desc": "Seems you like playing with balls, eh?"
+  },
+  {
+    "id": "GHOST",
+    "name": "Ghost",
+    "desc": "You made it through an entire hostile area without making so much as a squeak."
+  },
+  {
+    "id": "FACTORY_ZERO",
+    "name": "Factory Zero",
+    "desc": "You survived Hei Zhen Zhu and Rifleman Bank Station using no Praxis kits, weapons, grenades or mines. Whoa."
+  },
+  {
+    "id": "BACK_ON_TRACK",
+    "name": "Never Stop Looking",
+    "desc": "You escaped Rifleman Bank Station. Nothing will stop you from finding Megan now."
+  },
+  {
+    "id": "FIX_LIFE_POD",
+    "name": "Good Samaritan",
+    "desc": "You replaced the power supply on a damaged stasis pod, saving the occupant's life."
+  },
+  {
+    "id": "REVISIT_MY_POD",
+    "name": "Never Forget",
+    "desc": "You revisited the site where Belltower discovered and captured you."
+  },
+  {
+    "id": "RIFLEMEN_BANK_STATION",
+    "name": "Out of the Frying Pan",
+    "desc": "You made it off the boat... but to what end?"
+  },
+  {
+    "id": "USE_ALL_SMART_PUCKS",
+    "name": "The learn'd Scholar",
+    "desc": "When the proofs, the figures, were ranged in columns before me..."
+  },
+  {
+    "id": "SAVE_EVERYONE_PRISON",
+    "name": "All of the Above",
+    "desc": "You managed to save Dr. Kavanagh and all the prisoners, too."
+  },
+  {
+    "id": "QUINN_SECRET_ROOM",
+    "name": "Back Stage Pass",
+    "desc": "You gained access to Quinn's secret store."
+  },
+  {
+    "id": "TAKEDOWN_BURKE",
+    "name": "Apex Predator",
+    "desc": "You performed a takedown on Burke without being detected."
+  },
+  {
+    "id": "BULLSHIT_BULLSHITER",
+    "name": "That Old Adage",
+    "desc": "Apparently, your CASIE augmentation doesn't work on everyone..."
+  }
+]

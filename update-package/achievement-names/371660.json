@@ -1,0 +1,277 @@
+[
+  {
+    "id": "FCPrimal_Ach_1",
+    "name": "通往欧罗斯",
+    "desc": "猎捕长毛象时存活下来。"
+  },
+  {
+    "id": "FCPrimal_Ach_2",
+    "name": "抵挡长矛",
+    "desc": "击退乌当的攻击。"
+  },
+  {
+    "id": "FCPrimal_Ach_3",
+    "name": "解放者",
+    "desc": "解救被埃吉拉俘虏的温迦人。"
+  },
+  {
+    "id": "FCPrimal_Ach_4",
+    "name": "逃出牢笼",
+    "desc": "逃离乌当洞穴。"
+  },
+  {
+    "id": "FCPrimal_Ach_5",
+    "name": "库拉提、库拉提、库拉提！",
+    "desc": "从埃吉拉人手上偷走库拉提的面具。"
+  },
+  {
+    "id": "FCPrimal_Ach_6",
+    "name": "致命一击",
+    "desc": "卡路许加入温迦部落。"
+  },
+  {
+    "id": "FCPrimal_Ach_7",
+    "name": "精神导师",
+    "desc": "天语加入温迦部落。"
+  },
+  {
+    "id": "FCPrimal_Ach_8",
+    "name": "修理先生",
+    "desc": "沃戈加入温迦部落。"
+  },
+  {
+    "id": "FCPrimal_Ach_9",
+    "name": "苍白女猎人",
+    "desc": "结玛加入温迦部落。"
+  },
+  {
+    "id": "FCPrimal_Ach_10",
+    "name": "辛苦十二回",
+    "desc": "完成专家任务 12 次。"
+  },
+  {
+    "id": "FCPrimal_Ach_11",
+    "name": "成为灰烬",
+    "desc": "完成任务「巴妲里的殒落」。"
+  },
+  {
+    "id": "FCPrimal_Ach_12",
+    "name": "持续进化",
+    "desc": "完成任务「猎杀乌耳」。"
+  },
+  {
+    "id": "FCPrimal_Ach_13",
+    "name": "猫咪过来",
+    "desc": "驯服血牙剑齿虎。"
+  },
+  {
+    "id": "FCPrimal_Ach_14",
+    "name": "泰迪大熊",
+    "desc": "驯服巨疤熊。"
+  },
+  {
+    "id": "FCPrimal_Ach_15",
+    "name": "濒临绝种",
+    "desc": "与血牙长毛象打斗。"
+  },
+  {
+    "id": "FCPrimal_Ach_16",
+    "name": "乖狗狗",
+    "desc": "驯服雪血狼。"
+  },
+  {
+    "id": "FCPrimal_Ach_17",
+    "name": "装潢修缮",
+    "desc": "建造或升级任 2 间部落小屋。"
+  },
+  {
+    "id": "FCPrimal_Ach_18",
+    "name": "另立门户",
+    "desc": "你的温迦部落人口达到 20。"
+  },
+  {
+    "id": "FCPrimal_Ach_19",
+    "name": "羞愧的眼泪",
+    "desc": "杀死 1 只被驯服的野兽再剥下牠的皮。"
+  },
+  {
+    "id": "FCPrimal_Ach_20",
+    "name": "房地产大亨",
+    "desc": "完成所有的小屋升级。"
+  },
+  {
+    "id": "FCPrimal_Ach_21",
+    "name": "杀手的信念",
+    "desc": "用任何击倒的方式消灭 25 名敌人。"
+  },
+  {
+    "id": "FCPrimal_Ach_22",
+    "name": "全都倒下",
+    "desc": "用棍棒消灭 100 名敌人。"
+  },
+  {
+    "id": "FCPrimal_Ach_23",
+    "name": "串烧",
+    "desc": "用长矛消灭 100 名敌人。"
+  },
+  {
+    "id": "FCPrimal_Ach_24",
+    "name": "神射手",
+    "desc": "用弓箭消灭 100 名敌人。"
+  },
+  {
+    "id": "FCPrimal_Ach_25",
+    "name": "易燃物",
+    "desc": "用火消灭 50 名敌人。"
+  },
+  {
+    "id": "FCPrimal_Ach_26",
+    "name": "以寡敌众",
+    "desc": "用投石器消灭 10 名敌人。"
+  },
+  {
+    "id": "FCPrimal_Ach_27",
+    "name": "别挡我的路",
+    "desc": "骑任何野兽时消灭 25 名敌人。"
+  },
+  {
+    "id": "FCPrimal_Ach_28",
+    "name": "哈药过头",
+    "desc": "用毒物影响 25 名敌人。"
+  },
+  {
+    "id": "FCPrimal_Ach_29",
+    "name": "有蜜蜂！",
+    "desc": "用刺弹消灭 10 名敌人。"
+  },
+  {
+    "id": "FCPrimal_Ach_30",
+    "name": "快速瞄准",
+    "desc": "用投掷碎片消灭 15 名敌人。"
+  },
+  {
+    "id": "FCPrimal_Ach_31",
+    "name": "正中目标",
+    "desc": "于 50 公尺以上的距离使用长矛击杀目标。"
+  },
+  {
+    "id": "FCPrimal_Ach_32",
+    "name": "正中红心",
+    "desc": "于 70 公尺以上的距离使用箭矢击杀目标。"
+  },
+  {
+    "id": "FCPrimal_Ach_33",
+    "name": "逮到了",
+    "desc": "用狩猎陷阱消灭 10 名敌人。"
+  },
+  {
+    "id": "FCPrimal_Ach_34",
+    "name": "狼嚎",
+    "desc": "用驯服的野兽除掉 50 名敌方目标。"
+  },
+  {
+    "id": "FCPrimal_Ach_35",
+    "name": "长羽毛的朋友",
+    "desc": "用你的猫头鹰消灭 15 名敌人。"
+  },
+  {
+    "id": "FCPrimal_Ach_36",
+    "name": "专业温迦人",
+    "desc": "学会所有的技能。"
+  },
+  {
+    "id": "FCPrimal_Ach_37",
+    "name": "军械士",
+    "desc": "使用制作技能来制作 100 把武器或箭矢。"
+  },
+  {
+    "id": "FCPrimal_Ach_38",
+    "name": "坎达之跃",
+    "desc": "爬到美洲虎守望台的顶端向下跳。"
+  },
+  {
+    "id": "FCPrimal_Ach_39",
+    "name": "冲突战",
+    "desc": "占领 10 座哨站。"
+  },
+  {
+    "id": "FCPrimal_Ach_40",
+    "name": "扩张领土",
+    "desc": "占领所有的哨站。"
+  },
+  {
+    "id": "FCPrimal_Ach_41",
+    "name": "征服世界",
+    "desc": "占领所有的要塞。"
+  },
+  {
+    "id": "FCPrimal_Ach_42",
+    "name": "动物园",
+    "desc": "驯服 7 只野兽。"
+  },
+  {
+    "id": "FCPrimal_Ach_43",
+    "name": "奇特的朋友",
+    "desc": "驯服 1 只稀有野兽。"
+  },
+  {
+    "id": "FCPrimal_Ach_44",
+    "name": "兽医师",
+    "desc": "治疗驯服的野兽 25 次。"
+  },
+  {
+    "id": "FCPrimal_Ach_45",
+    "name": "洞穴收藏者",
+    "desc": "拾取 80 个收藏品。"
+  },
+  {
+    "id": "FCPrimal_Ach_46",
+    "name": "好邻居",
+    "desc": "完成 15 次「帮助温迦人」小任务。"
+  },
+  {
+    "id": "FCPrimal_Ach_47",
+    "name": "制图师",
+    "desc": "发掘 15 个隐藏地点。"
+  },
+  {
+    "id": "FCPrimal_Ach_48",
+    "name": "击垮敌人",
+    "desc": "完成 10 次「部落冲突」小任务。"
+  },
+  {
+    "id": "FCPrimal_Ach_49",
+    "name": "追捕大师",
+    "desc": "完成 5 次「杀死野兽」小任务。"
+  },
+  {
+    "id": "FCPrimal_Ach_50",
+    "name": "温迦四型",
+    "desc": "发现未来昔日。"
+  },
+  {
+    "id": "FCPrimal_Ach_51",
+    "name": "顶级掠食者",
+    "desc": "获得所有成就"
+  },
+  {
+    "id": "FCPrimal_Ach_52",
+    "name": "食物链顶端",
+    "desc": "以生存模式（难易度不限）完成游戏。"
+  },
+  {
+    "id": "FCPrimal_Ach_53",
+    "name": "食物链顶端（再次重来）",
+    "desc": "启用再次重来的机会，并以生存模式（难易度不限）完成游戏。"
+  },
+  {
+    "id": "FCPrimal_Ach_54",
+    "name": "食物链顶端（永久死亡）",
+    "desc": "启用永久死亡的选项，并以生存模式（难易度不限）完成游戏。"
+  },
+  {
+    "id": "FCPrimal_Ach_55",
+    "name": "适者生存",
+    "desc": "启用永久死亡的选项，并以生存模式（专家难易度）完成游戏…算了…不可能有人做得到的。"
+  }
+]

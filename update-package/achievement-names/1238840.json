@@ -1,0 +1,252 @@
+[
+  {
+    "id": "Achievement_GOSCC_1",
+    "name": "Operations",
+    "desc": "Win 1 round of Operations in multiplayer"
+  },
+  {
+    "id": "Achievement_GOSCC_2",
+    "name": "Counter-sniper",
+    "desc": "Using a bolt action rifle, kill an enemy Scout in multiplayer"
+  },
+  {
+    "id": "Achievement_GOSCC_3",
+    "name": "Play the Objective",
+    "desc": "Complete 25 Squad Orders in multiplayer"
+  },
+  {
+    "id": "Achievement_GOSCC_4",
+    "name": "Warbonds",
+    "desc": "Earn 450 Warbonds in multiplayer"
+  },
+  {
+    "id": "Achievement_GOSCC_5",
+    "name": "Corporal",
+    "desc": "Reach Rank 10 in multiplayer"
+  },
+  {
+    "id": "Achievement_GOSCC_6",
+    "name": "Assault Enlistment",
+    "desc": "Reach Assault Rank 2 in multiplayer"
+  },
+  {
+    "id": "Achievement_GOSCC_7",
+    "name": "Medic Enlistment",
+    "desc": "Reach Medic Rank 2 in multiplayer"
+  },
+  {
+    "id": "Achievement_GOSCC_8",
+    "name": "Scout Enlistment",
+    "desc": "Reach Scout Rank 2 in multiplayer"
+  },
+  {
+    "id": "Achievement_GOSCC_9",
+    "name": "Support Enlistment",
+    "desc": "Reach Support Rank 2 in multiplayer"
+  },
+  {
+    "id": "Achievement_GOSCC_10",
+    "name": "Decorated",
+    "desc": "Reach Rank 1 with all 4 Infantry classes in multiplayer"
+  },
+  {
+    "id": "Achievement_GOSCC_11",
+    "name": "Friends in High Places",
+    "desc": "Complete Friends in High Places"
+  },
+  {
+    "id": "Achievement_GOSCC_12",
+    "name": "Nothing is Written",
+    "desc": "Complete Nothing is Written"
+  },
+  {
+    "id": "Achievement_GOSCC_13",
+    "name": "Through Mud and Blood",
+    "desc": "Complete Through Mud and Blood"
+  },
+  {
+    "id": "Achievement_GOSCC_14",
+    "name": "Avanti Savoia!",
+    "desc": "Complete Avanti Savoia!"
+  },
+  {
+    "id": "Achievement_GOSCC_15",
+    "name": "The Runner",
+    "desc": "Complete The Runner"
+  },
+  {
+    "id": "Achievement_GOSCC_16",
+    "name": "Taking down giants",
+    "desc": "Unlock all Codex Entries in Friends in High Places"
+  },
+  {
+    "id": "Achievement_GOSCC_17",
+    "name": "All men dream",
+    "desc": "Unlock all Codex Entries in Nothing is Written"
+  },
+  {
+    "id": "Achievement_GOSCC_18",
+    "name": "Sound of thunder",
+    "desc": "Unlock all Codex Entries in Through Mud and Blood"
+  },
+  {
+    "id": "Achievement_GOSCC_19",
+    "name": "Conquering the mountains",
+    "desc": "Unlock all Codex Entries in Avanti Savoia!"
+  },
+  {
+    "id": "Achievement_GOSCC_20",
+    "name": "The hills of Gallipoli",
+    "desc": "Unlock all Codex Entries in The Runner"
+  },
+  {
+    "id": "Achievement_GOSCC_21",
+    "name": "Up close and personal",
+    "desc": "Perform a melee kill on 10 enemies anywhere in the campaign"
+  },
+  {
+    "id": "Achievement_GOSCC_22",
+    "name": "Mightier than the shovel",
+    "desc": "Find the hidden Cavalry Sword and take down an enemy on the French countryside in the campaign"
+  },
+  {
+    "id": "Achievement_GOSCC_23",
+    "name": "Shock Wave",
+    "desc": "Kill 5 enemies by using dynamite in the campaign"
+  },
+  {
+    "id": "Achievement_GOSCC_24",
+    "name": "Triple Boluk-Bashi",
+    "desc": "Kill all 3 Ottoman officers in Young Men's Work with melee kills in the campaign"
+  },
+  {
+    "id": "Achievement_GOSCC_25",
+    "name": "The Great War",
+    "desc": "Complete the campaign on Normal difficulty"
+  },
+  {
+    "id": "Achievement_GOSCC_26",
+    "name": "The War to End All Wars",
+    "desc": "Complete the campaign on Hard difficulty"
+  },
+  {
+    "id": "Achievement_GOSCC_27",
+    "name": "Catching up on some reading",
+    "desc": "Collect one Field Manual in the campaign"
+  },
+  {
+    "id": "Achievement_GOSCC_28",
+    "name": "Enough for a library",
+    "desc": "Collect all Field Manuals in the campaign"
+  },
+  {
+    "id": "Achievement_GOSCC_29",
+    "name": "Up to the challenge",
+    "desc": "Complete one challenge in the campaign"
+  },
+  {
+    "id": "Achievement_GOSCC_30",
+    "name": "Putting in the effort",
+    "desc": "Complete 10 challenges in the campaign"
+  },
+  {
+    "id": "Achievement_GOSCC_31",
+    "name": "Master of adaptation",
+    "desc": "Complete all challenges in the campaign"
+  },
+  {
+    "id": "Achievement_GOSCC_32",
+    "name": "French War Hero",
+    "desc": "Spend 30 minutes in-game as French Republic Medic"
+  },
+  {
+    "id": "Achievement_GOSCC_33",
+    "name": "Drei Vier Grenadier",
+    "desc": "Kill 4 enemies with the Trench Raider Elite Class"
+  },
+  {
+    "id": "Achievement_GOSCC_34",
+    "name": "Saint Chamond Operator",
+    "desc": "Kill 25 enemies with the St Chamond Heavy Tank"
+  },
+  {
+    "id": "Achievement_GOSCC_35",
+    "name": "Maître d'Armes",
+    "desc": "Perform one kill with each of the 5 primary Weapon Assignments weapons"
+  },
+  {
+    "id": "Achievement_GOSCC_36",
+    "name": "The Revolution is Coming",
+    "desc": "Play all \"In the Name of the Tsar\" operations"
+  },
+  {
+    "id": "Achievement_GOSCC_37",
+    "name": "Charged into Battle",
+    "desc": "Kill 25 enemies with the Lance as Cavalry"
+  },
+  {
+    "id": "Achievement_GOSCC_38",
+    "name": "Secured the Resources",
+    "desc": "Win 5 games of Supply Drop"
+  },
+  {
+    "id": "Achievement_GOSCC_39",
+    "name": "Endured the Winter",
+    "desc": "Play a round on all \"In the Name of the Tsar\" maps"
+  },
+  {
+    "id": "Achievement_GOSCC_40",
+    "name": "Filled the Stockpile",
+    "desc": "Perform a kill with all \"In the Name of the Tsar\" weapon variants"
+  },
+  {
+    "id": "Achievement_GOSCC_41",
+    "name": "Rough Seas",
+    "desc": "Perform a roadkill in a Sea Vehicle"
+  },
+  {
+    "id": "Achievement_GOSCC_42",
+    "name": "Serve With Honor",
+    "desc": "Complete 1 Service Assignment"
+  },
+  {
+    "id": "Achievement_GOSCC_43",
+    "name": "Become Operational",
+    "desc": "Complete the Gallipoli Operation"
+  },
+  {
+    "id": "Achievement_GOSCC_44",
+    "name": "The Power in These Waters",
+    "desc": "Kill 15 enemies with the L-Class Destroyer"
+  },
+  {
+    "id": "Achievement_GOSCC_45",
+    "name": "Naval Weapons Collection",
+    "desc": "Perform a kill with all \"Turning Tides\" weapon variants"
+  },
+  {
+    "id": "Achievement_GOSCC_46",
+    "name": "Firefighter",
+    "desc": "Perform a melee kill on a Flametrooper Elite"
+  },
+  {
+    "id": "Achievement_GOSCC_47",
+    "name": "Advanced Studies",
+    "desc": "Perform 1 kill with the Livens Projector"
+  },
+  {
+    "id": "Achievement_GOSCC_48",
+    "name": "Modern Technology",
+    "desc": "Perform 1 kill with the Broken Bottle"
+  },
+  {
+    "id": "Achievement_GOSCC_49",
+    "name": "Flyswatter",
+    "desc": "Destroy 5 airplanes while in the Behemoth Airship L30"
+  },
+  {
+    "id": "Achievement_GOSCC_50",
+    "name": "Weapons of the Apocalypse",
+    "desc": "Perform a kill with all \"Apocalypse\" weapon variants"
+  }
+]

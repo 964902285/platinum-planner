@@ -1,92 +1,597 @@
 {
   "appid": "1091500",
   "name": "赛博朋克 2077",
-  "curated": false,
-  "phases": [],
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "80-120（本体主线约 25h，通关后清支线/委托/NCPD/收集约 50-70h；往日之影 DLC 约 20-25h；多结局靠读档刷，耗时主要在区域清理与战斗 grind）",
+    "difficulty": 6,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3456182227",
+    "updatedAt": "2026-12-17",
+    "summary": "57 个成就＝本体 44 个 + DLC「往日之影」13 个。一周目即可全清：主线通关看完字幕后选「再干他一票」，会回到最后一个任务之前，可继续自由探索、清支线、补收集，没有二周目与 NG+。前提是结局前手动存档——本体四个结局（恶魔/星星/太阳/节制）互斥，DLC 四个国王结局（圣杯/钱币/权杖/宝剑）加高塔也互斥，全靠读档反复刷，几次就能集齐。真正需要盯紧的有两处：一是「演员的自我修养」要在对话里累计用 10 次出身相关选项，是唯一被攻略点名的可错过项；二是恶魔结局要求竹村活着，主线 303 号房陷阱坍塌时必须折返三楼救他，否则走荒坂线也拿不到成就，好在任务前存档就能补救，不算永久错过。剩下大多是肝：八个区域的委托与警用频道案件、17 个赛博精神病、塔罗涂鸦、快速移动点、强尼的六件物品、所有载具、满级街头声望，以及远程 300/近战 100 这类计数成就，按区域扫图即可。DLC 13 项独立成篇，Relic 专长要点满、狗镇委托要清完，本体后再做。"
+  },
+  "checkpoints": [
+    {
+      "id": "takemura-rescue",
+      "severity": "caution",
+      "name": "恶魔结局 · 必须先救竹村",
+      "warning": "恶魔结局成就要求竹村活着。主线「303 号房」任务中房间遭袭会发生坍塌，若急着逃跑不救竹村，此后即使走荒坂线、相信荒坂，也只会拿到「世界」而不会跳「恶魔」。这是全作最容易被忽略的分支，多份攻略都把它列为最稀有成就的主因。",
+      "beforeAchievements": [
+        "TheDevil"
+      ],
+      "action": "推进「303 号房」任务、房间遭袭坍塌时别急着跑，用二段跳跳到楼上一层，破门击毙荒坂特工把竹村救出来，之后走荒坂线、相信荒坂即可解锁恶魔。若不确定，进任务前先手动存档，漏救就读档回来补。"
+    },
+    {
+      "id": "main-endings",
+      "severity": "caution",
+      "name": "本体四结局 · 读档刷取",
+      "warning": "本体有四个互斥结局成就：恶魔（帮竹村报仇）、星星（跟阿德卡多离开）、太阳（成为来生传奇）、节制（把身体留给强尼），另外单刷荒坂塔的隐藏结局按 V 存活或强尼存活分别算太阳或节制。一次通关只能触发一个，必须读档刷。天台自杀结局没有成就，别浪费存档。",
+      "beforeAchievements": [
+        "TheWorld",
+        "TheDevil",
+        "TheStar",
+        "TheSun",
+        "Temperance"
+      ],
+      "action": "主线走到「夜曲 Op.55 N.1」进余烬餐厅前先手动存档，系统会提示不可逆转。通关看完字幕选「再干他一票」回到最后任务前，再回档反复刷：找帕南求助并进井下＝星星；找罗格一起去并过桥＝太阳；任意非自杀线最后把身体交给强尼＝节制；救了竹村再选相信荒坂＝恶魔。四个成就读档几次即可集齐。"
+    },
+    {
+      "id": "dlc-endings",
+      "severity": "caution",
+      "name": "往日之影 · 五个结局成就",
+      "warning": "DLC 有五个互斥结局成就：圣杯国王、钱币国王、权杖国王、宝剑国王，以及高塔。分支点在「审判日」任务与百灵鸟下楼时（选百灵鸟线还是李德线），之后还有两处关键选择。不做存档规划一周目只能拿到其中一个。",
+      "beforeAchievements": [
+        "KingOfTheCups",
+        "KingOfThePentacles",
+        "KingOfTheWands",
+        "KingOfTheSwords",
+        "TheTower"
+      ],
+      "action": "规划三个存档点：一、审判日与百灵鸟下楼时存档，分别走百灵鸟线和李德线；二、李德线进核心见百灵鸟前存档，选解脱百灵鸟＝圣杯国王，选救下百灵鸟＝钱币国王；三、百灵鸟线上列车前存档，到站给李德打电话交人＝宝剑国王，不打电话并击败李德送百灵鸟上月球＝权杖国王。把百灵鸟交给李德治愈后走完剧情＝高塔，与宝剑国王或钱币国王同程触发。"
+    },
+    {
+      "id": "lifepath-dialogues",
+      "severity": "caution",
+      "name": "演员的自我修养 · 出身对话",
+      "warning": "「演员的自我修养」要求在对话中累计使用 10 次与 V 的出身（街头小子/公司员工/流浪者）相关的特殊对话选项。部分攻略把它列为本体唯一可能错过的成就，因为某些一次性对话错过后当场无法补，容易在通关后才发现数量不够。",
+      "beforeAchievements": [
+        "Roleplayer"
+      ],
+      "action": "从开局就留意对话里带出身标记的专属选项，见到就选，别一味跳过对话；通关后回到最后任务前的自由活动期也能继续找人补，边玩边攒很快到 10 次。这一项只是容易漏，不是永久错过，读档或自由活动期补选即可。"
+    },
+    {
+      "id": "district-cleanup",
+      "severity": "info",
+      "name": "区域清理 · 委托与警用频道",
+      "warning": "八个大区各有「完成该区所有委托和 NCPD 警用频道案件」成就（沃森/太平洲/恶土/威斯特布鲁克/海伍德/圣多明戈/市政中心），另有「特警判官」要完成分散各区的 17 个赛博精神病目击事件。这些是纯耗时扫图项，进度全地图共享、不会因主线推进锁死，漏了随时能回来清。",
+      "beforeAchievements": [
+        "YipMan",
+        "IAmMaxTac",
+        "ThisIsPacifica",
+        "NoMansLand",
+        "LittleTokyo",
+        "LikeFatherLikeSon",
+        "TradeUnion",
+        "Bladerunner"
+      ],
+      "action": "按区域逐个清图：打开地图筛选委托和 NCPD 案件，一个区扫干净再换下一个；赛博精神病目击事件在地图筛选里单独标出，共 17 处，建议留活口还能听特殊台词。通关后回到最后任务前，所有支线都会在地图完整显示，届时再扫效率最高。"
+    },
+    {
+      "id": "collectibles-and-companions",
+      "severity": "info",
+      "name": "收集与伙伴 · 涂鸦/终端/强尼物品/载具",
+      "warning": "一批成就靠满地图收集：山丘上的愚者的塔罗牌涂鸦、全部快速移动数据终端、强尼·银手散落的六件物品、所有可购买载具（约需 150 万欧元）、满级街头声望，以及瑞弗/克里/朱迪/帕南/罗格的伙伴支线。伙伴支线无论是否推倒对象都不影响成就，塔罗涂鸦和终端在地图上有标记，强尼的鞋子和长裤要先做完对应中间人的委托链才刷出。",
+      "beforeAchievements": [
+        "NeverFadeAway",
+        "Fortuneteller",
+        "GetMeThereScottie",
+        "Gearhead",
+        "YouKnowWhoIAm",
+        "FollowingTheRiver",
+        "BornToBeWild",
+        "UnderPressure",
+        "QueenOfTheHighway",
+        "BushidoAndChill"
+      ],
+      "action": "伙伴支线随主线推进顺手做完，罗格线记得给她打电话否则「私人影院」会漏；强尼物品按中间人委托链解锁，鞋子来自「传家宝」、长裤来自「饭圈脑残粉」；载具钱够就买，活动赠送车不算；塔罗涂鸦和快速终端照地图标记逐个跑，街头声望靠清委托自然满级。"
+    },
+    {
+      "id": "combat-and-build",
+      "severity": "info",
+      "name": "战斗计数与养成 · 击杀/义体/技能/制作",
+      "warning": "一大类成就靠计数与养成：远程击杀 300、近战击杀 100、时间减慢状态击杀 50、引开敌人 30 次不被发现，以及一枪两杀、一雷三杀、副心脏复活后 5 秒反杀等技巧项；养成类有全身每个部位装一件植入体、任一技能满级、制作三件传说物品、一次入侵传三个魔偶。这些都不涉及错过，纯粹是次数与配置。",
+      "beforeAchievements": [
+        "Cyberjunkie",
+        "GunKata",
+        "MasterRunner",
+        "Specialist",
+        "Gunslinger",
+        "TwoHeadsOneBullet",
+        "ThatIsSoHardForTheKnees",
+        "HandyMan",
+        "NotTheMobile",
+        "MaxPain",
+        "MustBeTheRats",
+        "VForVendetta",
+        "TrueSoldier",
+        "TrueWarrior",
+        "Denied"
+      ],
+      "action": "战斗计数边玩边攒，缺什么就用对应流派补：装时间减慢义体刷「柔情盖天」，装副心脏故意被打死再 5 秒内反杀刷「V 字仇杀队」，装「引爆手雷」快速破解找敌人扎堆处刷三杀；技巧项抓敌人扎堆或读档重试即可。全身转化每个义体部位装一件就跳，技能满级和传说制作按制造页推进。"
+    },
+    {
+      "id": "dlc-progression",
+      "severity": "info",
+      "name": "往日之影 · 主线与狗镇进度",
+      "warning": "DLC 除结局外还有一批进度成就：救出迈尔斯总统、击败奇美拉、点满 Relic 专长树（主线送 6 点、其余 9 点靠找军用终端）、消灭三处犯罪活动升级首领、清完狗镇所有委托、偷荒坂医疗车或送满 10 辆车、把狗镇通缉打到五星、完成「话事」任务。全部可随 DLC 流程推进补齐，无错过点。",
+      "beforeAchievements": [
+        "AllThePresidentsMen",
+        "IHateSpider",
+        "RelicMaster",
+        "HydraIsDead",
+        "DirtyWork",
+        "EasyComeEasyGo",
+        "DogtownLaw",
+        "Kingmaker"
+      ],
+      "action": "DLC 主线自然解锁救总统和奇美拉，打完奇美拉记得捡总统脚下的核心；Relic 专长树干主线送 6 点，剩下的找军用终端补齐，找终端时顺路打掉三个骷髅头标记窝点的首领，两个成就一起完成；清狗镇委托会解锁「话事」，完成后再刷最后两个委托；小地图看到闪烁绿标就清车，偷满十辆或偷到医疗车都跳成就；在狗镇持续犯罪到五星通缉拿「全城戒备」。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "本体主线与四结局",
+      "goal": "推完主线并救下竹村，通关后回最后任务前读档刷齐恶魔/星星/太阳/节制四结局，顺手做伙伴支线与出身对话。"
+    },
+    {
+      "id": 2,
+      "name": "通关后自由活动 · 扫图与养成",
+      "goal": "回到最终任务前，按区域清委托与警用案件、跑收集、堆战斗计数与养成成就，补齐全部本体非结局项。"
+    },
+    {
+      "id": 3,
+      "name": "DLC「往日之影」",
+      "goal": "推进 DLC 主线与 Relic 专长、清狗镇委托，靠三处存档点刷齐五个结局成就。"
+    }
+  ],
   "achievements": [
     {
-      "id": "Denied",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "TheFool",
+      "phase": 1,
+      "category": "story",
+      "note": "愚者：成为一名雇佣兵，开局序章自动解锁。"
     },
     {
-      "id": "Roleplayer",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "TheLovers",
+      "phase": 1,
+      "category": "story",
+      "note": "恋人：偷走 Relic，随主线「偷天换日」剧情自动解锁。"
     },
     {
-      "id": "TrueSoldier",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "TheHermit",
+      "phase": 1,
+      "category": "story",
+      "note": "隐士：找到奥特·坎宁安，主线推进到荒坂塔相关流程自动解锁。"
     },
     {
-      "id": "Cyberjunkie",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "TheWheelOfFortune",
+      "phase": 1,
+      "category": "story",
+      "note": "命运之轮：审问安德斯·赫尔曼，主线流程自动解锁。"
     },
     {
-      "id": "MasterRunner",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "YouKnowWhoIAm",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "GunKata",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "TheHightPriestess",
+      "phase": 1,
+      "category": "story",
+      "note": "女祭司：和荒坂华子交谈，主线流程自动解锁。"
     },
     {
       "id": "TheWorld",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "世界：完成主线剧情。任意一个正式结局都会解锁；天台自杀结局不算。",
+      "warning": true,
+      "checkpoint": "main-endings"
     },
     {
-      "id": "TrueWarrior",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "TheDevil",
+      "phase": 1,
+      "category": "story",
+      "note": "恶魔：帮助竹村为荒坂三郎报仇。前提是竹村活着——303 号房坍塌时必须折返救他，最后天台选相信荒坂走荒坂线。最稀有成就，救竹村是关键。",
+      "warning": true,
+      "checkpoint": "takemura-rescue"
     },
     {
-      "id": "HandyMan",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "TheStar",
+      "phase": 1,
+      "category": "story",
+      "note": "星星：和阿德卡多离开夜之城。完成帕南支线，最后天台选向帕南求助，打完荒坂塔后选择回到自己身体、进井下。",
+      "warning": true,
+      "checkpoint": "main-endings"
+    },
+    {
+      "id": "TheSun",
+      "phase": 1,
+      "category": "story",
+      "note": "太阳：成为来生的传奇。完成罗格线，最后天台选和罗格一起去，过桥；单刷荒坂塔隐藏结局里 V 存活也算太阳。",
+      "warning": true,
+      "checkpoint": "main-endings"
+    },
+    {
+      "id": "Temperance",
+      "phase": 1,
+      "category": "story",
+      "note": "节制：把你的身体留给强尼·银手。任意非自杀结局最后选让强尼占据身体即可，走帕南线或罗格线都能触发，隐藏单刷结局强尼存活也算。",
+      "warning": true,
+      "checkpoint": "main-endings"
+    },
+    {
+      "id": "FollowingTheRiver",
+      "phase": 1,
+      "category": "story",
+      "note": "保护市民，服务城市：完成瑞弗·沃德的整条支线剧情，是否发展关系不影响成就。"
+    },
+    {
+      "id": "BornToBeWild",
+      "phase": 1,
+      "category": "story",
+      "note": "敬那些馊主意！：完成克里·欧罗迪恩的支线剧情，通常要先完成罗格线相关任务才会展开。"
+    },
+    {
+      "id": "UnderPressure",
+      "phase": 1,
+      "category": "story",
+      "note": "欲望都市里的朱迪：完成朱迪·阿尔瓦雷兹的五段支线（幻灭—前任—让我们在云顶撒点野—千人千面—金字塔之歌），女 V 才能发展关系但不影响成就。"
+    },
+    {
+      "id": "QueenOfTheHighway",
+      "phase": 1,
+      "category": "story",
+      "note": "路上人生：完成帕南·帕尔默的三段支线（冲破风暴—举手之劳—公路之歌）。个别玩家反馈过跳成就故障，重打一遍即可。"
+    },
+    {
+      "id": "BushidoAndChill",
+      "phase": 1,
+      "category": "story",
+      "note": "私人影院：和罗格一起观看《武士道 X》。完成罗格线后别忘了给罗格打电话，否则这条会漏。"
+    },
+    {
+      "id": "NeverFadeAway",
+      "phase": 2,
+      "category": "collectible",
+      "note": "You Are Breathtaking!：收集强尼·银手的六件物品——背心（裂头蚴任务）、飞行员眼镜与武侍夹克复刻版（插管任务）、马洛里安 3516（插管任务击败格雷森）、鞋子（委托「传家宝」，先做完冈田和歌子的委托）、长裤（委托「饭圈脑残粉」，先做完神父的四个委托）。后两件要先清对应中间人委托链才刷出。",
+      "warning": true,
+      "checkpoint": "collectibles-and-companions"
+    },
+    {
+      "id": "YipMan",
+      "phase": 2,
+      "category": "collectible",
+      "note": "这是基本演绎法，沃森：完成沃森区的所有委托和 NCPD 警用频道案件，按地图逐个清即可。",
+      "warning": true,
+      "checkpoint": "district-cleanup"
+    },
+    {
+      "id": "IAmMaxTac",
+      "phase": 2,
+      "category": "collectible",
+      "note": "特警判官：完成全部 17 个目击赛博精神病事件（沃森 6、市政中心 2、海伍德 2、圣多明戈 2、恶土 3、太平洲 2），地图筛选里单独标出，建议留活口还能听特殊台词。",
+      "warning": true,
+      "checkpoint": "district-cleanup"
+    },
+    {
+      "id": "ThisIsPacifica",
+      "phase": 2,
+      "category": "collectible",
+      "note": "欢迎来到太平洲！：完成太平洲的所有委托和 NCPD 警用频道案件。",
+      "warning": true,
+      "checkpoint": "district-cleanup"
+    },
+    {
+      "id": "NoMansLand",
+      "phase": 2,
+      "category": "collectible",
+      "note": "荒原：完成恶土的所有委托和 NCPD 警用频道案件。",
+      "warning": true,
+      "checkpoint": "district-cleanup"
+    },
+    {
+      "id": "LittleTokyo",
+      "phase": 2,
+      "category": "collectible",
+      "note": "小东京：完成威斯特布鲁克的所有委托和 NCPD 警用频道案件。",
+      "warning": true,
+      "checkpoint": "district-cleanup"
+    },
+    {
+      "id": "LikeFatherLikeSon",
+      "phase": 2,
+      "category": "collectible",
+      "note": "穷街陋巷：完成海伍德的所有委托和 NCPD 警用频道案件。",
+      "warning": true,
+      "checkpoint": "district-cleanup"
+    },
+    {
+      "id": "TradeUnion",
+      "phase": 2,
+      "category": "collectible",
+      "note": "丛林：完成圣多明戈的所有委托和 NCPD 警用频道案件。",
+      "warning": true,
+      "checkpoint": "district-cleanup"
+    },
+    {
+      "id": "Bladerunner",
+      "phase": 2,
+      "category": "collectible",
+      "note": "城市之光：完成市政中心的所有委托和 NCPD 警用频道案件。",
+      "warning": true,
+      "checkpoint": "district-cleanup"
+    },
+    {
+      "id": "Cyberjunkie",
+      "phase": 2,
+      "category": "grind",
+      "note": "全身转化：在每个义体系统和身体部位各装至少一件植入体，不用装满，每个部位一件就跳，前期逛义体商店即可。",
+      "warning": true,
+      "checkpoint": "combat-and-build"
+    },
+    {
+      "id": "GunKata",
+      "phase": 2,
+      "category": "grind",
+      "note": "枪炮道：近距离用左轮或手枪连续快速击杀三名敌人。第一次操作强尼时武器伤害极高，把三个敌人拉一起爆头最容易；错过后面还能再操作一次强尼。",
+      "warning": true,
+      "checkpoint": "combat-and-build"
+    },
+    {
+      "id": "MasterRunner",
+      "phase": 2,
+      "category": "grind",
+      "note": "圣诞树攻击：一次入侵协议里上传至少三个魔偶。需要在智力入侵协议里点出三个魔偶技能，对摄像头或装置入侵时按行列规则找规律选码，黑客流开局更容易。",
+      "warning": true,
+      "checkpoint": "combat-and-build"
+    },
+    {
+      "id": "Specialist",
+      "phase": 2,
+      "category": "grind",
+      "note": "学有所长：任意一个技能达到最高级，集中加点一条技能线即可。",
+      "warning": true,
+      "checkpoint": "combat-and-build"
+    },
+    {
+      "id": "Gunslinger",
+      "phase": 2,
+      "category": "grind",
+      "note": "快枪好手：用左轮手枪击中敌人投至空中的手雷。敌人扔雷前有台词，听到就开时间减慢，抬枪打爆手雷。",
+      "warning": true,
+      "checkpoint": "combat-and-build"
     },
     {
       "id": "TwoHeadsOneBullet",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "grind",
+      "note": "一石二鸟：用一发狙击步枪子弹击杀两名敌人。等两个敌人站在一条直线上再开枪，或寻找敌人扎堆的据点。",
+      "warning": true,
+      "checkpoint": "combat-and-build"
+    },
+    {
+      "id": "ThatIsSoHardForTheKnees",
+      "phase": 2,
+      "category": "grind",
+      "note": "膝盖受不了：狂暴义体激活时用英雄降临击杀两名敌人。操作系统装泽塔科技狂暴，带高伤钝器，敌人扎堆时用英雄降临。",
+      "warning": true,
+      "checkpoint": "combat-and-build"
+    },
+    {
+      "id": "Roleplayer",
+      "phase": 1,
+      "category": "missable",
+      "note": "演员的自我修养：累计使用 10 次和 V 出身相关的对话选项，是本作唯一被攻略点名的可错过成就。见到带出身标记的专属对话就选，通关后自由活动期也能继续补。",
+      "warning": true,
+      "checkpoint": "lifepath-dialogues"
+    },
+    {
+      "id": "Gearhead",
+      "phase": 2,
+      "category": "collectible",
+      "note": "爱车如命：购买所有可购买的载具，约需 150 万欧元，活动或任务赠送的车不算在内。",
+      "warning": true,
+      "checkpoint": "collectibles-and-companions"
+    },
+    {
+      "id": "HandyMan",
+      "phase": 2,
+      "category": "grind",
+      "note": "能工巧匠：制作三件传说物品，制作页把图纸和材料备齐后连做三件。",
+      "warning": true,
+      "checkpoint": "combat-and-build"
+    },
+    {
+      "id": "NotTheMobile",
+      "phase": 2,
+      "category": "grind",
+      "note": "攻壳魔偶：用一次快速破解「引爆手雷」击杀三名敌人。网络接入仓装引爆手雷插件，找敌人扎堆处一次引爆。",
+      "warning": true,
+      "checkpoint": "combat-and-build"
     },
     {
       "id": "MaxPain",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "grind",
+      "note": "柔情盖天：在时间减慢状态下累计击杀 50 名敌人，装带时间减慢的义体后激活刷即可。",
+      "warning": true,
+      "checkpoint": "combat-and-build"
+    },
+    {
+      "id": "MustBeTheRats",
+      "phase": 2,
+      "category": "grind",
+      "note": "都是耗子惹的祸：使用快速破解「引开敌人」30 次且自己不被发现，潜行流慢慢刷。",
+      "warning": true,
+      "checkpoint": "combat-and-build"
+    },
+    {
+      "id": "VForVendetta",
+      "phase": 2,
+      "category": "grind",
+      "note": "V 字仇杀队：用副心脏复活自己后 5 秒内击杀杀死你的敌人。循环系统装副心脏，故意被打死，复活后立刻反杀。",
+      "warning": true,
+      "checkpoint": "combat-and-build"
+    },
+    {
+      "id": "TrueSoldier",
+      "phase": 2,
+      "category": "grind",
+      "note": "真正的士兵：用远程武器击杀 300 名敌人，正常游玩边打边攒，缺额就找据点补。",
+      "warning": true,
+      "checkpoint": "combat-and-build"
+    },
+    {
+      "id": "TrueWarrior",
+      "phase": 2,
+      "category": "grind",
+      "note": "真正的战士：用近战武器击杀 100 名敌人，带高伤钝器刷据点即可。",
+      "warning": true,
+      "checkpoint": "combat-and-build"
+    },
+    {
+      "id": "Denied",
+      "phase": 2,
+      "category": "grind",
+      "note": "吃瘪吧你：击杀一名向你投掷手雷的敌人，听到扔雷台词时先躲再回头打掉他。",
+      "warning": true,
+      "checkpoint": "combat-and-build"
+    },
+    {
+      "id": "Fortuneteller",
+      "phase": 2,
+      "category": "collectible",
+      "note": "流浪愚人：找到「山丘上的愚者」任务里的所有塔罗牌涂鸦，涂鸦在地图上都有标记，跟着跑即可。",
+      "warning": true,
+      "checkpoint": "collectibles-and-companions"
+    },
+    {
+      "id": "GetMeThereScottie",
+      "phase": 2,
+      "category": "collectible",
+      "note": "飞行常客：找到所有快速移动数据终端，按各区地图标记逐个解锁；狗镇的 6 个与成就无关。",
+      "warning": true,
+      "checkpoint": "collectibles-and-companions"
+    },
+    {
+      "id": "YouKnowWhoIAm",
+      "phase": 2,
+      "category": "collectible",
+      "note": "来生传奇：街头声望达到最高，持续清委托和案件自然升满。",
+      "warning": true,
+      "checkpoint": "collectibles-and-companions"
+    },
+    {
+      "id": "KingOfTheCups",
+      "phase": 3,
+      "category": "dlc",
+      "note": "圣杯国王：DLC「往日之影」结局成就。走李德线，到核心见百灵鸟前存档，选择解脱（杀死）百灵鸟，走完剧情解锁。",
+      "warning": true,
+      "checkpoint": "dlc-endings"
+    },
+    {
+      "id": "KingOfThePentacles",
+      "phase": 3,
+      "category": "dlc",
+      "note": "钱币国王：DLC 结局成就。走李德线，核心见百灵鸟前存档，选择救下百灵鸟、不杀她，走完剧情解锁。",
+      "warning": true,
+      "checkpoint": "dlc-endings"
+    },
+    {
+      "id": "KingOfTheWands",
+      "phase": 3,
+      "category": "dlc",
+      "note": "权杖国王：DLC 结局成就。走百灵鸟线，上列车前存档，到站不呼叫李德交人、最后击败李德，送百灵鸟上月球解锁。",
+      "warning": true,
+      "checkpoint": "dlc-endings"
+    },
+    {
+      "id": "KingOfTheSwords",
+      "phase": 3,
+      "category": "dlc",
+      "note": "宝剑国王：DLC 结局成就。走百灵鸟线，上列车前呼叫李德交人（或与李德成交），走完剧情解锁；随后继续会触发高塔。",
+      "warning": true,
+      "checkpoint": "dlc-endings"
+    },
+    {
+      "id": "TheTower",
+      "phase": 3,
+      "category": "dlc",
+      "note": "高塔：DLC 结局成就。把百灵鸟交给李德（新美国）治愈，走完剧情解锁；走宝剑国王或钱币国王线时都会顺带触发。",
+      "warning": true,
+      "checkpoint": "dlc-endings"
+    },
+    {
+      "id": "Kingmaker",
+      "phase": 3,
+      "category": "dlc",
+      "note": "翻手为云覆手雨：DLC 成就。达成任意 DLC 结局后过段时间接汉滋电话，接取并完成「话事」任务即可。",
+      "warning": true,
+      "checkpoint": "dlc-progression"
+    },
+    {
+      "id": "AllThePresidentsMen",
+      "phase": 3,
+      "category": "dlc",
+      "note": "忠勤尽责：DLC 成就，跟随主线救出迈尔斯总统自动解锁。",
+      "warning": true,
+      "checkpoint": "dlc-progression"
+    },
+    {
+      "id": "DirtyWork",
+      "phase": 3,
+      "category": "dlc",
+      "note": "钱少、事多、脏累差：DLC 成就，完成狗镇的所有委托。完成「话事」任务后才会解锁最后两个委托，清完即跳。",
+      "warning": true,
+      "checkpoint": "dlc-progression"
+    },
+    {
+      "id": "HydraIsDead",
+      "phase": 3,
+      "category": "dlc",
+      "note": "恶有恶报：DLC 成就，消灭三处「犯罪活动升级」窝点的首领。每个窝点都有一台军用终端，做 Relic 巨匠找终端时顺路就清了。",
+      "warning": true,
+      "checkpoint": "dlc-progression"
+    },
+    {
+      "id": "EasyComeEasyGo",
+      "phase": 3,
+      "category": "dlc",
+      "note": "来得容易去得快：DLC 成就，偷走荒坂医疗卡车，或给老船长运送 10 辆车。留意小地图闪烁绿标清看车敌人，偷满五六辆左右会触发医疗车任务。",
+      "warning": true,
+      "checkpoint": "dlc-progression"
+    },
+    {
+      "id": "IHateSpider",
+      "phase": 3,
+      "category": "dlc",
+      "note": "我的妈呀，蜘蛛！：DLC 成就，跟随主线击败奇美拉自动解锁，打完别忘了捡总统脚下的奇美拉核心。",
+      "warning": true,
+      "checkpoint": "dlc-progression"
+    },
+    {
+      "id": "RelicMaster",
+      "phase": 3,
+      "category": "dlc",
+      "note": "Relic 巨匠：DLC 成就，解锁 Relic 专长树里的所有专长。主线送 6 点，其余 9 点要自己找军用终端解锁，按攻略找齐点满即可。",
+      "warning": true,
+      "checkpoint": "dlc-progression"
+    },
+    {
+      "id": "DogtownLaw",
+      "phase": 3,
+      "category": "dlc",
+      "note": "全城戒备：DLC 成就，在狗镇持续犯罪把通缉打到五星即可解锁。",
+      "warning": true,
+      "checkpoint": "dlc-progression"
     }
   ]
 }

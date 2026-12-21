@@ -1,0 +1,197 @@
+[
+  {
+    "id": "Achievement_GOSCC_1",
+    "name": "以脚还脚",
+    "desc": "踢一头踢过你的菲莱克角兽"
+  },
+  {
+    "id": "Achievement_GOSCC_2",
+    "name": "收集大师",
+    "desc": "收集所有箱子和秘密"
+  },
+  {
+    "id": "Achievement_GOSCC_3",
+    "name": "传奇猛兽",
+    "desc": "击败四种神秘生物"
+  },
+  {
+    "id": "Achievement_GOSCC_4",
+    "name": "感受原力",
+    "desc": "解锁所有绝地技能"
+  },
+  {
+    "id": "Achievement_GOSCC_5",
+    "name": "在一个遥远的银河系",
+    "desc": "完成BD-1的所有全息地图"
+  },
+  {
+    "id": "Achievement_GOSCC_6",
+    "name": "唯信原力",
+    "desc": "完成剧情故事"
+  },
+  {
+    "id": "Achievement_GOSCC_7",
+    "name": "螳螂号",
+    "desc": "成为船员"
+  },
+  {
+    "id": "Achievement_GOSCC_8",
+    "name": "很久以前",
+    "desc": "发现博加诺秘寺"
+  },
+  {
+    "id": "Achievement_GOSCC_9",
+    "name": "破障为路",
+    "desc": "完成伊尔拉姆陵墓"
+  },
+  {
+    "id": "Achievement_GOSCC_10",
+    "name": "事事相连",
+    "desc": "完成麦克楚尔陵墓"
+  },
+  {
+    "id": "Achievement_GOSCC_11",
+    "name": "全息仪在等待",
+    "desc": "打开秘寺"
+  },
+  {
+    "id": "Achievement_GOSCC_12",
+    "name": "快乐伍基",
+    "desc": "从帝国监狱解救伍基人"
+  },
+  {
+    "id": "Achievement_GOSCC_13",
+    "name": "她叫玛萨纳·泰德",
+    "desc": "击败九妹"
+  },
+  {
+    "id": "Achievement_GOSCC_14",
+    "name": "游览奥德朗各地",
+    "desc": "探索坠毁的猎人级"
+  },
+  {
+    "id": "Achievement_GOSCC_15",
+    "name": "戈尔伽拉蝠陨落",
+    "desc": "在达索米尔击败长着翅膀的怪兽"
+  },
+  {
+    "id": "Achievement_GOSCC_16",
+    "name": "为了一个更加文明的时代",
+    "desc": "制造一把自己的光剑"
+  },
+  {
+    "id": "Achievement_GOSCC_17",
+    "name": "就知道他坏得很",
+    "desc": "击败一个曾经的绝地大师"
+  },
+  {
+    "id": "Achievement_GOSCC_18",
+    "name": "还施彼身",
+    "desc": "用反弹的爆能光束弹击败50个敌人"
+  },
+  {
+    "id": "Achievement_GOSCC_19",
+    "name": "时机完美",
+    "desc": "招架100个敌人"
+  },
+  {
+    "id": "Achievement_GOSCC_20",
+    "name": "腿法一流",
+    "desc": "只用踢击打败一个敌人"
+  },
+  {
+    "id": "Achievement_GOSCC_21",
+    "name": "一石三鸟",
+    "desc": "用一次光剑投掷击败3个敌人"
+  },
+  {
+    "id": "Achievement_GOSCC_22",
+    "name": "恶有恶爆",
+    "desc": "用减速的爆能光束弹击败一个发射它的敌人"
+  },
+  {
+    "id": "Achievement_GOSCC_23",
+    "name": "大爆炸",
+    "desc": "用炸药击败20个敌人"
+  },
+  {
+    "id": "Achievement_GOSCC_24",
+    "name": "别惹BD-1",
+    "desc": "用一个黑掉的机器人击败一个敌人"
+  },
+  {
+    "id": "Achievement_GOSCC_25",
+    "name": "碰不到我",
+    "desc": "精准闪避100次攻击"
+  },
+  {
+    "id": "Achievement_GOSCC_26",
+    "name": "注意脚下",
+    "desc": "推下去25个敌人"
+  },
+  {
+    "id": "Achievement_GOSCC_27",
+    "name": "别着急嘛",
+    "desc": "击败25个受到强化减速影响的敌人"
+  },
+  {
+    "id": "Achievement_GOSCC_28",
+    "name": "神乎其技",
+    "desc": "让两个敌人相撞击败其中一个敌人"
+  },
+  {
+    "id": "Achievement_GOSCC_29",
+    "name": "剑技大师",
+    "desc": "用所有光剑形态击中同一个敌人"
+  },
+  {
+    "id": "Achievement_GOSCC_30",
+    "name": "舌头卡尔住了?",
+    "desc": "切开一只奥格多的舌头"
+  },
+  {
+    "id": "Achievement_GOSCC_31",
+    "name": "医疗机器人",
+    "desc": "找到BD-1的所有刺激剂罐"
+  },
+  {
+    "id": "Achievement_GOSCC_32",
+    "name": "园艺大师",
+    "desc": "生态缸完全长成"
+  },
+  {
+    "id": "Achievement_GOSCC_33",
+    "name": "阖家团圆",
+    "desc": "招募所有可以成为螳螂号成员的人"
+  },
+  {
+    "id": "Achievement_GOSCC_34",
+    "name": "信息磁盘",
+    "desc": "找到BD-1的所有加密记录"
+  },
+  {
+    "id": "Achievement_GOSCC_35",
+    "name": "铸剑大师",
+    "desc": "完全自定义你的光剑"
+  },
+  {
+    "id": "Achievement_GOSCC_36",
+    "name": "完全焕彩",
+    "desc": "自定义卡尔、BD-1和螳螂号的外观"
+  },
+  {
+    "id": "Achievement_GOSCC_37",
+    "name": "数据收集者",
+    "desc": "扫描所有敌人种类"
+  },
+  {
+    "id": "Achievement_GOSCC_38",
+    "name": "渣滓与恶行",
+    "desc": "击败各种不同的赏金猎人"
+  },
+  {
+    "id": "Achievement_GOSCC_39",
+    "name": "回显定位",
+    "desc": "发现75个原力回显"
+  }
+]

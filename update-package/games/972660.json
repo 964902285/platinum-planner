@@ -1,0 +1,340 @@
+{
+  "appid": "972660",
+  "name": "《Spiritfarer®》Farewell版",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "40-50（休闲向，SteamHunters 全成就中位数约 44h；无战斗压力，主要耗在收集与刷子）",
+    "difficulty": 4,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": false,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=2413575185",
+    "updatedAt": "2026-12-17",
+    "summary": "39 个成就一周目可全清，但游戏没有通关后自由探索——把最后一位灵魂送过永恒之门、完成最后一个目标（放开一切）就结束了，所以所有事必须在此之前做完。真正的坑只有两处，且都靠备份存档解决：①「欣喜若狂」三连要求每位灵魂在送走前至少有一次心情满级，送走了就永不回头，建议在每次送别前覆盖一个存档；②阿斯特丽德夜游事件的对话二选一（守口如瓶／祸从口出）互斥，先存档选一个跳杯、读档回去选另一个即可双收，不用打两遍。其余都是随时能补的收集与刷子：6 座圣坛、3 座灯塔、5 只绵羊、10 位灵魂小屋全改善、全菜谱／艏饰像／苏珊收藏，以及剪羊毛 50 次、公交 50 次、弗朗西斯 30 项差事、买卖 100/200 件、肥多拉玛订调节。Farewell 版新增的达莉亚与杰基登船方式特殊，登船后尽早关注其情绪。难度在耐心不在操作。"
+  },
+  "checkpoints": [
+    {
+      "id": "ecstatic-before-everdoor",
+      "severity": "caution",
+      "name": "欣喜若狂 · 每位灵魂送走前必须心情满级",
+      "warning": "「至少有人高兴／多多益善／精神振奋」要求灵魂心情达到『欣喜若狂』。灵魂一旦穿过永恒之门就永不返回——若送走前没让它满级过一次，『精神振奋』就永远缺这一个，只能重开周目。Farewell 版灵魂增至 14 位，最后登船的达莉亚、杰基最容易漏。",
+      "beforeAchievements": [
+        "ANY_SPIRIT_ECSTATIC",
+        "MULTIPLE_SPIRITS_ECSTATIC",
+        "ALL_SPIRITS_ECSTATIC"
+      ],
+      "action": "每次送别前先备份存档（覆盖一个空档）。让心情满级＝喂它最爱食物＋拥抱（艾琳娜不能拥抱）＋把它小屋升满。发现某位已到 4 级卡住、或已送走却没满级，就读档回送别之前重做，再送。达莉亚登船后尽早确认情绪，别拖到最后。"
+    },
+    {
+      "id": "stella-exclusive",
+      "severity": "caution",
+      "name": "阿斯特丽德 · 互斥对话用读档双收",
+      "warning": "晚上调查（偷看）乔瓦尼夜游后，第二天阿斯特丽德会问你要不要告诉她：『守口如瓶』（不说）与『祸从口出』（说）在一次流程里互斥，选一个就锁死另一个。这是全成就唯一的互斥点。",
+      "beforeAchievements": [
+        "STELLA_KEPT_CHEATING_LION",
+        "STELLA_TOLD_CHEATING_LION"
+      ],
+      "action": "调查乔瓦尼后的第二天对话前先备份存档：选『告诉她』跳『祸从口出』，然后读档回到对话前，选『不告诉』跳『守口如瓶』。两条都拿到后再继续推进，不必打第二周目。"
+    },
+    {
+      "id": "farewell-new-spirits",
+      "severity": "info",
+      "name": "Farewell 版新增灵魂 · 达莉亚与杰基的登船方式",
+      "warning": "达莉亚与杰基是 Farewell 版新增、且登船方式与其它灵魂不同：达莉亚在拿到奥弗布鲁克升降机钥匙后即可经滑索提前联系，她大部分时间待在奥弗布鲁克；杰基在赌气离开医院后过些日子会悄悄出现在船上（可去已离开灵魂的旧屋找）。",
+      "beforeAchievements": [
+        "ALL_SPIRITS_ECSTATIC",
+        "ALL_SPIRITS_RELEASED"
+      ],
+      "action": "拿到升降机钥匙后尽早找达莉亚对话并关注心情；杰基离院后定期回船巡查角落。两人都要算进『精神振奋』和『灵魂摆渡』，别到最终远航才发现没接上。"
+    },
+    {
+      "id": "collectibles-map",
+      "severity": "info",
+      "name": "全收集 · 圣坛／灯塔／绵羊／小屋装饰位置",
+      "warning": "这些都是可随时补的收集，但点位分散，临到结局再找很费时。圣坛共 6 座（对应全部能力），灯塔共 3 座，绵羊共 5 只，小屋全改善涉及 10 位灵魂，艏饰像与苏珊收藏也各有固定点位。",
+      "beforeAchievements": [
+        "ALL_ABILITIES_ACQUIRED",
+        "ALL_LIGHTHOUSES_LIT",
+        "ALL_SHEEP_COLLECTED",
+        "ALL_COLLECTIONS_COMPLETED",
+        "ALL_FIGURE_HEADS_PURCHASED"
+      ],
+      "action": "圣坛：蜂鸣堡（二段跳）、北村（滑索）、奥克斯伯里（超级跳）、灰雾峰（冲刺）、隐藏圣坛（-185,-92，点亮）、失落圣坛（升级镐与鱼竿）。灯塔：三明治步道、光岛灯塔、北海码头。绵羊：蜂鸣堡、古雷努田地、托罗山、北村、三明治步道，找到后要喂防它吃作物。装饰按各灵魂最爱食物表喂满并把小屋装饰买齐。"
+    },
+    {
+      "id": "grind-list",
+      "severity": "info",
+      "name": "刷子与杂项 · 剪羊毛／公交／差事／买卖／订退外卖",
+      "warning": "这些成就纯靠次数累积，不涉及错过，但比例极低（艏饰像约 11%、公交约 15%），越早开始规划越省时间。Francis 差事成就描述写 50 实际只需 30 项；肥多拉玛『外卖』与『退订』是配套两条，都要做。",
+      "beforeAchievements": [
+        "MANY_SHEEP_SHEARED",
+        "USED_FAST_TRAVEL_MANY_TIMES",
+        "FIFTY_MONKEY_QUEST_COMPLETED",
+        "MANY_ITEMS_BOUGHT",
+        "MANY_ITEMS_SOLD",
+        "SIGNED_UP_FEEDORAMA",
+        "UNSUBSCRIBED_FEEDORAMA"
+      ],
+      "action": "剪羊毛≥50、公交车站≥50、Francis 差事累计 30（先 1→12→30）、浣熊商店买≥100 件、卖≥200 件（可低价买再卖刷双向）。肥多拉玛先订购、收几次货后再退订，两条成就分别跳。艾伯特笑话听 10 个、给福若加瓦导游小费、给斯黛拉约会建议均随对话顺手做。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑准备",
+      "goal": "明确两处存档规划：每位灵魂送别前备份（保『欣喜若狂』），阿斯特丽德夜游对话前备份（保互斥双成就）。备好灵魂最爱食物表与圣坛／灯塔点位图。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 主线推进与灵魂送别",
+      "goal": "随主线接灵魂、升小屋、喂最爱食物并拥抱，确保每位送走前心情满级；完成三次哈迪斯对话、弗朗西斯差事、全部灵魂送别，最后完成最后一个目标（结局前先确认所有收集已完）。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 全收集与刷子收尾",
+      "goal": "结局前补齐 6 圣坛／3 灯塔／5 绵羊／10 小屋全改善／全菜谱／艏饰像／苏珊收藏，以及剪羊毛 50、公交 50、Francis 30 差事、买卖 100/200、肥多拉玛订购＋退订；互斥对话读档双收。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ALL_COLLECTIONS_COMPLETED",
+      "phase": 3,
+      "category": "collectible",
+      "note": "完成苏珊（Susan）的全部收藏品收集：把她要的收藏套装逐一交付即可，可在最终远航前随时补。"
+    },
+    {
+      "id": "ANY_SPIRIT_ECSTATIC",
+      "phase": 2,
+      "category": "normal",
+      "note": "让任意一位灵魂的心情达到『欣喜若狂』至少一次：喂它最爱食物＋拥抱（艾琳娜除外）＋升级其小屋即可。"
+    },
+    {
+      "id": "MULTIPLE_SPIRITS_ECSTATIC",
+      "phase": 2,
+      "category": "normal",
+      "note": "让 5 位灵魂各达到一次『欣喜若狂』。做法同单魂，注意要在各自送走前完成。"
+    },
+    {
+      "id": "ALL_SPIRITS_ECSTATIC",
+      "phase": 2,
+      "category": "missable",
+      "note": "让全部灵魂（Farewell 版共 14 位）至少欣喜若狂一次。⚠ 必须在每位穿过永恒之门前达成，送走即无法回头；送别前备份存档，漏了读档重做。",
+      "warning": true,
+      "checkpoint": "ecstatic-before-everdoor"
+    },
+    {
+      "id": "ALL_ABILITIES_ACQUIRED",
+      "phase": 3,
+      "category": "collectible",
+      "note": "激活全部 6 座圣坛获得所有能力：蜂鸣堡（二段跳）、北村（滑索）、奥克斯伯里（超级跳）、灰雾峰（冲刺）、隐藏圣坛(-185,-92)（点亮）、失落圣坛（升级镐与鱼竿）。"
+    },
+    {
+      "id": "ALL_BUILDINGS_ON_BOAT",
+      "phase": 3,
+      "category": "normal",
+      "note": "在船上建造所有房舍和工作站至少一次：随升级船体逐一把各类建筑建成即可。"
+    },
+    {
+      "id": "ALL_SPIRITS_RELEASED",
+      "phase": 2,
+      "category": "story",
+      "note": "将所有可释放的灵魂带到永恒之门送别，随主线自然解锁。达莉亚、杰基也要计入。"
+    },
+    {
+      "id": "ALL_RECIPES_COOKED",
+      "phase": 3,
+      "category": "collectible",
+      "note": "发现全部食谱：通过给灵魂做菜、看信件与探索搜集，照食谱清单逐一解锁即可。"
+    },
+    {
+      "id": "FIRST_GUARDIAN_TOWER",
+      "phase": 2,
+      "category": "story",
+      "note": "与哈迪斯（Hades）的第一次对话：送走第一位灵魂后的过场自动触发。"
+    },
+    {
+      "id": "SECOND_GUARDIAN_TOWER",
+      "phase": 2,
+      "category": "story",
+      "note": "与哈迪斯的第二次对话：送走若干灵魂后过场自动触发。"
+    },
+    {
+      "id": "THIRD_GUARDIAN_TOWER",
+      "phase": 2,
+      "category": "story",
+      "note": "与哈迪斯的最后对话：接近终局时过场自动触发。"
+    },
+    {
+      "id": "STELLA_LAST_VOYAGE_DONE",
+      "phase": 2,
+      "category": "story",
+      "note": "完成最后一个目标（最后一次远航），即游戏结局。⚠ 这是终点，其余成就必须在此之前完成。"
+    },
+    {
+      "id": "ANY_MONKEY_QUEST_COMPLETED",
+      "phase": 2,
+      "category": "normal",
+      "note": "帮弗朗西斯（Francis）完成 1 项差事，随其委托指引做第一单即可。"
+    },
+    {
+      "id": "TWELVE_MONKEY_QUEST_COMPLETED",
+      "phase": 3,
+      "category": "normal",
+      "note": "累计帮弗朗西斯完成 12 项差事，持续接其委托即可。"
+    },
+    {
+      "id": "FIFTY_MONKEY_QUEST_COMPLETED",
+      "phase": 3,
+      "category": "grind",
+      "note": "帮弗朗西斯完成 30 项差事（成就 id 里的 FIFTY 是历史命名，实际要求 30 项）。随流程持续接单刷满。"
+    },
+    {
+      "id": "ALL_DECORATIONS_DEER",
+      "phase": 3,
+      "category": "collectible",
+      "note": "全面改善葛文（Gwen，鹿）的小屋：买齐小屋全部装饰并放置。"
+    },
+    {
+      "id": "ALL_DECORATIONS_FROG",
+      "phase": 3,
+      "category": "collectible",
+      "note": "全面改善阿图尔（Atul，蛙）的工作室：买齐全部装饰并放置。"
+    },
+    {
+      "id": "ALL_DECORATIONS_SNAKE",
+      "phase": 3,
+      "category": "collectible",
+      "note": "全面改善小夏（Summer，蛇）的避难所：买齐全部装饰并放置。"
+    },
+    {
+      "id": "ALL_DECORATIONS_HEDGEHOG",
+      "phase": 3,
+      "category": "collectible",
+      "note": "全面改善爱丽丝（Alice，刺猬）的小屋：买齐全部装饰并放置。"
+    },
+    {
+      "id": "ALL_DECORATIONS_LYNX",
+      "phase": 3,
+      "category": "collectible",
+      "note": "全面改善阿斯特丽德（Astrid，猞猁）的平房：买齐全部装饰并放置。"
+    },
+    {
+      "id": "ALL_DECORATIONS_BULL",
+      "phase": 3,
+      "category": "collectible",
+      "note": "全面改善布鲁斯和米奇（Bruce & Mickey，牛）的老窝：买齐全部装饰并放置。"
+    },
+    {
+      "id": "ALL_DECORATIONS_OWL",
+      "phase": 3,
+      "category": "collectible",
+      "note": "全面改善古斯塔夫（Gustav，猫头鹰）的陈列室：买齐全部装饰并放置。"
+    },
+    {
+      "id": "ALL_DECORATIONS_MUSHROOM",
+      "phase": 3,
+      "category": "collectible",
+      "note": "全面改善斯坦利（Stanley，蘑菇）的游戏室：买齐全部装饰并放置。"
+    },
+    {
+      "id": "ALL_DECORATIONS_BASILISK",
+      "phase": 3,
+      "category": "collectible",
+      "note": "全面改善巴克（Buck，蛇怪）的奇迹之巢：买齐全部装饰并放置。"
+    },
+    {
+      "id": "ALL_DECORATIONS_DOG",
+      "phase": 3,
+      "category": "collectible",
+      "note": "全面改善艾琳娜（Elena，狗）的小卧室：买齐全部装饰并放置；她的任务要做完且不能拥抱。"
+    },
+    {
+      "id": "GAVE_TOUR_GUIDE_TIP",
+      "phase": 3,
+      "category": "normal",
+      "note": "给福若加瓦之旅的导游小费：古雷努田地会有导游带你参观，结束时选给小费即可。"
+    },
+    {
+      "id": "HEARD_MANY_DAD_JOKES",
+      "phase": 3,
+      "category": "grind",
+      "note": "忍受艾伯特的 10 个笑话：反复与艾伯特（Albert）对话听完 10 个即可，无错过。"
+    },
+    {
+      "id": "USED_FAST_TRAVEL_MANY_TIMES",
+      "phase": 3,
+      "category": "grind",
+      "note": "使用亚历克斯（Alex）的公交车站 50 次：每次升级船后与他对话可传送，累计 50 次。"
+    },
+    {
+      "id": "ALL_LIGHTHOUSES_LIT",
+      "phase": 3,
+      "category": "collectible",
+      "note": "点亮全部 3 座灯塔：三明治步道、光岛灯塔、北海码头各一座。"
+    },
+    {
+      "id": "ALL_SHEEP_COLLECTED",
+      "phase": 3,
+      "category": "collectible",
+      "note": "找到并圈养全部 5 只绵羊：蜂鸣堡、古雷努田地、托罗山、北村、三明治步道；找到后及时喂，否则会吃你的作物。"
+    },
+    {
+      "id": "MANY_SHEEP_SHEARED",
+      "phase": 3,
+      "category": "grind",
+      "note": "剪羊毛至少 50 次：建好羊圈后反复剪圈养的羊即可。"
+    },
+    {
+      "id": "ALL_FIGURE_HEADS_PURCHASED",
+      "phase": 3,
+      "category": "collectible",
+      "note": "收集全部艏饰像（figureheads）：在各岛商店购买稀有艏饰像集齐，比例很低（约 11%），尽早规划资金。"
+    },
+    {
+      "id": "SIGNED_UP_FEEDORAMA",
+      "phase": 3,
+      "category": "normal",
+      "note": "订购肥多拉玛（Feedorama）公司的外卖服务：在蜂鸣堡厨房改善后找对应 NPC 对话选择订购。"
+    },
+    {
+      "id": "UNSUBSCRIBED_FEEDORAMA",
+      "phase": 3,
+      "category": "normal",
+      "note": "退订肥多拉玛服务：订购并收到几次货后再找同一 NPC 选择退订（有退订费）。与『外卖』配套，两条都要做。"
+    },
+    {
+      "id": "STELLA_GAVE_DATING_ADVICE",
+      "phase": 3,
+      "category": "normal",
+      "note": "给斯黛拉（Stella）提供约会建议：在相应对话中选择给建议的选项即可。"
+    },
+    {
+      "id": "STELLA_KEPT_CHEATING_LION",
+      "phase": 3,
+      "category": "missable",
+      "note": "不把乔瓦尼夜游的事告诉阿斯特丽德。⚠ 与『祸从口出』互斥：调查夜游后对话前备份存档，选『不告诉』跳杯，再读档选『告诉』补另一条。",
+      "warning": true,
+      "checkpoint": "stella-exclusive"
+    },
+    {
+      "id": "STELLA_TOLD_CHEATING_LION",
+      "phase": 3,
+      "category": "missable",
+      "note": "把乔瓦尼夜游的事告诉阿斯特丽德。⚠ 与『守口如瓶』互斥：对话前备份存档，选『告诉』跳杯，再读档选『不告诉』补另一条。",
+      "warning": true,
+      "checkpoint": "stella-exclusive"
+    },
+    {
+      "id": "MANY_ITEMS_BOUGHT",
+      "phase": 3,
+      "category": "grind",
+      "note": "从浣熊商店（Raccoon Inc）购买至少 100 件商品：可低价商品反复买累计。"
+    },
+    {
+      "id": "MANY_ITEMS_SOLD",
+      "phase": 3,
+      "category": "grind",
+      "note": "出售至少 200 件物品：买低价物再卖即可双向刷『出手阔绰』与『断舍离』。"
+    }
+  ]
+}

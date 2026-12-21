@@ -1,0 +1,207 @@
+[
+  {
+    "id": "ACH_ABILITY_BOW",
+    "name": "林中猎人",
+    "desc": "学会弓能力。"
+  },
+  {
+    "id": "ACH_ABILITY_BOMB",
+    "name": "驾驭威力",
+    "desc": "学会炸弹能力。"
+  },
+  {
+    "id": "ACH_ABILITY_DASH",
+    "name": "成功穿越",
+    "desc": "学会冲刺能力。"
+  },
+  {
+    "id": "ACH_HERO_ROT",
+    "name": "找到朋友",
+    "desc": "找到第一个腐灵。"
+  },
+  {
+    "id": "ACH_LOCATION_VILLAGE",
+    "name": "废墟",
+    "desc": "发现村庄。"
+  },
+  {
+    "id": "ACH_LOCATION_FOREST",
+    "name": "置身林中",
+    "desc": "发现森林。"
+  },
+  {
+    "id": "ACH_LOCATION_FARM",
+    "name": "广阔田野",
+    "desc": "发现农场。"
+  },
+  {
+    "id": "ACH_LOCATION_MOUNTAIN",
+    "name": "孤独之路",
+    "desc": "到达山神社。"
+  },
+  {
+    "id": "ACH_RELIC_KNIFE",
+    "name": "太郎的恐惧",
+    "desc": "找到太郎的刀遗物。"
+  },
+  {
+    "id": "ACH_RELIC_LANTERN",
+    "name": "太郎的悔恨",
+    "desc": "找到太郎的灯笼遗物。"
+  },
+  {
+    "id": "ACH_RELIC_FOOD_OFFERING",
+    "name": "太郎的爱",
+    "desc": "找到太郎的食物供品遗物。"
+  },
+  {
+    "id": "ACH_RELIC_OX",
+    "name": "阿迪拉的爱",
+    "desc": "找到阿迪拉的牛遗物。"
+  },
+  {
+    "id": "ACH_RELIC_HAMMER",
+    "name": "阿迪拉的恐惧",
+    "desc": "找到阿迪拉的锤子遗物。"
+  },
+  {
+    "id": "ACH_RELIC_VILLAGE_HEART",
+    "name": "阿迪拉的悔恨",
+    "desc": "找到阿迪拉的村之心遗物。"
+  },
+  {
+    "id": "ACH_RELIC_VILLAGE_CREST",
+    "name": "杜士的爱",
+    "desc": "找到杜士的村徽遗物。"
+  },
+  {
+    "id": "ACH_RELIC_INCENSE",
+    "name": "杜士的恐惧",
+    "desc": "找到杜士的熏香遗物。"
+  },
+  {
+    "id": "ACH_RELIC_HARPOON",
+    "name": "杜士的悔恨",
+    "desc": "找到杜士的鱼叉遗物。"
+  },
+  {
+    "id": "ACH_BOSS_TARO",
+    "name": "灵魂向导",
+    "desc": "击败腐化的太郎。"
+  },
+  {
+    "id": "ACH_BOSS_WOODSMITH",
+    "name": "沉重之锤",
+    "desc": "击败腐化的木匠。"
+  },
+  {
+    "id": "ACH_BOSS_TOSHI",
+    "name": "独行的领袖",
+    "desc": "击败腐化的杜士。"
+  },
+  {
+    "id": "ACH_BOSS_ROT_GOD",
+    "name": "重建平衡",
+    "desc": "击败腐化的腐灵神。"
+  },
+  {
+    "id": "ACH_CHALLENGE_ARROW",
+    "name": "一箭三雕",
+    "desc": "用一支腐灵箭矢命中3名敌人。"
+  },
+  {
+    "id": "ACH_CHALLENGE_MOTH",
+    "name": "压倒性攻击",
+    "desc": "用炸弹摧毁飞蛾怪。"
+  },
+  {
+    "id": "ACH_CHALLENGE_CRIT",
+    "name": "快速攻击",
+    "desc": "3秒内命中3个致命暴击点。"
+  },
+  {
+    "id": "ACH_CHALLENGE_MULTISHOT",
+    "name": "弓箭大师",
+    "desc": "以一记多重射击命中3名敌人。"
+  },
+  {
+    "id": "ACH_CHALLENGE_BOMB",
+    "name": "神射手",
+    "desc": "射中空中的炸弹摧毁敌人。"
+  },
+  {
+    "id": "ACH_CHALLENGE_SHIELD_STICKS",
+    "name": "正中眉心",
+    "desc": "不破坏对方盾牌的情况下摧毁带盾树枝怪。"
+  },
+  {
+    "id": "ACH_CHALLENGE_MAGE_BOMB",
+    "name": "物归原主",
+    "desc": "用法师的炸弹摧毁法师。"
+  },
+  {
+    "id": "ACH_CHALLENGE_PARRY_KILL",
+    "name": "三重威胁",
+    "desc": "以一次招架摧毁3名敌人。"
+  },
+  {
+    "id": "ACH_CHALLENGE_COMBAT_ACTIONS",
+    "name": "腐灵指挥官",
+    "desc": "在一次战斗中使用5次腐灵行动。"
+  },
+  {
+    "id": "ACH_CHALLENGE_DASH_KILL",
+    "name": "三连击",
+    "desc": "以一次冲刺攻击摧毁3名敌人。"
+  },
+  {
+    "id": "ACH_ROT_ALL",
+    "name": "翻遍每块石头",
+    "desc": "找到所有腐灵。"
+  },
+  {
+    "id": "ACH_HATS_ALL",
+    "name": "帽子收藏家",
+    "desc": "收集50顶腐灵帽。"
+  },
+  {
+    "id": "ACH_CHESTS_ALL",
+    "name": "诅咒收藏家",
+    "desc": "开启所有诅咒箱。"
+  },
+  {
+    "id": "ACH_ABILITY_ALL",
+    "name": "灵魂向导好手",
+    "desc": "解锁所有能力升级项目。"
+  },
+  {
+    "id": "ACH_JIZO_FIRST",
+    "name": "完好如新",
+    "desc": "恢复一座花神社。"
+  },
+  {
+    "id": "ACH_JIZO_ALL",
+    "name": "复原大师",
+    "desc": "恢复所有花神社。"
+  },
+  {
+    "id": "ACH_MEDITATION_ALL",
+    "name": "禅学大师",
+    "desc": "在所有冥想地点冥想。"
+  },
+  {
+    "id": "ACH_MAIL_ALL",
+    "name": "最后一站",
+    "desc": "递送所有灵魂信物。"
+  },
+  {
+    "id": "ACH_PHOTO_MODE",
+    "name": "笑一笑",
+    "desc": "在照片模式中拍一张照片。"
+  },
+  {
+    "id": "ACH_DIFFICULTY_MASTER",
+    "name": "灵魂向导大师",
+    "desc": "以大师难度通关游戏。"
+  }
+]

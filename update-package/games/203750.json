@@ -1,0 +1,472 @@
+{
+  "appid": "203750",
+  "name": "Binary Domain",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 3,
+    "estimatedHours": "80-100（一周目普通约 10-12h；Survivor 与 No Mercy 各约 10h；信任度/计数/收集与在线模式另计）",
+    "difficulty": 8,
+    "hasNewGamePlus": true,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.trueachievements.com/game/Binary-Domain/walkthrough",
+    "updatedAt": "2026-12-17",
+    "summary": "49 个成就（Steam 版无白金，主机版 50 个含白金），本体无 DLC 成就。最大坎不是操作而是两个硬门槛：一是六个在线成就（首次胜利/Still Alive/抵抗英雄/全规则胜利/50级/全挑战）依赖育碧式官方服务器，该作服务器已关停、线上模式成了死城，这六项稀有度全卡在 2.6-3.1%，正常手段几乎无法解锁，属真正拿不到的一档，别为它们浪费时间；二是两个高难度通关 Rust Crew（Survivor）与 Survivor（No Mercy），No Mercy 要先通关 Survivor 才解锁、且必须新游戏不能章节选择，纳米机器/信用点/士气都不继承（只有收集品、商店、累计计数继承），建议普通难度一周目把信任度、全 SECURITY-COM、累计计数都刷满，再连续打两遍高难度速通。真正会永久错过的是「Big Bo Rescue」——打完 Cerberus 后、拆卫星天线前必须回头救 Big Bo，错过只能重开该段；队友信任度靠连杀爆头等战斗表现加对话选项刷满，注意后期滞留原地反而会掉信任。通关后解锁章节选择可回头补大部分漏项。"
+  },
+  "checkpoints": [
+    {
+      "id": "online-dead-servers",
+      "severity": "critical",
+      "name": "致命 · 六个在线成就服务器已关停",
+      "warning": "「首次胜利」「Still Alive」「抵抗英雄」「全规则胜利」「老兵士兵（50级）」「挑战大师」六项强制要求官方在线对战或 INVASION 合作模式。本作 2012 年发售、官方服务器已关停，Steam 玩家评测明确说线上模式「已是死城」，这六项成就的全球达成率全部卡在 2.6-3.1% 的地板，长期无人再解锁。正常玩家已无法通过官方渠道完成，属于无法在游戏内低成本补救的一档——除非借助仍可连线的私人服务器/局域网等特殊手段，否则视为不可达成。",
+      "beforeAchievements": [
+        "eTrophy_ID_Netgame_FirstVictory",
+        "eTrophy_ID_Netgame_CoopStageClear",
+        "eTrophy_ID_Netgame_CoopAllStageClear",
+        "eTrophy_ID_Netgame_AllModeVictory",
+        "eTrophy_ID_Netgame_Veteran",
+        "eTrophy_ID_Netgame_AllChallengeClear"
+      ],
+      "action": "开玩前就接受这六项目前拿不到，不要为它们反复尝试匹配浪费时间。若很看重全成就且愿意折腾，可先查社区是否还有可用的私人服务器或非官方联机方案（存档/成就有风险，自行斟酌）；否则把目标定为「可解锁的 43 项」，路线按纯单机规划即可。判断依据是这六项达成率常年钉在地板，与服务器关停时间吻合。"
+    },
+    {
+      "id": "no-mercy-unlock-chain",
+      "severity": "caution",
+      "name": "高难度链 · No Mercy 必须新游戏且继承有限",
+      "warning": "两个难度成就有硬性顺序：先在 Survivor 难度通关拿「Rust Crew」，才解锁最高难度 No Mercy，再通一遍拿「Survivor」。No Mercy 不能用章节选择、必须开新游戏；跨难度只继承收集品（情报文件）、已访问商店和累计计数（连杀/爆头等），而纳米机器、信用点、队员士气、信任度全部清零。若把信任度/信任成就留到高难度档做，会很痛苦。",
+      "beforeAchievements": [
+        "eTrophy_ID_HardClear",
+        "eTrophy_ID_VeryHardClear",
+        "eTrophy_ID_AllSkill",
+        "eTrophy_ID_TrustMax_BigBo",
+        "eTrophy_ID_TrustMax_Faye",
+        "eTrophy_ID_TrustMax_Charlie",
+        "eTrophy_ID_TrustMax_Rachel",
+        "eTrophy_ID_TrustMax_Cain",
+        "eTrophy_ID_TrustMax_Shindo"
+      ],
+      "action": "把一周目普通难度当作「全收集档」：六个队员的满信任、A Private Moment 爱情场景、全 SECURITY-COM、All Members、全纳米机器（Skill Master 要求一周目内拿全）、各类累计计数都在这一遍做掉。之后 Survivor 难度再通一遍拿 Rust Crew（这一遍可顺手把之前没满的信任补满），最后 No Mercy 新游戏速通拿 Survivor——高难度档只管推进度，武器优先升 Dan 的步枪伤害到 7 级、精度 6 级，Boss 战会轻松很多。No Mercy 最后一场 Boss 是 Tsar Runner，打法见成就备注。"
+    },
+    {
+      "id": "big-bo-rescue",
+      "severity": "critical",
+      "name": "致命 · 救 Big Bo 过了就补不回",
+      "warning": "「Big Bo Rescue」要求在击败 Cerberus 后、拆掉卫星天线之前，看到 Big Bo 遇险的过场后回头一小段路去救他。这是全作为数不多的真·永久错过点：一旦拆了卫星天线推进剧情，本段就无法回头，只能重开这一章。同理「Comrades in Arms」要在第六章「DENYING DESTINY」里把 Big Bo 信任刷到足够高、让他站在你这边，信任不够就会永久失去该成就。",
+      "beforeAchievements": [
+        "eTrophy_ID_RescueBBO",
+        "eTrophy_ID_Comrade"
+      ],
+      "action": "打 Cerberus 那一段，过场里出现 Big Bo 被攻击后先别急着拆卫星天线，往回走找到 Big Bo 交互救人拿到成就。第六章开始前把 Big Bo 信任尽量刷满，确保「Comrades in Arms」触发。真心错过就只能靠通关后的章节选择重打这一段，若章节选择不重置该判定则可能要重开档，务必当场留意。"
+    },
+    {
+      "id": "trust-farming",
+      "severity": "info",
+      "name": "信任度 · 靠战斗表现与对话刷满",
+      "warning": "六个队员的满信任成就（Big Bo / Faye / Charlie / Rachael / Cain / Shindo）和「All Members」「A Private Moment」都绑信任系统。信任靠连杀、爆头、一击必杀等战斗表现加对话选项提升；注意后期某些段落（如摧毁 Resistance HQ 的 Amada 机器人后）滞留原地清怪反而会掉信任，别在错误的地点硬刷。",
+      "beforeAchievements": [
+        "eTrophy_ID_AllMember",
+        "eTrophy_ID_SecretTime",
+        "eTrophy_ID_TrustMax_BigBo",
+        "eTrophy_ID_TrustMax_Faye",
+        "eTrophy_ID_TrustMax_Charlie",
+        "eTrophy_ID_TrustMax_Rachel",
+        "eTrophy_ID_TrustMax_Cain",
+        "eTrophy_ID_TrustMax_Shindo"
+      ],
+      "action": "利用关卡末尾的无限刷怪点刷信任：例如下水道关救出两名队员后、上电梯前那波小猴子机器人，站在原地持续快速击杀、连杀爆头，约 20 分钟就能把两名队员刷到满信任（Easy 难度一周目即可）。同时每次剧情对话都选能提升信任的选项、把每个队员至少编入队伍一次（All Members）。Faye 满信任后触发爱情场景拿「A Private Moment」。刷信任优先在普通难度一周目完成，别留到 No Mercy。"
+    },
+    {
+      "id": "collectibles-and-counters",
+      "severity": "info",
+      "name": "收集与累计 · 一周目扫图 + 后续顺带",
+      "warning": "全 SECURITY-COM（Data Retrieval Complete）、全纳米机器一周目拿齐（Skill Master）、访问全部商店（Shop Master）、各种 50 次/100 次累计计数（爆头/连杀/一击必杀/砸击/杀 100 个突击机器人/让敌人互杀 50 次）都是耗时项。累计计数跨难度继承，可以慢慢攒；但 Skill Master 要求「单次通关内」拿全纳米机器，别中途读档或漏掉某个。",
+      "beforeAchievements": [
+        "eTrophy_ID_DataCollector",
+        "eTrophy_ID_AllData",
+        "eTrophy_ID_AllSkill",
+        "eTrophy_ID_AllVendor",
+        "eTrophy_ID_Waster",
+        "eTrophy_ID_AssaultShooterKiller",
+        "eTrophy_ID_Tactician",
+        "eTrophy_ID_SmashMaster",
+        "eTrophy_ID_MultiKillMaster",
+        "eTrophy_ID_HeadshotMaster",
+        "eTrophy_ID_OneshotMaster",
+        "eTrophy_ID_Medic"
+      ],
+      "action": "一周目边推进边对照SECURITY-COM位置图扫图，全收集拿 Data Collector（20 个）与 Data Retrieval Complete（全部）。所有纳米机器在单次通关里全部取得以拿 Skill Master，别漏掉商店购买类的技能。各类累计计数在刷信任的无限刷怪点顺带完成：近战攒 Smash、手枪远距离一枪一个攒 One-Shot、用敌方火力互杀攒 Tactician。访问每一个商店终端、在贩卖机花够 10000 信用点，顺手把武器升级满（Craftsman 要求某类武器全升满）。通关后章节选择可回头补漏，不必强求一次到位。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "普通难度 · 主线与全收集",
+      "goal": "一周目普通难度通关，边打边做信任度（六队员满信任 + 爱情场景 + All Members）、全 SECURITY-COM、全纳米机器、各类累计计数，并当场救下 Big Bo。"
+    },
+    {
+      "id": 2,
+      "name": "高难度 · Survivor 与 No Mercy",
+      "goal": "Survivor 难度全章通关拿 Rust Crew，再用新游戏打通解锁的 No Mercy 拿 Survivor；此阶段只管推进度，收集与信任已在前一阶段完成。"
+    },
+    {
+      "id": 3,
+      "name": "在线 · 已关停的六项",
+      "goal": "六项在线成就因官方服务器关停基本不可达成；先确认是否还有非官方联机方案，否则跳过，按可解锁的 43 项为准。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "eTrophy_ID_Chapter1Clear",
+      "phase": 1,
+      "category": "story",
+      "note": "HIT AND RUN：通关第一章。主线必然解锁。"
+    },
+    {
+      "id": "eTrophy_ID_Chapter2Clear",
+      "phase": 1,
+      "category": "story",
+      "note": "YEARN FOR REFUGE：通关第二章。本章有 Grand Lancer Boss，想跳上它头上的成就见 Jumper 备注。"
+    },
+    {
+      "id": "eTrophy_ID_Chapter3Clear",
+      "phase": 1,
+      "category": "story",
+      "note": "BAD GROUND：通关第三章。"
+    },
+    {
+      "id": "eTrophy_ID_Chapter4Clear",
+      "phase": 1,
+      "category": "story",
+      "note": "REFUSE AND RESIST：通关第四章。随时可回头做的收集与信任度尽量在这一遍铺开。"
+    },
+    {
+      "id": "eTrophy_ID_Chapter5Clear",
+      "phase": 1,
+      "category": "story",
+      "note": "INTELLIGENT ARTIFICE：通关第五章。大事件：本章末尾的 Cerberus 战必须当场救 Big Bo（见 Big Bo Rescue），错过只能重来。"
+    },
+    {
+      "id": "eTrophy_ID_Chapter6Clear",
+      "phase": 1,
+      "category": "story",
+      "note": "DENYING DESTINY：通关第六章（最终章）。本章要让 Big Bo 保持忠诚（见 Comrades in Arms），看完长字幕后才跳成就，别中途退出。"
+    },
+    {
+      "id": "eTrophy_ID_MinigameSwimClear",
+      "phase": 1,
+      "category": "story",
+      "note": "Seek and Destroy：通过游泳关卡。主线流程中的小游戏段落，必然触发。"
+    },
+    {
+      "id": "eTrophy_ID_MinigameSliderClear",
+      "phase": 1,
+      "category": "story",
+      "note": "Water Slider：通过巨型滑水道。主线小游戏段落，必然触发。"
+    },
+    {
+      "id": "eTrophy_ID_MinigameBikeChaseClear",
+      "phase": 1,
+      "category": "story",
+      "note": "Aquatic Chase：通过水上摩托追逐战。主线小游戏段落，必然触发。"
+    },
+    {
+      "id": "eTrophy_ID_MinigameTruckChaseClear",
+      "phase": 1,
+      "category": "story",
+      "note": "Runaway Truck：通过卡车追逐战。主线小游戏段落，必然触发。"
+    },
+    {
+      "id": "eTrophy_ID_AllMember",
+      "phase": 1,
+      "category": "collectible",
+      "note": "All Members：把每位队员都至少编入队伍一次。共六名队员（Big Bo、Faye、Charlie、Rachael、Cain、Shindo），剧情中轮流带一带即可，建议一周目普通难度完成。",
+      "warning": true,
+      "checkpoint": "trust-farming"
+    },
+    {
+      "id": "eTrophy_ID_SecretTime",
+      "phase": 1,
+      "category": "story",
+      "note": "A Private Moment：触发与 Faye 的爱情场景。需要把 Faye 的信任度刷到最高，靠战斗表现（连杀/爆头）加对话选项，建议一周目普通难度完成，别拖到 No Mercy。",
+      "warning": true,
+      "checkpoint": "trust-farming"
+    },
+    {
+      "id": "eTrophy_ID_RescueBBO",
+      "phase": 1,
+      "category": "missable",
+      "note": "Big Bo Rescue：打败 Cerberus 后、拆卫星天线之前，过场里 Big Bo 被抓住，此时别继续推进，回头找到战斗地点，对着 Cerberus 头部的发光/蓝色区域猛射直到它松开 Big Bo。若它带着 Big Bo 掉下边缘就触发检查点、机会永久失去，只能靠通关后章节选择重打第 5-4 段（选最低难度 Cake Walk 重试更稳）。",
+      "warning": true,
+      "checkpoint": "big-bo-rescue"
+    },
+    {
+      "id": "eTrophy_ID_Comrade",
+      "phase": 1,
+      "category": "missable",
+      "note": "Comrades in Arms：在第六章「DENYING DESTINY」里让 Big Bo 的信任足够高、使他站在你这边。信任不够会永久失去该成就，进第六章前务必把 Big Bo 信任刷满。",
+      "warning": true,
+      "checkpoint": "big-bo-rescue"
+    },
+    {
+      "id": "eTrophy_ID_Jumper",
+      "phase": 1,
+      "category": "normal",
+      "note": "Jumper：跳到 Grand Lancer 头上。第二章 2-1 的 Grand Lancer 战，先让队员向 BASE 询问 Grand Lancer 的情报，选项才会出现；场地里有两栋可进入的建筑，走其中一栋到屋顶就能跳上它头顶。"
+    },
+    {
+      "id": "eTrophy_ID_SpiderKiller",
+      "phase": 1,
+      "category": "normal",
+      "note": "Spider Killer：摧毁 Spider 的全部腿。第二章 2-2 的 Spider Boss 战，用附近的火箭发射器打掉每条腿的装甲、露出蓝色驱动核心，再用步枪或火箭逐个破坏；别直接打腹部核心秒掉 Boss，否则拿不到成就。"
+    },
+    {
+      "id": "eTrophy_ID_Hacker",
+      "phase": 1,
+      "category": "normal",
+      "note": "Hacker：用移动炮台消灭全部敌人。找到场景里的移动机枪炮台关卡，全程只用炮台清场、不让队友或其他武器击杀即可。"
+    },
+    {
+      "id": "eTrophy_ID_Jackpot",
+      "phase": 1,
+      "category": "normal",
+      "note": "Jackpot：在贩卖机上中一次头奖。纯看运气，反复投币总会中；配合 Spendthrift 花够 10000 信用点一起做。"
+    },
+    {
+      "id": "eTrophy_ID_DropshipKiller",
+      "phase": 1,
+      "category": "normal",
+      "note": "Transport Takedown：摧毁 Iron Whale 的四个引擎。对应剧情里的铁鲸运输机段落，把四个引擎全部打掉即可，达成率约 5%、较易漏，注意别只打机身。"
+    },
+    {
+      "id": "eTrophy_ID_SmashMaster",
+      "phase": 1,
+      "category": "grind",
+      "note": "Smash Master：在战役模式取得 50 次砸击奖励。多用近战攻击（近战命中/击倒触发砸击奖励），可在刷信任的无限刷怪点顺带攒，累计跨难度继承。",
+      "warning": true,
+      "checkpoint": "collectibles-and-counters"
+    },
+    {
+      "id": "eTrophy_ID_MultiKillMaster",
+      "phase": 1,
+      "category": "grind",
+      "note": "Multi-Kill Master：在战役模式取得 50 次多杀奖励。用爆炸物或火箭一发炸死多个敌人触发，是达成率最低（约 2.8%）的计数项之一，在密集敌人处用范围武器刷，累计跨难度继承。",
+      "warning": true,
+      "checkpoint": "collectibles-and-counters"
+    },
+    {
+      "id": "eTrophy_ID_HeadshotMaster",
+      "phase": 1,
+      "category": "grind",
+      "note": "Headshot Master：在战役模式取得 50 次爆头奖励。持续瞄准机器人头部打，累计跨难度继承，刷信任时顺带完成。",
+      "warning": true,
+      "checkpoint": "collectibles-and-counters"
+    },
+    {
+      "id": "eTrophy_ID_OneshotMaster",
+      "phase": 1,
+      "category": "grind",
+      "note": "One-Shot Master：在战役模式取得 50 次一击必杀奖励。用手枪远距离一枪一个脆皮敌人（如 Iron Raptor 放出的飞行无人机），累计跨难度继承。",
+      "warning": true,
+      "checkpoint": "collectibles-and-counters"
+    },
+    {
+      "id": "eTrophy_ID_Medic",
+      "phase": 1,
+      "category": "grind",
+      "note": "Lifesaver：用急救包复活队友 10 次。让队友倒地后及时用急救包扶起，10 次即可，正常游玩就能攒够。",
+      "warning": true,
+      "checkpoint": "collectibles-and-counters"
+    },
+    {
+      "id": "eTrophy_ID_Friendship",
+      "phase": 1,
+      "category": "normal",
+      "note": "A Friend Indeed：为队友购买纳米机器。在商店终端给任一队员买一个纳米机器即可，顺手与 Shop Master 一起做。"
+    },
+    {
+      "id": "eTrophy_ID_AllVendor",
+      "phase": 1,
+      "category": "collectible",
+      "note": "Shop Master：访问全部商店终端。剧情各章都有商店，全部访问一次即可；达成率约 3.3%、较易漏，对照攻略逐章确认。",
+      "warning": true,
+      "checkpoint": "collectibles-and-counters"
+    },
+    {
+      "id": "eTrophy_ID_Waster",
+      "phase": 1,
+      "category": "grind",
+      "note": "Spendthrift：在贩卖机累计花费 10000 信用点。有钱就往贩卖机买东西/抽奖励，配合 Jackpot 一起刷。"
+    },
+    {
+      "id": "eTrophy_ID_AssaultShooterKiller",
+      "phase": 1,
+      "category": "grind",
+      "note": "Assault Shooter Killer：在战役模式摧毁 100 个突击型机器人。这类敌人全程大量出现，累计跨难度继承，正常推进加刷怪点即可攒够。",
+      "warning": true,
+      "checkpoint": "collectibles-and-counters"
+    },
+    {
+      "id": "eTrophy_ID_Tactician",
+      "phase": 1,
+      "category": "grind",
+      "note": "Tactician：让敌人互相击杀 50 次。把敌方单位引到一起、用感染或打破我方掩体让他们互相开火，累计跨难度继承，达成率约 30%，专门刷会快些。",
+      "warning": true,
+      "checkpoint": "collectibles-and-counters"
+    },
+    {
+      "id": "eTrophy_ID_Remodeling",
+      "phase": 1,
+      "category": "normal",
+      "note": "Weapon Crafter：升级一把武器。在武器改造台对任意武器做一次升级即可，达成率最高（约 56%）的入门成就。"
+    },
+    {
+      "id": "eTrophy_ID_RemodelingMania",
+      "phase": 1,
+      "category": "grind",
+      "note": "Craftsman：把某一类武器完全升级满。选定 Dan 的常用武器（推荐步枪）把所有升级项买满，高难度 Boss 战也更轻松；累计跨难度继承。",
+      "warning": true,
+      "checkpoint": "collectibles-and-counters"
+    },
+    {
+      "id": "eTrophy_ID_TrustMax_BigBo",
+      "phase": 1,
+      "category": "normal",
+      "note": "Big Bo: Max Trust：与 Big Bo 的好感度达到最大。看菜单里该角色头像旁的蓝色信任条满格，靠连杀爆头与对话选项刷，建议下水道关电梯前的猴子刷怪点一次刷满，一周目普通难度完成。",
+      "warning": true,
+      "checkpoint": "trust-farming"
+    },
+    {
+      "id": "eTrophy_ID_TrustMax_Faye",
+      "phase": 1,
+      "category": "normal",
+      "note": "Faye: Max Trust：与 Faye 的好感度达到最大。刷满后还会触发她的爱情场景（A Private Moment），一周目普通难度完成。",
+      "warning": true,
+      "checkpoint": "trust-farming"
+    },
+    {
+      "id": "eTrophy_ID_TrustMax_Charlie",
+      "phase": 1,
+      "category": "normal",
+      "note": "Charlie: Max Trust：与 Charlie 的好感度达到最大。达成率约 4.1%、较稀有，靠其参与的战斗段落里多打连杀爆头加对话选项刷满。",
+      "warning": true,
+      "checkpoint": "trust-farming"
+    },
+    {
+      "id": "eTrophy_ID_TrustMax_Rachel",
+      "phase": 1,
+      "category": "normal",
+      "note": "Rachael: Max Trust：与 Rachael 的好感度达到最大。可在下水道刷怪点同 Big Bo 一起刷满，达成率约 4.2%。",
+      "warning": true,
+      "checkpoint": "trust-farming"
+    },
+    {
+      "id": "eTrophy_ID_TrustMax_Cain",
+      "phase": 1,
+      "category": "normal",
+      "note": "Cain: Max Trust：与 Cain 的好感度达到最大。达成率约 6.7%，在其在场的战斗段落里刷表现加对话选项。",
+      "warning": true,
+      "checkpoint": "trust-farming"
+    },
+    {
+      "id": "eTrophy_ID_TrustMax_Shindo",
+      "phase": 1,
+      "category": "normal",
+      "note": "Shindo: Max Trust：与 Shindo 的好感度达到最大。达成率约 15%，相对容易，同样靠战斗表现与对话选项。",
+      "warning": true,
+      "checkpoint": "trust-farming"
+    },
+    {
+      "id": "eTrophy_ID_DataCollector",
+      "phase": 1,
+      "category": "collectible",
+      "note": "Data Collector：在战役模式收集 20 个 SECURITY-COM。对照全收集位置图边推进边扫，是 Data Retrieval Complete 的前置一步。",
+      "warning": true,
+      "checkpoint": "collectibles-and-counters"
+    },
+    {
+      "id": "eTrophy_ID_AllData",
+      "phase": 1,
+      "category": "collectible",
+      "note": "Data Retrieval Complete：收齐战役模式全部 SECURITY-COM。达成率约 3%、较易漏，通关后可用章节选择回头补，对照完整收集图逐章核对。",
+      "warning": true,
+      "checkpoint": "collectibles-and-counters"
+    },
+    {
+      "id": "eTrophy_ID_AllSkill",
+      "phase": 1,
+      "category": "collectible",
+      "note": "Skill Master：在单次通关内取得全部纳米机器。关键是「一周目内」——中途别漏也别中途重开，商店购买类的技能也要买齐；收集品跨周目继承，但本成就必须在同一遍里凑齐。达成率约 3.3%。",
+      "warning": true,
+      "checkpoint": "collectibles-and-counters"
+    },
+    {
+      "id": "eTrophy_ID_HardClear",
+      "phase": 2,
+      "category": "story",
+      "note": "Rust Crew：在 Survivor 难度通关全部章节。先在普通难度通关后可选 Survivor；这一遍顺带把没满的信任度补齐。达成率约 6.2%。",
+      "warning": true,
+      "checkpoint": "no-mercy-unlock-chain"
+    },
+    {
+      "id": "eTrophy_ID_VeryHardClear",
+      "phase": 2,
+      "category": "story",
+      "note": "Survivor：在最高难度 No Mercy 通关全部章节。No Mercy 要先通关 Survivor 才解锁，必须开新游戏、不能用章节选择；纳米机器/信用点/士气/信任都不继承，只有收集品与累计计数继承。约 10h，先看长字幕结束再退。最终 Boss 是 Tsar Runner，优先升 Dan 步枪伤害到 7 级、精度 6 级，双腿装甲一起磨破后打蓝点，配合快换弹纳米机器，打头与导弹、QTE 后继续输出即可。达成率约 3%。",
+      "warning": true,
+      "checkpoint": "no-mercy-unlock-chain"
+    },
+    {
+      "id": "eTrophy_ID_Netgame_FirstVictory",
+      "phase": 3,
+      "category": "online",
+      "note": "First Victory：在线对战任意规则赢一场。官方服务器已关停、线上是死城，正常手段无法解锁（达成率约 3.1% 且长期不动）。除非有非官方联机方案，否则视为不可达成。",
+      "warning": true,
+      "checkpoint": "online-dead-servers"
+    },
+    {
+      "id": "eTrophy_ID_Netgame_CoopStageClear",
+      "phase": 3,
+      "category": "online",
+      "note": "Still Alive：在线 INVASION 合作模式通关一个关卡。服务器已关停、达成率约 2.6% 钉在地板，正常手段无法解锁，除非有可用的私人服务器/非官方联机。",
+      "warning": true,
+      "checkpoint": "online-dead-servers"
+    },
+    {
+      "id": "eTrophy_ID_Netgame_CoopAllStageClear",
+      "phase": 3,
+      "category": "online",
+      "note": "Resistance Hero：在线 INVASION 合作模式通关全部关卡。同 Still Alive，依赖已关停的服务器，达成率约 2.6%，正常手段不可达成。",
+      "warning": true,
+      "checkpoint": "online-dead-servers"
+    },
+    {
+      "id": "eTrophy_ID_Netgame_AllModeVictory",
+      "phase": 3,
+      "category": "online",
+      "note": "Battlemaster：在线对战用全部规则各赢一场。依赖已关停服务器，达成率约 2.6%，正常手段不可达成。",
+      "warning": true,
+      "checkpoint": "online-dead-servers"
+    },
+    {
+      "id": "eTrophy_ID_Netgame_Veteran",
+      "phase": 3,
+      "category": "online",
+      "note": "Veteran Soldier：在线等级达到 50 级。需要长期在线刷级，服务器已关停，达成率约 2.6%，正常手段不可达成。",
+      "warning": true,
+      "checkpoint": "online-dead-servers"
+    },
+    {
+      "id": "eTrophy_ID_Netgame_AllChallengeClear",
+      "phase": 3,
+      "category": "online",
+      "note": "Challenge Master：完成全部在线模式挑战。依赖已关停服务器，达成率约 2.6%，正常手段不可达成。",
+      "warning": true,
+      "checkpoint": "online-dead-servers"
+    },
+    {
+      "id": "eTrophy_ID_MinigameVanChaseClear",
+      "phase": 1,
+      "category": "story",
+      "note": "Fugitive：通过汽车追逐战。主线小游戏段落，必然触发。"
+    }
+  ]
+}

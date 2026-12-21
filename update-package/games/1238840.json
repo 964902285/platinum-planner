@@ -1,0 +1,517 @@
+{
+  "appid": "1238840",
+  "name": "Battlefield™ 1",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "60-100（战役Hard一周目约5-6h+任务选择补漏，其余为多人/DLC武器击杀与稀有模式，看服务器与运气）",
+    "difficulty": 6,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=2816609082",
+    "updatedAt": "2026-12-17",
+    "summary": "50条成就里没有一条是真正永久错过的——战役部分有任务选择，收集品/挑战即时存档、随时回头补，多人和DLC更是随时能刷；所以要翻车只会翻在「不知道怎么高效刷」。路线分两层：第一层战役，开局直接选Hard通关一次（Hard会同时解锁普通难度成就），一周目顺手拿野战手册/百科挑战，重点注意部分挑战互相冲突（如浴血之战潜行不被发现↔不用近战）必须在任务选择里打两遍；打完记得看完片尾「Remember Us」再跳难度成就。第二层是真正的肝点——约30条在多人/队伍/精英/载具，尤其末尾4条「用某DLC全部武器型号各击杀一次」要先把枪解锁，是全游戏最耗时部分；再叠加空降补给5胜、毒气发射器、碎酒瓶、飞艇打飞机等冷门条件，建议用服务器浏览器勾选「停用回合前准备阶段」找空房单刷，实在打不出可找人/刷枪服。按战役→多人基础→DLC武器→冷门精英的顺序推进最省时间。"
+  },
+  "checkpoints": [
+    {
+      "id": "campaign-hard-first",
+      "severity": "caution",
+      "name": "战役 · 开局就选Hard，一次拿双难度成就",
+      "warning": "「普通难度通关」与「困难难度通关」两条成就，Hard通关会一起解锁，所以只需打一次Hard。但Hard必须在开局选定且战役途中不能改难度，否则难度成就不跳；普通难度开局则拿不到Hard成就，要重打。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_25",
+        "Achievement_GOSCC_26"
+      ],
+      "action": "开新战役时直接在难度选择里选Hard（最高难度），全程不改难度；Hard并不难，载具任务可随时修理、步兵躲掩体自动回血。5个战争故事全部打完后务必看完片尾章节「Remember Us」，两条难度成就会在片尾后弹出。选错了就用任务选择/重打战役补，不算永久损失。"
+    },
+    {
+      "id": "campaign-codex-challenges",
+      "severity": "info",
+      "name": "战役收集 · 66本野战手册+全百科挑战（可回头补）",
+      "warning": "战役共66本野战手册、每个故事2-4个百科条目/挑战，全部即时存档、死亡不丢，且没有错过的收集品；但部分挑战互相冲突（浴血之战「战争迷雾」潜行不被发现↔另一挑战要求不用近战），必须在任务选择里分两遍打。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_27",
+        "Achievement_GOSCC_28",
+        "Achievement_GOSCC_29",
+        "Achievement_GOSCC_30",
+        "Achievement_GOSCC_31",
+        "Achievement_GOSCC_16",
+        "Achievement_GOSCC_17",
+        "Achievement_GOSCC_18",
+        "Achievement_GOSCC_19",
+        "Achievement_GOSCC_20"
+      ],
+      "action": "每个任务开始先按ESC查看该任务的百科条目要求，边打边做；野战手册照位置攻略收集，缺的用任务选择回到该章节补。冲突挑战分两遍：高难度做潜行那遍、低难度直接打过去完成另一遍。注意「德国反坦克战术」挑战途中别读档/死亡，否则可能BUG导致解锁失败。"
+    },
+    {
+      "id": "campaign-special-kills",
+      "severity": "info",
+      "name": "战役特殊击杀 · 近战/炸药/三军官/隐藏军刀",
+      "warning": "几条战役成就绑特定动作：近战击杀10人、炸药击杀5人、近战击杀3名奥斯曼军官、找到隐藏骑兵军刀击杀敌人。都绑具体章节，但可用任务选择回头补，不属于错过。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_21",
+        "Achievement_GOSCC_22",
+        "Achievement_GOSCC_23",
+        "Achievement_GOSCC_24"
+      ],
+      "action": "近战10人在任意战役关刷（AI很笨）；炸药击杀5人用手雷/炸药包集中清人；「Triple Boluk-Bashi」在事在人为第三章「Young Men's Work」用近战杀3名奥斯曼军官；隐藏骑兵军刀在浴血之战「为贝丝找火花塞」一节某二层小楼找到后击杀敌人。漏了用任务选择重进对应任务做。"
+    },
+    {
+      "id": "online-class-ranks",
+      "severity": "info",
+      "name": "多人基础 · 阶级/战争债券/小队指令（约12h）",
+      "warning": "多人基础成就包括升到10级、四兵种各升2级、四兵种均1级、赚450战争债券、完成25个小队指令、1项勤务任务等，是纯耗时+玩法规划，随时可做、不会永久失去。早期版本有兵种/指令成就不跳的BUG（1.02后修复）。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_3",
+        "Achievement_GOSCC_4",
+        "Achievement_GOSCC_5",
+        "Achievement_GOSCC_6",
+        "Achievement_GOSCC_7",
+        "Achievement_GOSCC_8",
+        "Achievement_GOSCC_9",
+        "Achievement_GOSCC_10",
+        "Achievement_GOSCC_42"
+      ],
+      "action": "玩征服模式占点升兵种效率最高，每兵种约3小时到Rank 2、四兵种共约12小时，其余成就顺带解锁；小队指令可自己建小队发布并完成（长Q）。若到达条件没跳，在同一服务器继续打两局、中途别断线，重连加载画面常会补跳。"
+    },
+    {
+      "id": "dlc-weapons-grind",
+      "severity": "info",
+      "name": "DLC武器击杀 · 全型号各一次，最肝的四条",
+      "warning": "末尾四条成就要求用「以沙皇之名」「Turning Tides」「启示录」DLC的全部武器型号各完成一次击杀（不可二选一），多数枪需先做解锁任务；还要玩遍这些DLC的行动与地图。这是全游戏最耗时的部分，纯刷取、无错过窗口。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_36",
+        "Achievement_GOSCC_39",
+        "Achievement_GOSCC_40",
+        "Achievement_GOSCC_45",
+        "Achievement_GOSCC_50",
+        "Achievement_GOSCC_35"
+      ],
+      "action": "确认已安装对应DLC地图；按每条成就的武器清单逐个解锁并击杀（双型号要都打），用服务器浏览器勾「停用回合前准备阶段」找空房慢慢刷。机枪扫飞机、各武器爆头、巡航坦克75杀、霰弹枪击杀等难点可找朋友/刷枪服协助。行动与地图类成就要打到每回合结算才算玩过一回合，中途退出不计。"
+    },
+    {
+      "id": "rare-modes-elite",
+      "severity": "info",
+      "name": "冷门模式与精英载具 · 空降补给/毒气/碎酒瓶/飞艇等",
+      "warning": "一批成就依赖冷门模式和特定精英/载具：空降补给5胜（几乎没人玩）、毒气发射器击杀、碎酒瓶击杀、喷火兵近战、驱逐舰击杀15、海上载具撞死人、飞艇L30打落5架飞机、战壕奇兵杀4人、圣沙蒙坦克杀25、骑兵长枪杀25。都是看条件/看运气的技巧与组队规划，不会永久失去。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_38",
+        "Achievement_GOSCC_47",
+        "Achievement_GOSCC_48",
+        "Achievement_GOSCC_46",
+        "Achievement_GOSCC_49",
+        "Achievement_GOSCC_33",
+        "Achievement_GOSCC_41",
+        "Achievement_GOSCC_44"
+      ],
+      "action": "服务器浏览器进阶里勾「停用回合前准备阶段」+空位选「全部」，可自建空房单刷大部分：空降补给、毒气弹（启示录图定点武器）、碎酒瓶（捡地上的瓶子杀5人解锁后再杀1人）、船撞人（海战图开快艇撞游泳的敌人）。飞艇打飞机去纯空战图「伦敦的呼唤」坐副驾打；驱逐舰/坦克/长枪/战壕奇兵击杀不要求同一局，按推荐点位反复刷即可。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 战役通关（Hard一次拿双难度）",
+      "goal": "开局选Hard打完5个战争故事，看完片尾拿普通+困难双成就；顺手完成近战10/炸药5/三军官/隐藏军刀等特殊击杀。漏了可用任务选择回头补。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 战役收集与挑战补完",
+      "goal": "用任务选择补齐全66本野战手册、各故事全部百科条目与所有挑战；互相冲突的挑战分两遍打（潜行/禁近战），注意反坦克挑战别中途读档。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 多人基础与阶级",
+      "goal": "征服模式刷10级与四兵种Rank，完成25小队指令、450战争债券、1项勤务任务、加里波利行动等，约12小时，其余顺带解锁。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · DLC地图与全武器击杀",
+      "goal": "以沙皇之名/Turning Tides/启示录的行动、地图与全部武器型号各击杀一次；先解锁枪械再刷，最肝的四条集中在此。"
+    },
+    {
+      "id": 5,
+      "name": "阶段五 · 冷门模式与精英载具收尾",
+      "goal": "空降补给5胜、毒气发射器、碎酒瓶、喷火兵近战、驱逐舰15、海船撞人、飞艇打飞机、战壕奇兵4、坦克25、长枪25；用空房服务器/组队逐条清，白金。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "Achievement_GOSCC_1",
+      "phase": 3,
+      "category": "online",
+      "note": "多人中赢下1场行动模式（Operations）。打多人行动时自然解锁。"
+    },
+    {
+      "id": "Achievement_GOSCC_2",
+      "phase": 3,
+      "category": "online",
+      "note": "用栓动步枪击杀一名敌方侦察兵（Scout），玩侦察兵或用拉大栓顺带完成。"
+    },
+    {
+      "id": "Achievement_GOSCC_3",
+      "phase": 3,
+      "category": "online",
+      "note": "完成25个小队指令（Squad Orders）。自己建小队长按Q发布并完成，或当队员完成队长指令。见checkpoint。",
+      "warning": true,
+      "checkpoint": "online-class-ranks"
+    },
+    {
+      "id": "Achievement_GOSCC_4",
+      "phase": 3,
+      "category": "grind",
+      "note": "赚450战争债券（Warbonds），升级获得，玩多人自然累积。",
+      "warning": true,
+      "checkpoint": "online-class-ranks"
+    },
+    {
+      "id": "Achievement_GOSCC_5",
+      "phase": 3,
+      "category": "grind",
+      "note": "多人达到10级（Corporal），玩征服占点刷经验顺带解锁。",
+      "warning": true,
+      "checkpoint": "online-class-ranks"
+    },
+    {
+      "id": "Achievement_GOSCC_6",
+      "phase": 3,
+      "category": "grind",
+      "note": "突击兵（Assault）达到Rank 2，约3小时，玩征服占点效率最高。见checkpoint。",
+      "warning": true,
+      "checkpoint": "online-class-ranks"
+    },
+    {
+      "id": "Achievement_GOSCC_7",
+      "phase": 3,
+      "category": "grind",
+      "note": "医疗兵（Medic）达到Rank 2，约3小时，见checkpoint online-class-ranks。",
+      "warning": true,
+      "checkpoint": "online-class-ranks"
+    },
+    {
+      "id": "Achievement_GOSCC_8",
+      "phase": 3,
+      "category": "grind",
+      "note": "侦察兵（Scout）达到Rank 2，约3小时，见checkpoint online-class-ranks。",
+      "warning": true,
+      "checkpoint": "online-class-ranks"
+    },
+    {
+      "id": "Achievement_GOSCC_9",
+      "phase": 3,
+      "category": "grind",
+      "note": "支援兵（Support）达到Rank 2，约3小时，见checkpoint online-class-ranks。",
+      "warning": true,
+      "checkpoint": "online-class-ranks"
+    },
+    {
+      "id": "Achievement_GOSCC_10",
+      "phase": 3,
+      "category": "grind",
+      "note": "四个步兵兵种（突击/医疗/侦察/支援）全部达到Rank 1，练Rank 2时自然达成。见checkpoint。",
+      "warning": true,
+      "checkpoint": "online-class-ranks"
+    },
+    {
+      "id": "Achievement_GOSCC_11",
+      "phase": 1,
+      "category": "story",
+      "note": "完成战争故事「至上权威」（Friends in High Places），剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_12",
+      "phase": 1,
+      "category": "story",
+      "note": "完成战争故事「事在人为」（Nothing is Written），剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_13",
+      "phase": 1,
+      "category": "story",
+      "note": "完成战争故事「浴血之战」（Through Mud and Blood），剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_14",
+      "phase": 1,
+      "category": "story",
+      "note": "完成战争故事「萨伏依万岁！」（Avanti Savoia!），剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_15",
+      "phase": 1,
+      "category": "story",
+      "note": "完成战争故事「传令兵」（The Runner），剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_16",
+      "phase": 2,
+      "category": "collectible",
+      "note": "解锁「至上权威」的全部百科条目（挑战），在该故事各任务ESC查看条目逐个完成。见checkpoint campaign-codex-challenges。",
+      "warning": true,
+      "checkpoint": "campaign-codex-challenges"
+    },
+    {
+      "id": "Achievement_GOSCC_17",
+      "phase": 2,
+      "category": "collectible",
+      "note": "解锁「事在人为」的全部百科条目，逐任务完成其挑战。见checkpoint。",
+      "warning": true,
+      "checkpoint": "campaign-codex-challenges"
+    },
+    {
+      "id": "Achievement_GOSCC_18",
+      "phase": 2,
+      "category": "collectible",
+      "note": "解锁「浴血之战」的全部百科条目；注意反坦克挑战途中别读档/死亡。见checkpoint。",
+      "warning": true,
+      "checkpoint": "campaign-codex-challenges"
+    },
+    {
+      "id": "Achievement_GOSCC_19",
+      "phase": 2,
+      "category": "collectible",
+      "note": "解锁「萨伏依万岁！」的全部百科条目，逐任务完成其挑战。见checkpoint。",
+      "warning": true,
+      "checkpoint": "campaign-codex-challenges"
+    },
+    {
+      "id": "Achievement_GOSCC_20",
+      "phase": 2,
+      "category": "collectible",
+      "note": "解锁「传令兵」的全部百科条目，逐任务完成其挑战。见checkpoint campaign-codex-challenges。",
+      "warning": true,
+      "checkpoint": "campaign-codex-challenges"
+    },
+    {
+      "id": "Achievement_GOSCC_21",
+      "phase": 1,
+      "category": "normal",
+      "note": "在战役中近战击杀10名敌人，任意战役关刷AI即可。见checkpoint campaign-special-kills。",
+      "warning": true,
+      "checkpoint": "campaign-special-kills"
+    },
+    {
+      "id": "Achievement_GOSCC_22",
+      "phase": 1,
+      "category": "normal",
+      "note": "在浴血之战某节找到隐藏骑兵军刀（二层小楼）并用它击杀一名敌人。见checkpoint。",
+      "warning": true,
+      "checkpoint": "campaign-special-kills"
+    },
+    {
+      "id": "Achievement_GOSCC_23",
+      "phase": 1,
+      "category": "normal",
+      "note": "在战役中用炸药（手雷/炸药包）击杀5名敌人，找人群密集处集中炸。见checkpoint。",
+      "warning": true,
+      "checkpoint": "campaign-special-kills"
+    },
+    {
+      "id": "Achievement_GOSCC_24",
+      "phase": 1,
+      "category": "normal",
+      "note": "「事在人为」第三章Young Men's Work里用近战击杀全部3名奥斯曼军官。见checkpoint。",
+      "warning": true,
+      "checkpoint": "campaign-special-kills"
+    },
+    {
+      "id": "Achievement_GOSCC_25",
+      "phase": 1,
+      "category": "story",
+      "note": "普通及以上难度完成战役。开局选Hard通关会一并解锁本成就，见checkpoint campaign-hard-first。",
+      "warning": true,
+      "checkpoint": "campaign-hard-first"
+    },
+    {
+      "id": "Achievement_GOSCC_26",
+      "phase": 1,
+      "category": "story",
+      "note": "困难难度完成战役。开局选Hard、全程不改难度，打完看完片尾「Remember Us」才跳。见checkpoint。",
+      "warning": true,
+      "checkpoint": "campaign-hard-first"
+    },
+    {
+      "id": "Achievement_GOSCC_27",
+      "phase": 2,
+      "category": "collectible",
+      "note": "在战役中收集1本野战手册，即时存档。见checkpoint campaign-codex-challenges。",
+      "warning": true,
+      "checkpoint": "campaign-codex-challenges"
+    },
+    {
+      "id": "Achievement_GOSCC_28",
+      "phase": 2,
+      "category": "collectible",
+      "note": "收集战役中全部66本野战手册，照位置攻略+任务选择补齐。见checkpoint。",
+      "warning": true,
+      "checkpoint": "campaign-codex-challenges"
+    },
+    {
+      "id": "Achievement_GOSCC_29",
+      "phase": 2,
+      "category": "collectible",
+      "note": "在战役中完成1个挑战（百科条目），ESC查看当前任务条目。见checkpoint campaign-codex-challenges。",
+      "warning": true,
+      "checkpoint": "campaign-codex-challenges"
+    },
+    {
+      "id": "Achievement_GOSCC_30",
+      "phase": 2,
+      "category": "collectible",
+      "note": "在战役中完成10个挑战，各任务挑战累计。见checkpoint campaign-codex-challenges。",
+      "warning": true,
+      "checkpoint": "campaign-codex-challenges"
+    },
+    {
+      "id": "Achievement_GOSCC_31",
+      "phase": 2,
+      "category": "collectible",
+      "note": "完成战役中全部挑战（即全百科条目），冲突项分两遍打。见checkpoint campaign-codex-challenges。",
+      "warning": true,
+      "checkpoint": "campaign-codex-challenges"
+    },
+    {
+      "id": "Achievement_GOSCC_32",
+      "phase": 3,
+      "category": "online",
+      "note": "以法兰西共和国医疗兵身份游玩30分钟。推荐热门图凡尔登高地/法乌克斯要塞，选法军医疗兵累计在线时长。"
+    },
+    {
+      "id": "Achievement_GOSCC_33",
+      "phase": 5,
+      "category": "online",
+      "note": "用战壕奇兵精英兵击杀4人。征服模式固定点位（凡尔登C点、苏瓦松B点石桥旁等），杀4人不要求同一局。见checkpoint rare-modes-elite。",
+      "warning": true,
+      "checkpoint": "rare-modes-elite"
+    },
+    {
+      "id": "Achievement_GOSCC_34",
+      "phase": 5,
+      "category": "online",
+      "note": "用圣沙蒙重型坦克击杀25人，主驾副驾都算，不要求同一局。"
+    },
+    {
+      "id": "Achievement_GOSCC_35",
+      "phase": 4,
+      "category": "grind",
+      "note": "用5种主要武器任务（Weapon Assignments）武器各完成一次击杀，需先做解锁任务。见checkpoint dlc-weapons-grind。",
+      "warning": true,
+      "checkpoint": "dlc-weapons-grind"
+    },
+    {
+      "id": "Achievement_GOSCC_36",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC · 玩遍「以沙皇之名」全部行动模式（赤潮、勃鲁西洛夫攻势等），每回合打到结算。见checkpoint dlc-weapons-grind。",
+      "warning": true,
+      "checkpoint": "dlc-weapons-grind"
+    },
+    {
+      "id": "Achievement_GOSCC_37",
+      "phase": 5,
+      "category": "online",
+      "note": "用骑兵的长枪（Lance）击杀25人，必须捅死、撞死不算，不要求同一局；士兵-武器配备里可看进度。"
+    },
+    {
+      "id": "Achievement_GOSCC_38",
+      "phase": 5,
+      "category": "online",
+      "note": "赢得5回合空降补给（Supply Drop）。模式冷门，用服务器浏览器勾「停用回合前准备阶段」找空房单刷。见checkpoint rare-modes-elite。",
+      "warning": true,
+      "checkpoint": "rare-modes-elite"
+    },
+    {
+      "id": "Achievement_GOSCC_39",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC · 在「以沙皇之名」全部地图上各玩一回合（阿尔比恩/武普库夫/勃鲁西洛夫/加利西亚/察里津/窝瓦河），打到结算。见checkpoint。",
+      "warning": true,
+      "checkpoint": "dlc-weapons-grind"
+    },
+    {
+      "id": "Achievement_GOSCC_40",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC · 用「以沙皇之名」全部武器型号各击杀一次（不可二选一），先解锁枪械。见checkpoint dlc-weapons-grind。",
+      "warning": true,
+      "checkpoint": "dlc-weapons-grind"
+    },
+    {
+      "id": "Achievement_GOSCC_41",
+      "phase": 5,
+      "category": "online",
+      "note": "用海上载具撞死一名敌人（roadkill）。海战图开快艇撞游泳上岸的敌人，或开上岸撞人。见checkpoint。",
+      "warning": true,
+      "checkpoint": "rare-modes-elite"
+    },
+    {
+      "id": "Achievement_GOSCC_42",
+      "phase": 3,
+      "category": "online",
+      "note": "完成1项勤务任务（Service Assignment），士兵-勤务任务里接一个做完。见checkpoint online-class-ranks。",
+      "warning": true,
+      "checkpoint": "online-class-ranks"
+    },
+    {
+      "id": "Achievement_GOSCC_43",
+      "phase": 3,
+      "category": "online",
+      "note": "完成加里波利行动（Gallipoli Operation），在海丽丝岬/阿奇巴巴玩一回合打到结算即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_44",
+      "phase": 5,
+      "category": "online",
+      "note": "用L级驱逐舰击杀15人（主驾副驾都算，注意是驱逐舰不是战争巨兽）。海战图海丽丝岬/黑尔戈兰湾/泽布吕赫刷。见checkpoint。",
+      "warning": true,
+      "checkpoint": "rare-modes-elite"
+    },
+    {
+      "id": "Achievement_GOSCC_45",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC · 用「Turning Tides」全部武器型号各击杀一次。见checkpoint dlc-weapons-grind。",
+      "warning": true,
+      "checkpoint": "dlc-weapons-grind"
+    },
+    {
+      "id": "Achievement_GOSCC_46",
+      "phase": 5,
+      "category": "online",
+      "note": "近战击杀一名喷火兵精英（Flametrooper Elite）。盯残血或绕后背刺，看时机。见checkpoint rare-modes-elite。",
+      "warning": true,
+      "checkpoint": "rare-modes-elite"
+    },
+    {
+      "id": "Achievement_GOSCC_47",
+      "phase": 5,
+      "category": "online",
+      "note": "用莱文斯毒气发射器（Livens Projector）击杀1人。启示录DLC地图（卡波雷托等）靠家据点的定点武器，引线依次点亮后炮击。见checkpoint。",
+      "warning": true,
+      "checkpoint": "rare-modes-elite"
+    },
+    {
+      "id": "Achievement_GOSCC_48",
+      "phase": 5,
+      "category": "online",
+      "note": "用隐藏武器碎酒瓶击杀1人：先在启示录图找到地上的酒瓶击杀5人解锁碎酒瓶，再用它杀1人。见checkpoint rare-modes-elite。",
+      "warning": true,
+      "checkpoint": "rare-modes-elite"
+    },
+    {
+      "id": "Achievement_GOSCC_49",
+      "phase": 5,
+      "category": "online",
+      "note": "在齐柏林飞艇L30（Behemoth Airship）上摧毁5架飞机。去纯空战图「伦敦的呼唤」坐副驾打，不要求同一局。见checkpoint。",
+      "warning": true,
+      "checkpoint": "rare-modes-elite"
+    },
+    {
+      "id": "Achievement_GOSCC_50",
+      "phase": 4,
+      "category": "dlc",
+      "note": "DLC · 用「启示录（Apocalypse）」全部武器型号各击杀一次，含Mark VI左轮/碎酒瓶等。全游戏最肝成就之一。见checkpoint。",
+      "warning": true,
+      "checkpoint": "dlc-weapons-grind"
+    }
+  ]
+}

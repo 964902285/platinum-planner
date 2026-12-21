@@ -1,0 +1,472 @@
+[
+  {
+    "id": "ACValhalla_Ach_1",
+    "name": "传说揭幕",
+    "desc": "完成序幕"
+  },
+  {
+    "id": "ACValhalla_Ach_2",
+    "name": "前往英格兰！",
+    "desc": "离开挪威"
+  },
+  {
+    "id": "ACValhalla_Ach_3",
+    "name": "困难抉择",
+    "desc": "完成剑桥郡任务线"
+  },
+  {
+    "id": "ACValhalla_Ach_4",
+    "name": "揭穿教团",
+    "desc": "完成伦敦任务线"
+  },
+  {
+    "id": "ACValhalla_Ach_5",
+    "name": "撒克逊义人",
+    "desc": "完成东盎格利亚任务线"
+  },
+  {
+    "id": "ACValhalla_Ach_6",
+    "name": "执子之手",
+    "desc": "完成肯特任务线"
+  },
+  {
+    "id": "ACValhalla_Ach_7",
+    "name": "讨还人情",
+    "desc": "完成苏塞克斯任务线"
+  },
+  {
+    "id": "ACValhalla_Ach_8",
+    "name": "敌人的敌人",
+    "desc": "完成温彻斯特任务线"
+  },
+  {
+    "id": "ACValhalla_Ach_9",
+    "name": "众神的足迹",
+    "desc": "完成阿斯加德和约顿海姆的任务"
+  },
+  {
+    "id": "ACValhalla_Ach_10",
+    "name": "预言成真",
+    "desc": "完成“预言”任务线"
+  },
+  {
+    "id": "ACValhalla_Ach_11",
+    "name": "英格兰臣服",
+    "desc": "完成汉姆顿郡任务线"
+  },
+  {
+    "id": "ACValhalla_Ach_12",
+    "name": "上古失序者",
+    "desc": "消灭上古维序者教团的所有目标"
+  },
+  {
+    "id": "ACValhalla_Ach_13",
+    "name": "横行霸道",
+    "desc": "完成在英格兰的初次劫掠"
+  },
+  {
+    "id": "ACValhalla_Ach_14",
+    "name": "它活了！",
+    "desc": "创造一名维京雇佣兵"
+  },
+  {
+    "id": "ACValhalla_Ach_15",
+    "name": "宁静",
+    "desc": "完成一道立石谜题"
+  },
+  {
+    "id": "ACValhalla_Ach_16",
+    "name": "平衡",
+    "desc": "完成 3 次叠石挑战"
+  },
+  {
+    "id": "ACValhalla_Ach_17",
+    "name": "老派寻宝",
+    "desc": "收集 5 个藏宝奖励（仅主游戏）"
+  },
+  {
+    "id": "ACValhalla_Ach_18",
+    "name": "人形雪橇",
+    "desc": "在雪上持续滑行 150 米"
+  },
+  {
+    "id": "ACValhalla_Ach_19",
+    "name": "猎巫人",
+    "desc": "击败一名李尔王之女"
+  },
+  {
+    "id": "ACValhalla_Ach_20",
+    "name": "下马威",
+    "desc": "从马上暗杀一名敌人"
+  },
+  {
+    "id": "ACValhalla_Ach_21",
+    "name": "沉默的维京人",
+    "desc": "在不引发战斗的情况下连续暗杀 10 名敌人"
+  },
+  {
+    "id": "ACValhalla_Ach_22",
+    "name": "日常生活",
+    "desc": "完成 10 场世界事件"
+  },
+  {
+    "id": "ACValhalla_Ach_23",
+    "name": "过度算计 2",
+    "desc": "在战斗中，以着火状态杀死 3 名高难度士兵且不击破其盾牌"
+  },
+  {
+    "id": "ACValhalla_Ach_24",
+    "name": "完美主义万岁！",
+    "desc": "完成所有领土任务"
+  },
+  {
+    "id": "ACValhalla_Ach_25",
+    "name": "破浪狂怒",
+    "desc": "驾驶长船在 2 分钟内撞毁 5 艘船（仅主游戏）"
+  },
+  {
+    "id": "ACValhalla_Ach_26",
+    "name": "迈入终局",
+    "desc": "强度达到 280"
+  },
+  {
+    "id": "ACValhalla_Ach_27",
+    "name": "画风优雅",
+    "desc": "奔跑穿过 30 个可破坏物体"
+  },
+  {
+    "id": "ACValhalla_Ach_28",
+    "name": "工匠",
+    "desc": "居民地达到 3 级"
+  },
+  {
+    "id": "ACValhalla_Ach_29",
+    "name": "甜蜜的家",
+    "desc": "居民地达到 6 级"
+  },
+  {
+    "id": "ACValhalla_Ach_30",
+    "name": "开拓者",
+    "desc": "抵达文兰"
+  },
+  {
+    "id": "ACValhalla_Ach_31",
+    "name": "家居装饰",
+    "desc": "在居民地的每个装饰位都放置一份物品（仅主游戏）"
+  },
+  {
+    "id": "ACValhalla_Ach_32",
+    "name": "找错人了",
+    "desc": "在不信任区内融入一群僧侣，近距离混过卫兵"
+  },
+  {
+    "id": "ACValhalla_Ach_33",
+    "name": "尝尝我的厉害！",
+    "desc": "装备 8 项能力"
+  },
+  {
+    "id": "ACValhalla_Ach_34",
+    "name": "臻于至强",
+    "desc": "将一项装备提升到满级"
+  },
+  {
+    "id": "ACValhalla_Ach_35",
+    "name": "飞天艾沃尔",
+    "desc": "被毁灭者或侍卫扔出 30 米距离"
+  },
+  {
+    "id": "ACValhalla_Ach_36",
+    "name": "一闪一闪亮晶晶",
+    "desc": "在你的居民地中释放一只萤火虫"
+  },
+  {
+    "id": "ACValhalla_Ach_37",
+    "name": "考古学家",
+    "desc": "完成所有罗马收藏家挑战"
+  },
+  {
+    "id": "ACValhalla_Ach_38",
+    "name": "命运之戏冠军",
+    "desc": "打败所有命运之戏玩家"
+  },
+  {
+    "id": "ACValhalla_Ach_39",
+    "name": "上钩了！",
+    "desc": "用钓鱼绳钓起每一种类型的鱼"
+  },
+  {
+    "id": "ACValhalla_Ach_40",
+    "name": "样样精通",
+    "desc": "首次花费特长点数"
+  },
+  {
+    "id": "ACValhalla_Ach_41",
+    "name": "外边有人吗？",
+    "desc": "点燃哈德良长城上未点燃的火盆"
+  },
+  {
+    "id": "ACValhalla_Ach_42",
+    "name": "大满贯",
+    "desc": "完成所有斗句"
+  },
+  {
+    "id": "ACValhalla_Ach_43",
+    "name": "石中剑",
+    "desc": "将誓约胜利之剑从石中拔出"
+  },
+  {
+    "id": "ACValhalla_Ach_44",
+    "name": "这不叫出错，叫特色！",
+    "desc": "首次完成 Animus 进程异常"
+  },
+  {
+    "id": "ACValhalla_Ach_45",
+    "name": "“海马”",
+    "desc": "与坐骑游泳累计 3 公里"
+  },
+  {
+    "id": "ACValhalla_Ach_46",
+    "name": "隐藏的真相",
+    "desc": "收集所有视频碎片并观看隐藏的真相视频"
+  },
+  {
+    "id": "ACValhalla_Ach_47",
+    "name": "狩猎大师",
+    "desc": "击败所有动物领袖（仅主游戏）"
+  },
+  {
+    "id": "ACValhalla_Ach_48",
+    "name": "捕梦者",
+    "desc": "摧毁 10 个诅咒标记（仅主游戏）"
+  },
+  {
+    "id": "ACValhalla_Ach_49",
+    "name": "神级奖赏",
+    "desc": "获得索尔的头盔"
+  },
+  {
+    "id": "ACValhalla_Ach_50",
+    "name": "够格",
+    "desc": "使用妙尔尼尔"
+  },
+  {
+    "id": "ACValhalla_Ach_51",
+    "name": "爱尔兰传奇",
+    "desc": "完成爱尔兰的所有领土任务。（德鲁伊之怒）"
+  },
+  {
+    "id": "ACValhalla_Ach_52",
+    "name": "爱尔兰的救赎",
+    "desc": "完成德鲁伊之怒剧情战役。（德鲁伊之怒）"
+  },
+  {
+    "id": "ACValhalla_Ach_53",
+    "name": "德鲁伊的黎明",
+    "desc": "为迪尔德丽收集全部琥珀碎片。（德鲁伊之怒）"
+  },
+  {
+    "id": "ACValhalla_Ach_54",
+    "name": "正牌德鲁伊",
+    "desc": "完成一项莫里甘的试炼。（德鲁伊之怒）"
+  },
+  {
+    "id": "ACValhalla_Ach_55",
+    "name": "条条大路通都柏林",
+    "desc": "都柏林声望达到最高等级。（德鲁伊之怒）"
+  },
+  {
+    "id": "ACValhalla_Ach_56",
+    "name": "圣帕特里克的传说",
+    "desc": "杀死爱尔兰唯一的一条蛇。（德鲁伊之怒）"
+  },
+  {
+    "id": "ACValhalla_Ach_57",
+    "name": "为王效力",
+    "desc": "完成 10 个皇家命令。（德鲁伊之怒）"
+  },
+  {
+    "id": "ACValhalla_Ach_58",
+    "name": "祸事成双",
+    "desc": "双手各装备一把镰刀。（德鲁伊之怒）"
+  },
+  {
+    "id": "ACValhalla_Ach_59",
+    "name": "全副武装",
+    "desc": "找到全套都柏林勇士护甲套装。（德鲁伊之怒）"
+  },
+  {
+    "id": "ACValhalla_Ach_60",
+    "name": "金光闪闪",
+    "desc": "在特长挑战（第一部分）中获得你的首枚金牌"
+  },
+  {
+    "id": "ACValhalla_Ach_61",
+    "name": "正牌大师",
+    "desc": "在特长挑战（第一部分）中获得所有可得的金牌"
+  },
+  {
+    "id": "ACValhalla_Ach_62",
+    "name": "正行",
+    "desc": "完成围攻巴黎剧情。（围攻巴黎）"
+  },
+  {
+    "id": "ACValhalla_Ach_63",
+    "name": "正知",
+    "desc": "完成法兰克的所有领土任务。（围攻巴黎）"
+  },
+  {
+    "id": "ACValhalla_Ach_64",
+    "name": "三贵族",
+    "desc": "击败全部三名法兰克贵族。（围攻巴黎）"
+  },
+  {
+    "id": "ACValhalla_Ach_65",
+    "name": "革命万岁",
+    "desc": "在反抗军任务中获得最大恶名。（围攻巴黎）"
+  },
+  {
+    "id": "ACValhalla_Ach_66",
+    "name": "未来往日",
+    "desc": "进入法兰克的刺客据点。（围攻巴黎）"
+  },
+  {
+    "id": "ACValhalla_Ach_67",
+    "name": "恶牛",
+    "desc": "击败野牛之魂头目。（围攻巴黎）"
+  },
+  {
+    "id": "ACValhalla_Ach_68",
+    "name": "收割",
+    "desc": "穿着全套死神护甲，使用镰刃杀死一名敌人。（围攻巴黎）"
+  },
+  {
+    "id": "ACValhalla_Ach_69",
+    "name": "笑摸猫头",
+    "desc": "抚摸埃夫勒的每只小猫。（围攻巴黎）"
+  },
+  {
+    "id": "ACValhalla_Ach_70",
+    "name": "违逆王权",
+    "desc": "完成 10 个反抗军任务。（围攻巴黎）"
+  },
+  {
+    "id": "ACValhalla_Ach_71",
+    "name": "墓穴探险者",
+    "desc": "完成一处陨落者之墓"
+  },
+  {
+    "id": "ACValhalla_Ach_72",
+    "name": "探墓专家",
+    "desc": "完成三处陨落者之墓"
+  },
+  {
+    "id": "ACValhalla_Ach_73",
+    "name": "翻山越岭",
+    "desc": "完成瓦特阿尔海姆的所有领土任务。（末日曙光）"
+  },
+  {
+    "id": "ACValhalla_Ach_74",
+    "name": "瓦特阿尔海姆的余烬",
+    "desc": "完成《末日曙光》剧情。（末日曙光）"
+  },
+  {
+    "id": "ACValhalla_Ach_75",
+    "name": "灵魂转生",
+    "desc": "将夺魄护腕提升到满级（末日曙光）"
+  },
+  {
+    "id": "ACValhalla_Ach_76",
+    "name": "专业说书人",
+    "desc": "向卡拉讲述传说，并使用至少四种炫耀（末日曙光）"
+  },
+  {
+    "id": "ACValhalla_Ach_77",
+    "name": "全靠腕力",
+    "desc": "用戟杀死 30 名敌人（末日曙光）"
+  },
+  {
+    "id": "ACValhalla_Ach_78",
+    "name": "阿萨墓穴探险者",
+    "desc": "发现所有避难所（末日曙光）"
+  },
+  {
+    "id": "ACValhalla_Ach_79",
+    "name": "摩索尼尔的祝福",
+    "desc": "净化赫瑞德玛诅咒护甲（末日曙光）"
+  },
+  {
+    "id": "ACValhalla_Ach_80",
+    "name": "非礼勿视",
+    "desc": "在不被人察觉的情况下，传送暗杀两名敌人然后飞走（末日曙光）"
+  },
+  {
+    "id": "ACValhalla_Ach_81",
+    "name": "飞行堡垒",
+    "desc": "抵达穆斯贝尔海姆巨石（末日曙光）"
+  },
+  {
+    "id": "ACValhalla_Ach_82",
+    "name": "特长全能",
+    "desc": "在特长挑战中获得所有可得的金牌"
+  },
+  {
+    "id": "ACValhalla_Ach_83",
+    "name": "祭祀胜利",
+    "desc": "装备尸鬼负担神装击败海拉（遗忘传说）"
+  },
+  {
+    "id": "ACValhalla_Ach_84",
+    "name": "自由斗士",
+    "desc": "让卡兹塔德、多克兰和尼德海姆的死者团聚起来（遗忘传说）"
+  },
+  {
+    "id": "ACValhalla_Ach_85",
+    "name": "纯洁之心",
+    "desc": "在不使用麋鹿圣坛的情况下击败尼德霍格（遗忘传说）"
+  },
+  {
+    "id": "ACValhalla_Ach_86",
+    "name": "穿越多克兰",
+    "desc": "完成多克兰的所有遭遇（遗忘传说）"
+  },
+  {
+    "id": "ACValhalla_Ach_87",
+    "name": "高踢",
+    "desc": "使用提尔猛踢能力把 10 个敌人踢下高处（遗忘传说）"
+  },
+  {
+    "id": "ACValhalla_Ach_88",
+    "name": "皇室待遇",
+    "desc": "找到海拉的家臣（遗忘传说）"
+  },
+  {
+    "id": "ACValhalla_Ach_89",
+    "name": "恩惠之客",
+    "desc": "购买纳尔的所有恩惠至少一次（遗忘传说）"
+  },
+  {
+    "id": "ACValhalla_Ach_90",
+    "name": "女王陨落",
+    "desc": "击败尼福尔海姆之主，海拉（遗忘传说）"
+  },
+  {
+    "id": "ACValhalla_Ach_91",
+    "name": "回归本源",
+    "desc": "首次回到奥丁的营地（遗忘传说）"
+  },
+  {
+    "id": "ACValhalla_Ach_92",
+    "name": "古代不列颠英雄",
+    "desc": "完成所有陨落者之墓"
+  },
+  {
+    "id": "ACValhalla_Ach_93",
+    "name": "复苏轮回",
+    "desc": "在 New Game+ 中完成主线剧情"
+  },
+  {
+    "id": "ACValhalla_Ach_94",
+    "name": "伊瓦地的继承者",
+    "desc": "将任意一件神圣品质装备升至满级"
+  }
+]

@@ -1,0 +1,277 @@
+[
+  {
+    "id": "LUMIERE",
+    "name": "卢明",
+    "desc": "踏上远征征途。"
+  },
+  {
+    "id": "SPRING_MEADOWS",
+    "name": "春意原野",
+    "desc": "穿过春意原野。"
+  },
+  {
+    "id": "FLYING_WATERS",
+    "name": "飞流域",
+    "desc": "穿过飞流域。"
+  },
+  {
+    "id": "ANCIENT_SANCTUARY",
+    "name": "古代圣所",
+    "desc": "穿过古代圣所。"
+  },
+  {
+    "id": "GESTRAL_VILLAGE",
+    "name": "刷头村",
+    "desc": "穿过刷头村。"
+  },
+  {
+    "id": "ESQUIES_NEST",
+    "name": "埃斯基耶的巢",
+    "desc": "穿过埃斯基耶的巢。"
+  },
+  {
+    "id": "STONE_WAVE_CLIFFS",
+    "name": "石涛崖",
+    "desc": "穿过石涛崖。"
+  },
+  {
+    "id": "FORGOTTEN_BATTLEFIELD",
+    "name": "遗落的战场",
+    "desc": "穿过遗落的战场。"
+  },
+  {
+    "id": "GRANDIS_STATION",
+    "name": "莫诺柯的车站",
+    "desc": "穿过莫诺柯的车站。"
+  },
+  {
+    "id": "OLD_LUMIERE",
+    "name": "卢明旧城",
+    "desc": "穿过卢明旧城。"
+  },
+  {
+    "id": "FIRST_AXON",
+    "name": "首战车由泰坦",
+    "desc": "击败第一个车由泰坦。"
+  },
+  {
+    "id": "SECOND_AXON",
+    "name": "二战车由泰坦",
+    "desc": "击败第二只车由泰坦。"
+  },
+  {
+    "id": "MONOLITH",
+    "name": "纪石",
+    "desc": "抵达纪石所在的位置。"
+  },
+  {
+    "id": "PAINTRESS",
+    "name": "绘母",
+    "desc": "击败绘母。"
+  },
+  {
+    "id": "BACK_TO_LUMIERE",
+    "name": "重返卢明",
+    "desc": "回到卢明城。"
+  },
+  {
+    "id": "THE_END",
+    "name": "终焉",
+    "desc": "抵达一切的终点。"
+  },
+  {
+    "id": "ESQUIE_UPGRADES",
+    "name": "三栖制霸",
+    "desc": "埃斯基耶解锁所有技能。"
+  },
+  {
+    "id": "JOURNALS",
+    "name": "前赴后继",
+    "desc": "找到先前远征队的所有日志。"
+  },
+  {
+    "id": "NEVRON_QUESTS",
+    "name": "帮助敌人",
+    "desc": "完成经怪的所有任务。"
+  },
+  {
+    "id": "SIMON",
+    "name": "终得安息",
+    "desc": "击败西蒙。"
+  },
+  {
+    "id": "GESTRAL_BEACH",
+    "name": "横刷冠军",
+    "desc": "在刷头精的所有游戏中获胜。"
+  },
+  {
+    "id": "CLEA",
+    "name": "克莱雅",
+    "desc": "击败克莱雅。"
+  },
+  {
+    "id": "ENDLESS_TOWER",
+    "name": "无尽有尽",
+    "desc": "爬到无尽楼楼顶。"
+  },
+  {
+    "id": "LOST_GESTRALS",
+    "name": "失踪的刷头精",
+    "desc": "找到所有失踪的刷头精。"
+  },
+  {
+    "id": "SERPENPHARE",
+    "name": "除害",
+    "desc": "击败灯首蛟。"
+  },
+  {
+    "id": "SPRONG",
+    "name": "细偶",
+    "desc": "击败细偶。"
+  },
+  {
+    "id": "PAINTING_WORKSHOP",
+    "name": "黑与白",
+    "desc": "解开画室的谜团。"
+  },
+  {
+    "id": "SCIEL_RELATIONSHIP",
+    "name": "熙艾尔",
+    "desc": "和熙艾尔的感情达到7级。"
+  },
+  {
+    "id": "MONOCO_RELATIONSHIP",
+    "name": "莫诺柯",
+    "desc": "和莫诺柯的感情达到7级。"
+  },
+  {
+    "id": "MAELLE_RELATIONSHIP",
+    "name": "玛埃尔",
+    "desc": "和玛埃尔的感情达到7级。"
+  },
+  {
+    "id": "LUNE_RELATIONSHIP",
+    "name": "吕涅",
+    "desc": "和吕涅的感情达到7级。"
+  },
+  {
+    "id": "ESQUIE_RELATIONSHIP",
+    "name": "埃斯基耶",
+    "desc": "和埃斯基耶的感情达到7级。"
+  },
+  {
+    "id": "WEAPON_FIRST_UPGRADE",
+    "name": "武器升级",
+    "desc": "升级武器。"
+  },
+  {
+    "id": "WEAPON_FULL_UPGRADE",
+    "name": "武器精通",
+    "desc": "将武器升至最高级。"
+  },
+  {
+    "id": "FIRST_LUMINA_POINT",
+    "name": "灵光乍现",
+    "desc": "消耗灵光点。"
+  },
+  {
+    "id": "LEVEL_33",
+    "name": "初出茅庐",
+    "desc": "达到33级。"
+  },
+  {
+    "id": "LEVEL_66",
+    "name": "有所突破",
+    "desc": "达到66级。"
+  },
+  {
+    "id": "LEVEL_99",
+    "name": "死里逃生",
+    "desc": "达到99级。"
+  },
+  {
+    "id": "GUSTAVE_OVERCHARGE",
+    "name": "过荷",
+    "desc": "古斯塔夫施展充分蓄能的过荷技能，击破一名敌人。"
+  },
+  {
+    "id": "LUNE_STAINS",
+    "name": "环环相扣",
+    "desc": "吕涅连续4回合消耗异色。"
+  },
+  {
+    "id": "MAELLE_STANCES",
+    "name": "配合无间",
+    "desc": "玛埃尔处于高手站姿时，对标记的敌人发动突破。"
+  },
+  {
+    "id": "SCIEL_FORETELL",
+    "name": "顶格处理",
+    "desc": "熙艾尔在薄暮期间消耗单个目标身上的20层先见。"
+  },
+  {
+    "id": "VERSO_PERFECTION",
+    "name": "至臻",
+    "desc": "维尔索达到S阶。"
+  },
+  {
+    "id": "MONOCO_WHEEL",
+    "name": "拨轮如飞",
+    "desc": "莫诺柯连续4回合施展升过级的技能。"
+  },
+  {
+    "id": "PETANK_ALPHA",
+    "name": "球技精湛",
+    "desc": "击败源色滚球。"
+  },
+  {
+    "id": "ALL_MONOCO_SKILLS",
+    "name": "腿脚收藏",
+    "desc": "莫诺柯习得所有技能。"
+  },
+  {
+    "id": "ALL_CHARACTERS",
+    "name": "33号远征队",
+    "desc": "解锁所有可玩角色。"
+  },
+  {
+    "id": "LVL3_GRADIENT_ATTACK",
+    "name": "源色精通",
+    "desc": "施展3级灵墨攻击。"
+  },
+  {
+    "id": "ALL_SONGS",
+    "name": "雅乐鉴赏",
+    "desc": "找齐33张唱片。"
+  },
+  {
+    "id": "PAINT_CAGE",
+    "name": "绘笼",
+    "desc": "破坏绘笼。"
+  },
+  {
+    "id": "BREAK",
+    "name": "墨洒战场",
+    "desc": "第一次击破敌人。"
+  },
+  {
+    "id": "NO_DAMAGE_BOSS",
+    "name": "身手了得",
+    "desc": "无伤击败头目。"
+  },
+  {
+    "id": "OPTIONAL_CAMP",
+    "name": "好奇",
+    "desc": "触发营地的可选场景。"
+  },
+  {
+    "id": "ESQUIE_UNLOCK",
+    "name": "传奇生物",
+    "desc": "解锁埃斯基耶。"
+  },
+  {
+    "id": "LUMIERE_MIME",
+    "name": "静默奇遇",
+    "desc": "在卢明城击败默偶。"
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "Achievement_14130001",
+    "name": "班乔寿司回来了！",
+    "desc": "修理了被毁的寿司店。"
+  },
+  {
+    "id": "Achievement_14130002",
+    "name": "大海的枪手",
+    "desc": "完成了枪支教程。"
+  },
+  {
+    "id": "Achievement_14130003",
+    "name": "海豚的朋友",
+    "desc": "完成了海豚的请求。"
+  },
+  {
+    "id": "Achievement_14130004",
+    "name": "更好的装备",
+    "desc": "第一次进行了装备升级。"
+  },
+  {
+    "id": "Achievement_14130005",
+    "name": "海底文明！",
+    "desc": "第一次发现了海底村子。"
+  },
+  {
+    "id": "Achievement_14130006",
+    "name": "深海的潜水员",
+    "desc": "第一次进入到深海了。"
+  },
+  {
+    "id": "Achievement_14130009",
+    "name": "料理研究家",
+    "desc": "在班乔寿司研究了5种新料理。"
+  },
+  {
+    "id": "Achievement_14130010",
+    "name": "味道达人",
+    "desc": "强化了班乔寿司的五种料理。"
+  },
+  {
+    "id": "Achievement_14130011",
+    "name": "干练的店！",
+    "desc": "第一次购买了装修。"
+  },
+  {
+    "id": "Achievement_14130012",
+    "name": "网红",
+    "desc": "在COOKSTA上达到了铜牌级别。"
+  },
+  {
+    "id": "RootingItems_GTID_1",
+    "name": "废铁收藏家",
+    "desc": "在蓝洞捡到了100个道具。"
+  },
+  {
+    "id": "KillFishes_GTID_2",
+    "name": "愤怒的鲨鱼！",
+    "desc": "第一次捕获了鲨鱼。"
+  },
+  {
+    "id": "KillingCount_ByGTIDWeapons_3",
+    "name": "狙击手戴夫",
+    "desc": "用狙击步枪抓到了10条鱼。"
+  },
+  {
+    "id": "CloseCombatExpert_0",
+    "name": "近战的男子汉",
+    "desc": "用近战武器捕获了20条鱼。"
+  },
+  {
+    "id": "PlayerDeadCnt_0",
+    "name": "屏住呼吸戴夫",
+    "desc": "第一次游戏结束后获救。"
+  },
+  {
+    "id": "Achievement_14130018",
+    "name": "阴暗寒冷的地方",
+    "desc": "发现了冰河通道。"
+  },
+  {
+    "id": "Achievement_14130019",
+    "name": "莫莫的秘密",
+    "desc": "更了解莫莫了。"
+  },
+  {
+    "id": "Achievement_14130020",
+    "name": "阿嚏！",
+    "desc": "第一次进入了冰河区域。"
+  },
+  {
+    "id": "Achievement_14130021",
+    "name": "祥和的蓝洞",
+    "desc": "观看了游戏结尾字幕。"
+  },
+  {
+    "id": "Achievement_14130022",
+    "name": "水中饺子",
+    "desc": "米玛的餐馆开张了。"
+  },
+  {
+    "id": "Achievement_14130023",
+    "name": "茂盛的海藻！",
+    "desc": "古莫的农场开张了。"
+  },
+  {
+    "id": "Achievement_14130024",
+    "name": "虚弱的铁匠",
+    "desc": "杜瓦的铁匠铺开张了。"
+  },
+  {
+    "id": "Achievement_14130025",
+    "name": "武器收藏家",
+    "desc": "收集了所有设计图。"
+  },
+  {
+    "id": "Achievement_14130026",
+    "name": "武器工匠",
+    "desc": "强化了枪支3次。"
+  },
+  {
+    "id": "Achievement_14130027",
+    "name": "鲛人族历史学家",
+    "desc": "拍下了所有冰河通道的鲛人族壁画。"
+  },
+  {
+    "id": "Achievement_14130028",
+    "name": "蓝洞捕食者",
+    "desc": "在蓝洞抓到了300条鱼。"
+  },
+  {
+    "id": "Achievement_14130029",
+    "name": "吃粮者",
+    "desc": "吃了口粮。"
+  },
+  {
+    "id": "Achievement_14130030",
+    "name": "猫奴",
+    "desc": "给猫咪喂了20次饲料。"
+  },
+  {
+    "id": "Achievement_14130031",
+    "name": "铁匠铺支持者",
+    "desc": "向铁匠铺出售了200件物品。"
+  },
+  {
+    "id": "Achievement_14130032",
+    "name": "农耕专家",
+    "desc": "在小菜园安设了喷水器。"
+  },
+  {
+    "id": "Achievement_14130034",
+    "name": "GYAO大师",
+    "desc": "养了5只GYAO成体。"
+  },
+  {
+    "id": "Achievement_14130035",
+    "name": "摄影师",
+    "desc": "在蓝洞的拍照点拍了10次照。"
+  },
+  {
+    "id": "Achievement_14130036",
+    "name": "奇怪的鱼群",
+    "desc": "捕获了5只鱼怪。"
+  },
+  {
+    "id": "Achievement_14130037",
+    "name": "开发者杀手",
+    "desc": "摧毁了所有开发者。"
+  },
+  {
+    "id": "Achievement_14130038",
+    "name": "生物猎人",
+    "desc": "击败了蓝洞所有BOSS。"
+  },
+  {
+    "id": "Achievement_14130039",
+    "name": "我的水稻棒棒哒！",
+    "desc": "把稻田扩大到最大了。"
+  },
+  {
+    "id": "Achievement_14130040",
+    "name": "我的菜地棒棒哒！",
+    "desc": "把菜地扩大到最大了。"
+  },
+  {
+    "id": "Achievement_14130041",
+    "name": "雷神",
+    "desc": "用雷神之锤抓到了鱼。"
+  },
+  {
+    "id": "Achievement_14130042",
+    "name": "班乔寿司常客",
+    "desc": "在COOKSTA升为了铂金级。"
+  },
+  {
+    "id": "Achievement_14130043",
+    "name": "领导力",
+    "desc": "把员工培训到了20级。"
+  },
+  {
+    "id": "Achievement_14130044",
+    "name": "COOKSTA网红",
+    "desc": "在COOKSTA升为了钻石级。"
+  },
+  {
+    "id": "Achievement_14130045",
+    "name": "匠人之火",
+    "desc": "在班乔寿司研究了30种新料理。"
+  },
+  {
+    "id": "Achievement_14130046",
+    "name": "经理",
+    "desc": "班乔寿司开了分店。"
+  },
+  {
+    "id": "Achievement_14230001",
+    "name": "欢迎来到丛林",
+    "desc": "到达了乌塔拉村。"
+  },
+  {
+    "id": "Achievement_14230003",
+    "name": "丛林的守护者",
+    "desc": "观看了In The Jungle DLC的结局。"
+  },
+  {
+    "id": "Achievement_14230004",
+    "name": "甲虫斗士",
+    "desc": "在甲虫对决中胜利了3次。"
+  },
+  {
+    "id": "Achievement_14230005",
+    "name": "甲虫之王",
+    "desc": "捕获了两只巨型昆虫。"
+  },
+  {
+    "id": "Achievement_14230006",
+    "name": "神射手",
+    "desc": "在射击场所有等级达成了S。"
+  },
+  {
+    "id": "Achievement_14230007",
+    "name": "丛林的人气店",
+    "desc": "获得了班乔烧烤的最高等级。"
+  },
+  {
+    "id": "Achievement_14230008",
+    "name": "村子的朋友",
+    "desc": "与5名乌塔拉居民变得非常亲近。"
+  },
+  {
+    "id": "Achievement_14230009",
+    "name": "环境保护",
+    "desc": "净化了乌塔拉湖。"
+  },
+  {
+    "id": "Achievement_14230010",
+    "name": "采集达人",
+    "desc": "采集陆地材料100次。"
+  },
+  {
+    "id": "Achievement_14230011",
+    "name": "考古学家戴夫",
+    "desc": "完美复原了独角化石。"
+  },
+  {
+    "id": "Achievement_14230012",
+    "name": "大王花",
+    "desc": "在海洋卡布鲁姆让花绽放了。"
+  },
+  {
+    "id": "Achievement_14230013",
+    "name": "丛林枪的威力",
+    "desc": "将丛林枪的一种类型改造到最高值。"
+  },
+  {
+    "id": "Achievement_14230014",
+    "name": "湖中的暴君",
+    "desc": "击败了巨型鲄鱼水龙。"
+  }
+]

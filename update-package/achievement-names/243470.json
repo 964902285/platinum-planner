@@ -1,0 +1,247 @@
+[
+  {
+    "id": "WatchDogs_Ach_1",
+    "name": "Hello World",
+    "desc": "Take down Maurice"
+  },
+  {
+    "id": "WatchDogs_Ach_2",
+    "name": "End of Line",
+    "desc": "Complete 40 Fixer Contracts"
+  },
+  {
+    "id": "WatchDogs_Ach_3",
+    "name": "Basest Base",
+    "desc": "Complete every Gang Hideout"
+  },
+  {
+    "id": "WatchDogs_Ach_4",
+    "name": "They Call Him The Vigilante",
+    "desc": "Complete every Investigation"
+  },
+  {
+    "id": "WatchDogs_Ach_5",
+    "name": "Peephole",
+    "desc": "Complete every Privacy Invasion"
+  },
+  {
+    "id": "WatchDogs_Ach_6",
+    "name": "Road Rage",
+    "desc": "Complete every Criminal Convoy"
+  },
+  {
+    "id": "WatchDogs_Ach_7",
+    "name": "Enforcer",
+    "desc": "Use the Crime Detection System to take down 20 confirmed criminals"
+  },
+  {
+    "id": "WatchDogs_Ach_8",
+    "name": "Family Man",
+    "desc": "Complete Act 1"
+  },
+  {
+    "id": "WatchDogs_Ach_9",
+    "name": "Who Is Raymond Kenney?",
+    "desc": "Complete Act 2"
+  },
+  {
+    "id": "WatchDogs_Ach_10",
+    "name": "One Down, One to Go",
+    "desc": "Complete Act 3"
+  },
+  {
+    "id": "WatchDogs_Ach_11",
+    "name": "Vengeance",
+    "desc": "Complete Act 4"
+  },
+  {
+    "id": "WatchDogs_Ach_12",
+    "name": "Log Off",
+    "desc": "Complete Act 5"
+  },
+  {
+    "id": "WatchDogs_Ach_13",
+    "name": "Hard Crash",
+    "desc": "Perform 10 vehicle take downs"
+  },
+  {
+    "id": "WatchDogs_Ach_14",
+    "name": "Communication Fail",
+    "desc": "Using non-lethal takedown, stop 10 civilians from calling to report you"
+  },
+  {
+    "id": "WatchDogs_Ach_15",
+    "name": "Bookmarked",
+    "desc": "Tag 100 enemies"
+  },
+  {
+    "id": "WatchDogs_Ach_16",
+    "name": "Power Cycle",
+    "desc": "Participate in 5 different City Games"
+  },
+  {
+    "id": "WatchDogs_Ach_17",
+    "name": "Magic Smoke",
+    "desc": "Kill 4 enemies within a single instance of Focus"
+  },
+  {
+    "id": "WatchDogs_Ach_18",
+    "name": "Escape Loop",
+    "desc": "Escape 15 police chases"
+  },
+  {
+    "id": "WatchDogs_Ach_19",
+    "name": "Free Radical",
+    "desc": "Escape a level 5 police chase"
+  },
+  {
+    "id": "WatchDogs_Ach_20",
+    "name": "White Rabbit Object",
+    "desc": "Escape 15 police scans"
+  },
+  {
+    "id": "WatchDogs_Ach_21",
+    "name": "Scanproof",
+    "desc": "Escape a level 5 police scan"
+  },
+  {
+    "id": "WatchDogs_Ach_22",
+    "name": "Hardware Fail",
+    "desc": "Shoot out a tire on 15 different vehicles"
+  },
+  {
+    "id": "WatchDogs_Ach_23",
+    "name": "Black Hat Trick",
+    "desc": "Kill 3 enemies with a single IED"
+  },
+  {
+    "id": "WatchDogs_Ach_24",
+    "name": "Revoking Client Privileges",
+    "desc": "Complete the final mission in the Human Traffic Investigation"
+  },
+  {
+    "id": "WatchDogs_Ach_25",
+    "name": "Saturday Night Special",
+    "desc": "Complete the final mission in the Weapons Trade Investigation"
+  },
+  {
+    "id": "WatchDogs_Ach_26",
+    "name": "Sanity Check",
+    "desc": "Collect all 8 Burner Phones"
+  },
+  {
+    "id": "WatchDogs_Ach_27",
+    "name": "Read-only",
+    "desc": "Complete the final mission in the QR Code Investigation"
+  },
+  {
+    "id": "WatchDogs_Ach_28",
+    "name": "Darkness Looms",
+    "desc": "Complete the final mission of the Missing Persons Investigation"
+  },
+  {
+    "id": "WatchDogs_Ach_29",
+    "name": "Geolocated",
+    "desc": "Check in at every Hotspot"
+  },
+  {
+    "id": "WatchDogs_Ach_30",
+    "name": "Disk Space Full",
+    "desc": "Unlock every song with the SongSneak app"
+  },
+  {
+    "id": "WatchDogs_Ach_31",
+    "name": "Social Lubricant",
+    "desc": "Complete level 10 against all 3 Drinking Game opponents"
+  },
+  {
+    "id": "WatchDogs_Ach_32",
+    "name": "Hackification",
+    "desc": "Invade and successfully hack 10 enemy Fixers in Online Hacking"
+  },
+  {
+    "id": "WatchDogs_Ach_33",
+    "name": "Piggyback",
+    "desc": "Invade and successfully observe 10 enemy Fixers in Online Tailing"
+  },
+  {
+    "id": "WatchDogs_Ach_34",
+    "name": "Superhighway",
+    "desc": "Complete 10 Public Online Races"
+  },
+  {
+    "id": "WatchDogs_Ach_35",
+    "name": "System Mangler",
+    "desc": "Complete every ctOS Breach"
+  },
+  {
+    "id": "WatchDogs_Ach_36",
+    "name": "Stealth Cookie",
+    "desc": "Complete an Online Tailing without being detected"
+  },
+  {
+    "id": "WatchDogs_Ach_37",
+    "name": "Freeware",
+    "desc": "Unlock every Skill in the Skills Tree"
+  },
+  {
+    "id": "WatchDogs_Ach_38",
+    "name": "Traced",
+    "desc": "Get tailed 5 times"
+  },
+  {
+    "id": "WatchDogs_Ach_39",
+    "name": "Clear Signals",
+    "desc": "Unlock every ctOS Tower"
+  },
+  {
+    "id": "WatchDogs_Ach_40",
+    "name": "T-Bone: Friends in Need",
+    "desc": "Complete Act 1"
+  },
+  {
+    "id": "WatchDogs_Ach_41",
+    "name": "T-Bone: No Easy Fix",
+    "desc": "Complete Act 2"
+  },
+  {
+    "id": "WatchDogs_Ach_42",
+    "name": "T-Bone: Pest Control",
+    "desc": "Complete Act 3"
+  },
+  {
+    "id": "WatchDogs_Ach_43",
+    "name": "T-Bone: Mob Ruled",
+    "desc": "Complete 20 Chicago South Club contracts"
+  },
+  {
+    "id": "WatchDogs_Ach_44",
+    "name": "T-Bone: Second Amendment",
+    "desc": "Complete 20 Militia contracts"
+  },
+  {
+    "id": "WatchDogs_Ach_45",
+    "name": "T-Bone: Unfixable",
+    "desc": "Complete 20 Fixer contracts"
+  },
+  {
+    "id": "WatchDogs_Ach_46",
+    "name": "T-Bone: Full Circuit",
+    "desc": "Complete 29 driving missions"
+  },
+  {
+    "id": "WatchDogs_Ach_47",
+    "name": "T-Bone: Tag Team",
+    "desc": "Complete 10 coop missions"
+  },
+  {
+    "id": "WatchDogs_Ach_48",
+    "name": "T-Bone: Looking For Trouble",
+    "desc": "Complete all side investigations"
+  },
+  {
+    "id": "WatchDogs_Ach_49",
+    "name": "T-Bone: Negative Eugenics",
+    "desc": "Kill 4 enemies at once by blowing up the RC Car"
+  }
+]

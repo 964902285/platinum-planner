@@ -1,0 +1,197 @@
+[
+  {
+    "id": "ALL_COLLECTIONS_COMPLETED",
+    "name": "收藏家",
+    "desc": "完成苏珊的所有收藏。"
+  },
+  {
+    "id": "ANY_SPIRIT_ECSTATIC",
+    "name": "至少有人高兴",
+    "desc": "让一个灵魂欣喜若狂至少一次。"
+  },
+  {
+    "id": "MULTIPLE_SPIRITS_ECSTATIC",
+    "name": "多多益善",
+    "desc": "让五个灵魂欣喜若狂至少一次。"
+  },
+  {
+    "id": "ALL_SPIRITS_ECSTATIC",
+    "name": "精神振奋",
+    "desc": "让所有的灵魂至少欣喜若狂一次"
+  },
+  {
+    "id": "ALL_ABILITIES_ACQUIRED",
+    "name": "杂技演员",
+    "desc": "激活所有的圣坛。"
+  },
+  {
+    "id": "ALL_BUILDINGS_ON_BOAT",
+    "name": "盛装打扮",
+    "desc": "在船上建造所有房舍和工作站至少一次。"
+  },
+  {
+    "id": "ALL_SPIRITS_RELEASED",
+    "name": "灵魂摆渡",
+    "desc": "将所有可释放的灵魂带到永恒之门。"
+  },
+  {
+    "id": "ALL_RECIPES_COOKED",
+    "name": "大厨",
+    "desc": "发现所有食谱。"
+  },
+  {
+    "id": "FIRST_GUARDIAN_TOWER",
+    "name": "初次邂逅",
+    "desc": "与哈迪斯进行首次对话。"
+  },
+  {
+    "id": "SECOND_GUARDIAN_TOWER",
+    "name": "第二次邂逅",
+    "desc": "与哈迪斯进行第二次对话。"
+  },
+  {
+    "id": "THIRD_GUARDIAN_TOWER",
+    "name": "第三次邂逅",
+    "desc": "与哈迪斯进行最后的对话。"
+  },
+  {
+    "id": "STELLA_LAST_VOYAGE_DONE",
+    "name": "放开一切",
+    "desc": "完成你的最后一个目标。"
+  },
+  {
+    "id": "ANY_MONKEY_QUEST_COMPLETED",
+    "name": "耍猴101",
+    "desc": "帮弗朗西斯完成一项差事。"
+  },
+  {
+    "id": "TWELVE_MONKEY_QUEST_COMPLETED",
+    "name": "十二耍猴",
+    "desc": "帮弗朗西斯完成12项差事。"
+  },
+  {
+    "id": "FIFTY_MONKEY_QUEST_COMPLETED",
+    "name": "耍猴戏",
+    "desc": "帮弗朗西斯完成30项差事。"
+  },
+  {
+    "id": "ALL_DECORATIONS_DEER",
+    "name": "全面改善：葛文",
+    "desc": "全面改善葛文的小屋。"
+  },
+  {
+    "id": "ALL_DECORATIONS_FROG",
+    "name": "全面改善：阿图尔",
+    "desc": "全面改善阿图尔的工作室"
+  },
+  {
+    "id": "ALL_DECORATIONS_SNAKE",
+    "name": "全面改善：小夏",
+    "desc": "全面改善小夏的避难所。"
+  },
+  {
+    "id": "ALL_DECORATIONS_HEDGEHOG",
+    "name": "全面改善：爱丽丝",
+    "desc": "全面改善爱丽丝的小屋。"
+  },
+  {
+    "id": "ALL_DECORATIONS_LYNX",
+    "name": "全面改善：阿斯特丽德",
+    "desc": "全面改善阿斯特丽德的平房。"
+  },
+  {
+    "id": "ALL_DECORATIONS_BULL",
+    "name": "全面改善：布鲁斯和米奇",
+    "desc": "全面改善布鲁斯和米奇的老窝。"
+  },
+  {
+    "id": "ALL_DECORATIONS_OWL",
+    "name": "全面改善：古斯塔夫",
+    "desc": "全面改善古斯塔夫的陈列室。"
+  },
+  {
+    "id": "ALL_DECORATIONS_MUSHROOM",
+    "name": "全面改善：斯坦利",
+    "desc": "全面改善斯坦利的游戏室。"
+  },
+  {
+    "id": "ALL_DECORATIONS_BASILISK",
+    "name": "全面改善：巴克",
+    "desc": "全面改善巴克的奇迹之巢。"
+  },
+  {
+    "id": "ALL_DECORATIONS_DOG",
+    "name": "全面改善：艾琳娜",
+    "desc": "全面改善艾琳娜的小卧室。"
+  },
+  {
+    "id": "GAVE_TOUR_GUIDE_TIP",
+    "name": "超过15%",
+    "desc": "给福若加瓦之旅的导游小费。"
+  },
+  {
+    "id": "HEARD_MANY_DAD_JOKES",
+    "name": "爹地模式",
+    "desc": "忍受艾伯特的10个笑话。"
+  },
+  {
+    "id": "USED_FAST_TRAVEL_MANY_TIMES",
+    "name": "公共交通",
+    "desc": "使用亚历克斯的公交车站50次。"
+  },
+  {
+    "id": "ALL_LIGHTHOUSES_LIT",
+    "name": "光芒四射",
+    "desc": "点亮所有灯塔。"
+  },
+  {
+    "id": "ALL_SHEEP_COLLECTED",
+    "name": "绵羊游侠",
+    "desc": "找到并圈养所有绵羊。"
+  },
+  {
+    "id": "MANY_SHEEP_SHEARED",
+    "name": "绵羊清洁工",
+    "desc": "剪羊毛至少50次。"
+  },
+  {
+    "id": "ALL_FIGURE_HEADS_PURCHASED",
+    "name": "浮华艏饰",
+    "desc": "收集所有艏饰像。"
+  },
+  {
+    "id": "SIGNED_UP_FEEDORAMA",
+    "name": "外卖",
+    "desc": "订购肥多拉玛公司的服务。"
+  },
+  {
+    "id": "UNSUBSCRIBED_FEEDORAMA",
+    "name": "退订",
+    "desc": "退订肥多拉玛公司的服务。"
+  },
+  {
+    "id": "STELLA_GAVE_DATING_ADVICE",
+    "name": "约会教练",
+    "desc": "提供一些约会建议。"
+  },
+  {
+    "id": "STELLA_KEPT_CHEATING_LION",
+    "name": "守口如瓶",
+    "desc": "不把乔瓦尼有夜游症的事告诉阿斯特丽德。"
+  },
+  {
+    "id": "STELLA_TOLD_CHEATING_LION",
+    "name": "祸从口出",
+    "desc": "把乔瓦尼有夜游症的事告诉阿斯特丽德"
+  },
+  {
+    "id": "MANY_ITEMS_BOUGHT",
+    "name": "出手阔绰",
+    "desc": "从浣熊商店购买至少100件商品。"
+  },
+  {
+    "id": "MANY_ITEMS_SOLD",
+    "name": "断舍离",
+    "desc": "出售至少200件物品。"
+  }
+]

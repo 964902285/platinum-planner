@@ -1,0 +1,410 @@
+{
+  "appid": "962130",
+  "name": "Grounded",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "80-120（一周目全收集约 80-100h，二周目速通约 10-20h）",
+    "difficulty": 4,
+    "hasNewGamePlus": true,
+    "freeExplorationAfterEnding": true,
+    "source": "https://psnine.com/topic/39212",
+    "updatedAt": "2026-12-17",
+    "summary": "45 个成就，单机即可白金，最少两周目，没有真正永久错过的成就。关键在两件事：一是「大获全胜」要求一周目通关时报告卡拿到 100% 满分，而二周目会多出 66 颗乳牙、收集分母变了，所以满分必须在首周目完成——变大结局前先备份存档，按清单把全数据、全芯片、全手表、全乳牙、全地标、全科学商店商品、全 MIX.R、全汉堡小哥任务、脑力 16 级，以及五个 Boss 全部做齐再通关；二是「再次变大」要先激活隐藏的 REMIX.R 开启二周目，它藏在上层草地、需要打完咖啡机防守战并击败四个隐藏 Boss 才能开门。其余成就是主线推进与收集计数，攻略里有几处机翻要留意：「蛛网大师」其实是累计滑行 100cm、「武装到牙」是融合乳牙 20 次、「皇家安排」是给三只中立蚁后喂食物而非杀死它们。所有 Boss 都能反复挑战，收集漏了也能回头补，不用紧张。"
+  },
+  "checkpoints": [
+    {
+      "id": "report-card-100",
+      "severity": "caution",
+      "name": "满分报告卡 · 务必一周目完成",
+      "warning": "「大获全胜」要求在变大结局的报告卡上拿到 100%，而二周目会新增 66 颗乳牙、收集分母改变，一旦进入二周目就无法再在首周目存档上达成满分。这是全作最容易翻车的点，但变大前备份存档、事后读档补齐即可补救，不算永久错过。",
+      "beforeAchievements": [
+        "NEW_ACHIEVEMENT_2_4",
+        "NEW_ACHIEVEMENT_1_22",
+        "NEW_ACHIEVEMENT_2_0",
+        "NEW_ACHIEVEMENT_2_2",
+        "NEW_ACHIEVEMENT_2_9",
+        "NEW_ACHIEVEMENT_1_12",
+        "NEW_ACHIEVEMENT_1_23"
+      ],
+      "action": "一周目推到咖啡机防守战、准备喝巨化鸡尾酒变大之前，先手动备份存档。逐项对照报告卡扣分项补齐：分析全数据、收集全部超级芯片、集齐所有手表配色、拿全乳牙（含后期新增）、发现全部地标、买空科学商店、守完 8 个 MIX.R（5 个普通 + 3 个上层草地）、做完汉堡小哥全部任务、脑力练到 16 级、击败育母蜘蛛与螳螂与黄蜂女王与施密克主管与感染育母蜘蛛。满分后读档或直接通关均可，若结算没满分就读回备份继续补。创造与自定义模式不计分，必须是生存模式。"
+    },
+    {
+      "id": "hidden-bosses",
+      "severity": "info",
+      "name": "五个 Boss · 一路叠加报告卡分数",
+      "warning": "育母蜘蛛、兰花螳螂、黄蜂女王、施密克主管、感染育母蜘蛛五个 Boss 各对应一个成就，同时都是满分报告卡的加分项。它们都能反复挑战，不存在打过就错过的情况；其中四个隐藏 Boss 还是激活 REMIX.R 的前置条件。",
+      "beforeAchievements": [
+        "NEW_ACHIEVEMENT_1_16",
+        "NEW_ACHIEVEMENT_1_19",
+        "NEW_ACHIEVEMENT_1_30",
+        "NEW_ACHIEVEMENT_2_1",
+        "NEW_ACHIEVEMENT_2_5",
+        "NEW_ACHIEVEMENT_2_8"
+      ],
+      "action": "狼蛛在橡树下就能打，用斧头加盾牌格挡其扑击最稳。育母蜘蛛在树篱区、螳螂在花园区，都是主线途中的硬仗。黄蜂女王要准备三级护甲与三级武器，注意躲毒刺。施密克主管在橡树实验室深处，击败后才触发完美结局。感染育母蜘蛛藏在雾霭区，需要防毒面具。四个隐藏 Boss 建议在首周目一次性清完，既加满分又为 REMIX.R 解锁铺路。"
+    },
+    {
+      "id": "ant-queens-and-mixr",
+      "severity": "info",
+      "name": "蚁后与 MIX.R · 翻译误区与隐藏点位",
+      "warning": "「皇家安排」的中文描述「对付所有的蚂蚁女王」是误译，实际要求与黑蚁、红蚁、火蚁三只中立蚁后各用食物互动一次（喂美味食物交好），不是杀死它们，喂完还能拿到强力蚁宝宝卡片。「迷你混合物」要守的 8 个 MIX.R 里有 3 个在上层草地，发现后不在地图标记，容易漏。",
+      "beforeAchievements": [
+        "NEW_ACHIEVEMENT_2_10",
+        "NEW_ACHIEVEMENT_2_2"
+      ],
+      "action": "三个中立蚁后各带美味食物去交互即可，顺手拿宝宝卡。MIX.R 共 8 个：草坪两个、沙坑、树篱、雾霭各一个，另三个上层草地的要先去黑蚁丘实验室打助理经理处，从二楼地图记下位置再过去插路标。守的时候造薄荷锤升到七级、带上约 35 个蘑菇砖围八面墙，站在机器旁清虫即可；全部守完回黑蚁丘二楼能开宝箱拿高级材料与一把放电武器。"
+    },
+    {
+      "id": "mistranslated-achievements",
+      "severity": "info",
+      "name": "机翻校正 · 三个成就的真实条件",
+      "warning": "有几条成就的中文描述与真实条件不符，照字面做会白费功夫：「蛛网大师」不是滑一次超过 100cm，而是累计在自制滑索上滑行 100cm，树篱区现成的滑索不计数；「武装到牙」不是融合 20 颗乳牙，而是与乳牙融合 20 次，每次所需数量递增；「蛋白质奶昔」是喝下 5 种不同配方的强力饮品，不是喝 5 瓶。",
+      "beforeAchievements": [
+        "NEW_ACHIEVEMENT_1_17",
+        "NEW_ACHIEVEMENT_1_22",
+        "NEW_ACHIEVEMENT_1_13"
+      ],
+      "action": "滑索去餐桌区域用 12 根蛛丝绳自己搭一条跨到沙坑的长滑索，滑几次累计就够。乳牙融合随主线推进反复做，白牙满级会多两颗、金牙数量固定，正常收集后期自然到 20 次。饮品去科学商店买齐不同配方轮换喝。地方太隐蔽就按报告卡的额外分数提示查缺，不必死磕单一地点。"
+    },
+    {
+      "id": "remix-r-second-run",
+      "severity": "info",
+      "name": "REMIX.R · 二周目门槛与速通",
+      "warning": "「是我做的吗？」要激活 REMIX.R，它位于橡树池塘北侧的石墙里，必须先把主线咖啡机防守战打完、并击败四个隐藏 Boss，上锁的门才会开。激活后进入二周目，继承装备、技能与建筑，但要重新走一遍主线；「再次变大」就是在二周目里再次通关变大。两项都不算错过，属于流程后期的固定收尾。",
+      "beforeAchievements": [
+        "NEW_ACHIEVEMENT_2_11",
+        "NEW_ACHIEVEMENT_2_12",
+        "NEW_ACHIEVEMENT_2_3"
+      ],
+      "action": "首周目满分报告卡到手、四个隐藏 Boss 清完后，去橡树池塘北侧启动 REMIX.R。二周目带着继承的装备与建筑直奔主线，速通到变大结局即可拿到「再次变大」，无需重复做全收集，全程约 10-20 小时。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "第一周目 · 主线推进与基础积累",
+      "goal": "跟随主线建起四个实验室、救出汉堡小哥，边玩边完成制作、战斗、探索等基础成就，并把四个隐藏 Boss 顺手清掉。"
+    },
+    {
+      "id": 2,
+      "name": "第一周目 · 全收集与满分报告卡",
+      "goal": "变大结局前备份存档，按报告卡清单补齐全乳牙、全生物卡、全 MIX.R、全任务与脑力等级，达成 100% 满分后通关。"
+    },
+    {
+      "id": 3,
+      "name": "第二周目 · REMIX.R 速通",
+      "goal": "激活 REMIX.R 进入轮回，继承装备建筑速通主线，再次变大收尾。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "NEW_ACHIEVEMENT_1_0",
+      "phase": 1,
+      "category": "story",
+      "note": "汉堡小哥帮扶员：修复神秘机器线路启动后大橡树附近会爆炸，去树底冒紫光处进橡树实验室，打掉几个机器人后扶起汉堡小哥。主线必然触发。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_1",
+      "phase": 1,
+      "category": "story",
+      "note": "树篱实验室：四个超级芯片所在的实验室之一，在地图右下角。找到四张密码碎片、在终端输入密码即可建成，主线流程必做。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_2",
+      "phase": 1,
+      "category": "story",
+      "note": "池塘实验室：四个超级芯片实验室之一，在地图中部。先造鳃管与泡泡头盔解决水下呼吸，进实验室开三个开关，走到尽头与控制台互动打开圆顶。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_3",
+      "phase": 1,
+      "category": "normal",
+      "note": "科学最酷：帮完汉堡小哥后解锁 ASL 站，用科学点数在科学商店买第一个升级即可，前期自然达成。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_4",
+      "phase": 1,
+      "category": "normal",
+      "note": "痛苦加剧：获得第一个突变。突变是在地图各处完成特定挑战解锁的被动能力，最简单的「草地大师」开局用碎石斧砍 50 次草就能拿到。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_5",
+      "phase": 1,
+      "category": "normal",
+      "note": "资源丰富：用野外工作站的资源分析器分析 15 个资源，前中期边采集边分析自然完成，上限是 15 级脑力。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_6",
+      "phase": 1,
+      "category": "normal",
+      "note": "完美盛宴：分析小枝拿到烧烤架配方，造一个烧烤架烤一只生蚜虫或生象鼻虫、把烤熟的肉取出即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_7",
+      "phase": 1,
+      "category": "normal",
+      "note": "远投得分：制作篮球架后在 40 厘米外投篮得分。球架配方来自科学商店，建好后站远一点投几次就成。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_8",
+      "phase": 1,
+      "category": "normal",
+      "note": "闲情逸致：造一把椅子坐上去即可，是最简单的成就之一。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_9",
+      "phase": 1,
+      "category": "normal",
+      "note": "格挡大牛：连续完成 10 次完美格挡。拿盾牌在狼蛛等敌人攻击将至时精准举盾，熟悉节奏后连十次不难，建议早期在橡树下刷狼蛛。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_10",
+      "phase": 1,
+      "category": "normal",
+      "note": "外骨骼：装备一套同款二阶护甲。二阶套有瓢虫、蜜蜂、蜘蛛、锦鲤、黑蚂蚁五套，瓢虫套和蜜蜂套材料最好凑。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_11",
+      "phase": 1,
+      "category": "normal",
+      "note": "升级增强：制作第一个三阶物品。需要先推进主线解锁三阶配方与相应工作站，做出任意一件三阶装备或武器即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_12",
+      "phase": 2,
+      "category": "collectible",
+      "note": "色彩鲜明：收集 10 种新的 SCA.B 配色。SCA.B 是绿色发光手腕，收集后在操作系统里改昼夜主题色；拿到红蚁丘汉堡小哥芯片后可买 SCA.B 扫描仪，全图 40 多个，集齐 10 个不难，也是满分报告卡的加分项。",
+      "warning": true,
+      "checkpoint": "report-card-100"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_13",
+      "phase": 1,
+      "category": "normal",
+      "note": "蛋白质奶昔：喝下 5 种不同配方的强力饮品。注意是五种配方而非五瓶同一种，去科学商店买齐配方轮换喝即可。",
+      "warning": true,
+      "checkpoint": "mistranslated-achievements"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_14",
+      "phase": 1,
+      "category": "normal",
+      "note": "强力加固：建成第一栋蘑菇砖块建筑。需先拿雾霭区超级芯片找汉堡小哥解锁研磨器与熔炉配方，用蘑菇做稀泥、分析得蘑菇砖块配方，熔炉烧出砖块后随便造一面蘑菇墙。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_15",
+      "phase": 1,
+      "category": "collectible",
+      "note": "四处刺探：在地图上发现 20 个位置。位置、实验室、野外工作站都算，全图有 66 处地点、10 个实验室、21 个工作站，开 Tab 在数据页查看进度，前中期就能凑够 20 个。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_16",
+      "phase": 1,
+      "category": "normal",
+      "note": "直面恐惧：击杀第一只狼蛛。推荐橡树底下的那只，狼蛛只有蓄力扑、五连击、大叫上扑、上扑四招，用斧头加盾牌打或弓箭耗血都可，也能顺手刷完美格挡。",
+      "warning": true,
+      "checkpoint": "hidden-bosses"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_17",
+      "phase": 1,
+      "category": "normal",
+      "note": "蛛网大师：中文描述说一次滑行超过 100cm，实际是累计在自制滑索上滑行 100cm，树篱区现成滑索不计数。推荐去餐桌区域用约 12 根蛛丝绳自己搭一条跨到沙坑的长滑索，滑几次就够。",
+      "warning": true,
+      "checkpoint": "mistranslated-achievements"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_18",
+      "phase": 1,
+      "category": "normal",
+      "note": "患难好友：驯服一只虫子当宠物。先造研磨器做蘑菇稀泥并随身带着，找象鼻虫或蚜虫扔下稀泥，等它来吃、出现爱心提示即驯服成功；象鼻虫警惕性低更推荐。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_19",
+      "phase": 2,
+      "category": "story",
+      "note": "母系基因：击杀树篱育母蜘蛛。树篱区的主线硬仗，建议穿二阶护甲、带三级武器与充足补给，熟悉其扑击与吐丝节奏。击败后计入满分报告卡，也是 REMIX.R 的前置隐藏 Boss 之一。",
+      "warning": true,
+      "checkpoint": "hidden-bosses"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_20",
+      "phase": 1,
+      "category": "normal",
+      "note": "黏糊的手：堵上雾霭区农药罐顶部的裂缝。先造防毒面具，带一块口香糖（餐桌迷宫里能找到），爬上木杆到农药罐顶部把裂缝堵住即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_21",
+      "phase": 1,
+      "category": "story",
+      "note": "黑蚁丘实验室：四个超级芯片实验室之一，入口在地图下方。白天进去要穿蚁狮套装防沙，走到底击败助理经理即完成；二楼还能查到三个上层草地 MIX.R 的位置。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_22",
+      "phase": 2,
+      "category": "collectible",
+      "note": "武装到牙：中文描述写成「和 20 颗乳牙融合」，实际是累计与乳牙融合 20 次，每次所需牙数递增，白牙满级会多两颗、金牙数量固定。随收集推进自然达成，也是满分报告卡的必要项。",
+      "warning": true,
+      "checkpoint": "mistranslated-achievements"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_23",
+      "phase": 2,
+      "category": "normal",
+      "note": "聪明绝顶：达到 10 级脑力。脑力靠分析资源累积，全分析能到 15 级；满分报告卡要求练到 16 级，顺手一起做。",
+      "warning": true,
+      "checkpoint": "report-card-100"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_24",
+      "phase": 1,
+      "category": "normal",
+      "note": "玲珑巧匠：在锻造站把一个三阶物品升到满级。做出三阶装备后继续用材料强化到满级即可，与「升级增强」「碎片大师」一并推进。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_25",
+      "phase": 1,
+      "category": "normal",
+      "note": "视微知着：在 30 厘米外用箭矢击杀一只飞虫。推荐去花园地精附近的水洼刷成群蚋虫，它们身板脆、一阶弓一箭带走；开第一人称拉远水平距离等跳成就。垃圾堆的肥硕蚋虫血厚，要二阶以上弓。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_26",
+      "phase": 1,
+      "category": "normal",
+      "note": "曝光不足：用拍照模式拍一张照片。打开拍照模式按下快门即可，无任何门槛。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_27",
+      "phase": 1,
+      "category": "normal",
+      "note": "碎片大师：制作三阶箭矢。解锁三阶配方后在工作台做一批三阶箭即可，配合远程击杀成就一起做。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_28",
+      "phase": 1,
+      "category": "story",
+      "note": "微缩人：找到温德尔·塔利博士。主线后期找到博士即触发，是通关前的必经剧情节点。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_29",
+      "phase": 1,
+      "category": "normal",
+      "note": "紧身三角裤：杀死人蚁。人蚁是地面常见敌人，制作人蚁斧后找几只打掉即可，前期就能完成。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_30",
+      "phase": 2,
+      "category": "normal",
+      "note": "刺客 刺客：杀死兰花螳螂。花园区的隐藏 Boss，攻击速度快、伤害高，建议穿二阶以上护甲、带盾牌抓破绽输出。击败后计入满分报告卡，也是 REMIX.R 前置的四个隐藏 Boss 之一。",
+      "warning": true,
+      "checkpoint": "hidden-bosses"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_31",
+      "phase": 2,
+      "category": "story",
+      "note": "醒来的美妙之处：成功酿造巨化鸡尾酒。需要浆果皮革、锦鲤鳞片、口香糖块、指甲各五份；指甲前期难凑，找博士那段的烟灰缸里有四个、分析后再勘探一个就够。酿造会引来虫子破坏，要提前造好防御工事保卫三个超级 MIX.R。",
+      "warning": true,
+      "checkpoint": "report-card-100"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_0",
+      "phase": 2,
+      "category": "collectible",
+      "note": "得全瞧一眼：解锁所有生物卡。1.0.2 更新后只需收集齐所有生物卡即可，不必全刷成金卡（更新前要每种杀两三百只）。生物卡分中立、愤怒、无害三类共 59 种，中期多用资源分析器扫描、慢慢补全。也是满分报告卡的加分项。",
+      "warning": true,
+      "checkpoint": "report-card-100"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_1",
+      "phase": 2,
+      "category": "story",
+      "note": "奥美能施密特：击败施密克主管。在橡树实验室深处，是主线最终 Boss，击败后才触发完美结局（找到博士的萎缩化治疗方法），直接关系满分报告卡。",
+      "warning": true,
+      "checkpoint": "hidden-bosses"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_2",
+      "phase": 2,
+      "category": "normal",
+      "note": "迷你混合物：保卫所有 MIX.R 和超级 MIX.R。共 8 个：草坪两个、沙坑、树篱、雾霭各一个，另三个上层草地 MIX.R 藏在黑蚁丘实验室二楼地图上、发现后不标地图。造薄荷锤升到七级、带约 35 个蘑菇砖围八面墙守机器即可。",
+      "warning": true,
+      "checkpoint": "ant-queens-and-mixr"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_3",
+      "phase": 2,
+      "category": "story",
+      "note": "大展身手：又变大了！即一周目走到结局、喝下巨化鸡尾酒后变大。只要推完主线必然跳杯，与「大获全胜」在同一场结局里判定。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_4",
+      "phase": 2,
+      "category": "story",
+      "note": "大获全胜：再次变大并在最终报告卡上获得满分。仅在生存模式有效，创造和自定义模式不计分。必须一周目达成，因为二周目多出 66 颗乳牙会改变收集分母。满分需要：全数据、全芯片、全手表、全乳牙、全地标、全科学商店商品、全 MIX.R、全汉堡小哥任务、脑力 16 级、击败育母蜘蛛与螳螂与黄蜂女王与施密克主管与感染育母蜘蛛；不用全突变、全金卡、全科技点。死亡次数不影响分数。变大前务必备份存档以便读档补齐。",
+      "warning": true,
+      "checkpoint": "report-card-100"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_5",
+      "phase": 2,
+      "category": "normal",
+      "note": "缪斯之刺：杀死黄蜂女王。藏在树篱区深处的隐藏 Boss，准备好三级护甲、三级武器与回血道具再去，注意躲毒刺与冲锋。击败后计入满分报告卡，也是 REMIX.R 前置的四个隐藏 Boss 之一。",
+      "warning": true,
+      "checkpoint": "hidden-bosses"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_6",
+      "phase": 1,
+      "category": "normal",
+      "note": "超级诈欺师：在超级诈欺师处复制物品。橡树实验室汉堡小哥所在房间里有一台欺诈机，花科学点数复制任意一件道具即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_7",
+      "phase": 1,
+      "category": "normal",
+      "note": "放轻松：在基地放松身心并体验最大舒适感。把各种设施家具放在同一块地板上并围上墙，让舒适度不因设施间距离而衰减，达到最高档即触发。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_8",
+      "phase": 2,
+      "category": "normal",
+      "note": "诡异爬虫：击杀被感染的育母蜘蛛。藏在雾霭区的隐藏 Boss，要带防毒面具与高级装备，战斗场地毒气重。击败后计入满分报告卡，也是 REMIX.R 前置的四个隐藏 Boss 之一。",
+      "warning": true,
+      "checkpoint": "hidden-bosses"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_9",
+      "phase": 2,
+      "category": "grind",
+      "note": "不再有家庭作业啦！：完成汉堡小哥的全部任务列表。ASL 站会逐条列出支线任务，随主线推进一项项做掉，属于长线清单项，也是满分报告卡的必要项，注意在变大前清零。",
+      "warning": true,
+      "checkpoint": "report-card-100"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_10",
+      "phase": 2,
+      "category": "normal",
+      "note": "皇家安排：中文描述「对付所有的蚂蚁女王」是误译，实际是与黑蚁、红蚁、火蚁三只中立蚁后各用食物互动一次（喂美味食物交好），不是杀死它们；喂完还能拿到强力蚁宝宝卡片。",
+      "warning": true,
+      "checkpoint": "ant-queens-and-mixr"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_11",
+      "phase": 3,
+      "category": "story",
+      "note": "是我做的吗？：激活 REMIX.R。它位于橡树池塘北侧的石墙里，需要先完成主线的咖啡机防守战、并击败四个隐藏 Boss，上锁的门才会开。启动后开启二周目，继承当前装备、技能与建筑，但要重做主线。",
+      "warning": true,
+      "checkpoint": "remix-r-second-run"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_2_12",
+      "phase": 3,
+      "category": "story",
+      "note": "再次变大：激活 REMIX.R 后再次变大。二周目带着继承的装备与建筑速通主线到变大结局即可，无需重复做全收集，全程约 10-20 小时。",
+      "warning": true,
+      "checkpoint": "remix-r-second-run"
+    }
+  ]
+}

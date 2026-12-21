@@ -1,0 +1,212 @@
+[
+  {
+    "id": "MissionScavengingJob",
+    "name": "另一种人生",
+    "desc": "探索阿托克号，找到一条出去的路"
+  },
+  {
+    "id": "MissionSalvage",
+    "name": "护盾失效",
+    "desc": "获得一件激光炮武器"
+  },
+  {
+    "id": "MissionLiberateEnclave",
+    "name": "安全家园",
+    "desc": "击退环教部队，守住飞地"
+  },
+  {
+    "id": "MissionOldFriend",
+    "name": "旧日重生",
+    "desc": "与故友福萨重聚"
+  },
+  {
+    "id": "MissionEnclaveWarPreparation",
+    "name": "全副武装",
+    "desc": "获得导弹发射器"
+  },
+  {
+    "id": "MissionDefenderOfTheWeak",
+    "name": "血债血偿",
+    "desc": "为死去的人复仇，指引一支平民舰队抵达安全地带"
+  },
+  {
+    "id": "MissionSlayingChimera",
+    "name": "向前的道路",
+    "desc": "击败贤者，夺回跃迁门"
+  },
+  {
+    "id": "MissionTemple",
+    "name": "干扰",
+    "desc": "在阿玛罗克神庙内获得风暴仪式"
+  },
+  {
+    "id": "MissionHelios",
+    "name": "邪教杀手",
+    "desc": "解救马卡避风港"
+  },
+  {
+    "id": "MissionTheiaStep1",
+    "name": "起源",
+    "desc": "在实验室了解更多和福萨肯诞生有关的事情"
+  },
+  {
+    "id": "MissionShipyard",
+    "name": "于暴风眼之中",
+    "desc": "消除特罗姆造船厂四周的闪电风暴，解救艾斯坦上校和他飞船"
+  },
+  {
+    "id": "MissionEosReturn",
+    "name": "第一步",
+    "desc": "在里纳克避风港招募一名工程师"
+  },
+  {
+    "id": "MissionActivateDish",
+    "name": "腥红虚空",
+    "desc": "摧毁一艘恶魔级战列舰，进入无面的虚空"
+  },
+  {
+    "id": "MissionFirstRiftBoss",
+    "name": "无名的恐惧",
+    "desc": "消灭阿玛罗克裂隙内的无面实体"
+  },
+  {
+    "id": "MissionDreamsOfThePast",
+    "name": "冲破万难",
+    "desc": "面对你的罪恶，获得流星仪式"
+  },
+  {
+    "id": "MissionHeartOfTheFaceless",
+    "name": "学徒",
+    "desc": "回看过去，见证先知的仪式"
+  },
+  {
+    "id": "MissionBuriedInATomb",
+    "name": "不稳定的结盟",
+    "desc": "与一位意料之外的盟友相遇，与他一同逃离"
+  },
+  {
+    "id": "MissionPhoenixRediscovery",
+    "name": "鬼魂",
+    "desc": "了解更多福萨肯隐秘的过去，并给以前的导师好好上一课"
+  },
+  {
+    "id": "MissionAmaranthPart2",
+    "name": "报复",
+    "desc": "阻止西尔瓦避风港的惨剧，将长老希利斯绳之以法"
+  },
+  {
+    "id": "MissionAncientRitual",
+    "name": "力量和弦",
+    "desc": "获取所有仪式能力，解锁娜拉的全部潜能"
+  },
+  {
+    "id": "MissionTheArmadaStrikes",
+    "name": "飞升",
+    "desc": "进入正在吞噬尼米卡主星的裂隙"
+  },
+  {
+    "id": "MissionMasterAndDisciple",
+    "name": "“和”而为一",
+    "desc": "通关游戏"
+  },
+  {
+    "id": "MasteryOfWeapons",
+    "name": "精通武器",
+    "desc": "武器熟练度全满"
+  },
+  {
+    "id": "MasteryOfRites",
+    "name": "精通仪式",
+    "desc": "仪式熟练度全满"
+  },
+  {
+    "id": "MasteryOfCombat",
+    "name": "精通战斗",
+    "desc": "战斗熟练度全满"
+  },
+  {
+    "id": "Finish5SideMissions",
+    "name": "援助之手",
+    "desc": "完成5个支线任务"
+  },
+  {
+    "id": "FinishAllSideMissions",
+    "name": "模范",
+    "desc": "完成35个支线任务"
+  },
+  {
+    "id": "VisitAllLocations",
+    "name": "太空旅行者",
+    "desc": "拜访50个地点"
+  },
+  {
+    "id": "WinARace",
+    "name": "毫不留情",
+    "desc": "赢得一场比赛"
+  },
+  {
+    "id": "Find20Memories",
+    "name": "来自过去的声音",
+    "desc": "找到25段记忆"
+  },
+  {
+    "id": "KillWithALargeShip",
+    "name": "强大的破坏者",
+    "desc": "在控制灵魂级飞船时击杀75名敌人"
+  },
+  {
+    "id": "UseRepairDrones",
+    "name": "涅槃",
+    "desc": "在生命值低于10%的情况下使用修理无人机"
+  },
+  {
+    "id": "KillWhileDrifting",
+    "name": "生而为漂移",
+    "desc": "在漂移过程中击杀共计50名敌人"
+  },
+  {
+    "id": "Kill3InOneDrift",
+    "name": "炫技",
+    "desc": "在一次漂移中击杀3名敌人"
+  },
+  {
+    "id": "RiteOfTheHunt",
+    "name": "女猎手",
+    "desc": "使用狩猎仪式对着一名敌人进行空间跳跃，并在5秒内将其消灭"
+  },
+  {
+    "id": "RiteOfTheStar",
+    "name": "一石二鸟",
+    "desc": "使用流星仪式一次穿透两名敌人"
+  },
+  {
+    "id": "RiteOfTheStorm",
+    "name": "只是意外",
+    "desc": "使用风暴仪式干扰并消灭5名敌人"
+  },
+  {
+    "id": "RiteOfControl",
+    "name": "碰撞测试",
+    "desc": "使用控制仪式让两艘飞船对撞"
+  },
+  {
+    "id": "RadiationCloud",
+    "name": "辐射区",
+    "desc": "使用等级3导弹的辐射云击杀3名敌人"
+  },
+  {
+    "id": "GatlingVsArmor",
+    "name": "有序破甲",
+    "desc": "使用加特林机枪击败一名装甲型敌人"
+  },
+  {
+    "id": "Overcharge",
+    "name": "过度充能",
+    "desc": "使用等级3的激光炮武器过充你的能量条"
+  },
+  {
+    "id": "DieInPermadeath",
+    "name": "至少你努力过了",
+    "desc": "在永久死亡模式下阵亡"
+  }
+]

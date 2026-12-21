@@ -1,0 +1,436 @@
+{
+  "appid": "234140",
+  "name": "Mad Max",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "60-80（主线约 20 + 收集清图与死亡竞速 40-60）",
+    "difficulty": 4,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.trueachievements.com/game/Mad-Max/walkthrough",
+    "updatedAt": "2026-12-17",
+    "summary": "本作一周目即可白金，没有互斥选择、没有多结局、没有联网或 DLC 成就，通关后所有 NPC 会重置回原位，可以开着车自由回头补漏，几乎没有真正永久错过的内容。流程核心是五章主线加三大势力据点的清图：先把主线推完解锁载具与技能，再系统性地清车队、营地、雷区、稻草人、狙击手和各处搜寻点。全成就最费时的是三块：一是死亡竞速，三种赛道类型各要完成一次、每个竞速点至少跑一场，还要集齐 16 台大天使载具，用每台完成竞速、达成传奇时间并撞毁敌方载具；二是收集品，车头饰、历史遗物、车身配色、全部搜寻点，补漏时可进拍照模式查看漏掉的地点；三是累计项，废料要攒到一手 1 万不花、步行和行车距离、完全强化麦克斯、完成所有非重复挑战。几个易漏点需要提前留意：车头饰来自击溃车队，别太早把车队清光，否则会卡住一个需要靠车队刷的挑战；给流浪汉水是随机对话事件，见到头顶空心水滴标志的流浪汉就上去给水；跳崖滞空成就在倒数第二关结尾的巨型悬崖最稳，把车改成大天使可和载具挑战一起完成。整体难度不高，主要是肝清图和刷挑战。"
+  },
+  "checkpoints": [
+    {
+      "id": "hood-ornaments",
+      "severity": "caution",
+      "name": "车头饰 · 别太早把车队清光",
+      "warning": "「车头饰收藏家」靠击溃车队掉落收集，但有一个非重复挑战也需要靠车队来刷。如果一开始就把所有车队打光，会卡住那个挑战，只能等周目重置或非常麻烦地补。",
+      "beforeAchievements": [
+        "TRP_DADDY_WANTS_A_NEW_GRILL",
+        "TRP_UP_TO_THE_TASK"
+      ],
+      "action": "击溃车队时先留一两支不要打，等查过非重复挑战列表、确认需要车队的挑战做完后，再把剩余车队清理干净拿齐车头饰。"
+    },
+    {
+      "id": "wanderer-water",
+      "severity": "caution",
+      "name": "给流浪汉水 · 随机对话易错失",
+      "warning": "「解渴」需要在路上遇到一个头顶显示空心水滴标志的流浪汉并给他水。这是随机遭遇事件，有玩家反映解过一次后就再没遇到同类目标，容易在首遍忽略。",
+      "beforeAchievements": [
+        "TRP_QUENCH_THEIR_THIRST"
+      ],
+      "action": "开车赶路时多留意路边成群步行的流浪者，看到空心水滴标志立刻下车给水。通关后 NPC 重置，可再沿路搜索补做。"
+    },
+    {
+      "id": "fresh-air",
+      "severity": "caution",
+      "name": "跳崖滞空 · 倒数第二关的巨型悬崖",
+      "warning": "「新鲜空气」要求把主车开出废土跳台，「滞空四秒」要求载具腾空四秒以上且落地不死。后者在倒数第二关结尾的剧情巨型悬崖处最容易完成，错过这段就要另找足够高的跳台反复尝试。",
+      "beforeAchievements": [
+        "TRP_FRESH_AIR",
+        "TRP_MAXIMUM_AIR"
+      ],
+      "action": "推到倒数第二关结尾看到超大悬崖时，先把主车改成大天使 Lord Gravel，再全速冲下去，可同时跳滞空成就和载具挑战。若已错过，换大天使去地图上的高处跳台补。"
+    },
+    {
+      "id": "archangel-deathruns",
+      "severity": "info",
+      "name": "大天使死亡竞速 · 16 台载具的长线规划",
+      "warning": "大天使是特定配置的定制载具，共 16 台。「用每台大天使完成竞速」「用每台达成传奇时间」「用每台撞毁敌方载具」三项都要逐台刷，传奇时间对驾驶技术有一定要求，是全成就里最耗时的操作部分。",
+      "beforeAchievements": [
+        "TRP_THE_SAINT",
+        "TRP_THE_GUARDIAN",
+        "TRP_THE_MESSENGER",
+        "TRP_THE_FALLEN",
+        "TRP_RUNNING_WILD"
+      ],
+      "action": "在改车界面查看每台大天使所需的零件，凑齐就组装。死亡竞速共 15 场，参赛车型固定，每场对应一台大天使（其中一场对应两台）。跑的时候顺手轰毁敌人、冲传奇时间，一次把三项一起推进；进度可在收集菜单的大天使栏目查看。"
+    },
+    {
+      "id": "collectibles",
+      "severity": "info",
+      "name": "收集品 · 四类清单与补漏手段",
+      "warning": "车头饰、历史遗物、车身配色、全部搜寻地点是四大收集项。历史遗物除了搜寻点，还藏在要塞和前哨站（热气球点）里，最容易漏。",
+      "beforeAchievements": [
+        "TRP_DADDY_WANTS_A_NEW_GRILL",
+        "TRP_A_THOUSAND_WORDS",
+        "TRP_RUST_IS_THE_NEW_BLACK",
+        "TRP_LOOKED_EVERYWHERE"
+      ],
+      "action": "清图时对照收集清单逐项推进，要塞和气球点也要进去搜。补漏时进拍照模式查看尚未搜刮的地点；车漆靠清除全部 Top Dog 营地获得，车身配色与威胁清除同步完成。"
+    },
+    {
+      "id": "grind",
+      "severity": "info",
+      "name": "刷量项 · 废料、距离、满级与挑战",
+      "warning": "「废料收藏家」要求手里同时留有 1 万废料不能花，「公路勇士」要冲到最高传奇等级，「完全强化」要买齐顶级装备技能，「完成所有非重复挑战」项目繁多。这些都是累计或清任务型成就，没有错过风险但耗时。",
+      "beforeAchievements": [
+        "TRP_SCRAP_COLLECTOR",
+        "TRP_ROAD_WARRIOR",
+        "TRP_MAXIMUM",
+        "TRP_UP_TO_THE_TASK",
+        "TRP_DONT_STOP_ME_NOW",
+        "TRP_SOLE_OF_A_MAN"
+      ],
+      "action": "废料前期随意花，后期搜刮时留够 1 万不动即可。每完成一个挑战或升一级技能加一点传奇点数，每 10 点升一级传奇等级，白金过程中自然满级。剩余非重复挑战对照清单逐条清，行车和步行距离跑图时会自然累积。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 五章主线",
+      "goal": "推进五章剧情拿齐主线成就，解锁载具改装、技能与技能树。留意倒数第二关结尾的巨型悬崖，把跳崖滞空成就顺手做了。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 三大势力清图与支线",
+      "goal": "完成 Dinki-Di 支线解锁排雷车，做完全部蓝色叹号废土任务；清除 Jeet、Gutgash、Pink Eye 三大势力范围及周边区域的威胁，拆雷区、毁稻草人、除狙击手、清营地，建设要塞项目。车队留一支到最后再打。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 死亡竞速与大天使",
+      "goal": "完成三种类型死亡竞速和每个竞速点至少一场，集齐 16 台大天使，用每台完成竞速、达成传奇时间并撞毁敌方载具。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 收集品",
+      "goal": "集齐车头饰、历史遗物、车身配色和全部搜寻点，每个前哨站乘一次热气球，完成营地内全部可选目标。漏掉的用拍照模式定位补搜。"
+    },
+    {
+      "id": 5,
+      "name": "阶段五 · 刷量收尾",
+      "goal": "手里留够 1 万废料，冲满传奇等级，买齐顶级装备技能，完成所有非重复挑战，跑够行车与步行距离，核对清单查漏。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "TRP_THE_FERAL_MAN",
+      "phase": 1,
+      "category": "story",
+      "note": "完成第一章，主线剧情白送。"
+    },
+    {
+      "id": "TRP_WASTELAND_OF_OPPORTUNITIES",
+      "phase": 1,
+      "category": "story",
+      "note": "完成第二章，主线剧情白送。"
+    },
+    {
+      "id": "TRP_THE_SIEGE",
+      "phase": 1,
+      "category": "story",
+      "note": "完成第三章，主线剧情白送。"
+    },
+    {
+      "id": "TRP_THE_BIG_CHIEF",
+      "phase": 1,
+      "category": "story",
+      "note": "完成第四章，主线剧情白送。"
+    },
+    {
+      "id": "TRP_PAINT_MY_NAME_WITH_BLOOD",
+      "phase": 1,
+      "category": "story",
+      "note": "完成第五章，通关主线白送。"
+    },
+    {
+      "id": "TRP_SLIGHT_DISTRACTION",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成 Dinki-Di 废土任务，即回最初藏身处取回 Buggy 和狗的支线，是排雷等多个成就的前置。"
+    },
+    {
+      "id": "TRP_STOP_AND_SMELL_THE_ROSES",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成全部废土任务，也就是地图上所有蓝色叹号支线。通关后 NPC 重置回原位，不会有遗漏风险。"
+    },
+    {
+      "id": "TRP_GOLDEN_BOY",
+      "phase": 5,
+      "category": "normal",
+      "note": "提升一次传奇等级。每完成一个挑战或升一级技能加一点传奇点数，白金过程中自然达成。"
+    },
+    {
+      "id": "TRP_ROAD_WARRIOR",
+      "phase": 5,
+      "category": "grind",
+      "note": "达到最高传奇等级 Road Warrior。每 10 点传奇点数升一级，做挑战和升技能即可稳定累积。"
+    },
+    {
+      "id": "TRP_THE_QUICK_DRIVER",
+      "phase": 3,
+      "category": "normal",
+      "note": "完成一场定时炸弹类型的死亡竞速。三种赛道类型各完成一次即可全拿。"
+    },
+    {
+      "id": "TRP_THE_SMART_DRIVER",
+      "phase": 3,
+      "category": "normal",
+      "note": "完成一场分散类型的死亡竞速。按赛道提示操作即可。"
+    },
+    {
+      "id": "TRP_THE_SKILLED_DRIVER",
+      "phase": 3,
+      "category": "normal",
+      "note": "完成一场撞桶类型的死亡竞速。与另外两种赛道类型各做一次即可。"
+    },
+    {
+      "id": "TRP_RUNNING_WILD",
+      "phase": 3,
+      "category": "normal",
+      "note": "在每一个死亡竞速地点至少完成一场比赛。共 15 场，逐点跑一遍即可，见下方决策点。",
+      "warning": true,
+      "checkpoint": "archangel-deathruns"
+    },
+    {
+      "id": "TRP_THE_SAINT",
+      "phase": 3,
+      "category": "normal",
+      "note": "驾驶一台大天使完成一场死亡竞速。大天使是特定配置的定制载具，见下方决策点。"
+    },
+    {
+      "id": "TRP_THE_GUARDIAN",
+      "phase": 3,
+      "category": "grind",
+      "note": "用全部 16 台大天使各完成一场死亡竞速。逐台组装逐台跑，见下方决策点。",
+      "warning": true,
+      "checkpoint": "archangel-deathruns"
+    },
+    {
+      "id": "TRP_THE_MESSENGER",
+      "phase": 3,
+      "category": "grind",
+      "note": "用每台大天使达成死亡竞速的传奇时间。对驾驶要求较高，是本作最耗时的操作成就，见下方决策点。",
+      "warning": true,
+      "checkpoint": "archangel-deathruns"
+    },
+    {
+      "id": "TRP_THE_FALLEN",
+      "phase": 3,
+      "category": "grind",
+      "note": "用每台大天使击败一辆敌方载具。跑竞速时顺手轰毁敌人即可和传奇时间一起推进，见下方决策点。",
+      "warning": true,
+      "checkpoint": "archangel-deathruns"
+    },
+    {
+      "id": "TRP_START_OF_SOMETHING_GOOD",
+      "phase": 2,
+      "category": "normal",
+      "note": "清除 Jeet 势力范围内的所有威胁。照地图威胁标记逐项清理即可。"
+    },
+    {
+      "id": "TRP_KEEP_THE_GOOD_WORK",
+      "phase": 2,
+      "category": "normal",
+      "note": "清除 Gutgash 势力范围内的所有威胁。"
+    },
+    {
+      "id": "TRP_SPREADING_THE_WORD",
+      "phase": 2,
+      "category": "normal",
+      "note": "清除 Pink Eye 势力范围内的所有威胁。"
+    },
+    {
+      "id": "TRP_JEET_THRIVES",
+      "phase": 2,
+      "category": "normal",
+      "note": "把 Jeet 要塞周边的 Balefire Flatland 区域威胁降到 0。"
+    },
+    {
+      "id": "TRP_GUTGASH_THRIVES",
+      "phase": 2,
+      "category": "normal",
+      "note": "把 Gutgash 要塞周边的 Parch Moon 区域威胁降到 0。"
+    },
+    {
+      "id": "TRP_PINK_EYE_THRIVES",
+      "phase": 2,
+      "category": "normal",
+      "note": "把 Pink Eye 要塞周边的 Knit Sack 区域威胁降到 0。"
+    },
+    {
+      "id": "TRP_DADDY_WANTS_A_NEW_GRILL",
+      "phase": 4,
+      "category": "collectible",
+      "note": "收集全部车头饰，靠击溃车队掉落。注意别太早把车队清光，见下方决策点。",
+      "warning": true,
+      "checkpoint": "hood-ornaments"
+    },
+    {
+      "id": "TRP_A_THOUSAND_WORDS",
+      "phase": 4,
+      "category": "collectible",
+      "note": "收集全部历史遗物。除了搜寻点，要塞和热气球前哨站里也有，补漏见下方决策点。"
+    },
+    {
+      "id": "TRP_QUENCH_THEIR_THIRST",
+      "phase": 2,
+      "category": "normal",
+      "note": "给一名流浪汉水喝。遇到头顶空心水滴标志的路人时下车互动，属随机事件，见下方决策点。",
+      "warning": true,
+      "checkpoint": "wanderer-water"
+    },
+    {
+      "id": "TRP_FRESH_AIR",
+      "phase": 2,
+      "category": "normal",
+      "note": "驾驶主车冲下一处废土跳台。倒数第二关巨型悬崖最稳，见下方决策点。",
+      "warning": true,
+      "checkpoint": "fresh-air"
+    },
+    {
+      "id": "TRP_MAXIMUM_AIR",
+      "phase": 2,
+      "category": "normal",
+      "note": "载具腾空四秒以上并无伤落地。剧情巨型悬崖配大天使改装最容易，见下方决策点。",
+      "warning": true,
+      "checkpoint": "fresh-air"
+    },
+    {
+      "id": "TRP_DOING_JEET_A_BIG_FAVOR",
+      "phase": 2,
+      "category": "normal",
+      "note": "在 Jeet 要塞建造两个项目。收集地图上的项目部件即可建造。"
+    },
+    {
+      "id": "TRP_DOING_GUTGASH_A_BIG_FAVOR",
+      "phase": 2,
+      "category": "normal",
+      "note": "在 Gutgash 要塞建造两个项目。"
+    },
+    {
+      "id": "TRP_DOING_PINK_EYE_A_BIG_FAVOR",
+      "phase": 2,
+      "category": "normal",
+      "note": "在 Pink Eye 要塞建造两个项目。"
+    },
+    {
+      "id": "TRP_THE_CONTRUCTIONIST",
+      "phase": 2,
+      "category": "grind",
+      "note": "在所有要塞建齐全部项目。注意仓库类留到最后升级，自动收集废料的清理队建议早造。"
+    },
+    {
+      "id": "TRP_JUST_REWARDS",
+      "phase": 5,
+      "category": "grind",
+      "note": "手里同时持有 5000 废料。后期搜刮时很容易攒到，见下方决策点。",
+      "warning": true,
+      "checkpoint": "grind"
+    },
+    {
+      "id": "TRP_SCRAP_COLLECTOR",
+      "phase": 5,
+      "category": "grind",
+      "note": "手里同时持有 1 万废料且不要花掉。见下方决策点，留到后期一次攒齐。",
+      "warning": true,
+      "checkpoint": "grind"
+    },
+    {
+      "id": "TRP_DONT_STOP_ME_NOW",
+      "phase": 5,
+      "category": "grind",
+      "note": "驾车行驶 1300 个车身长度。长途跑图时自然累积。"
+    },
+    {
+      "id": "TRP_THE_BIGGER_THEY_ARE",
+      "phase": 2,
+      "category": "normal",
+      "note": "除掉一个 Top Dog 营地。清图过程中自然完成。"
+    },
+    {
+      "id": "TRP_RAZING_LEGEND",
+      "phase": 2,
+      "category": "normal",
+      "note": "清掉全部 Scrotus 营地。清图后期自然完成，同时解锁全部车身配色。"
+    },
+    {
+      "id": "TRP_WASTELAND_CHEF",
+      "phase": 2,
+      "category": "normal",
+      "note": "吃一顿蛆大餐。有尸体的据点附近通常有可食用的蛆，互动即可。"
+    },
+    {
+      "id": "TRP_UP_UP_AND_AWAY",
+      "phase": 4,
+      "category": "normal",
+      "note": "在每一个前哨站乘坐一次热气球。气球还能解锁快速旅行点、揭示区域目标，建议清某个区域前先乘。"
+    },
+    {
+      "id": "TRP_BOMB_SPECIALIST",
+      "phase": 2,
+      "category": "normal",
+      "note": "清除全部雷区。要用 Dinki-Di 支线解锁的 Buggy 接近，狗会吠叫提示地雷方向，下车拆除即可。"
+    },
+    {
+      "id": "TRP_NO_BRAINER",
+      "phase": 2,
+      "category": "normal",
+      "note": "摧毁全部稻草人。地图上逐个清理即可。"
+    },
+    {
+      "id": "TRP_SNIPER_SUPPRESSOR",
+      "phase": 2,
+      "category": "normal",
+      "note": "除掉全部 Scrotus 狙击手。登高或用远程武器逐个点掉。"
+    },
+    {
+      "id": "TRP_RUST_IS_THE_NEW_BLACK",
+      "phase": 4,
+      "category": "collectible",
+      "note": "收集全部车身配色。每清除一个 Top Dog 营地解锁一种，清光即得。"
+    },
+    {
+      "id": "TRP_BLOCKHEAD",
+      "phase": 5,
+      "category": "normal",
+      "note": "拥有最好的 V6 和 V8 引擎。引擎升级靠降低特定地区威胁值解锁，见下方决策点相关的清图进度。"
+    },
+    {
+      "id": "TRP_LOOKED_EVERYWHERE",
+      "phase": 4,
+      "category": "collectible",
+      "note": "搜刮全部搜寻地点。找不到时进拍照模式查看未搜刮的标记点。"
+    },
+    {
+      "id": "TRP_EXPLOSIONS_ARE_NOT_ENOUGH",
+      "phase": 4,
+      "category": "collectible",
+      "note": "完成所有营地里的可选目标，即把大型营地中的收集品和目标搜刮干净。"
+    },
+    {
+      "id": "TRP_MAXIMUM",
+      "phase": 5,
+      "category": "grind",
+      "note": "完全强化麦克斯，买齐顶级装备和技能。见下方决策点，传奇点数够用。"
+    },
+    {
+      "id": "TRP_UP_TO_THE_TASK",
+      "phase": 5,
+      "category": "grind",
+      "note": "完成所有非重复挑战。项目繁多，注意车头饰相关的挑战别因车队清光而卡住，见下方决策点。",
+      "warning": true,
+      "checkpoint": "hood-ornaments"
+    },
+    {
+      "id": "TRP_SOLE_OF_A_MAN",
+      "phase": 5,
+      "category": "grind",
+      "note": "步行 650 个车身长度。跑图或清据点时自然累积，差一点可专门走一段。"
+    }
+  ]
+}

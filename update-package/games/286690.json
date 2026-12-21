@@ -1,92 +1,428 @@
 {
   "appid": "286690",
   "name": "地铁2033 重制版",
-  "curated": false,
-  "phases": [],
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "18-28（斯巴达周目 8-12 + 生存周目 8-12 + 章节补漏 2-4）",
+    "difficulty": 5,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.xboxachievements.com/forum/topic/405711-achievement-guide-amp-roadmap/",
+    "updatedAt": "2026-12-18",
+    "summary": "本作 49 个成就，最少要打两个周目：一周目选斯巴达模式（Spartan）通一遍拿「斯巴达 2033」，二周目开新游戏选生存模式（Survival）通一遍拿「幸存者 2033」——这两个是玩法模式而非难度，普通难度即可，不必碰游侠难度。两个结局互斥：道德点够高（约 27/55 以上）在塔顶结尾射击信标拿到「启迪」，道德点不够则拿到「见敌就杀」；两条要分两个周目做，结尾前记得备份存档。最坑的三条是「守财奴」（一次攒够 1000 发军用子弹）、「军火商」（兑换 500 发 5.45 军用弹）和结局「启迪」——子弹成就必须早规划、别乱花，一旦开始新游戏全部累计数据（杀敌数、日记、保险箱、用过武器）都会清零，所以开二周目前务必清完所有累计和收集。其余成就绝大多数可在通关后用章节选择回对应关卡补，关键是「前线」关的「隐身人」（全程不杀人）和「偏爱红隼」（杀光所有红军与法西斯兵）互斥，得分两次进关做。收集项有 51 页日记、12 处游侠藏匿点、15 个保险箱、15 个诡雷，照攻略逐个清。"
+  },
+  "checkpoints": [
+    {
+      "id": "two-playthroughs",
+      "severity": "info",
+      "name": "开坑规划 · 两个周目 + 两个结局，先斯巴达后生存",
+      "warning": "「斯巴达 2033」和「幸存者 2033」要求分别以斯巴达模式和生存模式通关，这是玩法模式不是难度，普通难度即可，游侠难度不计入。两个结局又互斥，所以至少两个周目。",
+      "beforeAchievements": [
+        "2033_spartan",
+        "2033_survival",
+        "2033_enlightened",
+        "2033_true_ranger"
+      ],
+      "action": "一周目开斯巴达模式，主打战斗类成就并走高道德路线拿「启迪」；通关备份存档。二周目开新游戏切生存模式，主打收集、潜行类成就并走低道德路线拿「见敌就杀」。开新游戏前先做完所有累计与收集（见下方决策点）。"
+    },
+    {
+      "id": "new-game-reset",
+      "severity": "critical",
+      "name": "开新游戏会清零 · 累计与收集必须二周目前做完",
+      "warning": "一旦开始新游戏，本存档所有累计数据都会重置——杀敌计数、51 页日记、保险箱、用过的武器、攒的子弹全部归零，且无法找回。开始二周目前没清完的东西，等于白打一周目，必须再花一整周目重来。",
+      "beforeAchievements": [
+        "2033_published_33",
+        "2033_scrooge",
+        "2033_weaponsmith"
+      ],
+      "action": "开二周目前，先对照清单确认所有累计类（子弹、杀敌、用武器、医疗包、交易）和收集类（日记、藏匿点、保险箱、诡雷、饮酒）成就都已跳；缺的用章节选择回对应关卡补完，再放心开新游戏。"
+    },
+    {
+      "id": "endings-moral",
+      "severity": "caution",
+      "name": "塔顶双结局 · 道德点决定走向，结尾射击有 20 秒窗口",
+      "warning": "两条结局成就互斥：道德点够高（约 27/55 以上）才有机会在塔顶射击信标、救下暗者拿「启迪」；道德点不够则只能拿「见敌就杀」。塔顶幻象里别冲向暗者、最后要用左轮射倒一只，回到现实后约 20 秒内决定是否射击信标，错过就只能重来。",
+      "beforeAchievements": [
+        "2033_enlightened",
+        "2033_true_ranger"
+      ],
+      "action": "想拿「启迪」就全程多行善（帮穷人、给孩子钱、给病人药、不滥杀），画面变亮说明道德点在涨；到塔顶前先备份存档，幻象结束回现实后立刻射击信标。另一条结局读档换选择或放到二周目做，不必打三次最终 BOSS。"
+    },
+    {
+      "id": "scrooge-wheeler",
+      "severity": "caution",
+      "name": "子弹双成就 · 攒够 1000 发 + 兑换 500 发，别乱花",
+      "warning": "「守财奴」要求身上同时存够 1000 发军用子弹，「军火商」要求在兑换机兑换 500 发 5.45 军用弹。花钱会减少库存，很多人都栽在把子弹花光后才发现不够。这两条最难补救，且开新游戏会清零。",
+      "beforeAchievements": [
+        "2033_scrooge",
+        "2033_wheeler_dealer"
+      ],
+      "action": "开局就省着花，优先捡保险箱和藏匿点里的军用弹，尽早把库存攒过 1000 并保留到成就跳出；兑换机兑换时一次凑满 500 发。差得不多可用章节选择回保险箱多的关卡重刷，开新游戏前一定要确认已跳。"
+    },
+    {
+      "id": "frontline-exclusive",
+      "severity": "caution",
+      "name": "前线关 · 不杀人和杀光敌人互斥，分两次进关",
+      "warning": "「前线」（FRONTLINE）关里，「隐身人」要求全程不杀任何人（打晕不算杀、被发现也不算失败），「偏爱红隼」要求杀光所有红军与法西斯士兵。这是对同一关的相反要求，一次进关不可能同时完成。",
+      "beforeAchievements": [
+        "2033_invisible_man",
+        "2033_hedge_hopper"
+      ],
+      "action": "一周目进前线时专心杀光敌人拿「偏爱红隼」；另一周目或章节选择重进前线，全程只打晕或潜行绕过、不杀任何人拿「隐身人」。两条分开做，别指望一次通关搞定。"
+    },
+    {
+      "id": "collectibles",
+      "severity": "caution",
+      "name": "收集四项 · 51 日记 / 12 藏匿点 / 15 保险箱 / 15 诡雷",
+      "warning": "「博客」要收齐 51 页阿尔乔姆日记，「游侠」要找到死城全部 12 处游侠藏匿点，「大盗」要开 15 个上锁保险箱，「轻手轻脚」要拆除 15 个诡雷。这些分散在各章，漏了可用章节选择回对应关卡补，但开新游戏会清零，必须二周目前收完。",
+      "beforeAchievements": [
+        "2033_published_33",
+        "2033_ranger",
+        "2033_safecracker_33",
+        "2033_soft_touch"
+      ],
+      "action": "照全收集图文攻略边推边拿，日记可在暂停菜单的日记页核对缺哪几页；保险箱数够 15 个即可不用全开。漏的用章节选择回该章补，全部做完再开新游戏。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑规划",
+      "goal": "确认两个周目（斯巴达 + 生存）与两个结局；备好 51 页日记、藏匿点、保险箱的全收集攻略；决定子弹优先攒还是先花。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 第一周目（斯巴达模式，战斗为主）",
+      "goal": "普通难度开斯巴达模式通关，拿「斯巴达 2033」；顺手做各武器/怪物杀敌数与流程成就，走高道德路线在塔顶拿「启迪」，并尽早攒够 1000 发军用弹。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 第二周目（生存模式，收集与潜行为主）",
+      "goal": "开新游戏切生存模式通关拿「幸存者 2033」；做 51 日记、藏匿点、保险箱、诡雷收集与前线不杀人、黑站不杀不晕等潜行成就，走低道德路线拿「见敌就杀」。开新游戏前须清完所有累计项。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 通关后补漏",
+      "goal": "用章节选择回对应关卡补齐剩余杀敌计数、医疗包、交易、饮酒等累计成就，以及前线互斥成就的另一条。"
+    }
+  ],
   "achievements": [
     {
-      "id": "2033_tank",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "2033_air_bender",
+      "phase": 2,
+      "category": "grind",
+      "note": "用气动机枪类武器（如气压步枪 Tikhar）杀死 50 个人类。前线关的红军士兵适合刷，累计计数。"
+    },
+    {
+      "id": "2033_cowboy",
+      "phase": 2,
+      "category": "grind",
+      "note": "用左轮手枪杀死 100 个敌人。左轮爆头伤害高，配合前线关反复刷红军即可攒够。"
     },
     {
       "id": "2033_demolitionist",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "story",
+      "note": "在「诅咒车站」（CURSED STATION）关炸毁隧道与气闸，主线推进白送。"
     },
     {
-      "id": "2033_warior",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "2033_dj_artyom",
+      "phase": 2,
+      "category": "missable",
+      "note": "在「前哨站」（OUTPOST）关登上无线电塔，播放指挥官的广播信息。照关卡指引上塔互动即可，漏了用章节选择重进该关。"
     },
     {
-      "id": "2033_sniper_33",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "2033_nosalis_hunter",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "2033_watchman_hunter",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "2033_mashine_gun",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "2033_hunter",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "2033_gunman",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "2033_who_goes_there",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "2033_enlightened",
+      "phase": 2,
+      "category": "ending",
+      "note": "好结局「启迪」：道德点够高（约 27/55）时在塔顶回现实后约 20 秒内射击信标，救下暗者。结尾前备份存档，幻象里别冲向暗者。",
+      "warning": true,
+      "checkpoint": "endings-moral"
     },
     {
       "id": "2033_fireinthehole",
-      "phase": 0,
+      "phase": 4,
+      "category": "grind",
+      "note": "杀死 20 只潜伏者（lurker）。防守关会无限刷潜伏者，照着刷够 20 只，累计计数。"
+    },
+    {
+      "id": "2033_flame_grenade",
+      "phase": 2,
+      "category": "grind",
+      "note": "用火焰手雷杀死 30 个敌人。攒够火焰手雷后找成群人形敌人扎堆丢，累计计数。"
+    },
+    {
+      "id": "2033_generous",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "帮助所有求助者：给穷人钱、给孩子硬币、给病人药。遇到乞讨与求助就给，一周目自然达成。"
+    },
+    {
+      "id": "2033_gunman",
+      "phase": 2,
+      "category": "grind",
+      "note": "用霰弹枪杀死 100 个敌人。霰弹枪近距威力大，前线关清人形敌人时顺手刷，累计计数。"
+    },
+    {
+      "id": "2033_heavy_reader",
+      "phase": 2,
+      "category": "boss",
+      "note": "杀死一只图书管理员（librarian，巨型变异体）。主线遇到就打掉，剧情相关。"
+    },
+    {
+      "id": "2033_hedge_hopper",
+      "phase": 2,
+      "category": "missable",
+      "note": "在「前线」关杀光所有红军与法西斯士兵。与「隐身人」互斥，本周目专门杀光，不杀人的那条放另一周目。",
+      "warning": true,
+      "checkpoint": "frontline-exclusive"
+    },
+    {
+      "id": "2033_hunter",
+      "phase": 4,
+      "category": "grind",
+      "note": "累计杀死 200 只变异体。各种怪物都算，通关两遍基本自然够，差一点回怪物多的章节刷。"
+    },
+    {
+      "id": "2033_inquisitor",
+      "phase": 2,
+      "category": "boss",
+      "note": "杀死 2 只恶魔（demon）。塔顶幻象与后期关卡会遇到，主线相关。"
+    },
+    {
+      "id": "2033_invisible_man",
+      "phase": 3,
+      "category": "missable",
+      "note": "全程不杀人通过「前线」关。打晕不算杀、被发现也不算失败，只要不杀人即可；与「偏爱红隼」互斥，用章节选择另进一次做。",
+      "warning": true,
+      "checkpoint": "frontline-exclusive"
+    },
+    {
+      "id": "2033_ka_boom",
+      "phase": 2,
+      "category": "grind",
+      "note": "炸死 30 个敌人。手雷、炸药炸死的人都算，攒着往人堆里丢，累计计数。"
+    },
+    {
+      "id": "2033_manhattan_project",
+      "phase": 3,
+      "category": "normal",
+      "note": "在辐射热点区域（地面绿光/高辐射区）累计待满 60 秒。戴好防毒面具、备好药水待着即可，计时可累计。"
+    },
+    {
+      "id": "2033_mashine_gun",
+      "phase": 2,
+      "category": "grind",
+      "note": "用突击步枪杀死 100 个敌人。前线关人形敌人多，适合刷，累计计数。"
+    },
+    {
+      "id": "2033_max_33",
+      "phase": 3,
+      "category": "collectible",
+      "note": "在每个可以喝酒的场合都喝一次。照全收集攻略找齐所有饮酒点喝一遍，漏了用章节选择补。"
+    },
+    {
+      "id": "2033_merciful",
+      "phase": 3,
+      "category": "missable",
+      "note": "不杀也不打晕任何敌人通过「黑站」（BLACK STATION）关。被发现不算失败，只要不杀不晕即可；漏了用章节选择重进该关。"
+    },
+    {
+      "id": "2033_metro_trader",
+      "phase": 4,
+      "category": "grind",
+      "note": "在武器商店完成 30 次交易。买卖都算，攒够子弹多次小额交易即可，累计计数。"
+    },
+    {
+      "id": "2033_snake",
+      "phase": 3,
+      "category": "grind",
+      "note": "潜行杀死 15 个敌人。从背后无声击杀才算，生存模式资源紧张时多用飞刀与背刺。"
+    },
+    {
+      "id": "2033_ninja_33",
+      "phase": 3,
+      "category": "grind",
+      "note": "用飞刀杀死 30 个敌人。飞刀可反复回收，找落单敌人背刺刷，累计计数。"
+    },
+    {
+      "id": "2033_nosalis_hunter",
+      "phase": 4,
+      "category": "grind",
+      "note": "杀死 100 只诺萨利斯（nosalis）。隧道与死城关数量多，两遍下来自然够，差一点回对应章节刷。"
+    },
+    {
+      "id": "2033_pathoanatomist",
+      "phase": 2,
+      "category": "normal",
+      "note": "杀死 5 只变形虫（amoeba）。D6 反应堆一带有，剧情推进时顺手打掉 5 只。"
+    },
+    {
+      "id": "2033_published_33",
+      "phase": 3,
+      "category": "collectible",
+      "note": "收齐阿尔乔姆全部 51 页隐藏日记。照全收集攻略逐章拿，暂停菜单日记页可核对缺哪几页；漏了章节选择补，开新游戏会清零。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "2033_pyro",
+      "phase": 2,
+      "category": "grind",
+      "note": "用火焰喷射器杀死 30 个敌人。燃料充足时对成群敌人扫射，累计计数。"
+    },
+    {
+      "id": "2033_quick_draw",
+      "phase": 2,
+      "category": "missable",
+      "note": "在「猎人」（HUNTER）关，在诺萨利斯冲破通风栅格前把它们打死。开场守着栅格快速射击，失败用检查点重来；漏了章节选择重进该关。"
+    },
+    {
+      "id": "2033_raider",
+      "phase": 3,
+      "category": "missable",
+      "note": "在「仓库站」（DEPOT）关悄悄杀掉第一个守卫、不被发现闯入法西斯车站。开场用消音或气压武器一击解决守卫，失手读检查点重来。"
+    },
+    {
+      "id": "2033_ranger",
+      "phase": 3,
+      "category": "collectible",
+      "note": "找到死城（Dead City）全部 12 处游侠藏匿点。照攻略逐个搜，找齐跳成就；开新游戏会清零。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "2033_rescue_ranger",
+      "phase": 3,
+      "category": "normal",
+      "note": "从法西斯手中救出一批红军俘虏。主线相关，按剧情推进解救即可。"
+    },
+    {
+      "id": "2033_safecracker_33",
+      "phase": 3,
+      "category": "collectible",
+      "note": "打开 15 个上锁的保险箱。先找保险箱钥匙，照攻略开够 15 个即可（不必全开），开新游戏会清零。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "2033_scrooge",
+      "phase": 2,
+      "category": "grind",
+      "note": "身上同时存够 1000 发军用子弹。开局就省着花、多搜保险箱与藏匿点，攒过 1000 并保留到成就跳出；开新游戏会清零。",
+      "warning": true,
+      "checkpoint": "scrooge-wheeler"
+    },
+    {
+      "id": "2033_shocking",
+      "phase": 2,
+      "category": "grind",
+      "note": "用 Hellbreath（喷火/电击类武器）取得 30 次击杀。可在军械库关卡买一把带进前线关刷守军，累计计数。"
+    },
+    {
+      "id": "2033_slice_dice",
+      "phase": 2,
+      "category": "grind",
+      "note": "近身格斗杀死 30 个人形敌人。用刀或近战解决，累计计数，可与潜行击杀一起刷。"
+    },
+    {
+      "id": "2033_sniper_33",
+      "phase": 2,
+      "category": "grind",
+      "note": "爆头杀死 30 个人形敌人。前线关刷红军时瞄准头部，累计计数。"
+    },
+    {
+      "id": "2033_marksman",
+      "phase": 3,
+      "category": "grind",
+      "note": "在至少 30 米外爆头杀死 15 个人形敌人。用狙击或气压武器远距离瞄头，前线关开阔处好刷。"
+    },
+    {
+      "id": "2033_soft_touch",
+      "phase": 3,
+      "category": "collectible",
+      "note": "拆除 15 个诡雷（wire trap）。看到诡雷就蹲下拆，照攻略凑够 15 个，开新游戏会清零。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "2033_spartan",
+      "phase": 2,
+      "category": "story",
+      "note": "以斯巴达模式（Spartan）通关。开新游戏时选斯巴达玩法模式、难度随意，打完主线即跳。"
+    },
+    {
+      "id": "2033_spider_hunter",
+      "phase": 2,
+      "category": "normal",
+      "note": "杀死 10 只蜘蛛。隧道与地面区域会遇到，主线推进顺手打掉 10 只。"
+    },
+    {
+      "id": "2033_stun_melee",
+      "phase": 3,
+      "category": "grind",
+      "note": "近身打晕 30 个人形敌人。用近战击晕（不是杀死）即可，生存模式省子弹时顺手刷。"
+    },
+    {
+      "id": "2033_survival",
+      "phase": 3,
+      "category": "story",
+      "note": "以生存模式（Survival）通关。二周目开新游戏选生存玩法模式、难度随意，打完主线即跳。"
+    },
+    {
+      "id": "2033_tank",
+      "phase": 4,
+      "category": "normal",
+      "note": "连续杀死 10 个敌人且不受伤。找落单或成群人形敌人，躲好掩体一鼓作气连杀，受伤就重来。"
+    },
+    {
+      "id": "2033_tonic_man",
+      "phase": 4,
+      "category": "grind",
+      "note": "使用医疗包 75 次。刷杀敌时慷慨用医疗包，累计次数即可，两遍下来差不多自然够。"
     },
     {
       "id": "2033_true_ranger",
-      "phase": 0,
+      "phase": 3,
+      "category": "ending",
+      "note": "坏结局「见敌就杀」：道德点不够时在塔顶按剧情走到底即跳。与「启迪」互斥，放二周目做，结尾前可备份存档。",
+      "warning": true,
+      "checkpoint": "endings-moral"
+    },
+    {
+      "id": "2033_warior",
+      "phase": 2,
+      "category": "grind",
+      "note": "杀死 100 个人形敌人。前线关人形敌人密集，反复刷几轮即可，累计计数。"
+    },
+    {
+      "id": "2033_watchman_hunter",
+      "phase": 4,
+      "category": "grind",
+      "note": "杀死 50 只守望者（watchman）。塔顶一带守望者会反复出现，读检查点可无限刷。"
+    },
+    {
+      "id": "2033_weaponsmith",
+      "phase": 2,
+      "category": "grind",
+      "note": "用游戏里每种可用武器都至少杀死一个敌人。按武器清单逐个用过去，开新游戏会清零，二周目前务必做完。",
+      "warning": true,
+      "checkpoint": "new-game-reset"
+    },
+    {
+      "id": "2033_wheeler_dealer",
+      "phase": 3,
+      "category": "grind",
+      "note": "在兑换机兑换 500 发军用级 5.45 子弹。攒够子弹一次兑换满 500 发，别把子弹花光；开新游戏会清零。",
+      "warning": true,
+      "checkpoint": "scrooge-wheeler"
+    },
+    {
+      "id": "2033_who_goes_there",
+      "phase": 4,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "擦拭防毒面具 20 次。按对应键擦面罩，累计 20 次，流程中顺手做即可。"
     }
   ]
 }

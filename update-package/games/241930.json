@@ -1,204 +1,600 @@
 {
   "appid": "241930",
-  "name": "Middle-earth™: Shadow of Mordor™",
-  "curated": false,
-  "phases": [],
+  "name": "中土世界：暗影魔多",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "40-60（本体主线约 20h + 通关后收集与兽人系统成就，另加两个 DLC 各约 6-8h）",
+    "difficulty": 7,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.bilibili.com/read/cv52725242",
+    "updatedAt": "2026-12-17",
+    "summary": "本体主线通关后可自由探索，绝大多数成就都能回头补，本体只需打一遍。真正要盯紧的是两件事：第一，两个 DLC 各有 10 多个成就，尤其「光明领主」（The Bright Lord）在打完结局 BOSS 后就再也进不去了，必须把所有 DLC 专属成就在结局前做完，否则只能整个 DLC 重打一遍（见下方决策点）；第二，三个试炼成就——「The Hunt is my Mistress」（Test of the Wild）、「Lord of the Ring」与「Beyond Epic」（Test of the Ring）——是全作最难，要求在单局试炼里完成全部附加目标，往往要反复重开十几次，建议放在最后集中磨。其余大量成就围绕本作独有的兽人复仇系统（Nemesis）：让兽人杀你再反杀、烙印保镖使其倒戈、在宴会上毒杀队长等，触发条件刁钻但都能读档重来或重新制造机会，不算永久错过。收集类（文物 Artifacts、伊西尔德 Ithildin）通关后用侦测视角慢慢扫即可。"
+  },
+  "checkpoints": [
+    {
+      "id": "bright-lord-ending",
+      "severity": "critical",
+      "name": "光明领主 DLC · 结局 BOSS 打完就无法回头",
+      "warning": "「光明领主」（The Bright Lord）是线性 DLC，一旦打完最终 BOSS、触发结局成就「Betrayed」，就无法再进入这个 DLC 的场景。该 DLC 专属成就——暗影烙印 20 兽人、闪光控制 50 兽人、60 秒烙印 20 兽人、潜行烙印队长、完成全部至尊戒任务、建齐乌顿锻造塔等——如果结局前没做完，就只能把整个 DLC 从头再打一遍。",
+      "beforeAchievements": [
+        "Betrayed",
+        "Burning_Shadow",
+        "Dominion",
+        "Silver_Fist",
+        "Shadow_To_Shadow",
+        "Battle_Forged",
+        "Eregion_Reforged"
+      ],
+      "action": "进「光明领主」后先别推主线到最后。对照清单把 DLC 专属成就一个个勾掉：路上顺手暗影烙印和闪光控制兽人、找机会潜行烙印队长、建齐 5 座锻造塔、做完至尊戒任务，确认全部完成后再去打结局 BOSS。唯一例外是「Lord of the Ring」和「Beyond Epic」属于主菜单试炼，通关结局后照样能刷，不用卡在 DLC 里。"
+    },
+    {
+      "id": "trials",
+      "severity": "caution",
+      "name": "试炼 · 三个最难成就放最后集中磨",
+      "warning": "「The Hunt is my Mistress」「Lord of the Ring」「Beyond Epic」要求在单局试炼里达成全部附加目标（如限定时间内、指定击杀数、特定符文等级），难度极高，一次成功的概率很低。好消息是试炼可以从主菜单反复重开，不算永久错过。",
+      "beforeAchievements": [
+        "Beast_Master",
+        "Lord_Of_The_Ring",
+        "Beyond_Epic"
+      ],
+      "action": "把这三个留到人物和符文都练满后再打。试炼里跳时间不刷新队长，一旦队长顶替成酋长可能不够人杀，优先完成「击杀队长」类目标。每次失败直接重开试炼，多试十几次很正常；「Beyond Epic」要先在试炼里刷出 30 级符文。"
+    },
+    {
+      "id": "nemesis-system",
+      "severity": "caution",
+      "name": "兽人复仇系统 · 条件成就靠读档与重新制造机会",
+      "warning": "「Rise and Fall」「No Power in Numbers」「Divide and Conquer」「Stinking Rebels」「Power Vacuum」等成就依赖兽人复仇系统的随机情境：要让兽人杀你一次并升为队长、帮他在权力斗争中存活、烙印酋长的保镖使其倒戈、在兽人补位前连杀 5 个酋长。情境一旦错过当场就拿不到，但都能读档或重新制造。",
+      "beforeAchievements": [
+        "The_Mighty_Fall",
+        "Recruit",
+        "Lured",
+        "Betrayal",
+        "Power_Vacuum"
+      ],
+      "action": "关键节点前手动存档。让兽人杀你后记下是谁，之后专门帮它升到酋长再处决；烙印保镖类在战斗里对酋长身边 5 名护卫逐一烙印；连杀 5 酋长用「标记强攻」快速逐个击杀。触发失败就读档回到前一状态重试，不必重打整条线。"
+    },
+    {
+      "id": "collectibles",
+      "severity": "info",
+      "name": "收集 · 文物与伊西尔德通关后再扫",
+      "warning": "「Paths of the Dead」要收集 25% 文物、「Shadows of the Ancient Past」要 100% 文物并听完记忆、「Crowned with Living Light」和「Bearer of the Shining Lamp」要收集 50%／100% 伊西尔德。这类收集品不会永久错过，通关后自由探索能补，但数量多、容易漏看。",
+      "beforeAchievements": [
+        "Amature_Collector",
+        "Professional_Collector",
+        "Master_Armorer"
+      ],
+      "action": "通关后开幽灵侦测视角按区域扫图，文物要互动听完记忆才计数。对照收集地图逐个区域清，伊西尔德多藏在forge塔和高处，最后一次性补齐到 100%。"
+    },
+    {
+      "id": "hot-flashes",
+      "severity": "caution",
+      "name": "Lord of the Hunt · Hot Flashes 单段流程内完成",
+      "warning": "「Hot Flashes」要求在「猎手之王」（Lord of the Hunt）DLC 的「Matrons Rising」任务里，用火焰箭点燃一只食尸鬼女族长。这个任务段落过去后就没法回头补，需要在当场完成。",
+      "beforeAchievements": [
+        "Hot_Flashes"
+      ],
+      "action": "进 DLC 前先存档。在「Matrons Rising」里引诱食尸鬼巢穴放出女族长，进专注模式用火焰箭射中一只使其燃烧即可解锁；没成功就读档回到该任务重来。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 本体主线",
+      "goal": "通一遍主线，自然解锁剧情成就（如「You Will Obey」「Beyond Hope」「The Hand is Severed」）与大部分 BOSS 成就。支线与收集会随主线推进逐步开放。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 通关后自由探索",
+      "goal": "扫文物与伊西尔德收集、完成剑/弓/匕首传奇任务、生存与狩猎挑战、被放逐者救援，并利用兽人复仇系统做条件成就。本体在此阶段基本可全部拿齐。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 猎手之王 DLC",
+      "goal": "跟 Torvin 做狩猎 DLC 的 13 个成就，注意「Hot Flashes」要在「Matrons Rising」任务里当场完成。试炼类「The Hunt is my Mistress」可留到最后集中磨。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 光明领主 DLC（结局前清完）",
+      "goal": "做至尊戒 DLC 的 10 个成就。务必在打结局 BOSS 前把 DLC 专属成就全部完成，否则 DLC 关闭无法回头。结局成就「Betrayed」最后自然到手。"
+    },
+    {
+      "id": 5,
+      "name": "阶段五 · 试炼收尾",
+      "goal": "在主菜单试炼里集中磨「Test of the Wild」「Test of the Ring」三个高难成就，反复重开直到达成全部附加目标。它们不受 DLC 结局影响，可放在最后。"
+    }
+  ],
   "achievements": [
     {
-      "id": "Bring_It_Down",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "Amature_Collector",
+      "phase": 2,
+      "category": "collectible",
+      "note": "收集 25% 的文物（Artifacts）。通关后开侦测视角按区域找，进度到四分之一即解锁。",
+      "warning": true,
+      "checkpoint": "collectibles"
     },
     {
-      "id": "Hunter",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "id": "Armorer",
+      "phase": 2,
+      "category": "collectible",
+      "note": "收集 50% 的伊西尔德（Ithildin）。这类发光符文多藏在锻造塔和高处，用侦测视角扫图。",
+      "warning": true,
+      "checkpoint": "collectibles"
     },
     {
-      "id": "Didnt_See_It_Coming",
-      "phase": 0,
+      "id": "Betrayal",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "「Stinking Rebels」：烙印一名酋长的 5 名保镖，让他们在战斗中倒戈对抗酋长。找带满护卫的酋长，战斗里逐一烙印。",
+      "warning": true,
+      "checkpoint": "nemesis-system"
     },
     {
-      "id": "Payback",
-      "phase": 0,
+      "id": "Bow_Master",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Freedom",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Vulnerable",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Flies",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Made_In_Mordor",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Feeding_Time",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Ratbag",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Sword_Smith",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Flashback",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Dagger_Novice",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Outcast_Rescue",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "完成阿扎卡（Azkâr）弓箭传奇任务的全部关卡，从「Legend of the Maker」开始逐关推进。"
     },
     {
       "id": "Bow_Novice",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "It_Burns",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Sword_Novice",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Lured",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Dagger_Smith",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "In_Command",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Amature_Collector",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Explorer",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Marked",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "Power_Vacuum",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "完成第一个弓箭传奇任务，开启阿扎卡的传奇线，剧情推进到弓箭任务时自然触发。"
     },
     {
       "id": "Bring_It_Down",
-      "phase": 0,
+      "phase": 1,
+      "category": "boss",
+      "note": "「Gorthaur the Cruel」：摧毁纪念之门并推倒索伦雕像，主线相关 BOSS 段落完成后解锁。"
+    },
+    {
+      "id": "Dagger_Master",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "完成阿卡恩（Acharn）匕首传奇任务的全部关卡，从「Legend of Shadow」开始逐关推进。"
+    },
+    {
+      "id": "Dagger_Novice",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成第一个匕首传奇任务，开启阿卡恩的传奇线。"
+    },
+    {
+      "id": "Didnt_See_It_Coming",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Height of Despair」：从至少 60 英尺（约 18 米）高处对目标使用天降打击。找高塔或悬崖，锁定下方敌人后俯冲。"
+    },
+    {
+      "id": "Domination",
+      "phase": 1,
+      "category": "story",
+      "note": "「You Will Obey」：烙印第一个兽人。主线早期教学即可完成，剧情必得。"
+    },
+    {
+      "id": "Drink_Up",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Black Celebration」：在队长的宴会（Feast）上毒杀他。等某个队长举办宴会时潜入，在酒水里下毒。"
+    },
+    {
+      "id": "Explorer",
+      "phase": 2,
+      "category": "collectible",
+      "note": "「Memories of Eregion」：激活全部锻造塔（Forge Towers）。地图上有若干座，用侦测视角找齐后逐一激活。",
+      "warning": true,
+      "checkpoint": "collectibles"
     },
     {
       "id": "Flashback",
-      "phase": 0,
+      "phase": 1,
+      "category": "story",
+      "note": "「The Bright Master」隐藏成就：发现幽灵（Wraith）的部分过去。主线追忆片段触发，剧情推进自然解锁。"
+    },
+    {
+      "id": "Havoc",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "「The Spirit of Mordor」：命令一名酋长攻击另一名酋长，挑起兽人内乱（Riot）。用控制能力操控酋长下令即可。",
+      "warning": true,
+      "checkpoint": "nemesis-system"
+    },
+    {
+      "id": "Herbalist",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Scout of the Morannon」：成功完成一个生存挑战（Survivalist Challenge）。挑战列表里选一个完成即可。"
+    },
+    {
+      "id": "Hunter",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Thrill of the Hunt」：成功完成 4 个狩猎挑战（Hunting Challenges），累计达成 4 个即解锁。"
+    },
+    {
+      "id": "Liberation",
+      "phase": 2,
+      "category": "normal",
+      "note": "「The White Rider」：骑着卡拉格（caragor，可骑乘巨狼）在 180 秒内解放 30 名奴隶。找奴隶车队密集处，骑乘状态连续解救。"
+    },
+    {
+      "id": "Lithariel",
+      "phase": 1,
+      "category": "story",
+      "note": "「Beyond Hope」隐藏成就：救下莉塔莉尔（Lithariel）的性命，主线对应救援段落完成后解锁。"
+    },
+    {
+      "id": "Lured",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Divide and Conquer」：消灭两名酋长的保镖，然后把两位酋长引出来击杀。先清护卫再逐个诱杀。",
+      "warning": true,
+      "checkpoint": "nemesis-system"
     },
     {
       "id": "Made_In_Mordor",
-      "phase": 0,
+      "phase": 1,
+      "category": "story",
+      "note": "「To Rule them All」隐藏成就：目睹至尊戒（Rings of Power）的诞生，主线剧情片段触发后解锁。"
+    },
+    {
+      "id": "Marked",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "「A New Master」：在战斗中烙印一名队长。挑一场战斗，趁乱对队长使用烙印。"
+    },
+    {
+      "id": "Master_Armorer",
+      "phase": 2,
+      "category": "collectible",
+      "note": "「Bearer of the Shining Lamp」：收集 100% 的伊西尔德（Ithildin）。通关后用侦测视角按区域扫齐所有发光符文。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "Master_Herbalist",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Ranger of Ithilien」：完成全部生存挑战（Survivalist Challenges），把挑战列表清空即可。"
+    },
+    {
+      "id": "Master_Hunter",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Master of the Wilds」：完成全部狩猎挑战（Hunting Challenges），把挑战列表清空。"
+    },
+    {
+      "id": "Outcast_Rescue",
+      "phase": 2,
+      "category": "normal",
+      "note": "「The Free Folk」：完成一个被放逐者（Outcast）救援任务，主线推进后地图上会出现对应任务。"
+    },
+    {
+      "id": "Outcast_Savior",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Liberator」：完成全部被放逐者救援任务，把地图上的救援点全部清掉。"
+    },
+    {
+      "id": "Payback",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Repaid in Blood」：完成一个复仇（Vendetta）任务，地图上出现标记后去完成即可。"
+    },
+    {
+      "id": "Professional_Collector",
+      "phase": 2,
+      "category": "collectible",
+      "note": "「Shadows of the Ancient Past」：收集 100% 的文物（Artifacts）并听完每段记忆。互动听完才计数，逐个区域扫齐。",
+      "warning": true,
+      "checkpoint": "collectibles"
     },
     {
       "id": "Ratbag",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "「Ratbag the Great and Powerful」隐藏成就：帮拉特巴格（Ratbag）一路升到酋长。在兽人谱系里推动他的晋升任务。"
+    },
+    {
+      "id": "Recruit",
+      "phase": 2,
+      "category": "normal",
+      "note": "「No Power in Numbers」：帮一名队长在招募权力斗争中存活，随后杀死他和他的所有新兵。关键节点前先存档。",
+      "warning": true,
+      "checkpoint": "nemesis-system"
+    },
+    {
+      "id": "Sword_Master",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Fire of Justice」：完成乌尔费尔（Urfael）剑传奇任务的全部关卡，从「Legend of Vengeance」开始逐关推进。"
+    },
+    {
+      "id": "Sword_Novice",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Legend of Vengeance」：完成第一个剑传奇任务，开启乌尔费尔的传奇线。"
+    },
+    {
+      "id": "The_Banishing",
+      "phase": 2,
+      "category": "normal",
+      "note": "「The White Wizard」隐藏成就：解除玛文夫人（Lady Marwen）的诅咒，完成对应支线后解锁。"
+    },
+    {
+      "id": "The_Black_Hand",
+      "phase": 1,
+      "category": "boss",
+      "note": "「The Hand is Severed」隐藏成就：杀死黑手（The Black Hand），主线最终 BOSS 战完成后解锁。"
+    },
+    {
+      "id": "The_Great_White",
+      "phase": 2,
+      "category": "boss",
+      "note": "「For My Brother」隐藏成就：杀死大白巨兽（Great White Graug）。托文（Torvin）的狩猎任务里找它对决。"
+    },
+    {
+      "id": "The_Mighty_Fall",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Rise and Fall」：先让一个兽人杀你使其升为队长，再帮它升到酋长，最后杀死它。记下杀你的那只兽人，失败可读档重试。",
+      "warning": true,
+      "checkpoint": "nemesis-system"
+    },
+    {
+      "id": "The_Udun_Story",
+      "phase": 2,
+      "category": "boss",
+      "note": "「The Hammer Falls」隐藏成就：杀死「铁锤」（The Hammer），对应目标 BOSS 战完成后解锁。"
+    },
+    {
+      "id": "Up_In_Flames",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Burning Vengeance」：对一名燃烧的狂战士（Berserker）执行处决。用火焰能力点燃后靠近处决。"
+    },
+    {
+      "id": "It_Burns",
+      "phase": 2,
+      "category": "normal",
+      "note": "「And it Burns, Burns, Burns」：用引爆（Detonate）能力烧死 50 个兽人。学满技能后在敌群里反复引爆尸体，累计达成。"
+    },
+    {
+      "id": "Freedom",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Unleashed」：从笼子里放出 5 只卡拉格（caragor）。地图上找关着卡拉格的笼子，逐一打开。"
+    },
+    {
+      "id": "Flies",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Fly you fools!」：投放莫盖飞虫（Morgai Fly）巢穴让 20 个兽人逃跑。在敌群附近投放虫巢，累计吓跑 20 个。"
+    },
+    {
+      "id": "Feeding_Time",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Jaws of Death」：用诱饵吸引卡拉格 5 次。放诱饵引来卡拉格，累计 5 次即可。"
+    },
+    {
+      "id": "Follow_Through",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Iron of Death」：下达死亡威胁（Death Threat）后成功击杀目标。在兽人菜单里下威胁，再到野外找到并杀掉他。"
+    },
+    {
+      "id": "Vulnerable",
+      "phase": 2,
+      "category": "normal",
+      "note": "「A Graug's Heel」：利用一名酋长的恐惧。先让酋长陷入恐惧状态（如目睹同伴被杀），再趁机攻击或烙印。"
+    },
+    {
+      "id": "Power_Vacuum",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Power Vacuum」：在任何一个兽人补位之前杀掉全部 5 名酋长。用标记强攻（Marked for Death）快速逐个击杀，动作要快。",
+      "warning": true,
+      "checkpoint": "nemesis-system"
+    },
+    {
+      "id": "Bow_Smith",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Strike True」：解锁 2 个弓符文槽。通过弓箭传奇任务与升级解锁符文槽，达到 2 个即解锁。"
+    },
+    {
+      "id": "Dagger_Smith",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Paid in Blood」：解锁 4 个匕首符文槽。随匕首传奇任务与技能升级逐步解锁。"
+    },
+    {
+      "id": "Sword_Smith",
+      "phase": 2,
+      "category": "normal",
+      "note": "「The Cold Light」：解锁 3 个剑符文槽。随剑传奇任务与升级逐步解锁。"
+    },
+    {
+      "id": "In_Command",
+      "phase": 2,
+      "category": "normal",
+      "note": "「Lord and Master」：烙印全部 5 名酋长。在兽人谱系里对每名酋长使用烙印，逐一完成。"
+    },
+    {
+      "id": "Powerful",
+      "phase": 2,
+      "category": "normal",
+      "note": "「A Mighty Doom」：获得一枚 25 级符文。刷高等级符文装备到 25 级即可，试炼里也容易掉高等级符文。"
+    },
+    {
+      "id": "The_Tower",
+      "phase": 2,
+      "category": "boss",
+      "note": "「The Tower Crumbles」隐藏成就：杀死「高塔」（The Tower），对应目标 BOSS 战完成后解锁。"
+    },
+    {
+      "id": "A_Short_Intro",
+      "phase": 3,
+      "category": "dlc",
+      "note": "「A Short Introduction」：与托文（Torvin）开始一场新的狩猎，猎手之王 DLC 开场剧情成就，进入 DLC 即解锁。"
+    },
+    {
+      "id": "Most_Dangerous",
+      "phase": 3,
+      "category": "dlc",
+      "note": "「The Most Dangerous Game」：击败全部兽人驯兽师（Beastmaster）酋长。在 DLC 区域里逐个找他们对决。"
+    },
+    {
+      "id": "On_The_Prowl",
+      "phase": 3,
+      "category": "dlc",
+      "note": "「Jaws of Shadow」：完成 25 次卡拉格潜行击杀。骑乘卡拉格从暗处突袭敌人，累计 25 次。",
+      "warning": true,
+      "checkpoint": "trials"
+    },
+    {
+      "id": "Uruk_Showers",
+      "phase": 3,
+      "category": "dlc",
+      "note": "「Wretched Retch」：用恶心巨兽（Wretched Graug）的呕吐物喷射一名兽人队长或酋长。控制巨兽后瞄准命中。"
+    },
+    {
+      "id": "Ghuls_Gone_Wild",
+      "phase": 3,
+      "category": "dlc",
+      "note": "「Ghûls Gone Wild」：派你的食尸鬼（Ghûls）去杀死一只巨兽。先烙印食尸鬼，再引导它们攻击巨兽。"
+    },
+    {
+      "id": "Rattle_The_Hive",
+      "phase": 3,
+      "category": "dlc",
+      "note": "「Rattle the Hive」：引诱（bait）10 个食尸鬼巢穴。用诱饵逐个引开巢穴里的食尸鬼，累计 10 个。"
+    },
+    {
+      "id": "OMother",
+      "phase": 3,
+      "category": "dlc",
+      "note": "「O Mother, Where Art Thou?」：同时拥有 20 名被烙印的食尸鬼。用烙印能力控制食尸鬼，堆到 20 只同时在手。"
+    },
+    {
+      "id": "I_Had_To_Put_Him_Down",
+      "phase": 3,
+      "category": "dlc",
+      "note": "「I Had To Put Him Down」：用处决（Execution）杀死一只卡拉格。先削弱再靠近处决。"
+    },
+    {
+      "id": "Flames_Make_It_Go_Faster",
+      "phase": 3,
+      "category": "dlc",
+      "note": "「The Flames Make It Go Faster」：激活烈焰战马（Blazing Steed），猎手之王 DLC 特定任务段落完成后解锁。"
+    },
+    {
+      "id": "Nom_Nom_Nom",
+      "phase": 3,
+      "category": "dlc",
+      "note": "「Nom Nom Nom!」：用恶心巨兽吃掉一名队长。完成「Unwarranted Aggression」任务后会控制巨兽，找队长用吞咬吃掉。"
+    },
+    {
+      "id": "Hot_Flashes",
+      "phase": 3,
+      "category": "dlc",
+      "note": "「Hot Flashes」：在「Matrons Rising」任务里用火焰箭点燃一只食尸鬼女族长。该任务段落过去后无法回头补，进 DLC 前先存档。",
+      "warning": true,
+      "checkpoint": "hot-flashes"
+    },
+    {
+      "id": "The_Collector",
+      "phase": 3,
+      "category": "dlc",
+      "note": "「The Collector」：同时控制一只卡拉格、一只恶心巨兽和一只吐痰食尸鬼。先完成「Hypocritical Oath」学会控制三种生物，再凑齐同时控制。"
+    },
+    {
+      "id": "Beast_Master",
+      "phase": 5,
+      "category": "dlc",
+      "note": "「The Hunt is my Mistress」：完成「Test of the Wild」试炼的全部目标（含 13000 分、用怪物杀 10 队长、40 分钟内完成等附加目标）。极难，需反复重开，留到最后磨。",
+      "warning": true,
+      "checkpoint": "trials"
+    },
+    {
+      "id": "Betrayed",
+      "phase": 4,
+      "category": "dlc",
+      "note": "「Betrayed」：光明领主 DLC 结局成就，至尊戒回到制造者手中，打完结局 BOSS 自然解锁。注意结局后 DLC 关闭，其他 DLC 成就要提前做完。",
+      "warning": true,
+      "checkpoint": "bright-lord-ending"
+    },
+    {
+      "id": "Scouring",
+      "phase": 4,
+      "category": "dlc",
+      "note": "「The Scouring of Mordor」：在魔多挑战黑暗领主，光明领主 DLC 主线开场段落完成后解锁。"
+    },
+    {
+      "id": "Burning_Shadow",
+      "phase": 4,
+      "category": "dlc",
+      "note": "「Burning Shadow」：暗影烙印（Shadow Brand）20 个兽人。用 DLC 专属的暗影烙印能力（弓箭烙印）累计 20 个，结局前做完。",
+      "warning": true,
+      "checkpoint": "bright-lord-ending"
+    },
+    {
+      "id": "Dominion",
+      "phase": 4,
+      "category": "dlc",
+      "note": "「Dominion」：用幽灵闪光（Wraith Flash）控制 50 个兽人，主线流程中一般就能自然累积，结局前确认完成。",
+      "warning": true,
+      "checkpoint": "bright-lord-ending"
+    },
+    {
+      "id": "Battle_Forged",
+      "phase": 4,
+      "category": "dlc",
+      "note": "「Battle Forged」：完成全部至尊戒（One Ring）任务以最大化魔戒力量。这类任务要先重建 5 座锻造塔才会出现，结局前清完。",
+      "warning": true,
+      "checkpoint": "bright-lord-ending"
+    },
+    {
+      "id": "Shadow_To_Shadow",
+      "phase": 4,
+      "category": "dlc",
+      "note": "「From Shadow to Shadow」：潜行烙印一名队长。该 DLC 多数队长免疫潜行攻击，推荐在「Even the Odds」任务里完成——最后刷出的酋长必定可被潜行击倒。结局前做完。",
+      "warning": true,
+      "checkpoint": "bright-lord-ending"
+    },
+    {
+      "id": "Silver_Fist",
+      "phase": 4,
+      "category": "dlc",
+      "note": "「The Silver Fist」：在 60 秒内烙印 20 个兽人。找兽人密集处，用范围烙印能力短时间内堆够 20 个，结局前完成。",
+      "warning": true,
+      "checkpoint": "bright-lord-ending"
+    },
+    {
+      "id": "Eregion_Reforged",
+      "phase": 4,
+      "category": "dlc",
+      "note": "「Eregion Reforged」：在乌顿（Udun）建起全部锻造塔，光明领主 DLC 主线推进后完成，结局前确认。",
+      "warning": true,
+      "checkpoint": "bright-lord-ending"
+    },
+    {
+      "id": "Beyond_Epic",
+      "phase": 5,
+      "category": "dlc",
+      "note": "「Beyond Epic」：在「Test of the Ring」试炼里获得一枚 30 级符文。属于主菜单试炼，不受 DLC 结局影响，留到最后刷。",
+      "warning": true,
+      "checkpoint": "trials"
+    },
+    {
+      "id": "Lord_Of_The_Ring",
+      "phase": 5,
+      "category": "dlc",
+      "note": "「Lord of the Ring」：完成「Test of the Ring」试炼的全部目标。属于主菜单试炼，即使打完光明领主结局也能继续刷，留到最后集中磨。",
+      "warning": true,
+      "checkpoint": "trials"
     }
   ]
 }

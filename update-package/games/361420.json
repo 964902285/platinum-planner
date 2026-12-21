@@ -1,0 +1,451 @@
+{
+  "appid": "361420",
+  "name": "ASTRONEER",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "40-70（七星球探索与全收集约 35-55，另加联机累计 4 小时）",
+    "difficulty": 4,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=2854230026",
+    "updatedAt": "2026-12-18",
+    "summary": "ASTRONEER 是没有结局锁定的沙盒，全 56 项成就用一个存档就能拿齐，穿过闸门看完结局后仍可继续自由探索、回头补漏，几乎没有永久错过点。门槛主要在三块：一是跑遍七颗行星、解开所有地表闸门仓与地心闸门引擎（分别对应「宇宙的秘密」「飞向...」），再穿主闸门看结局（「...无限」）；二是纯耗时清单——七种种子、全材质、全气体、全精炼、10 万字节、粉碎 50 个物体、每颗星球跳一次舞，越早把研究仓、熔炉、种植园铺开越省时间；三是 5 项必须真人组队的联机成就，其中「多人累计 4 小时」要提前约人挂机，「借我用下就一下」得进对方存档使用研究仓。另需留意两项流浪者更新成就在 Steam 上单列为 DLC 且不计入白金判定，探测器扫描仪是一次性消耗品，务必备足七个再去找古老探测器。整体难度不高，主要花在跑图与挂机。"
+  },
+  "checkpoints": [
+    {
+      "id": "coop-planning",
+      "severity": "info",
+      "name": "联机规划 · 5 项成就必须真人组队",
+      "warning": "「EXO Dynamics 外展参与」「借我用下就一下」「地心历险记」「外展主张」「星际大道之旅」都必须在多人模式里完成，单人存档再怎么刷也不会跳。其中「累计 4 小时」是硬性时长，「借我用下就一下」要求进入另一位玩家的存档操作研究仓。",
+      "beforeAchievements": [
+        "MPSession",
+        "GuestResearch",
+        "MPCore",
+        "MPTime",
+        "CoOpShuttle"
+      ],
+      "action": "开一个公开或好友房间先拿到「外展参与」，再约一位队友：进对方存档用研究仓、一起下地心、同乘一架航天飞机降落；4 小时时长可以挂着房间慢慢累计。这些成就任何时候都能补，不会永久失去，但组队要提前安排。"
+    },
+    {
+      "id": "wanderer-dlc",
+      "severity": "info",
+      "name": "流浪者更新 · 两项 DLC 成就与一次性扫描仪",
+      "warning": "「首次发现」「流浪者之路」是后续更新追加的内容，Steam 上单列为一份 DLC（2 项成就），并且不计入白金成就「征服太阳系」的判定。探测器扫描仪是一次性消耗品，一个只能与一个探测器互动，扫错或用完都要重新制作。",
+      "beforeAchievements": [
+        "WandererFirstProbe",
+        "WandererAllProbes",
+        "AllAchievements"
+      ],
+      "action": "备好至少七个扫描仪再出发，按希尔瓦→德索罗→卡利多→弗沙尼亚→诺福斯→格拉西欧→阿特洛克斯逐个扫描古老探测器；扫齐后流浪者会在最后一个探测器的裂缝现身，互动拿成就。多人模式下每位玩家要各自扫全七个才算。"
+    },
+    {
+      "id": "research-rate",
+      "severity": "info",
+      "name": "信息灌输 · 并发研究速度达标",
+      "warning": "「信息灌输」要求研究速度超过阈值，单台研究仓往往不够快；成就中文描述写的是每秒 150 字节，英文原版写的是每分钟 150 字节，两边单位不一致，但做法相同：把并发研究堆上去就一定达标。",
+      "beforeAchievements": [
+        "BytesConcurrent",
+        "BytesGain"
+      ],
+      "action": "同时摆 4 到 6 台研究仓，各自放入高字节样本一起研究，速度立刻超过阈值；「研究科学家」的 10 万字节也是靠这套阵列挂机累计，不必单独刷。"
+    },
+    {
+      "id": "gateway-route",
+      "severity": "info",
+      "name": "闸门路线 · 星门仓与七座引擎的推进顺序",
+      "warning": "「宇宙的秘密」要解开所有闸门仓，「飞向...」要解开七颗行星的闸门引擎，最后「...无限」穿过主闸门看结局。这些是纯探索内容、没有任何错过窗口，但引擎都在地心，来回跑图很费时间。",
+      "beforeAchievements": [
+        "ChamberAll",
+        "SolveAllEngines",
+        "BeatGame",
+        "FastTravel"
+      ],
+      "action": "按拜访顺序逐颗清理：每个星球先解地表的闸门仓、再挖到地心解闸门引擎，顺手把「银河布加洛舞」的跳舞也做了；七座引擎全亮后再穿主闸门看结局。看完结局仍能继续用这个存档补漏。"
+    },
+    {
+      "id": "collectibles-grind",
+      "severity": "info",
+      "name": "全类型收集 · 越早铺开越省时间",
+      "warning": "「实验小白鼠」「气态巨行星」「在异星旅人的花园中」「资源总在不起眼的地方」「谁闻谁知道」「研究科学家」「地下拆车厂」「银河布加洛舞」都是全类型清单，各类型分散在不同星球，回头补要重新跑图。",
+      "beforeAchievements": [
+        "EveryComponent",
+        "EveryGas",
+        "EverySeed",
+        "EveryRaw",
+        "EverySmelt",
+        "BytesGain",
+        "ScrapX",
+        "PlanetDance"
+      ],
+      "action": "每到一个新星球就把研究仓、冷凝机、熔炉、种植园和粉碎机铺好，见到新资源或新种子立刻各留一份；多余的成品全丢粉碎机，既能刷「地下拆车厂」又能腾仓库。八项一起推进可省下大量往返时间。"
+    },
+    {
+      "id": "trick-challenges",
+      "severity": "info",
+      "name": "技巧挑战 · 滑行、滞空与烟花",
+      "warning": "「双脚紧贴」「会飞了为什么还要走？」「宝贝你就是烟花」是操作类挑战，失败没有损失、可以无限重试，但准备工作要提前做：烟花得先在化学实验室合成爆炸粉末。",
+      "beforeAchievements": [
+        "SlideTime",
+        "RoverAirtime",
+        "BackpackFirework"
+      ],
+      "action": "滑行找长坡一口气滑满 10 秒；滞空开小型车冲地心柱子再冲出，让车飘满 10 秒；烟花用大型漫游车前后各插 4 个、背包两肩各 1 个，按发射键在 10 秒内放完 10 个。多人模式下这些都要本人亲手完成。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 新手教学与基地建设",
+      "goal": "完成训练任务，把研究仓、土壤离心机、化学实验室、大气冷凝机、粉碎机、交易平台和漫游车依次建起来，顺手完成各类「第一次」成就与滑行、滞空挑战。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 七星球探索与全类型收集",
+      "goal": "跑遍希尔瓦及六颗外星球，逐颗解地表闸门仓与地心闸门引擎，集齐全种子、全材质、全气体、全精炼与 10 万字节，最后穿过主闸门看结局；沙盒存档看完仍可继续补。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 联机与流浪者更新收尾",
+      "goal": "约队友完成 5 项联机成就（含累计 4 小时），再用足量扫描仪扫齐七颗行星的古老探测器见到流浪者，最后确认白金成就解锁。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "TutorialDone",
+      "phase": 1,
+      "category": "story",
+      "note": "完成新手训练任务，教程结束即自动解锁，属于白送成就。"
+    },
+    {
+      "id": "HazardUprooted",
+      "phase": 1,
+      "category": "normal",
+      "note": "发现一个隐患：用地形工具挖出或拔起一株会攻击人的危险植物即可。"
+    },
+    {
+      "id": "ResearchChamber",
+      "phase": 1,
+      "category": "normal",
+      "note": "把任意物品放进研究仓完成一次研究。开局在希尔瓦建研究仓即可顺手拿到。"
+    },
+    {
+      "id": "InstantResearch",
+      "phase": 1,
+      "category": "normal",
+      "note": "用扫描仪对准任意一个研究样本完成扫描，任意类型都算，出新手村就能做。"
+    },
+    {
+      "id": "SoilExtract",
+      "phase": 1,
+      "category": "normal",
+      "note": "搭建土壤离心机并从土壤中提取出一种资源，前期基地建设自然解锁。"
+    },
+    {
+      "id": "CatalyzeComponent",
+      "phase": 1,
+      "category": "normal",
+      "note": "在化学实验室合成任意一种组件，先把实验室和平台接好再操作。"
+    },
+    {
+      "id": "CollectGas",
+      "phase": 1,
+      "category": "normal",
+      "note": "用大气冷凝机收集任意一种气体；不同星球气体不同，希尔瓦即可先拿一种。"
+    },
+    {
+      "id": "BuildRover",
+      "phase": 1,
+      "category": "normal",
+      "note": "建造任意一辆漫游车，中型或小型都算，方便后续跑图和滞空挑战。"
+    },
+    {
+      "id": "UseShredder",
+      "phase": 1,
+      "category": "normal",
+      "note": "在粉碎机里粉碎任意一个物体，先拿这个解锁流程，50 个的计数后面慢慢补。"
+    },
+    {
+      "id": "TradePlatform",
+      "phase": 1,
+      "category": "normal",
+      "note": "用交易平台把碎片换成其他资源，换一次即可解锁，也是后期补资源的常用手段。"
+    },
+    {
+      "id": "HardTerrain",
+      "phase": 1,
+      "category": "normal",
+      "note": "用电钻转化一块坚硬地形（紫色硬地层），普通地形工具挖不动的那种才算。"
+    },
+    {
+      "id": "GoMantle",
+      "phase": 1,
+      "category": "normal",
+      "note": "向地心方向挖到任意行星的地幔深度，沿着土壤层一路往下挖即可。"
+    },
+    {
+      "id": "PlantSeed",
+      "phase": 1,
+      "category": "normal",
+      "note": "在种植园里种下任意一颗种子，七种指定的留到「在异星旅人的花园中」一起做。"
+    },
+    {
+      "id": "ChangeSuit",
+      "phase": 1,
+      "category": "normal",
+      "note": "在菜单的星星图标里换上另一套外观套装，纯菜单操作，几秒钟完成。"
+    },
+    {
+      "id": "PuzzleSolve",
+      "phase": 1,
+      "category": "normal",
+      "note": "解开一个「EXO Dynamics 研究援助」谜题，在地表信号塔处接取，属于引导性解谜。"
+    },
+    {
+      "id": "EveryComponent",
+      "phase": 2,
+      "category": "collectible",
+      "note": "在化学实验室合成所有类别的复合材料，对照配方表逐项解锁，前期把实验室铺满可省时间。"
+    },
+    {
+      "id": "EveryGas",
+      "phase": 2,
+      "category": "collectible",
+      "note": "用大气冷凝机收集所有种类气体；七颗星球大气不同，需到访多颗行星才能凑齐。"
+    },
+    {
+      "id": "ScrapX",
+      "phase": 2,
+      "category": "grind",
+      "note": "在粉碎机里累计粉碎 50 个物体。平时把多余树脂、化合物都丢进去粉碎，顺路就刷满了。"
+    },
+    {
+      "id": "EverySeed",
+      "phase": 2,
+      "category": "collectible",
+      "note": "种下七种指定种子：刺莲、鞭叶、跳藤、喘草、蓟鞭、珊瑚泡、匕首根；变异种子不算，缺哪种就去对应星球找。"
+    },
+    {
+      "id": "EveryRaw",
+      "phase": 2,
+      "category": "collectible",
+      "note": "用地形工具采集所有类型的原材料；每种星球产出的资源不同，需要跑遍多颗行星才能集齐。"
+    },
+    {
+      "id": "EverySmelt",
+      "phase": 2,
+      "category": "collectible",
+      "note": "用熔炉提炼出所有类型的资源，把熔炉连上资源槽按配方逐项烧一遍即可。"
+    },
+    {
+      "id": "BytesGain",
+      "phase": 2,
+      "category": "grind",
+      "note": "跨所有存档累计获得 100,000 个字节。多摆研究仓持续研究高价值样本，挂机也会慢慢涨。"
+    },
+    {
+      "id": "BytesConcurrent",
+      "phase": 2,
+      "category": "normal",
+      "note": "让并发研究速度超过阈值即可解锁（本作中文成就界面写的是每秒 150 字节，英文原版为每分钟 150 字节）；同时开多台研究仓研究就稳过，具体见下方决策点。"
+    },
+    {
+      "id": "ChamberAll",
+      "phase": 2,
+      "category": "collectible",
+      "note": "解开所有闸门仓（地表星门小屋）的谜题；每颗星球都有，逐颗清理即可。"
+    },
+    {
+      "id": "FindChamber",
+      "phase": 2,
+      "category": "normal",
+      "note": "找到任意一个闸门仓，地表看到带符号的小屋就是，属于探索白送。"
+    },
+    {
+      "id": "SolveChamber",
+      "phase": 2,
+      "category": "normal",
+      "note": "解开任意一个闸门仓的线路谜题；把两端接点按颜色连通即可。"
+    },
+    {
+      "id": "FindEngine",
+      "phase": 2,
+      "category": "normal",
+      "note": "找到一个闸门引擎；它藏在行星地心，往下挖到核心即可发现。"
+    },
+    {
+      "id": "SolveTerranEngine",
+      "phase": 2,
+      "category": "normal",
+      "note": "解开希尔瓦（起始行星）地心的闸门引擎谜题，按提示把线路接通即可。"
+    },
+    {
+      "id": "SolveBarrenEngine",
+      "phase": 2,
+      "category": "normal",
+      "note": "解开德索罗（卫星）地心的闸门引擎谜题；需先搭航天飞机前往拜访。"
+    },
+    {
+      "id": "SolveAridEngine",
+      "phase": 2,
+      "category": "normal",
+      "note": "解开卡利多地心的闸门引擎谜题；沙漠星球，注意带足氧气与能源。"
+    },
+    {
+      "id": "SolveExoticEngine",
+      "phase": 2,
+      "category": "normal",
+      "note": "解开弗沙尼亚地心的闸门引擎谜题；森林星球植被茂密，建议开漫游车前往。"
+    },
+    {
+      "id": "SolveExomoonEngine",
+      "phase": 2,
+      "category": "normal",
+      "note": "解开诺福斯地心的闸门引擎谜题；它是弗沙尼亚的卫星，可乘航天飞机抵达。"
+    },
+    {
+      "id": "SolveTundraEngine",
+      "phase": 2,
+      "category": "normal",
+      "note": "解开格拉西欧地心的闸门引擎谜题；冰封星球记得带保暖与能源补给。"
+    },
+    {
+      "id": "SolveRadiatedEngine",
+      "phase": 2,
+      "category": "normal",
+      "note": "解开阿特洛克斯地心的闸门引擎谜题；辐射星球注意防护，建议后期再去。"
+    },
+    {
+      "id": "SolveAllEngines",
+      "phase": 2,
+      "category": "collectible",
+      "note": "解开全部七颗行星的闸门引擎，上面七项逐颗完成后自动解锁。"
+    },
+    {
+      "id": "LeaveTerran",
+      "phase": 2,
+      "category": "story",
+      "note": "建造航天飞机并从希尔瓦发射升空，剧情向成就，流程白送。"
+    },
+    {
+      "id": "LandMoon",
+      "phase": 2,
+      "category": "story",
+      "note": "拜访德索罗，乘坐航天飞机降落该卫星即可，同时可顺手做它的闸门引擎。"
+    },
+    {
+      "id": "LandArid",
+      "phase": 2,
+      "category": "story",
+      "note": "拜访卡利多，降落该沙漠星球即可解锁。"
+    },
+    {
+      "id": "LandExotic",
+      "phase": 2,
+      "category": "story",
+      "note": "拜访弗沙尼亚，降落这颗森林星球即可解锁。"
+    },
+    {
+      "id": "LandExoMoon",
+      "phase": 2,
+      "category": "story",
+      "note": "拜访诺福斯，降落弗沙尼亚的卫星即可解锁。"
+    },
+    {
+      "id": "LandRadiated",
+      "phase": 2,
+      "category": "story",
+      "note": "拜访阿特洛克斯，降落该辐射星球即可解锁。"
+    },
+    {
+      "id": "LandTundra",
+      "phase": 2,
+      "category": "story",
+      "note": "拜访格拉西欧，降落该冰封星球即可解锁。"
+    },
+    {
+      "id": "FastTravel",
+      "phase": 2,
+      "category": "normal",
+      "note": "使用闸门传送网在已解锁的星门之间传送一次；解开闸门仓后即可使用。"
+    },
+    {
+      "id": "BeatGame",
+      "phase": 2,
+      "category": "ending",
+      "note": "通过闸门入口进入未知世界，即本作结局。注意这是沙盒游戏，看完结局后存档仍可继续自由探索、回头补漏。"
+    },
+    {
+      "id": "SlideTime",
+      "phase": 1,
+      "category": "normal",
+      "note": "不间断滑行至少 10 秒；找一条长坡一路滑到底，中途别松手即可。"
+    },
+    {
+      "id": "RoverAirtime",
+      "phase": 1,
+      "category": "normal",
+      "note": "驾驶漫游车滞空至少 10 秒；开小车冲上地心柱子再冲出去，车会飘很久，不必装推进器。"
+    },
+    {
+      "id": "PlanetDance",
+      "phase": 2,
+      "category": "collectible",
+      "note": "在七颗行星上各跳一次舞；长按表情键调出舞蹈菜单，建议每到一个星球就顺手跳一次，避免最后补跑。"
+    },
+    {
+      "id": "BackpackFirework",
+      "phase": 2,
+      "category": "normal",
+      "note": "10 秒内发射 10 个烟花；先在化学实验室合成爆炸粉末，再按 1:1 做成烟花，插在大型漫游车车头车尾各 4 个、背包两肩各 1 个，连续发射即可。"
+    },
+    {
+      "id": "MPSession",
+      "phase": 3,
+      "category": "online",
+      "note": "加入或开启一个多人游戏会话，进任意一个公开或好友房间即可解锁。"
+    },
+    {
+      "id": "GuestResearch",
+      "phase": 3,
+      "category": "online",
+      "note": "在另一位玩家的游戏里使用研究仓完成一次研究，需要进对方存档操作，记得提前约人。"
+    },
+    {
+      "id": "MPCore",
+      "phase": 3,
+      "category": "online",
+      "note": "在多人游戏中探索任意行星的核心部分，和队友一起下地心即可。"
+    },
+    {
+      "id": "MPTime",
+      "phase": 3,
+      "category": "online",
+      "note": "在多人模式中累计游玩超过 4 小时；可以开着房间挂机慢慢累计，不必全程操作。"
+    },
+    {
+      "id": "CoOpShuttle",
+      "phase": 3,
+      "category": "online",
+      "note": "与另一名玩家乘坐同一架航天飞机降落到行星上；一人驾驶、一人同乘即可，见下方决策点。"
+    },
+    {
+      "id": "AllAchievements",
+      "phase": 3,
+      "category": "ending",
+      "note": "获得全部成就后解锁白金印章。注意「首次发现」与「流浪者之路」属于后续流浪者更新、在 Steam 上单列为 DLC，其余 54 项集齐即可触发本成就。"
+    },
+    {
+      "id": "WandererFirstProbe",
+      "phase": 3,
+      "category": "dlc",
+      "note": "用探测器扫描仪找到一个古老探测器。七颗行星各有一个，扫描仪是一次性消耗品、一个只能扫一个，准备好足量再出发，具体见下方决策点。"
+    },
+    {
+      "id": "WandererAllProbes",
+      "phase": 3,
+      "category": "dlc",
+      "note": "扫齐七颗行星的古老探测器后，流浪者会在最后一个探测器的裂缝处现身，与其互动即可解锁；若他消失，重新放一个扫描仪就能让他再出现。"
+    }
+  ]
+}

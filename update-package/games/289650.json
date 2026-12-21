@@ -1,0 +1,478 @@
+{
+  "appid": "289650",
+  "name": "刺客信条：大革命",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "60-80（本体收集约 40-50 + 死灵之王 DLC 约 8-12 + 联机合作看匹配）",
+    "difficulty": 5,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://www.powerpyx.com/assassins-creed-unity-trophy-guide-roadmap/",
+    "updatedAt": "2026-12-17",
+    "summary": "本作无剧情分支、无多结局、无影响成就的难度选择，一周目即可白金，通关后巴黎仍在、绝大多数遗漏都能回头补。真正要提前规划的是四件事：一是联机合作成就（复活、非致命击倒、同步刺杀、全奖励）需要匹配到其他玩家，服务器至今仍可匹配随机玩家但直接邀请常无效，建议早做、挑高峰时段；二是 18 个诺斯特拉达姆士谜团符号只能用鹰眼视觉看见且不上地图，漏了要满城找；三是宝箱、俯瞰点、帽徽和凡尔赛 100% 这类大收集，跟攻略分区清最省事；四是 Ubisoft Connect 与 Steam 之间偶发成就不同步，发现没跳杯就重登客户端、清缓存重新触发。死灵之王 DLC 的 7 个成就通关后单独进 Franciade 完成即可。整体不难，难在收集量、联机组队和同步故障这三处耐心活。"
+  },
+  "checkpoints": [
+    {
+      "id": "steam-sync",
+      "severity": "caution",
+      "name": "开坑提醒 · Steam 成就同步异常",
+      "warning": "有玩家反馈 Ubisoft Connect 里已解锁的成就没有同步到 Steam，表现为游戏内跳杯但 Steam 列表不更新，2025 年间有多起报告。这不影响你实际达成条件，但会让清单数字对不上。",
+      "beforeAchievements": [],
+      "action": "发现成就没跳到 Steam 时，先完全退出并重新登录 Steam 客户端、清除 Steam 缓存后重启游戏；若仍未同步，回到 Ubisoft Connect 重新触发一次该成就的解锁条件即可补记。"
+    },
+    {
+      "id": "coop",
+      "severity": "info",
+      "name": "联机合作成就 · 需匹配其他玩家",
+      "warning": "复活伙伴、非致命击倒、同步刺杀、拿全合作奖励等成就必须在合作任务里完成；截至 2025 年服务器仍能匹配到随机玩家，但直接邀请好友经常无效。",
+      "beforeAchievements": [
+        "ACU_Ach_23",
+        "ACU_Ach_27",
+        "ACU_Ach_38",
+        "ACU_Ach_45",
+        "ACU_Ach_46",
+        "ACU_Ach_47"
+      ],
+      "action": "从合作任务菜单搜索匹配，等随机玩家进队，匹配慢就挑高峰时段多试几次。复活类可让队友从高处跳下再将其救起；同步刺杀找街边两名交谈的卫兵反复击倒重刷。"
+    },
+    {
+      "id": "nostradamus",
+      "severity": "caution",
+      "name": "诺斯特拉达姆士谜团 · 18 个隐藏符号",
+      "warning": "18 个谜团符号只能用鹰眼视觉看到，也不会标在地图上，是全流程最容易漏掉的收集，漏一个就拿不到中世纪护甲相关成就。",
+      "beforeAchievements": [
+        "ACU_Ach_22",
+        "ACU_Ach_34"
+      ],
+      "action": "每到一个区域就用鹰眼视觉扫一遍任务起点周围，看到符号先解掉；解开全部 18 个后到剧场咖啡店的护甲室领取中世纪护甲。漏了通关后仍能在巴黎继续找。"
+    },
+    {
+      "id": "collectibles",
+      "severity": "caution",
+      "name": "大收集 · 宝箱 / 俯瞰点 / 帽徽 / 凡尔赛",
+      "warning": "好奇心要开遍所有宝箱、全景要同步所有俯瞰点、三色旗要集齐所有帽徽，数量大且分散；凡尔赛 100% 还需先在主线解锁凡尔赛区域。",
+      "beforeAchievements": [
+        "ACU_Ach_26",
+        "ACU_Ach_30",
+        "ACU_Ach_35",
+        "ACU_Ach_33"
+      ],
+      "action": "照收集地图逐区清理，边推主线边顺手做；通关后巴黎仍在，可继续补齐。凡尔赛要在序列 5 解锁后立刻做满 100%，避免最后回头。"
+    },
+    {
+      "id": "helix-rift",
+      "severity": "info",
+      "name": "裂缝任务 · 三项 Helix 内容",
+      "warning": "无主之地、需要更多数据、解冻三个成就都来自 Helix 裂缝任务，新手容易找不到入口而误以为是限时内容。",
+      "beforeAchievements": [
+        "ACU_Ach_14",
+        "ACU_Ach_15",
+        "ACU_Ach_16"
+      ],
+      "action": "在主菜单的 Helix 裂缝入口进入，裂缝任务长期开放、不受主线进度限制，随时可做：刷完所有裂缝拿「无主之地」，其中拿到 3 次数据奖励和累计释放 10 名被困刺客分别解锁另外两个。"
+    },
+    {
+      "id": "all-challenges",
+      "severity": "caution",
+      "name": "我全部都要 · 所有单机任务挑战",
+      "warning": "该成就要求完成所有单人记忆任务的挑战目标，一遍主线通常无法全部达成，必须重玩部分序列补挑战。",
+      "beforeAchievements": [
+        "ACU_Ach_18"
+      ],
+      "action": "通关后用 Animus 序列选择重玩未达成挑战的记忆，逐条补齐挑战目标；漏掉挑战不影响通关，随时能回头补。"
+    },
+    {
+      "id": "dead-kings",
+      "severity": "info",
+      "name": "死灵之王 DLC · 7 个成就需单独进入",
+      "warning": "氢键、伊甸的碎片、法兰西亚德的守护者等 7 个成就属于 Dead Kings（死灵之王）DLC，必须在独立的 Franciade 区域完成，不会随本体主线自动解锁。",
+      "beforeAchievements": [
+        "ACU_Ach_52",
+        "ACU_Ach_51",
+        "ACU_Ach_53",
+        "ACU_Ach_54",
+        "ACU_Ach_56",
+        "ACU_Ach_57",
+        "ACU_Ach_55"
+      ],
+      "action": "通关本体序列 12 后从菜单进入死灵之王，先做序列 13 主线拿「伊甸的碎片」，再清法兰西亚德支线与哨站；100% 同步、铡刀枪五连杀、入侵者领袖等成就一并完成。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑准备",
+      "goal": "确认走一周目路线：先了解联机合作成就需要匹配玩家、有 Steam 同步异常风险。备好一份诺斯特拉达姆士谜团与宝箱收集地图。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 主线推进（序列 1-12）",
+      "goal": "跟随记忆序列 1-12 推完本体剧情，剧情成就自动解锁；过程中用鹰眼视觉顺手解谜团符号、开宝箱、同步俯瞰点、做 Helix 裂缝任务。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 全收集与挑战（通关后自由探索）",
+      "goal": "补全宝箱、俯瞰点、帽徽、凡尔赛 100%、18 个谜团中世纪护甲、所有单机任务挑战、技能全解锁；漏项都能回头补。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 死灵之王 DLC 与联机收尾",
+      "goal": "进入 Franciade 完成 DLC 7 项（含序列 13、100% 同步）；再匹配玩家做完全部合作成就，最后核对 Steam 是否全部同步。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ACU_Ach_1",
+      "phase": 2,
+      "category": "story",
+      "note": "完成序章，剧情自动解锁。"
+    },
+    {
+      "id": "ACU_Ach_2",
+      "phase": 2,
+      "category": "story",
+      "note": "完成记忆序列 1，随主线自动解锁。"
+    },
+    {
+      "id": "ACU_Ach_3",
+      "phase": 2,
+      "category": "story",
+      "note": "完成记忆序列 2，随主线自动解锁。"
+    },
+    {
+      "id": "ACU_Ach_4",
+      "phase": 2,
+      "category": "story",
+      "note": "完成记忆序列 3，随主线自动解锁。"
+    },
+    {
+      "id": "ACU_Ach_5",
+      "phase": 2,
+      "category": "story",
+      "note": "完成记忆序列 4，随主线自动解锁。"
+    },
+    {
+      "id": "ACU_Ach_6",
+      "phase": 2,
+      "category": "story",
+      "note": "完成记忆序列 5，随主线自动解锁。"
+    },
+    {
+      "id": "ACU_Ach_7",
+      "phase": 2,
+      "category": "story",
+      "note": "完成记忆序列 6，随主线自动解锁。"
+    },
+    {
+      "id": "ACU_Ach_8",
+      "phase": 2,
+      "category": "story",
+      "note": "完成记忆序列 7，随主线自动解锁。"
+    },
+    {
+      "id": "ACU_Ach_9",
+      "phase": 2,
+      "category": "story",
+      "note": "完成记忆序列 8，随主线自动解锁。"
+    },
+    {
+      "id": "ACU_Ach_10",
+      "phase": 2,
+      "category": "story",
+      "note": "完成记忆序列 9，随主线自动解锁。"
+    },
+    {
+      "id": "ACU_Ach_11",
+      "phase": 2,
+      "category": "story",
+      "note": "完成记忆序列 10，随主线自动解锁。"
+    },
+    {
+      "id": "ACU_Ach_12",
+      "phase": 2,
+      "category": "story",
+      "note": "完成记忆序列 11，随主线自动解锁。"
+    },
+    {
+      "id": "ACU_Ach_13",
+      "phase": 2,
+      "category": "story",
+      "note": "完成记忆序列 12，本体主线通关自动解锁。"
+    },
+    {
+      "id": "ACU_Ach_14",
+      "phase": 3,
+      "category": "normal",
+      "note": "完成所有 Helix 裂缝任务。在主菜单裂缝入口进入，长期开放，随做随算，见下方裂缝任务提示。"
+    },
+    {
+      "id": "ACU_Ach_15",
+      "phase": 3,
+      "category": "normal",
+      "note": "在 Helix 裂缝任务里累计拿到 3 个数据额外奖励。多刷几次裂缝任务即可凑齐，见下方裂缝任务提示。"
+    },
+    {
+      "id": "ACU_Ach_16",
+      "phase": 3,
+      "category": "normal",
+      "note": "在 Helix 裂缝任务里累计释放 10 名被困刺客。裂缝里留意被困目标，逐一解救，见下方裂缝任务提示。"
+    },
+    {
+      "id": "ACU_Ach_17",
+      "phase": 3,
+      "category": "grind",
+      "note": "累计刺杀 100 名敌人。跟着主线推进自然接近，差一点就找守卫密集处反复暗杀补齐。"
+    },
+    {
+      "id": "ACU_Ach_18",
+      "phase": 3,
+      "category": "normal",
+      "note": "完成所有单机记忆任务的挑战目标。一遍主线通常做不全，通关后用序列选择重玩补挑战，见「我全部都要」决策点。",
+      "warning": true,
+      "checkpoint": "all-challenges"
+    },
+    {
+      "id": "ACU_Ach_19",
+      "phase": 2,
+      "category": "normal",
+      "note": "装修你的第一间社交俱乐部（咖啡馆）。在任意区域的社交俱乐部界面完成首次装修即可。"
+    },
+    {
+      "id": "ACU_Ach_20",
+      "phase": 3,
+      "category": "normal",
+      "note": "装修全部社交俱乐部并完成它们的所有任务。逐区把俱乐部升满、清完俱乐部任务即可。"
+    },
+    {
+      "id": "ACU_Ach_21",
+      "phase": 3,
+      "category": "normal",
+      "note": "使出 10 次空中刺杀。从高处、屋顶或阳台对下方敌人跳下暗杀，累计 10 次；草堆掩护后跳杀也算。"
+    },
+    {
+      "id": "ACU_Ach_22",
+      "phase": 3,
+      "category": "collectible",
+      "note": "解开全部 18 个诺斯特拉达姆士谜团，在剧场咖啡店护甲室解锁中世纪护甲。符号只能用鹰眼视觉看见，见「诺斯特拉达姆士谜团」决策点。",
+      "warning": true,
+      "checkpoint": "nostradamus"
+    },
+    {
+      "id": "ACU_Ach_23",
+      "phase": 4,
+      "category": "online",
+      "note": "完成一场多人合作任务。从合作菜单匹配到其他玩家后进任一合作任务完成即可，见「联机合作成就」决策点。"
+    },
+    {
+      "id": "ACU_Ach_24",
+      "phase": 3,
+      "category": "normal",
+      "note": "完成所有训练任务。在主菜单或剧场咖啡店进入训练场，把格斗、潜行、跑酷等训练项目全过一遍。"
+    },
+    {
+      "id": "ACU_Ach_25",
+      "phase": 3,
+      "category": "collectible",
+      "note": "解锁（撬开）20 个宝箱。跟着收集地图开箱即可，累计 20 个，见「大收集」决策点。"
+    },
+    {
+      "id": "ACU_Ach_26",
+      "phase": 3,
+      "category": "collectible",
+      "note": "打开游戏中的每一个宝箱。数量多且分散，照收集地图逐区清理，通关后可继续补，见「大收集」决策点。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "ACU_Ach_27",
+      "phase": 4,
+      "category": "online",
+      "note": "把所有多人合作任务与盗窃任务各完成至少一次。匹配到其他玩家后逐列清单刷一遍，见「联机合作成就」决策点。"
+    },
+    {
+      "id": "ACU_Ach_28",
+      "phase": 3,
+      "category": "normal",
+      "note": "累计赚满 50000 法磅。多开宝箱、提升剧场咖啡店收入，推进中自然达成。"
+    },
+    {
+      "id": "ACU_Ach_29",
+      "phase": 3,
+      "category": "normal",
+      "note": "使出一次地面处决。把敌人击倒在地后靠近按处决键即可，任何战斗都容易触发。"
+    },
+    {
+      "id": "ACU_Ach_30",
+      "phase": 3,
+      "category": "collectible",
+      "note": "同步所有俯瞰点。每区爬到最高点做同步，照收集地图清，通关后可补，见「大收集」决策点。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "ACU_Ach_31",
+      "phase": 3,
+      "category": "normal",
+      "note": "完成 10 次群众事件。街头遇到民众被骚扰等事件时上前相助，累计 10 次即可。"
+    },
+    {
+      "id": "ACU_Ach_32",
+      "phase": 3,
+      "category": "normal",
+      "note": "解决一个谋杀之谜。在地图上找谋杀案线索标记，跟随线索指认凶手即可。"
+    },
+    {
+      "id": "ACU_Ach_33",
+      "phase": 3,
+      "category": "collectible",
+      "note": "凡尔赛区域达到 100% 完成度。主线解锁凡尔赛后立刻按清单做完所有内容，见「大收集」决策点。"
+    },
+    {
+      "id": "ACU_Ach_34",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成一个诺斯特拉达姆士谜团。用鹰眼视觉找到任一谜团符号并解开，18 个里任意完成一个即可，见「诺斯特拉达姆士谜团」决策点。"
+    },
+    {
+      "id": "ACU_Ach_35",
+      "phase": 3,
+      "category": "collectible",
+      "note": "收集到所有帽徽。帽徽分散在巴黎各区，照收集地图逐一拿齐，通关后可补，见「大收集」决策点。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "ACU_Ach_36",
+      "phase": 3,
+      "category": "normal",
+      "note": "在街上丢弃 20 个钱袋。身上带钱时对着地面按丢弃键，累计丢 20 次即可。"
+    },
+    {
+      "id": "ACU_Ach_37",
+      "phase": 3,
+      "category": "normal",
+      "note": "在剧场咖啡店欣赏一场演出。靠近剧场舞台坐下观看演出片刻即可解锁。"
+    },
+    {
+      "id": "ACU_Ach_38",
+      "phase": 4,
+      "category": "online",
+      "note": "拿到一场多人合作任务的全部奖励。同一合作任务重复完成几次，把三种奖励档都拿满，见「联机合作成就」决策点。"
+    },
+    {
+      "id": "ACU_Ach_39",
+      "phase": 2,
+      "category": "normal",
+      "note": "在单一区域内完成该区所有社交俱乐部任务。建议选西岱岛的俱乐部，把该区俱乐部任务清空即可。"
+    },
+    {
+      "id": "ACU_Ach_40",
+      "phase": 3,
+      "category": "normal",
+      "note": "从亚诺的阳台欣赏巴黎美景。回到亚诺住处，走到阳台边停留数秒即可解锁。"
+    },
+    {
+      "id": "ACU_Ach_41",
+      "phase": 3,
+      "category": "grind",
+      "note": "用长柄武器杀死 20 名敌人。装备长枪一类长柄武器反复击杀，累计 20 人。"
+    },
+    {
+      "id": "ACU_Ach_42",
+      "phase": 3,
+      "category": "grind",
+      "note": "用重武器杀死 20 名敌人。装备重型斧锤一类武器反复击杀，累计 20 人。"
+    },
+    {
+      "id": "ACU_Ach_43",
+      "phase": 3,
+      "category": "normal",
+      "note": "完成剧场咖啡店的所有整修。在剧场咖啡店界面把全部升级项目买齐即可。"
+    },
+    {
+      "id": "ACU_Ach_44",
+      "phase": 3,
+      "category": "normal",
+      "note": "用吊车平衡物砸死一名敌人。找一处吊车配重，把敌人引到下方再放下配重砸中即可。"
+    },
+    {
+      "id": "ACU_Ach_45",
+      "phase": 4,
+      "category": "online",
+      "note": "在多人合作任务中复活一名伙伴。匹配到队友后，让其从高处摔下倒地，你上前救起即可，见「联机合作成就」决策点。"
+    },
+    {
+      "id": "ACU_Ach_46",
+      "phase": 4,
+      "category": "online",
+      "note": "在一场多人合作任务里做出 10 次非致命击倒。按住非致命擒拿键放倒守卫，累计 10 次，见「联机合作成就」决策点。"
+    },
+    {
+      "id": "ACU_Ach_47",
+      "phase": 4,
+      "category": "online",
+      "note": "使出 10 次同步多人合作刺杀。和队友同时刺杀两名敌人累计 10 次，找街边交谈的卫兵反复刷，见「联机合作成就」决策点。"
+    },
+    {
+      "id": "ACU_Ach_48",
+      "phase": 3,
+      "category": "normal",
+      "note": "破坏 5 次警钟。街头警报响起时找到警钟并将其破坏，累计 5 次。"
+    },
+    {
+      "id": "ACU_Ach_49",
+      "phase": 3,
+      "category": "normal",
+      "note": "撬开 5 道门。对上锁的门使用开锁工具，累计 5 道即可。"
+    },
+    {
+      "id": "ACU_Ach_50",
+      "phase": 3,
+      "category": "grind",
+      "note": "解锁所有技能。技能点来自主线与合作任务里的同步收集点，做完全部合作任务和收集后把技能树点满即可。"
+    },
+    {
+      "id": "ACU_Ach_51",
+      "phase": 4,
+      "category": "dlc",
+      "note": "在死灵之王 DLC 中达成 100% 同步。进入 Franciade 后做完主线、支线与全部收集，见「死灵之王 DLC」决策点。"
+    },
+    {
+      "id": "ACU_Ach_52",
+      "phase": 4,
+      "category": "story",
+      "note": "完成记忆序列 13，即死灵之王 DLC 主线结局，随该 DLC 剧情自动解锁，见「死灵之王 DLC」决策点。"
+    },
+    {
+      "id": "ACU_Ach_53",
+      "phase": 4,
+      "category": "dlc",
+      "note": "完成「苏杰的遗产」任务并找到苏杰之鹰。死灵之王DLC里的指定支线，跟任务指引做完即可，见「死灵之王 DLC」决策点。"
+    },
+    {
+      "id": "ACU_Ach_54",
+      "phase": 4,
+      "category": "dlc",
+      "note": "血洗法兰西亚德所有哨站。把 DLC 地图上全部哨站据点各清一遍，见「死灵之王 DLC」决策点。"
+    },
+    {
+      "id": "ACU_Ach_55",
+      "phase": 4,
+      "category": "online",
+      "note": "在死灵之王 DLC 中至少各完成一次盗窃与多人合作任务。进入 DLC 的对应联机内容各做一遍，见「联机合作成就」与「死灵之王 DLC」决策点。"
+    },
+    {
+      "id": "ACU_Ach_56",
+      "phase": 4,
+      "category": "dlc",
+      "note": "用铡刀枪同时杀死 5 名敌人。装备铡刀枪，把 5 名守卫引到同一条直线上再开火穿透，见「死灵之王 DLC」决策点。"
+    },
+    {
+      "id": "ACU_Ach_57",
+      "phase": 4,
+      "category": "dlc",
+      "note": "杀死 15 名入侵者领袖。在 Franciade 地图上找到并击败全部 15 名入侵者头目，见「死灵之王 DLC」决策点。"
+    }
+  ]
+}

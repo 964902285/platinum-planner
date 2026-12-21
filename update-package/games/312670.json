@@ -1,0 +1,520 @@
+{
+  "appid": "312670",
+  "name": "Strange Brigade",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "30-40（本体首周目 8-12 + 极难二周目 8-12 + 三个 DLC 收集 6-8 + 群攻/联机/刷累计 6-8）",
+    "difficulty": 5,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=2398190453",
+    "updatedAt": "2026-12-18",
+    "summary": "本作共 60 个成就，本体 41 个、DLC 19 个，没有任何永久错过点——通关后可用章节选择重打任意关卡，结局二选一也能靠重打终章补另一个。要留意三件事：一是最终关「后世」结尾的两条成就互斥——朝阿米特（巨鳄）嘴里的赛缇姬开枪解锁「笑一个，狗崽子…」，不开枪让阿米特吞掉她则解锁「效忠国王和国家」，首周目先拿一条，另一条用章节选择重打终章补；二是「勇气的定义」要求本体 9 关全部在极难难度各通一次，极难通关一次后才解锁，进度按关卡分别记录、可分散补，DLC 关卡不计入，所以至少要走两遍本体；三是有 3 条合作成就必须真人和你联机（救队友 10 次、金币是队友两倍、用陷阱杀队友），需要提前约人。其余全是流程、收集与累计数值类，跟视频攻略边推边拿即可，累计数值在主菜单统计里可查。三个 DLC 的地毯式收集（金猫/人像/坛子/日记，外加贝斯护盾碎片）最耗时，建议单独留一段时间集中清。"
+  },
+  "checkpoints": [
+    {
+      "id": "two-endings",
+      "severity": "caution",
+      "name": "终章 · 赛缇姬两条结局互斥，需重打终章各拿一条",
+      "warning": "最终关结尾，赛缇姬被击败后会落进巨鳄阿米特口中。此时开枪射她解锁「笑一个，狗崽子…」，不开枪、等几秒让阿米特解决她则解锁「效忠国王和国家」——两条在同一遍流程里互斥。好在有章节选择，不算永久错过。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_SETEKI_SHOOT",
+        "ACHIEVEMENT_SETEKI_LEAVE"
+      ],
+      "action": "首周目结尾按自己顺手的方式选一条（想省事就开枪拿「笑一个，狗崽子…」），通关后用章节选择回到最终关「后世」，直接重打结尾过场选另一种即可补第二条。只重打终章，不用再走一整周目。"
+    },
+    {
+      "id": "extreme-difficulty",
+      "severity": "info",
+      "name": "极难难度 · 本体 9 关分别通一次，不必连着打",
+      "warning": "「勇气的定义」要求以极难难度完成游戏。极难难度要先通关一次本体才会解锁，且必须本体 9 关每关都在极难下打完一遍；进度在章节选择地图上按关卡分别记录，可以跳关、分散补，DLC 关卡不计入。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_EXTREME_LEVELS"
+      ],
+      "action": "首周目用普通难度熟悉流程并拿全收集，第二遍在关卡选择里把难度调成极难（三骷髅图标），逐关补完 9 关即可。极难敌人更多更硬，但仍有常规检查点，建议满编四人合作、带升级武器与顺手的护身符；单机极难不推荐。"
+    },
+    {
+      "id": "coop-online",
+      "severity": "info",
+      "name": "合作成就 · 三条需真人联机，提前约人",
+      "warning": "「各有所好」（救队友出石棺 10 次）、「珍贵朋友缠身」（收集金币是每位队友的两倍）、「非正人君子所为」（用任意陷阱杀死一个队友）都涉及其他真人玩家，单人无法完成。这是白金最大的社交门槛，但任何时候都能补，不会永久失去。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_COOP_TEAM_MATE_REVIVES",
+        "ACHIEVEMENT_COOP_GOLD_HOG",
+        "ACHIEVEMENT_COOP_TEAM_MATE_KILLER"
+      ],
+      "action": "开坑前约一位朋友一起联机：进关后多让队友倒地由你救、刻意多开宝箱把金币拉到队友两倍、在有陷阱的关卡把队友引到陷阱旁触发。三条可在一两局内顺手做完，做不完随时再约。"
+    },
+    {
+      "id": "base-collectibles",
+      "severity": "caution",
+      "name": "本体收集 · 猫像/坛子/圣物/日记/护身符宝石，漏了重打该关",
+      "warning": "本体四类主收集（猫咪神像、克诺珀斯坛、文物、日记）以及武器、护身符与宝石都绑定具体关卡。首遍若没拿全，通关后可用章节选择回到对应关卡重拿；其中宝石需要在关卡里反复刷宝箱才出，最费时间。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_ALL_CATS",
+        "ACHIEVEMENT_ALL_JARS",
+        "ACHIEVEMENT_ALL_RELICS",
+        "ACHIEVEMENT_ALL_DIARIES",
+        "ACHIEVEMENT_ALL_AMULETS_GEMS",
+        "ACHIEVEMENT_ALL_WEAPONS"
+      ],
+      "action": "首遍照全收集图文或视频攻略边推边拿，圣物每集齐 4 件给 1 点技能点，本体 9 关圣物全收后才能解锁全部护身符。宝石可在第一关反复开第一个宝箱、到第二个宝箱附近的存档点存一次再重开任务刷，刷到后务必存档，否则不计入。"
+    },
+    {
+      "id": "dlc-packs",
+      "severity": "info",
+      "name": "三个 DLC 资料片 · 各带一套地毯式收集（19 个成就）",
+      "warning": "死亡之岛、沉没王国、愤怒金字塔三个资料片各有金猫/人像/坛子/日记四类全收集，外加贝斯护盾上半、下半与重组，以及金字塔的恶魔 BOSS。这 19 个成就与本体独立，不影响极难通关成就，但需要在关卡选择里逐关清。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_DLC_1_LEVEL_JUNGLE_ISLAND",
+        "ACHIEVEMENT_DLC_2_LEVEL_CAVE_TEMPLE",
+        "ACHIEVEMENT_DLC_3_LEVEL_NEW_EGYPT",
+        "ACHIEVEMENT_DLC_3_KILL_SETEKI"
+      ],
+      "action": "确保已拥有三个资料片。每个资料片照全收集视频走一遍，把四类收集与护盾碎片一起拿齐；金字塔资料片最后打完恶魔 BOSS 即可。漏了用章节选择重进该资料片关卡补。"
+    },
+    {
+      "id": "grind-stats",
+      "severity": "info",
+      "name": "累计数值 · 杀敌/陶罐/金币/里程等，大多自然解锁",
+      "warning": "杀敌 501、近战处决 100、陶罐 100、金币 10000、死亡 50、骷髅 100、行走 24 英里、低血量累计 20 分钟等都属于累计数值，不绑定单一关卡，绝大多数在两遍本体加 DLC 的过程中自然达成。",
+      "beforeAchievements": [
+        "ACHIEVEMENT_ENEMIES_KILLED",
+        "ACHIEVEMENT_DISTANCE_TRAVELLED",
+        "ACHIEVEMENT_LOW_HEALTH_DURATION"
+      ],
+      "action": "推进时顺手打碎沿途陶罐、多开宝箱；通关后若还差，在主菜单统计页看差多少。低血量 20 分钟可在简单难度把自己炸到红血后找安全角落挂机；近战处决要先击倒敌人再按近战终结。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑准备",
+      "goal": "确认终章两结局互斥、极难需第二遍、三条合作成就要约人；备好本体与三个 DLC 的全收集攻略。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 首周目（普通难度，主线 + 本体收集）",
+      "goal": "走完本体 9 关，照攻略拿齐猫像/坛子/圣物/日记/武器/护身符宝石，顺手做完各关专属小任务与终章结局之一。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 补另一结局 + 三个 DLC",
+      "goal": "章节选择重打终章拿另一条结局成就；逐个清理死亡之岛、沉没王国、愤怒金字塔的收集与护盾碎片、恶魔 BOSS。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 极难通关 + 群攻/联机 + 刷累计",
+      "goal": "把本体 9 关在极难下各通一次；完成群攻模式三成就与三条合作成就；补齐剩余杀敌、金币、里程、低血量等累计数值。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ACHIEVEMENT_ALL_CATS",
+      "phase": 2,
+      "category": "collectible",
+      "note": "收集本体全部猫咪神像。照全收集攻略逐关拿，漏了可用章节选择回该关重拿。"
+    },
+    {
+      "id": "ACHIEVEMENT_ALL_JARS",
+      "phase": 2,
+      "category": "collectible",
+      "note": "收集本体全部克诺珀斯坛。多在圣物房间与陷阱旁寻找，漏了重打对应关卡。"
+    },
+    {
+      "id": "ACHIEVEMENT_ALL_RELICS",
+      "phase": 2,
+      "category": "collectible",
+      "note": "完成本体文物主收藏。每集齐 4 件给 1 点技能点，是解锁护身符的前提。"
+    },
+    {
+      "id": "ACHIEVEMENT_ALL_DIARIES",
+      "phase": 2,
+      "category": "collectible",
+      "note": "完成本体日记主收藏。逐关找齐散落的日记，漏了用章节选择补。"
+    },
+    {
+      "id": "ACHIEVEMENT_DISTANCE_TRAVELLED",
+      "phase": 4,
+      "category": "grind",
+      "note": "累计行走超过 24 英里。两遍本体加 DLC 探索自然达成，进度见主菜单统计。"
+    },
+    {
+      "id": "ACHIEVEMENT_ALL_WEAPONS",
+      "phase": 2,
+      "category": "collectible",
+      "note": "解锁全部武器。跟着圣物收集与武器箱解锁走，本体全收后自然拿齐。"
+    },
+    {
+      "id": "ACHIEVEMENT_ALL_AMULETS_GEMS",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找齐每一种护身符与宝石。护身符靠圣物技能点解锁，宝石在第一关反复开第一个宝箱刷，刷到后要存档。",
+      "warning": true,
+      "checkpoint": "base-collectibles"
+    },
+    {
+      "id": "ACHIEVEMENT_AMULET_ATTACK_CHAIN",
+      "phase": 2,
+      "category": "normal",
+      "note": "连续使用 3 个护身符攻击。装备三个可用攻击护身符，对着敌人连续按出三次即可。"
+    },
+    {
+      "id": "ACHIEVEMENT_SETEKI_LEAVE",
+      "phase": 3,
+      "category": "ending",
+      "note": "终章「后世」击败赛缇姬后，过场里不要开枪，等几秒让阿米特吞掉她。与「笑一个，狗崽子…」互斥，用章节选择重打终章补。",
+      "warning": true,
+      "checkpoint": "two-endings"
+    },
+    {
+      "id": "ACHIEVEMENT_SETEKI_SHOOT",
+      "phase": 2,
+      "category": "ending",
+      "note": "终章「后世」结尾，趁赛缇姬落在阿米特（巨鳄）嘴里时开枪射她。首周目可先拿这条，另一条重打终章补。",
+      "warning": true,
+      "checkpoint": "two-endings"
+    },
+    {
+      "id": "ACHIEVEMENT_ENEMIES_KILLED",
+      "phase": 4,
+      "category": "grind",
+      "note": "累计杀死 501 个敌人。一遍本体就超过 1000 杀，通常自然解锁，差一点可在群攻模式刷。"
+    },
+    {
+      "id": "ACHIEVEMENT_ENEMIES_MELEED",
+      "phase": 4,
+      "category": "grind",
+      "note": "用近战攻击消灭 100 个敌人。先把敌人打到倒地，再近战终结才计数；按近战键踹倒再补一下最省事。"
+    },
+    {
+      "id": "ACHIEVEMENT_GOLD_FROM_CHESTS",
+      "phase": 4,
+      "category": "grind",
+      "note": "从宝箱累计收集 10000 枚金币。每关都开宝箱，两遍下来会远超此数，不用刻意刷。"
+    },
+    {
+      "id": "ACHIEVEMENT_POTTERY_VANDAL",
+      "phase": 4,
+      "category": "grind",
+      "note": "摧毁 100 个陶罐。沿途陶罐顺手用手枪打碎即可，无限弹药，通关过程自然达成。"
+    },
+    {
+      "id": "ACHIEVEMENT_MANY_DEATHS",
+      "phase": 4,
+      "category": "grind",
+      "note": "累计死亡 50 次。硬闯高难度或故意摔落都能刷，通常通两遍自然够数。"
+    },
+    {
+      "id": "ACHIEVEMENT_FIND_RELIC",
+      "phase": 2,
+      "category": "story",
+      "note": "找到第一件圣物，剧情探索白送，通常在首关就能拿到。"
+    },
+    {
+      "id": "ACHIEVEMENT_POTION_DRINKER",
+      "phase": 2,
+      "category": "normal",
+      "note": "一关之内、不死亡不重开喝下 6 瓶生命药水。挑一关敌人密集处，血量掉一半就喝，凑够 6 瓶。"
+    },
+    {
+      "id": "ACHIEVEMENT_SERIAL_REVIVEE",
+      "phase": 2,
+      "category": "normal",
+      "note": "不重开关卡的情况下离开石棺 5 次。故意倒地 5 次再被救起（或自己脱离），全程别按重开。"
+    },
+    {
+      "id": "ACHIEVEMENT_SKELETONS_KILLED",
+      "phase": 4,
+      "category": "grind",
+      "note": "杀死 100 个骷髅。骷髅从第 6 关「致命洞穴」起大量出现，通一遍基本就够。"
+    },
+    {
+      "id": "ACHIEVEMENT_LOW_HEALTH_DURATION",
+      "phase": 4,
+      "category": "grind",
+      "note": "低血量（画面变黑白、只剩最后一格红血）累计 20 分钟。建议简单难度把自己炸残后找安全角落挂机，累计计时不必连续。"
+    },
+    {
+      "id": "ACHIEVEMENT_USE_ALL_CHARACTERS",
+      "phase": 2,
+      "category": "normal",
+      "note": "用前四位奇兵旅成员各通关一个关卡。单人就能做：在关卡选择里换人，用四个初始角色分别打通任意一关。"
+    },
+    {
+      "id": "ACHIEVEMENT_PUZZLE_PRO",
+      "phase": 2,
+      "category": "normal",
+      "note": "解决游戏中每一种谜题大门。包括图形按顺序触发、九选三、通水管、击打绿砖等，跟着流程全做一遍即可。"
+    },
+    {
+      "id": "ACHIEVEMENT_ONE_SHOT_MULTI_KILL",
+      "phase": 2,
+      "category": "normal",
+      "note": "一枪杀死 3 个敌人。用铳枪或圣甲虫发射器等范围武器，把小怪引到一起一发解决最省事。"
+    },
+    {
+      "id": "ACHIEVEMENT_ANNOY_NARRATOR",
+      "phase": 2,
+      "category": "normal",
+      "note": "惹恼旁白员。开局或关卡里站着不动发呆一会儿，旁白反复催促后即解锁。"
+    },
+    {
+      "id": "ACHIEVEMENT_MELEE_SPEED",
+      "phase": 2,
+      "category": "normal",
+      "note": "30 秒内近战杀死 5 个敌人。简单难度找一群小怪，用近战连踹（击倒再终结）凑够 5 个。"
+    },
+    {
+      "id": "ACHIEVEMENT_LOW_HEALTH_KILLER",
+      "phase": 2,
+      "category": "normal",
+      "note": "在低血量（红血）状态下杀死 20 个敌人。简单难度先把自己打到残血，再清理小怪。"
+    },
+    {
+      "id": "ACHIEVEMENT_DESTROY_SOUL_CAGE",
+      "phase": 2,
+      "category": "normal",
+      "note": "摧毁一个灵魂囚笼。流程中遇到就打掉，剧情相关，不用刻意找。"
+    },
+    {
+      "id": "ACHIEVEMENT_LEVEL_HARBINS",
+      "phase": 2,
+      "category": "normal",
+      "note": "在哈宾的挖掘场地打开石棺室，该关专属互动，跟着主线推进即可。"
+    },
+    {
+      "id": "ACHIEVEMENT_LEVEL_POND_PATHS",
+      "phase": 2,
+      "category": "boss",
+      "note": "打败隐秘山谷中的捍卫者（BOSS），该关主线白送。"
+    },
+    {
+      "id": "ACHIEVEMENT_LEVEL_TUNNELS",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成瓦吉特隧道中的光束谜题，照关卡流程解开即解锁。"
+    },
+    {
+      "id": "ACHIEVEMENT_LEVEL_STONE_CHURCH",
+      "phase": 2,
+      "category": "boss",
+      "note": "打败高耸神庙中的守护者（BOSS）。这场是本作较硬的一战，极难下尤甚，注意躲冲锋与保留药水。"
+    },
+    {
+      "id": "ACHIEVEMENT_LEVEL_SACRED_CAVE",
+      "phase": 2,
+      "category": "normal",
+      "note": "解决致命洞穴的迷宫并打开大门。过第 5 只猫后会看到两侧有雕像与蓝火把的显眼大门，互动后走完迷宫。"
+    },
+    {
+      "id": "ACHIEVEMENT_LEVEL_VILLAGE",
+      "phase": 2,
+      "category": "boss",
+      "note": "杀死被诅咒村庄里的大锤捍卫者（BOSS），该关主线白送。"
+    },
+    {
+      "id": "ACHIEVEMENT_LEVEL_STORM_TOWN",
+      "phase": 2,
+      "category": "normal",
+      "note": "打开弃城中的隐藏圣物室。关卡后段找墙上带蓝色球体的店铺，射球开门、踩压力板再射另外三个球，进密室解谜即可。"
+    },
+    {
+      "id": "ACHIEVEMENT_LEVEL_GREAT_PYRAMID",
+      "phase": 2,
+      "category": "normal",
+      "note": "激活宏伟金字塔关卡中的死亡射线，该关主线白送。"
+    },
+    {
+      "id": "ACHIEVEMENT_HORDE_BEAT_ROUND",
+      "phase": 4,
+      "category": "normal",
+      "note": "完成群攻模式的第一轮。在主菜单选群攻模式打过首轮即可。"
+    },
+    {
+      "id": "ACHIEVEMENT_HORDE_CANT_TOUCH_THIS",
+      "phase": 4,
+      "category": "normal",
+      "note": "在群攻模式不受伤到达第 4 波。全程靠翻滚与掩体避免掉血，受伤就重开本轮。"
+    },
+    {
+      "id": "ACHIEVEMENT_HORDE_GOLD_DOOR",
+      "phase": 4,
+      "category": "normal",
+      "note": "在群攻模式打开一扇金门，打过一定波次后会刷出，开到即解锁。"
+    },
+    {
+      "id": "ACHIEVEMENT_COOP_TEAM_MATE_REVIVES",
+      "phase": 4,
+      "category": "online",
+      "note": "联机时 10 次把队友从石棺中救出。约朋友一起打，多让队友倒地由你救即可。",
+      "warning": true,
+      "checkpoint": "coop-online"
+    },
+    {
+      "id": "ACHIEVEMENT_COOP_GOLD_HOG",
+      "phase": 4,
+      "category": "online",
+      "note": "联机时收集的金币是每位队友的两倍。多开宝箱把金币拉开差距，需真人队友配合。",
+      "warning": true,
+      "checkpoint": "coop-online"
+    },
+    {
+      "id": "ACHIEVEMENT_COOP_TEAM_MATE_KILLER",
+      "phase": 4,
+      "category": "online",
+      "note": "联机时用任意陷阱杀死一个队友。找带陷阱的关卡把队友引过去触发，需真人队友配合。",
+      "warning": true,
+      "checkpoint": "coop-online"
+    },
+    {
+      "id": "ACHIEVEMENT_DLC_1_ALL_CATS",
+      "phase": 3,
+      "category": "dlc",
+      "note": "死亡之岛资料片：收集丛林里的金色猫咪神像。照 DLC 全收集攻略逐处拿。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "ACHIEVEMENT_DLC_1_ALL_RELICS",
+      "phase": 3,
+      "category": "dlc",
+      "note": "死亡之岛资料片：挖出遗落在丛林里的全部人像（文物）。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "ACHIEVEMENT_DLC_1_ALL_JARS",
+      "phase": 3,
+      "category": "dlc",
+      "note": "死亡之岛资料片：摧毁藏在丛林里的全部克诺珀斯坛。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "ACHIEVEMENT_DLC_1_ALL_DIARIES",
+      "phase": 3,
+      "category": "dlc",
+      "note": "死亡之岛资料片：找到丛林里的全部日记。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "ACHIEVEMENT_DLC_1_LEVEL_JUNGLE_ISLAND",
+      "phase": 3,
+      "category": "dlc",
+      "note": "死亡之岛资料片：收集贝斯护盾的上半部分，走完该资料片主线即可拿到。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "ACHIEVEMENT_DLC_2_ALL_CATS",
+      "phase": 3,
+      "category": "dlc",
+      "note": "沉没王国资料片：收集洞穴里的猫咪神像。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "ACHIEVEMENT_DLC_2_ALL_RELICS",
+      "phase": 3,
+      "category": "dlc",
+      "note": "沉没王国资料片：找出遗落在洞穴里的全部人像（文物）。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "ACHIEVEMENT_DLC_2_ALL_JARS",
+      "phase": 3,
+      "category": "dlc",
+      "note": "沉没王国资料片：摧毁藏在洞穴里的全部克诺珀斯坛。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "ACHIEVEMENT_DLC_2_ALL_DIARIES",
+      "phase": 3,
+      "category": "dlc",
+      "note": "沉没王国资料片：找到洞穴里的全部日记。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "ACHIEVEMENT_DLC_2_LEVEL_CAVE_TEMPLE",
+      "phase": 3,
+      "category": "dlc",
+      "note": "沉没王国资料片：收集贝斯护盾的下半部分，走完该资料片主线即可拿到。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "ACHIEVEMENT_DLC_3_ALL_CATS",
+      "phase": 3,
+      "category": "dlc",
+      "note": "愤怒金字塔资料片：收集金字塔外的猫咪神像。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "ACHIEVEMENT_DLC_3_ALL_RELICS",
+      "phase": 3,
+      "category": "dlc",
+      "note": "愤怒金字塔资料片：找到遗落在埃及的全部人像（文物）。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "ACHIEVEMENT_DLC_3_ALL_JARS",
+      "phase": 3,
+      "category": "dlc",
+      "note": "愤怒金字塔资料片：摧毁藏在金字塔里的全部克诺珀斯坛。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "ACHIEVEMENT_DLC_3_ALL_DIARIES",
+      "phase": 3,
+      "category": "dlc",
+      "note": "愤怒金字塔资料片：找到金字塔附近的所有日记。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "ACHIEVEMENT_DLC_3_LEVEL_NEW_EGYPT",
+      "phase": 3,
+      "category": "dlc",
+      "note": "愤怒金字塔资料片：集齐上下两半后重新组合贝斯护盾，走完资料片主线解锁。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "ACHIEVEMENT_DLC_3_KILL_SETEKI",
+      "phase": 3,
+      "category": "boss",
+      "note": "愤怒金字塔资料片：打败潜伏在金字塔中的恶魔（BOSS），该资料片主线白送。",
+      "warning": true,
+      "checkpoint": "dlc-packs"
+    },
+    {
+      "id": "ACHIEVEMENT_PHOTO_FIRST_TIME",
+      "phase": 2,
+      "category": "normal",
+      "note": "首次进入照片模式。任意关卡里按对应键调出照片模式即可解锁。"
+    },
+    {
+      "id": "ACHIEVEMENT_PHOTO_PLAYER_PIC",
+      "phase": 2,
+      "category": "normal",
+      "note": "照片模式里把镜头对准自己的角色，先隐藏界面、再隐藏角色、随后重新显示角色，画面朝着角色即可解锁；没跳就转动镜头再试。"
+    },
+    {
+      "id": "ACHIEVEMENT_EXTREME_LEVELS",
+      "phase": 4,
+      "category": "normal",
+      "note": "极难难度通关成就「勇气的定义」：本体 9 关每关都在极难下打完一遍，进度按关卡记录、可分散补，DLC 关卡不计入，通关一次本体后才解锁极难。",
+      "warning": true,
+      "checkpoint": "extreme-difficulty"
+    }
+  ]
+}

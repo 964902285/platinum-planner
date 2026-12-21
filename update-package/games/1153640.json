@@ -1,0 +1,363 @@
+{
+  "appid": "1153640",
+  "name": "Chorus",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "25-30（标准主线约 15h + 35 支线/25 记忆/50 地点刷补约 10-15h；另有永久死亡档撞墙速死 1 分钟）",
+    "difficulty": 5,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=2831153503",
+    "updatedAt": "2026-12-17",
+    "summary": "本作 42 个成就里约 22 个是剧情流程白送，剩下全是支线、收集、专精和仪式技巧类，没有互斥选项、没有永久错过点——通关后选择「继续」会回到通关前的状态，可自由回头扫尾，首白基本不会翻车。真正要规划的是三件事：①「模范」要完成 35 个支线、「来自过去的声音」要找 25 段记忆、「太空旅行者」要拜访 50 个地点，支线很多是连续任务、跨星系解锁，边推主线边顺手做，别等到最后；②「精通武器/仪式/战斗」三个专精要刷满，建议打到最终战开头（打三块电池处）时逐项刷满，别只用一种武器或一种仪式；③「强大的破坏者」驾驶灵魂级飞船杀 75 人时，击杀数只有任务完成后才结算，中途别退出。「至少你努力过了」要开永久死亡新档在开场阿托克号撞墙自杀，1 分钟搞定。难度低、耗时中等，按清单推进即可稳妥白金。"
+  },
+  "checkpoints": [
+    {
+      "id": "post-game-free-roam",
+      "severity": "info",
+      "name": "通关机制 · 通关后继续会回到通关前，可自由扫尾",
+      "warning": "本作没有互斥选择，也没有永久错过点。通关后选「继续」会回到最终战之前的状态，之前漏掉的支线、收集、专精都能回头补，所以首遍不必为怕漏而焦虑。",
+      "beforeAchievements": [
+        "MissionMasterAndDisciple",
+        "FinishAllSideMissions",
+        "Find20Memories"
+      ],
+      "action": "主线正常推进，支线与收集顺手做；通关后读回通关前档，用自由飞行把剩余支线、记忆、地点和专精一次扫齐。"
+    },
+    {
+      "id": "mastery-grind",
+      "severity": "info",
+      "name": "三个专精 · 武器/仪式/战斗熟练度全满",
+      "warning": "「精通武器」「精通仪式」「精通战斗」要求对应熟练度全满，只用一种武器或一种仪式刷不满；熟练度菜单可查具体条目，「精通仪式」里的感知（捡钱）要专门刷满。",
+      "beforeAchievements": [
+        "MasteryOfWeapons",
+        "MasteryOfRites",
+        "MasteryOfCombat"
+      ],
+      "action": "全程换用不同武器、不同仪式能力，多按感知捡钱；建议打到最终战开头打三块电池处，用刷新的敌人把三个专精一次性补满（难度调简单更省事）。"
+    },
+    {
+      "id": "side-missions-collectibles",
+      "severity": "info",
+      "name": "支线与收集 · 35 支线 / 25 记忆 / 50 地点",
+      "warning": "「模范」需完成 35 个支线（总数多于 35，不必全做）、「来自过去的声音」需找 25 段记忆、「太空旅行者」需拜访 50 个地点；支线常是连续任务，要先在本星系做完再去下一星系才解锁后续。",
+      "beforeAchievements": [
+        "Finish5SideMissions",
+        "FinishAllSideMissions",
+        "Find20Memories",
+        "VisitAllLocations"
+      ],
+      "action": "地图上见问号就接，同一星系的支线连着做完再换区；勤用感知扫荡记忆和地点。通关后读回自由飞行继续补齐即可。"
+    },
+    {
+      "id": "large-ship-kills",
+      "severity": "info",
+      "name": "驾驶大船杀敌 · 击杀数须任务结束才结算",
+      "warning": "「强大的破坏者」要求在控制灵魂级飞船时击杀 75 名敌人，但这个击杀数只有任务完成后才会统计；中途退出或任务失败会白刷。",
+      "beforeAchievements": [
+        "KillWithALargeShip"
+      ],
+      "action": "主线/支线里遇到可操控大船的任务就借机刷敌，务必把任务打到完成再结算；不够就重刷该任务或找有灵魂级飞船的支线，杀几个后故意任务失败重来累积也行。"
+    },
+    {
+      "id": "permadeath-death",
+      "severity": "info",
+      "name": "永久死亡成就 · 开新档开场撞墙自杀",
+      "warning": "「至少你努力过了」要求在永久死亡模式下阵亡；这是唯一需要单独开新档的成就，但与主线无关、不影响其他进度。",
+      "beforeAchievements": [
+        "DieInPermadeath"
+      ],
+      "action": "新开一个永久死亡模式存档，在开场阿托克号逃亡段直接撞墙/撞障碍把自己撞死即可，约 1 分钟完成。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 主线通关（约 15h）",
+      "goal": "按剧情推进拿齐约 22 个剧情成就；沿途顺手做支线、用感知捡钱/找记忆、换不同武器与仪式，早刷专精与大船杀敌。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 通关后自由飞行扫尾",
+      "goal": "读回通关前状态，把 35 支线、25 记忆、50 地点、三个专精及各类仪式/武器技巧成就全部补齐。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 永久死亡档速死",
+      "goal": "新开永久死亡模式，在阿托克号开场撞墙阵亡拿「至少你努力过了」，约 1 分钟。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "MissionScavengingJob",
+      "phase": 1,
+      "category": "story",
+      "note": "「另一种人生」探索阿托克号找到出口，开场剧情白送。"
+    },
+    {
+      "id": "MissionSalvage",
+      "phase": 1,
+      "category": "story",
+      "note": "「护盾失效」获得激光炮武器，主线剧情白送。"
+    },
+    {
+      "id": "MissionLiberateEnclave",
+      "phase": 1,
+      "category": "story",
+      "note": "「安全家园」击退环教部队守住飞地，主线剧情白送。"
+    },
+    {
+      "id": "MissionOldFriend",
+      "phase": 1,
+      "category": "story",
+      "note": "「旧日重生」与故友福萨重聚，主线剧情白送。"
+    },
+    {
+      "id": "MissionEnclaveWarPreparation",
+      "phase": 1,
+      "category": "story",
+      "note": "「全副武装」获得导弹发射器，主线剧情白送。"
+    },
+    {
+      "id": "MissionDefenderOfTheWeak",
+      "phase": 1,
+      "category": "story",
+      "note": "「血债血偿」为死者复仇、指引平民舰队抵达安全地，主线剧情白送。"
+    },
+    {
+      "id": "MissionSlayingChimera",
+      "phase": 1,
+      "category": "story",
+      "note": "「向前的道路」击败贤者夺回跃迁门，主线剧情白送。"
+    },
+    {
+      "id": "MissionTemple",
+      "phase": 1,
+      "category": "story",
+      "note": "「干扰」在阿玛罗克神庙获得风暴仪式，主线剧情白送。"
+    },
+    {
+      "id": "MissionHelios",
+      "phase": 1,
+      "category": "story",
+      "note": "「邪教杀手」解救马卡避风港，主线剧情白送。"
+    },
+    {
+      "id": "MissionTheiaStep1",
+      "phase": 1,
+      "category": "story",
+      "note": "「起源」在实验室了解福萨肯诞生，主线剧情白送。"
+    },
+    {
+      "id": "MissionShipyard",
+      "phase": 1,
+      "category": "story",
+      "note": "「于暴风眼之中」消除特罗姆造船厂闪电风暴、解救艾斯坦上校，主线剧情白送。"
+    },
+    {
+      "id": "MissionEosReturn",
+      "phase": 1,
+      "category": "story",
+      "note": "「第一步」在里纳克避风港招募工程师，主线剧情白送。"
+    },
+    {
+      "id": "MissionActivateDish",
+      "phase": 1,
+      "category": "story",
+      "note": "「腥红虚空」摧毁恶魔级战列舰进入无面虚空，主线剧情白送。"
+    },
+    {
+      "id": "MissionFirstRiftBoss",
+      "phase": 1,
+      "category": "story",
+      "note": "「无名的恐惧」消灭阿玛罗克裂隙内无面实体，主线剧情白送。"
+    },
+    {
+      "id": "MissionDreamsOfThePast",
+      "phase": 1,
+      "category": "story",
+      "note": "「冲破万难」面对罪恶获得流星仪式，主线剧情白送。"
+    },
+    {
+      "id": "MissionHeartOfTheFaceless",
+      "phase": 1,
+      "category": "story",
+      "note": "「学徒」回看过去见证先知仪式，主线剧情白送。"
+    },
+    {
+      "id": "MissionBuriedInATomb",
+      "phase": 1,
+      "category": "story",
+      "note": "「不稳定的结盟」与意外盟友相遇并一同逃离，主线剧情白送。"
+    },
+    {
+      "id": "MissionPhoenixRediscovery",
+      "phase": 1,
+      "category": "story",
+      "note": "「鬼魂」了解福萨肯隐秘过往并回敬昔日导师，主线剧情白送。"
+    },
+    {
+      "id": "MissionAmaranthPart2",
+      "phase": 1,
+      "category": "story",
+      "note": "「报复」阻止西尔瓦避风港惨剧、制裁长老希利斯，主线剧情白送。"
+    },
+    {
+      "id": "MissionAncientRitual",
+      "phase": 1,
+      "category": "story",
+      "note": "「力量和弦」获取所有仪式能力、解锁娜拉全部潜能，主线剧情白送。"
+    },
+    {
+      "id": "MissionTheArmadaStrikes",
+      "phase": 1,
+      "category": "story",
+      "note": "「飞升」进入吞噬尼米卡主星的裂隙，主线剧情白送。"
+    },
+    {
+      "id": "MissionMasterAndDisciple",
+      "phase": 1,
+      "category": "story",
+      "note": "「和」而为一，通关游戏，主线剧情白送。"
+    },
+    {
+      "id": "MasteryOfWeapons",
+      "phase": 2,
+      "category": "grind",
+      "note": "「精通武器」武器熟练度全满；换用不同武器打、别只用一种，熟练度菜单可查进度，建议最终战刷满。",
+      "warning": true,
+      "checkpoint": "mastery-grind"
+    },
+    {
+      "id": "MasteryOfRites",
+      "phase": 2,
+      "category": "grind",
+      "note": "「精通仪式」仪式熟练度全满；各种仪式都要用，其中感知（捡钱）要专门多捡，建议最终战刷满。",
+      "warning": true,
+      "checkpoint": "mastery-grind"
+    },
+    {
+      "id": "MasteryOfCombat",
+      "phase": 2,
+      "category": "grind",
+      "note": "「精通战斗」战斗熟练度全满；按熟练度菜单条目逐一达成，建议最终战刷满。",
+      "warning": true,
+      "checkpoint": "mastery-grind"
+    },
+    {
+      "id": "Finish5SideMissions",
+      "phase": 1,
+      "category": "normal",
+      "note": "「援助之手」完成 5 个支线任务；地图上见问号就接，顺手达成。",
+      "warning": true,
+      "checkpoint": "side-missions-collectibles"
+    },
+    {
+      "id": "FinishAllSideMissions",
+      "phase": 2,
+      "category": "grind",
+      "note": "「模范」完成 35 个支线任务（总数多于 35，不必全清）；支线常跨星系连续解锁，先做完本星系再去下一星系，漏的通关后自由飞行补。",
+      "warning": true,
+      "checkpoint": "side-missions-collectibles"
+    },
+    {
+      "id": "VisitAllLocations",
+      "phase": 2,
+      "category": "grind",
+      "note": "「太空旅行者」拜访 50 个地点；多跑图、做支线顺带完成，不足的通关后自由飞行补。",
+      "warning": true,
+      "checkpoint": "side-missions-collectibles"
+    },
+    {
+      "id": "WinARace",
+      "phase": 2,
+      "category": "normal",
+      "note": "「毫不留情」赢得一场比赛：在斯泰加枢纽先找都灵工程师，他会让你找孩子吉拉，之后去飞行员训练场触发支线比赛获胜即可。"
+    },
+    {
+      "id": "Find20Memories",
+      "phase": 2,
+      "category": "collectible",
+      "note": "「来自过去的声音」找到 25 段记忆（成就名写 20 实为 25）；做支线时勤用感知顺带收集，通关后可回头补。",
+      "warning": true,
+      "checkpoint": "side-missions-collectibles"
+    },
+    {
+      "id": "KillWithALargeShip",
+      "phase": 2,
+      "category": "grind",
+      "note": "「强大的破坏者」控制灵魂级飞船时击杀 75 名敌人；击杀数只在任务完成后结算，主线/支线里借大船刷够并打到任务结束，不够就重刷任务。",
+      "warning": true,
+      "checkpoint": "large-ship-kills"
+    },
+    {
+      "id": "UseRepairDrones",
+      "phase": 2,
+      "category": "normal",
+      "note": "「涅槃」在生命值低于 10% 时使用修理无人机；打到血量边框泛红时按 C 修理即可，难度调低更容易控血。"
+    },
+    {
+      "id": "KillWhileDrifting",
+      "phase": 2,
+      "category": "grind",
+      "note": "「生而为漂移」漂移过程中累计击杀 50 名敌人；多在被追击/敌群处用漂移射击，流程中自然累积。"
+    },
+    {
+      "id": "Kill3InOneDrift",
+      "phase": 2,
+      "category": "normal",
+      "note": "「炫技」一次漂移中击杀 3 名敌人；等 3 敌靠近时漂移扫射，用带射击限辐器（限段数）的激光炮三发解决更稳。"
+    },
+    {
+      "id": "RiteOfTheHunt",
+      "phase": 2,
+      "category": "normal",
+      "note": "「女猎手」用狩猎仪式朝敌人空间跳跃并在 5 秒内消灭它；锁定敌人后突进接射击。"
+    },
+    {
+      "id": "RiteOfTheStar",
+      "phase": 2,
+      "category": "normal",
+      "note": "「一石二鸟」用流星仪式一次穿透两名敌人；等两敌飞得较近时一次流星撞过去。"
+    },
+    {
+      "id": "RiteOfTheStorm",
+      "phase": 2,
+      "category": "normal",
+      "note": "「只是意外」用风暴仪式干扰并消灭 5 名敌人；对成群敌人释放风暴仪式即可。"
+    },
+    {
+      "id": "RiteOfControl",
+      "phase": 1,
+      "category": "story",
+      "note": "「碰撞测试」使用控制仪式让两艘飞船对撞，主线剧情中首次用控制仪式时达成。"
+    },
+    {
+      "id": "RadiationCloud",
+      "phase": 2,
+      "category": "normal",
+      "note": "「辐射区」使用等级 3 导弹的辐射云击杀 3 名敌人；把导弹武器升到 3 级对成群敌人发射。"
+    },
+    {
+      "id": "GatlingVsArmor",
+      "phase": 1,
+      "category": "normal",
+      "note": "「有序破甲」使用加特林机枪击败一名装甲型敌人；第二章末尾与装甲敌人单挑时用加特林打即可。"
+    },
+    {
+      "id": "Overcharge",
+      "phase": 2,
+      "category": "normal",
+      "note": "「过度充能」使用等级 3 激光炮武器过充能量条；激光炮升到 3 级后持续开火使能量条过冲。"
+    },
+    {
+      "id": "DieInPermadeath",
+      "phase": 3,
+      "category": "normal",
+      "note": "「至少你努力过了」在永久死亡模式下阵亡：开永久死亡新档，在开场阿托克号撞墙自杀，约 1 分钟。",
+      "warning": true,
+      "checkpoint": "permadeath-death"
+    }
+  ]
+}

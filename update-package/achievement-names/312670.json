@@ -1,0 +1,302 @@
+[
+  {
+    "id": "ACHIEVEMENT_ALL_CATS",
+    "name": "猫咪瘾",
+    "desc": "收集所有猫咪神像"
+  },
+  {
+    "id": "ACHIEVEMENT_ALL_JARS",
+    "name": "何时门非门？",
+    "desc": "收集所有克诺珀斯坛"
+  },
+  {
+    "id": "ACHIEVEMENT_ALL_RELICS",
+    "name": "保护过去就是拯救未来",
+    "desc": "完成主要文物收藏"
+  },
+  {
+    "id": "ACHIEVEMENT_ALL_DIARIES",
+    "name": "失窃信件",
+    "desc": "完成主要日记收藏"
+  },
+  {
+    "id": "ACHIEVEMENT_DISTANCE_TRAVELLED",
+    "name": "7里格之靴",
+    "desc": "行走路程超过24英里"
+  },
+  {
+    "id": "ACHIEVEMENT_ALL_WEAPONS",
+    "name": "军械库大师",
+    "desc": "解锁所有武器"
+  },
+  {
+    "id": "ACHIEVEMENT_ALL_AMULETS_GEMS",
+    "name": "神秘大师",
+    "desc": "解锁/找到每一种附身符和宝石"
+  },
+  {
+    "id": "ACHIEVEMENT_AMULET_ATTACK_CHAIN",
+    "name": "炫耀之人无人喜欢",
+    "desc": "连续使用3个附身符攻击"
+  },
+  {
+    "id": "ACHIEVEMENT_SETEKI_LEAVE",
+    "name": "效忠国王和国家",
+    "desc": "在不使用致命一击的情况下消灭阿米特并击败赛缇姬"
+  },
+  {
+    "id": "ACHIEVEMENT_SETEKI_SHOOT",
+    "name": "笑一个，狗崽子…",
+    "desc": "向阿米特嘴里叼着的赛缇姬开枪"
+  },
+  {
+    "id": "ACHIEVEMENT_ENEMIES_KILLED",
+    "name": "没有出去",
+    "desc": "杀死501个敌人"
+  },
+  {
+    "id": "ACHIEVEMENT_ENEMIES_MELEED",
+    "name": "昆斯伯里规则可否？",
+    "desc": "使用近战攻击消灭100个敌人"
+  },
+  {
+    "id": "ACHIEVEMENT_GOLD_FROM_CHESTS",
+    "name": "腰缠万贯",
+    "desc": "从宝箱中收集10000枚金币"
+  },
+  {
+    "id": "ACHIEVEMENT_POTTERY_VANDAL",
+    "name": "为何处处针对陶器？",
+    "desc": "摧毁100个陶罐"
+  },
+  {
+    "id": "ACHIEVEMENT_MANY_DEATHS",
+    "name": "法老的诅咒",
+    "desc": "死亡50次"
+  },
+  {
+    "id": "ACHIEVEMENT_FIND_RELIC",
+    "name": "放入博物馆则不为偷",
+    "desc": "找到圣物"
+  },
+  {
+    "id": "ACHIEVEMENT_POTION_DRINKER",
+    "name": "医疗用途",
+    "desc": "在不死亡或重新开始的情况下，一关内喝下6瓶生命药水"
+  },
+  {
+    "id": "ACHIEVEMENT_SERIAL_REVIVEE",
+    "name": "有点小尴尬",
+    "desc": "在不重新开始的情况下离开石棺5次"
+  },
+  {
+    "id": "ACHIEVEMENT_SKELETONS_KILLED",
+    "name": "九头蛇之牙",
+    "desc": "杀死100个骷髅"
+  },
+  {
+    "id": "ACHIEVEMENT_LOW_HEALTH_DURATION",
+    "name": "秘诀就是不要在乎会痛",
+    "desc": "在低生命值的情况下总共度过20分钟"
+  },
+  {
+    "id": "ACHIEVEMENT_USE_ALL_CHARACTERS",
+    "name": "团队不谈个人...但其中有我",
+    "desc": "与前四位奇兵旅成员中的每一个携手完成一个关卡"
+  },
+  {
+    "id": "ACHIEVEMENT_PUZZLE_PRO",
+    "name": "修补匠，裁缝，士兵，学者",
+    "desc": "解决游戏中的每一种谜题大门。"
+  },
+  {
+    "id": "ACHIEVEMENT_ONE_SHOT_MULTI_KILL",
+    "name": "神枪手！",
+    "desc": "一枪杀死3个敌人"
+  },
+  {
+    "id": "ACHIEVEMENT_ANNOY_NARRATOR",
+    "name": "不要操之过急",
+    "desc": "惹恼旁白员"
+  },
+  {
+    "id": "ACHIEVEMENT_MELEE_SPEED",
+    "name": "这些是我的战斗裤",
+    "desc": "在30秒内近战杀死5个敌人"
+  },
+  {
+    "id": "ACHIEVEMENT_LOW_HEALTH_KILLER",
+    "name": "咬紧牙关",
+    "desc": "在低生命值下杀死20个敌人"
+  },
+  {
+    "id": "ACHIEVEMENT_DESTROY_SOUL_CAGE",
+    "name": "拯救我们的灵魂",
+    "desc": "摧毁一个灵魂囚笼"
+  },
+  {
+    "id": "ACHIEVEMENT_LEVEL_HARBINS",
+    "name": "奇妙事物",
+    "desc": "在哈宾的挖掘场地打开石棺室"
+  },
+  {
+    "id": "ACHIEVEMENT_LEVEL_POND_PATHS",
+    "name": "了不起！",
+    "desc": "打败隐秘山谷中的捍卫者"
+  },
+  {
+    "id": "ACHIEVEMENT_LEVEL_TUNNELS",
+    "name": "眼中刺",
+    "desc": "完成瓦吉特隧道中的光束谜题"
+  },
+  {
+    "id": "ACHIEVEMENT_LEVEL_STONE_CHURCH",
+    "name": "蹲下，兄弟！",
+    "desc": "打败高耸神庙中的守护者"
+  },
+  {
+    "id": "ACHIEVEMENT_LEVEL_SACRED_CAVE",
+    "name": "危险重重",
+    "desc": "解决迷宫难题并打开致命洞穴的大门"
+  },
+  {
+    "id": "ACHIEVEMENT_LEVEL_VILLAGE",
+    "name": "诸神之锤",
+    "desc": "杀死被诅咒的村庄中的大锤捍卫者"
+  },
+  {
+    "id": "ACHIEVEMENT_LEVEL_STORM_TOWN",
+    "name": "通向另一个世界的密门？",
+    "desc": "打开弃城中的隐藏圣物室"
+  },
+  {
+    "id": "ACHIEVEMENT_LEVEL_GREAT_PYRAMID",
+    "name": "眼睛会说话！",
+    "desc": "激活宏伟金字塔关卡中的死亡射线"
+  },
+  {
+    "id": "ACHIEVEMENT_HORDE_BEAT_ROUND",
+    "name": "魔口脱险",
+    "desc": "完成群攻中的第一轮"
+  },
+  {
+    "id": "ACHIEVEMENT_HORDE_CANT_TOUCH_THIS",
+    "name": "闪避行动",
+    "desc": "在不受伤的情况下到达群攻第4波"
+  },
+  {
+    "id": "ACHIEVEMENT_HORDE_GOLD_DOOR",
+    "name": "自担后果",
+    "desc": "在群攻中打开一扇金门"
+  },
+  {
+    "id": "ACHIEVEMENT_COOP_TEAM_MATE_REVIVES",
+    "name": "各有所好",
+    "desc": "10次将队友从石棺中解救出来"
+  },
+  {
+    "id": "ACHIEVEMENT_COOP_GOLD_HOG",
+    "name": "珍贵朋友缠身",
+    "desc": "收集的金币是每位队友的两倍"
+  },
+  {
+    "id": "ACHIEVEMENT_COOP_TEAM_MATE_KILLER",
+    "name": "非正人君子所为",
+    "desc": "使用任何陷阱杀死一个队友"
+  },
+  {
+    "id": "ACHIEVEMENT_DLC_1_ALL_CATS",
+    "name": "无言以对？",
+    "desc": "从丛林中收集金色猫咪神像"
+  },
+  {
+    "id": "ACHIEVEMENT_DLC_1_ALL_RELICS",
+    "name": "海盗战利品！",
+    "desc": "挖出遗落在丛林中的所有人像"
+  },
+  {
+    "id": "ACHIEVEMENT_DLC_1_ALL_JARS",
+    "name": "了不起的好时机！",
+    "desc": "摧毁藏在丛林中的所有克诺珀斯坛"
+  },
+  {
+    "id": "ACHIEVEMENT_DLC_1_ALL_DIARIES",
+    "name": "博览群书！",
+    "desc": "在丛林中找到所有日记"
+  },
+  {
+    "id": "ACHIEVEMENT_DLC_1_LEVEL_JUNGLE_ISLAND",
+    "name": "太好了，我想他们找到方法了！",
+    "desc": "收集贝斯护盾的上半部分"
+  },
+  {
+    "id": "ACHIEVEMENT_DLC_2_ALL_CATS",
+    "name": "洋洋得意...",
+    "desc": "从洞穴中收集猫咪神像"
+  },
+  {
+    "id": "ACHIEVEMENT_DLC_2_ALL_RELICS",
+    "name": "地球宝藏！",
+    "desc": "找出遗落在洞穴中的所有人像"
+  },
+  {
+    "id": "ACHIEVEMENT_DLC_2_ALL_JARS",
+    "name": "克诺珀斯混乱完成！",
+    "desc": "摧毁藏在洞穴中的所有克诺珀斯坛"
+  },
+  {
+    "id": "ACHIEVEMENT_DLC_2_ALL_DIARIES",
+    "name": "知识就是力量！",
+    "desc": "在洞穴中找到所有日记"
+  },
+  {
+    "id": "ACHIEVEMENT_DLC_2_LEVEL_CAVE_TEMPLE",
+    "name": "山中腹地！",
+    "desc": "收集贝斯护盾的下半部分"
+  },
+  {
+    "id": "ACHIEVEMENT_DLC_3_ALL_CATS",
+    "name": "彻底搜查猫咪墓穴",
+    "desc": "从金字塔外收集猫咪神像"
+  },
+  {
+    "id": "ACHIEVEMENT_DLC_3_ALL_RELICS",
+    "name": "古老动作人偶！",
+    "desc": "找到遗落在埃及的所有人像"
+  },
+  {
+    "id": "ACHIEVEMENT_DLC_3_ALL_JARS",
+    "name": "别把我的坛子弄坏了！",
+    "desc": "摧毁藏在金字塔中的所有克诺珀斯坛"
+  },
+  {
+    "id": "ACHIEVEMENT_DLC_3_ALL_DIARIES",
+    "name": "...阅读完毕！",
+    "desc": "找到金字塔附近的所有日记"
+  },
+  {
+    "id": "ACHIEVEMENT_DLC_3_LEVEL_NEW_EGYPT",
+    "name": "这就是贝斯你的本事吗？",
+    "desc": "重新组合贝斯护盾"
+  },
+  {
+    "id": "ACHIEVEMENT_DLC_3_KILL_SETEKI",
+    "name": "趴下！",
+    "desc": "打败潜伏在金字塔中的恶魔"
+  },
+  {
+    "id": "ACHIEVEMENT_PHOTO_FIRST_TIME",
+    "name": "留影决定",
+    "desc": "首次进入照片模式"
+  },
+  {
+    "id": "ACHIEVEMENT_PHOTO_PLAYER_PIC",
+    "name": "冒险家肖像",
+    "desc": "将玩家和用户界取消隐藏在照片里。播放器上的相机"
+  },
+  {
+    "id": "ACHIEVEMENT_EXTREME_LEVELS",
+    "name": "勇气的定义",
+    "desc": "以极难难度完成游戏"
+  }
+]

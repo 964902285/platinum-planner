@@ -1,0 +1,424 @@
+{
+  "appid": "1983260",
+  "name": "辛特堡传说 / Dungeons of Hinterberg",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "25-35（首遍约 20h 打完主线并清收集，NG+ 补漏与刷钱刷属性约 8-12h）",
+    "difficulty": 4,
+    "hasNewGamePlus": true,
+    "freeExplorationAfterEnding": false,
+    "source": "https://home.gamer.com.tw/artwork.php?sn=6447449",
+    "updatedAt": "2026-12-17",
+    "summary": "本作最大的坑只有一个：通关打最终魔域就是硬性的不归点，通关后没有任何自由漫游，所有没做完的好感度、收集、服装、魔导术、魔符成就都会锁定，只能靠通关前的手动存档或干脆重开 NG+。所以核心原则是——在踏进最终魔域之前，把清单上每一条都核对完成再破关。除新手魔域外其余 25 座魔域都能重进，收集相对宽容；但新手魔域里的纪念币回不去，第一遍就要拿。好感度奖励会送魔导术、服装和魔符，是「魔导术收藏家/魔导大师/潮流偶像/实用腰带」的前置，务必把三位伙伴都刷到满级再结局。剩下的大多是刷子项：卖 300 件垃圾、攒 100 万辛特币、乐子/放松各 200、300 物理攻击，靠 NG+ 继承等级刷起来很快。整体难度不高、无不可逆的互斥选择，只要守好「结局前清清单」这一条就不会翻车。"
+  },
+  "checkpoints": [
+    {
+      "id": "final-dungeon",
+      "severity": "critical",
+      "name": "最终魔域 · 通关即锁定的不归点，清单不全别破关",
+      "warning": "打最终魔域、阻止瓦格纳村长就是结局。通关后没有自由漫游，任何未完成的好感度、纪念币、服装、魔导术、魔符成就都会永久锁在本周目，只能靠通关前的手动存档或重开 NG+ 二周目补救。这是全局性决策，选错/提早破关等于一周目白打。",
+      "beforeAchievements": [
+        "DOH_ACH_HINTERBERGHERO",
+        "DOH_ACH_COLLECTOR",
+        "DOH_ACH_CONDUITCOLLECTOR",
+        "DOH_ACH_STYLEICON",
+        "DOH_ACH_UTILITYBELT"
+      ],
+      "action": "开打最终魔域前，照本清单逐项核对：26 枚纪念币、三位伙伴满好感、魔导术 12 种、服装 10 件、魔符 15 个、宝箱与怪物俱乐部任务全部完成，再推进结局。永远先留一个通关前的手动存档；破关前把该做的全做完，不要让结局替你做决定。"
+    },
+    {
+      "id": "beginner-dungeon-coin",
+      "severity": "caution",
+      "name": "新手魔域 · 唯一不能重进的魔域，纪念币当场拿",
+      "warning": "「初出茅庐」的新手魔域是唯一不能回头的魔域，其余 25 座都能重进。若漏掉这里的纪念币或收集，后面无法用魔域重进补，只能靠早期手动存档或 NG+ 从头再来。",
+      "beforeAchievements": [
+        "DOH_ACH_STILLSHAKING",
+        "DOH_ACH_SHINY",
+        "DOH_ACH_COLLECTOR"
+      ],
+      "action": "第一遍打新手魔域时把里面的纪念币和宝箱当场拿齐，别只顾着通关。之后每座新魔域也顺手找纪念币（隐藏关/试炼塔/水妖竞技场等都有），集满 26 枚跳「大收藏家」。"
+    },
+    {
+      "id": "friendships",
+      "severity": "caution",
+      "name": "好感度 · 三位伙伴刷满，结局前领完奖励",
+      "warning": "「魔导术收藏家/魔导大师/潮流偶像/实用腰带/魔符达人」等成就依赖伙伴好感度奖励——满级奖励会送第 4 个魔导术、服装和魔符。结局后无法回头补好感度。",
+      "beforeAchievements": [
+        "DOH_ACH_FRIENDLYOVERTURES",
+        "DOH_ACH_HEARTTOHEART",
+        "DOH_ACH_SOCIALBUTTERFLY",
+        "DOH_ACH_CONDUITCOLLECTOR",
+        "DOH_ACH_VIRTUOSO"
+      ],
+      "action": "和亚历克斯、汉娜、凯等伙伴每天聊天、送他们喜欢的礼物（「赠人玫瑰」），把三人都升到满级。见到亚历克斯备注上的所有人跳「交际花」；集齐好感度奖励后魔导术凑够 12 种、服装凑够 10 件。全部在破关前完成。"
+    },
+    {
+      "id": "grind",
+      "severity": "info",
+      "name": "刷子项 · 卖垃圾/攒钱/属性，用 NG+ 加速",
+      "warning": "「环保主义者」卖 300 件垃圾、「金币闪闪」攒 100 万辛特币、「事事可乐/一路松驰」乐子与放松各 200、「超人力量」300 物理攻击都属于纯累计的耗时项，不涉及错过，随时能做。",
+      "beforeAchievements": [
+        "DOH_ACH_ENVIRONMENTALIST",
+        "DOH_ACH_ALLTHATGLITTER",
+        "DOH_ACH_WEAREAMUSED",
+        "DOH_ACH_RELAXPERT",
+        "DOH_ACH_SUPERSTRENGTH"
+      ],
+      "action": "打怪掉的垃圾攒着一次性卖给商店；优先在 NG+ 里刷，继承等级与装备后伤害高、赚钱快，300 攻击和 100 万币都轻松许多。属性靠反复做喜欢的事（泡温泉/看风景涨放松，游玩项目涨乐子）累积即可。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑准备",
+      "goal": "明确「通关即锁定、无自由漫游」的规则；养成每进一座魔域先找纪念币、每天和伙伴聊天的习惯；备一份 26 枚纪念币位置攻略。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 首遍主线 + 全收集（结局前清清单）",
+      "goal": "打穿 26 座魔域（含隐藏/秘密魔域），当场拿齐纪念币与宝箱；把三位伙伴好感度刷满并领完奖励；服装、魔导术、魔符、怪物俱乐部任务全部达成。切勿在清单未清前打最终魔域。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 破关与 NG+ 刷子项",
+      "goal": "确认所有结局前成就已达成后打最终魔域拿「辛特堡英雄」；进 NG+ 继承等级刷 100 万币、300 攻击、卖 300 垃圾、乐子/放松 200 等耗时项，并补齐任何遗漏。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "DOH_ACH_STILLSHAKING",
+      "phase": 2,
+      "category": "story",
+      "note": "通关「新手魔域」，流程白送。⚠️ 这是唯一不能重进的魔域，打的时候顺手把里面的纪念币拿齐。"
+    },
+    {
+      "id": "DOH_ACH_DOUBLETROUBLE",
+      "phase": 2,
+      "category": "normal",
+      "note": "累计通关 2 座魔域，推进流程自然达成。"
+    },
+    {
+      "id": "DOH_ACH_BEGINNERSLAYER",
+      "phase": 2,
+      "category": "normal",
+      "note": "累计通关 5 座魔域，推进流程自然达成。"
+    },
+    {
+      "id": "DOH_ACH_INTERMEDIATESLAYER",
+      "phase": 2,
+      "category": "normal",
+      "note": "累计通关 10 座魔域，推进流程自然达成。"
+    },
+    {
+      "id": "DOH_ACH_RENOWNEDSLAYER",
+      "phase": 2,
+      "category": "normal",
+      "note": "累计通关 20 座魔域，推进流程自然达成。"
+    },
+    {
+      "id": "DOH_ACH_COMPLETIONIST",
+      "phase": 2,
+      "category": "normal",
+      "note": "通关全部 26 座魔域（含隐藏魔域）。结局前务必全部打完，通关后无法回头。"
+    },
+    {
+      "id": "DOH_ACH_BUDDIES",
+      "phase": 2,
+      "category": "normal",
+      "note": "与任意一位镇民的关系升到「伙伴」等级。多送对方喜欢的礼物、每天聊天即可。"
+    },
+    {
+      "id": "DOH_ACH_SOMETHINGROTTEN",
+      "phase": 2,
+      "category": "missable",
+      "note": "通关隐藏魔域。需要满足隐藏条件才开启，结局前完成；探索魔域时留意支线线索。"
+    },
+    {
+      "id": "DOH_ACH_DETECTIVE",
+      "phase": 2,
+      "category": "story",
+      "note": "揭发瓦格纳村长的企图，主线剧情白送。"
+    },
+    {
+      "id": "DOH_ACH_TOWNSURVIVOR",
+      "phase": 2,
+      "category": "story",
+      "note": "在怪物肆虐事件中活下来，主线剧情白送。"
+    },
+    {
+      "id": "DOH_ACH_HINTERBERGHERO",
+      "phase": 3,
+      "category": "story",
+      "note": "阻止瓦格纳村长即通关结局。⚠️ 打之前必须把结局前成就全清，通关后没有自由漫游。",
+      "warning": true,
+      "checkpoint": "final-dungeon"
+    },
+    {
+      "id": "DOH_ACH_SHINY",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到 1 枚纪念币。新手魔域里就有一枚，第一遍当场拿（该魔域不能重进）。",
+      "warning": true,
+      "checkpoint": "beginner-dungeon-coin"
+    },
+    {
+      "id": "DOH_ACH_SPARKLY",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到 5 枚纪念币。每座魔域/隐藏区域各藏一枚，按攻略逐个收集。"
+    },
+    {
+      "id": "DOH_ACH_SHIMMERY",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到 10 枚纪念币。试炼之塔、水妖竞技场等区域都有，照 26 枚全收集攻略推进。"
+    },
+    {
+      "id": "DOH_ACH_DAZZLING",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到 20 枚纪念币。累计进度，结局前尽量拿齐以免通关后锁定。",
+      "warning": true,
+      "checkpoint": "final-dungeon"
+    },
+    {
+      "id": "DOH_ACH_COLLECTOR",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到全部 26 枚纪念币。含新手魔域里那一枚（不能重进），第一遍就要拿；其余魔域可重进补。漏了只能靠通关前存档或 NG+。",
+      "warning": true,
+      "checkpoint": "beginner-dungeon-coin"
+    },
+    {
+      "id": "DOH_ACH_FURRYFRIEND",
+      "phase": 2,
+      "category": "normal",
+      "note": "与镇上的狗狗熟络起来，反复互动/喂食即可。"
+    },
+    {
+      "id": "DOH_ACH_UNLOCKINGPOTENTIAL",
+      "phase": 2,
+      "category": "normal",
+      "note": "解锁第三个魔导术槽位，随主线/技能进度自然开启。"
+    },
+    {
+      "id": "DOH_ACH_DANCEOFDEATH",
+      "phase": 2,
+      "category": "normal",
+      "note": "解锁连击计数（Combo Counter），随战斗进度自然解锁。"
+    },
+    {
+      "id": "DOH_ACH_ENVIRONMENTALIST",
+      "phase": 3,
+      "category": "grind",
+      "note": "累计出售 300 件垃圾。打怪掉落的材料攒着一次性卖给商店，NG+ 刷怪更快。",
+      "warning": true,
+      "checkpoint": "grind"
+    },
+    {
+      "id": "DOH_ACH_INTROVERT",
+      "phase": 2,
+      "category": "normal",
+      "note": "独自一人度过 3 个晚上：连续 3 晚不和任何伙伴同住/互动即可。"
+    },
+    {
+      "id": "DOH_ACH_GENEROUSSPIRIT",
+      "phase": 2,
+      "category": "normal",
+      "note": "送出一份对方真正喜欢的礼物。留意每个伙伴的喜好提示，送对即可。"
+    },
+    {
+      "id": "DOH_ACH_EFFICIENCY",
+      "phase": 2,
+      "category": "normal",
+      "note": "把一枚魔符缩小到只占一个槽位，在魔符管理界面升级/精简后达成。"
+    },
+    {
+      "id": "DOH_ACH_ENCHANTING",
+      "phase": 2,
+      "category": "normal",
+      "note": "为三把剑附魔，收集附魔材料并在工作台操作三次即可。"
+    },
+    {
+      "id": "DOH_ACH_NIGHTOWL",
+      "phase": 2,
+      "category": "normal",
+      "note": "熬夜三次：把休息时间拖到深夜才睡，累计三次。"
+    },
+    {
+      "id": "DOH_ACH_TOUGHANDBUFF",
+      "phase": 2,
+      "category": "normal",
+      "note": "每一类护具（头/身/饰品等）各升级一次，在工作台用材料升级即可。"
+    },
+    {
+      "id": "DOH_ACH_ANIMALLOVER",
+      "phase": 2,
+      "category": "normal",
+      "note": "喂食一头奶牛，找到镇外的牛互动即可。"
+    },
+    {
+      "id": "DOH_ACH_WATERYOULOOKINGFOR",
+      "phase": 2,
+      "category": "collectible",
+      "note": "找到藏在瀑布后面的宝箱，探索地图时留意瀑布区域。结局前完成。"
+    },
+    {
+      "id": "DOH_ACH_CHARMED",
+      "phase": 2,
+      "category": "normal",
+      "note": "把魔符槽位完全填满、不留空位，在魔符界面配满后达成。"
+    },
+    {
+      "id": "DOH_ACH_SOCIALITE",
+      "phase": 2,
+      "category": "normal",
+      "note": "在大酒店度过一晚，选择去 Grand Hotel 休息即可。"
+    },
+    {
+      "id": "DOH_ACH_FRIENDLYOVERTURES",
+      "phase": 2,
+      "category": "normal",
+      "note": "和三个人的关系都达到「朋友」等级。每天聊天+送礼物，结局前完成。",
+      "warning": true,
+      "checkpoint": "friendships"
+    },
+    {
+      "id": "DOH_ACH_ALTRUIST",
+      "phase": 2,
+      "category": "story",
+      "note": "拯救汉娜的小店，完成对应角色支线即可。"
+    },
+    {
+      "id": "DOH_ACH_GROVETROVE",
+      "phase": 2,
+      "category": "collectible",
+      "note": "打开辛特森林中所有上锁的宝箱，按攻略逐个开启。结局前完成。"
+    },
+    {
+      "id": "DOH_ACH_RUNNINGONFUMES",
+      "phase": 2,
+      "category": "normal",
+      "note": "在疲倦（tired）状态下通关一座魔域：先耗到疲倦再进魔域打完即可。"
+    },
+    {
+      "id": "DOH_ACH_SOCIALBUTTERFLY",
+      "phase": 2,
+      "category": "normal",
+      "note": "和亚历克斯备注上列出的所有人见面，按名单逐个拜访。结局前完成。",
+      "warning": true,
+      "checkpoint": "friendships"
+    },
+    {
+      "id": "DOH_ACH_JUSTCHILLING",
+      "phase": 2,
+      "category": "normal",
+      "note": "一个下午内参观三处景点，按地图标记连续逛三个观景点即可。"
+    },
+    {
+      "id": "DOH_ACH_VIRTUOSO",
+      "phase": 2,
+      "category": "normal",
+      "note": "使用 7 种不同的魔导术。伙伴好感度奖励会送新魔导术，刷满好感后凑齐 7 种。",
+      "warning": true,
+      "checkpoint": "friendships"
+    },
+    {
+      "id": "DOH_ACH_WEAREAMUSED",
+      "phase": 3,
+      "category": "grind",
+      "note": "乐子（Amusement）属性达到 200，反复玩娱乐项目即可累积，NG+ 加速。",
+      "warning": true,
+      "checkpoint": "grind"
+    },
+    {
+      "id": "DOH_ACH_RELAXPERT",
+      "phase": 3,
+      "category": "grind",
+      "note": "放松（Relaxation）属性达到 200，反复泡温泉/看风景即可累积，NG+ 加速。",
+      "warning": true,
+      "checkpoint": "grind"
+    },
+    {
+      "id": "DOH_ACH_HEARTTOHEART",
+      "phase": 2,
+      "category": "normal",
+      "note": "与一名角色的关系升到满级。每天聊天+送对方喜欢的礼物，结局前完成。",
+      "warning": true,
+      "checkpoint": "friendships"
+    },
+    {
+      "id": "DOH_ACH_SLAYER",
+      "phase": 2,
+      "category": "grind",
+      "note": "累计解决 100 只怪物，打魔域过程中自然达成。"
+    },
+    {
+      "id": "DOH_ACH_HONORARYMONSTER",
+      "phase": 3,
+      "category": "normal",
+      "note": "完成怪物俱乐部（Monster Club）任务，按支线指引做完即可；NG+ 里也能完成。"
+    },
+    {
+      "id": "DOH_ACH_UTILITYBELT",
+      "phase": 3,
+      "category": "normal",
+      "note": "一次性装备 15 个魔符。需先解锁足够槽位与魔符，配满 15 个即可，结局前或 NG+ 完成。",
+      "warning": true,
+      "checkpoint": "final-dungeon"
+    },
+    {
+      "id": "DOH_ACH_TOPMODEL",
+      "phase": 2,
+      "category": "normal",
+      "note": "身穿任意一套服装拍一张自拍（拍照模式/自拍动作）即可。"
+    },
+    {
+      "id": "DOH_ACH_FASHIONISTA",
+      "phase": 2,
+      "category": "normal",
+      "note": "拥有 5 件服装。好感度奖励与商店购买凑齐 5 件，结局前完成。",
+      "warning": true,
+      "checkpoint": "friendships"
+    },
+    {
+      "id": "DOH_ACH_STYLEICON",
+      "phase": 2,
+      "category": "normal",
+      "note": "拥有 10 件服装。把伙伴好感度刷满领取全部服装奖励再购买补齐，结局前完成。",
+      "warning": true,
+      "checkpoint": "friendships"
+    },
+    {
+      "id": "DOH_ACH_CONDUITCOLLECTOR",
+      "phase": 2,
+      "category": "normal",
+      "note": "使用 12 种不同的魔导术。把三位伙伴好感度刷满，奖励会送第 4 个魔导术（火焰吐息），凑齐 12 种后在战斗中各用一次。",
+      "warning": true,
+      "checkpoint": "friendships"
+    },
+    {
+      "id": "DOH_ACH_SUPERSTRENGTH",
+      "phase": 3,
+      "category": "grind",
+      "note": "物理攻击达到 300，靠升级与强化装备累积；NG+ 继承等级后更容易达成。",
+      "warning": true,
+      "checkpoint": "grind"
+    },
+    {
+      "id": "DOH_ACH_ALLTHATGLITTER",
+      "phase": 3,
+      "category": "grind",
+      "note": "拥有 100 万辛特币。打怪卖材料攒钱，NG+ 刷钱效率高很多。",
+      "warning": true,
+      "checkpoint": "grind"
+    },
+    {
+      "id": "DOH_ACH_DRESSEDLIKEAPRO",
+      "phase": 3,
+      "category": "normal",
+      "note": "装备所有职业狩魔者胸甲，集齐各职业的 Pro Slayer 护甲后全部穿上即可。"
+    }
+  ]
+}

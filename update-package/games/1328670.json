@@ -1,0 +1,924 @@
+{
+  "appid": "1328670",
+  "name": "《质量效应》传奇版",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "80-120（三部曲各约25-35h，含疯狂难度通关与跨部击杀次数刷取）",
+    "difficulty": 6,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": false,
+    "source": "https://psnprofiles.com/guide/12357-mass-effect-legendary-edition-trophy-guide",
+    "updatedAt": "2026-12-17",
+    "summary": "这是三部曲合集，127 个成就横跨《质量效应1/2/3》与三部共用的全局成就。路线核心是「一个谢泼德打通三部」：先用同一角色从一代开始，通关后依次把角色导入二代、三代，这样「长期服役」「三部恋爱」「三部疯狂难度」三条跨部成就可并到同一轮里拿。真正的难点不是漏收集，而是三条硬约束：①疯狂难度（Insanity）要求通关全程不改难度，开坑就必须选、中途不能调低，否则该部白打；②杀敌类成就按三部累计，2000 次击杀与 100 次近战靠流程自然补齐即可，不用刻意刷；③一代/二代的技能施放次数（各 25 次、三代 100 次）要有意识地反复放同一技能，错过窗口集中在通关前。需要注意几个历史弹出故障：疯狂 II/III 与恋爱 II/III 曾在通关后不跳杯，需在最终战/恋爱场景前备份存档，通关后读档重触发（见下方决策点）。三代越过最终进攻点后无法回头补支线，务必在推进前清完任务日志。基因组成本作没有全程章节选择，通关后不能自由回头，所以每一部的支线要边打边清。"
+  },
+  "checkpoints": [
+    {
+      "id": "insanity-decision",
+      "severity": "critical",
+      "name": "开坑决策 · 疯狂难度必须开局锁定，中途不可改",
+      "warning": "「疯狂 I/II/III」要求在疯狂（Insanity）难度下完成一部/两部/三部游戏，且全程「没有改变过难度」。难度只在开新游戏时选定，中途一旦调低就作废，这一部无法再计入疯狂成就。这是开坑即锁定的全局决策，选错等于这一轮三部疯狂成就报废，只能重开该部再打一遍。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_117",
+        "Achievement_GOSCC_118",
+        "Achievement_GOSCC_119"
+      ],
+      "action": "开新游戏时直接选疯狂难度并全程保持不变，三部都如此。若打算同一轮拿满三条，三部都从一开始就选疯狂；不熟练可先普通难度熟悉流程，再用导入角色的方式单独重打三部疯狂。全程用士兵职业加肾上腺素爆发与燃烧弹药最稳。"
+    },
+    {
+      "id": "same-shepherd",
+      "severity": "critical",
+      "name": "跨部规划 · 必须用同一个谢泼德通关三部",
+      "warning": "「长期服役奖章」要求用同一个角色完成一代、二代、三代。若在二代或三代点了「新游戏」而没有导入上一部的角色存档，本轮就无法拿到该成就，只能从头重打三部，代价极高。恋爱与疯狂的跨部成就也依赖这条导入链。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_123"
+      ],
+      "action": "一代建好角色后，二代开局选「导入质量效应1角色」，三代开局选「导入质量效应2角色」，全程不要新建角色。配色与职业可沿用，中途切回旧游戏处理别的成就也不会锁死这条。"
+    },
+    {
+      "id": "me3-no-return",
+      "severity": "critical",
+      "name": "三代 · 越过最终进攻点后无法回头补支线",
+      "warning": "三代的「最终进攻」是不可返回点，一旦推进过去，未完成的支线、未招募的副手、未提升的战力资产都无法再回来处理。恋爱 III 的收尾场景与「大师与指挥官」（战力资产达标）都必须在推进前落实，否则只能整个三代重来。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_122",
+        "Achievement_GOSCC_98"
+      ],
+      "action": "推进最终进攻前，先把任务日志里所有支线与诺曼底船员个人任务清完，确认恋爱对象关系已到确认阶段，并在银河战争界面把战力资产堆到足够高。全部核对无误后再进最终任务。"
+    },
+    {
+      "id": "paramour",
+      "severity": "caution",
+      "name": "跨部恋爱 · 三部都要有恋爱确认场景",
+      "warning": "「恋爱 I/II/III」需要在三部中的一部/两部/三部各看完一次恋爱确认场景。恋爱只在每部游戏尾声才 culminate，且二代三代更认「看过场景」而非必须换对象；曾有通关后不跳杯的情况。这属于可在场景前读档补救的情况，不必重开整部。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_120",
+        "Achievement_GOSCC_121",
+        "Achievement_GOSCC_122"
+      ],
+      "action": "选定恋爱对象后每个主线任务结束都去找他/她对话、完成其个人任务、保持友善选项，把关系推到确认阶段。在每部恋爱场景前手动备份存档，若通关后 I/II/III 没跳齐，读档重看场景逐条补触发。"
+    },
+    {
+      "id": "insanity-trigger",
+      "severity": "caution",
+      "name": "跨部疯狂 · 通关后不跳杯的补救",
+      "warning": "「疯狂 II/III」有历史弹出故障：三部的疯狂难度都打完却不跳杯。这不影响成就本身的达成条件，可在最终战前备份存档后读档重触发，不需要真把三部再打三遍。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_118",
+        "Achievement_GOSCC_119"
+      ],
+      "action": "在每部最终战前备份存档，若通关后疯狂 II/III 未跳，回读该存档重打最终战并跳过片尾回到主菜单，再进下一部对应存档重打收尾，通常即可触发。士兵职业配肾上腺素爆发能大幅降低重打成本。"
+    },
+    {
+      "id": "me2-suicide",
+      "severity": "caution",
+      "name": "二代 · 自杀任务前先做完招募与忠诚",
+      "warning": "「无人掉队」要求自杀任务中全体队员存活，而「招募」「忠诚」类成就都绑定具体队友。一旦通过欧米伽 4 中继装置进入自杀任务，未招募/未忠诚的队友就无法再补，只能读档回退或重打二代。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_42",
+        "Achievement_GOSCC_44",
+        "Achievement_GOSCC_52"
+      ],
+      "action": "进自杀任务前，把全部可招募队员招募到位，并逐一完成他们的忠诚任务（尤其是裂隙、影子经纪人等 DLC 整合内容）。通过中继装置前先备份存档，队员存活判定失败就读档重选战术。"
+    },
+    {
+      "id": "ability-mastery",
+      "severity": "info",
+      "name": "技能次数 · 一二代各 25 次、三代 100 次要刻意刷",
+      "warning": "一代的 Lift/Throw/Warp 等异能与科技技能要求各施放 25 次，二代焚烧/过载/扭曲等各 25 次，三代护盾过载/上浮/燃烧各 100 次。这些是按次数累计、随时可补的纯机制项，不涉及永久错过，但次数要求高，靠自然流程往往不够。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_6",
+        "Achievement_GOSCC_63",
+        "Achievement_GOSCC_104"
+      ],
+      "action": "选定士兵或异能职业后，把要刷的技能绑到快捷栏，战斗中对残血敌人反复施放同一技能凑次数；三代 100 次的几项可在最终进攻前的据点战里集中刷。医疗凝胶 50 次也是在战斗中反复给队友回血即可。"
+    },
+    {
+      "id": "grind-kills",
+      "severity": "info",
+      "name": "跨部击杀 · 250/1000/2000 次与 100 次近战按三部累计",
+      "warning": "「新兵/士兵/老兵/猛汉」按三部击杀数累计，跨角色、跨周目都算，属于纯耗时项，不涉及错过。2000 次击杀量较大，但正常打通三部曲基本能接近，剩余部分补几场连续战斗即可。",
+      "beforeAchievements": [
+        "Achievement_GOSCC_124",
+        "Achievement_GOSCC_125",
+        "Achievement_GOSCC_126",
+        "Achievement_GOSCC_127"
+      ],
+      "action": "优先在三代高密度战斗关卡（如优先任务与诺曼底遭遇战）自然累积；近战 100 次可用士兵职业的近战重击在残血敌人身上集中补。差少量时切换低难度刷更快，计数不受难度影响。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑准备与一代",
+      "goal": "同一角色开局，确认三部都走疯狂难度并完成导入链。一代主线全清、支线边打边做，技能次数从这一部开始刻意刷。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 二代（招募、忠诚与自杀任务）",
+      "goal": "导入一代角色，招募全部队员并完成忠诚任务后再进自杀任务，确保无人掉队；同步推进恋爱与击杀次数。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 三代（支线清空与战力资产）",
+      "goal": "导入二代角色，最终进攻前清完所有支线与船员个人任务、确认恋爱关系、堆高战力资产，再推进结局。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 跨部收尾（疯狂、恋爱、击杀、技能）",
+      "goal": "核对三部疯狂难度、恋爱 I/II/III、长期服役与累计击杀/技能次数；未跳杯的用最终战前备份存档读档重触发补齐。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "Achievement_GOSCC_1",
+      "phase": 1,
+      "category": "story",
+      "note": "一代任意难度通关，剧情白送。作为导入链起点要记住这个角色，后面两部都要导入它。"
+    },
+    {
+      "id": "Achievement_GOSCC_2",
+      "phase": 1,
+      "category": "story",
+      "note": "一代完成 Feros 任务，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_3",
+      "phase": 1,
+      "category": "story",
+      "note": "一代完成开场 Eden Prime 任务，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_4",
+      "phase": 1,
+      "category": "story",
+      "note": "一代完成 Virmire 任务，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_5",
+      "phase": 1,
+      "category": "story",
+      "note": "一代完成 Noveria 任务，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_6",
+      "phase": 1,
+      "category": "grind",
+      "note": "一代用异能「上浮」（Lift）25 次。选异能职业或带会用上浮的队友，对残血敌人反复施放计数；见下方决策点。"
+    },
+    {
+      "id": "Achievement_GOSCC_7",
+      "phase": 1,
+      "category": "grind",
+      "note": "一代用异能「投掷」（Throw）25 次。战斗中反复对敌人施放即可累计；见下方决策点。"
+    },
+    {
+      "id": "Achievement_GOSCC_8",
+      "phase": 1,
+      "category": "grind",
+      "note": "一代用异能「扭曲」（Warp）25 次。对护甲或屏障目标反复施放累计；见下方决策点。"
+    },
+    {
+      "id": "Achievement_GOSCC_9",
+      "phase": 1,
+      "category": "grind",
+      "note": "一代用异能「奇点」（Singularity）25 次。奇点冷却较长，多场战斗分散施放累计；见下方决策点。"
+    },
+    {
+      "id": "Achievement_GOSCC_10",
+      "phase": 1,
+      "category": "grind",
+      "note": "一代用异能「屏障」（Barrier）25 次。给谢泼德或队友反复套盾累计；见下方决策点。"
+    },
+    {
+      "id": "Achievement_GOSCC_11",
+      "phase": 1,
+      "category": "grind",
+      "note": "一代用异能「停滞」（Stasis）25 次。对敌人反复定身累计；见下方决策点。"
+    },
+    {
+      "id": "Achievement_GOSCC_12",
+      "phase": 1,
+      "category": "grind",
+      "note": "一代用「阻尼场」（Damping Field）25 次。带科技系队友对机械敌人反复施放累计；见下方决策点。"
+    },
+    {
+      "id": "Achievement_GOSCC_13",
+      "phase": 1,
+      "category": "grind",
+      "note": "一代用「人工智能入侵」（AI Hacking）25 次。对桀斯（Geth）等机械目标反复施放累计；见下方决策点。"
+    },
+    {
+      "id": "Achievement_GOSCC_14",
+      "phase": 1,
+      "category": "grind",
+      "note": "一代用「护盾过载」（Shield Overload）25 次。对有护盾的敌人反复施放累计；见下方决策点。"
+    },
+    {
+      "id": "Achievement_GOSCC_15",
+      "phase": 1,
+      "category": "grind",
+      "note": "一代用「破坏」（Sabotage）25 次。对机械目标或炮塔反复施放累计；见下方决策点。"
+    },
+    {
+      "id": "Achievement_GOSCC_16",
+      "phase": 1,
+      "category": "grind",
+      "note": "一代累计使用医疗凝胶 50 次。战斗中反复给队友或自己回血即可，见下方决策点。"
+    },
+    {
+      "id": "Achievement_GOSCC_17",
+      "phase": 1,
+      "category": "grind",
+      "note": "一代用「神经冲击」（Neural Shock）25 次。对有机敌人反复施放累计；见下方决策点。"
+    },
+    {
+      "id": "Achievement_GOSCC_18",
+      "phase": 1,
+      "category": "story",
+      "note": "一代完成 Ilos 任务，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_19",
+      "phase": 1,
+      "category": "collectible",
+      "note": "一代找齐所有主要外星种族的档案条目（议会种族、灭绝种族、非议会种族）。多在星图扫描、把船员对话与星系档案看完即可集齐。"
+    },
+    {
+      "id": "Achievement_GOSCC_20",
+      "phase": 1,
+      "category": "normal",
+      "note": "一代完成大部分游戏内容，约做完 55 个任务与委托后解锁。主线之外多做支线与星球任务即可，不用全清。"
+    },
+    {
+      "id": "Achievement_GOSCC_21",
+      "phase": 1,
+      "category": "normal",
+      "note": "一代在未知世界降落 1 次。在星图找未探索星球扫描后着陆即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_22",
+      "phase": 1,
+      "category": "normal",
+      "note": "一代在 4 个未知世界降落。顺着 21 继续，扫描并着陆 4 颗不同星球。"
+    },
+    {
+      "id": "Achievement_GOSCC_23",
+      "phase": 1,
+      "category": "normal",
+      "note": "一代在 8 个未知世界降落。累计降落 8 颗不同星球，伴随探索自然达成。"
+    },
+    {
+      "id": "Achievement_GOSCC_24",
+      "phase": 1,
+      "category": "normal",
+      "note": "一代与 Alliance 士兵队友完成 5 个任务。带上士兵系队友（如卡登）出 5 次任务即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_25",
+      "phase": 1,
+      "category": "normal",
+      "note": "一代与 Alliance 哨兵队友完成 5 个任务。带哨兵系队友出 5 次任务即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_26",
+      "phase": 1,
+      "category": "normal",
+      "note": "一代与克洛根队友完成 5 个任务。带克洛根队友出 5 次任务即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_27",
+      "phase": 1,
+      "category": "normal",
+      "note": "一代与图里安队友（盖拉斯）完成 5 个任务。带他出 5 次任务即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_28",
+      "phase": 1,
+      "category": "normal",
+      "note": "一代与奎利队友（塔莉）完成 5 个任务。带她出 5 次任务即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_29",
+      "phase": 1,
+      "category": "normal",
+      "note": "一代与阿萨里队友（莉亚拉）完成 5 个任务。带她出 5 次任务即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_30",
+      "phase": 1,
+      "category": "normal",
+      "note": "一代累计获得 75% 的典范或叛逆点数。全程专注一种对话倾向（典范或叛逆），别两头摇摆即可达标。"
+    },
+    {
+      "id": "Achievement_GOSCC_31",
+      "phase": 1,
+      "category": "story",
+      "note": "一代成为幽灵（Spectre），剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_32",
+      "phase": 1,
+      "category": "missable",
+      "note": "一代用魅力或威吓解决一个「不可能」的局面。共两处机会：Virmire 上说服雷克斯毁掉设施、结尾说服萨伦已被控制，都需要较高的典范或叛逆点数。对话选项出现时别错过，见下方决策点。"
+    },
+    {
+      "id": "Achievement_GOSCC_33",
+      "phase": 1,
+      "category": "story",
+      "note": "一代在阿尔忒弥斯陶星团找到莉亚拉·特索尼，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_34",
+      "phase": 1,
+      "category": "dlc",
+      "note": "一代完成「击落天空」（Bring Down the Sky）任务。传奇版已整合进本体，星图接到该支线后做完即可，推进主线前先清掉。"
+    },
+    {
+      "id": "Achievement_GOSCC_35",
+      "phase": 2,
+      "category": "story",
+      "note": "二代通关、从全银河系的灭绝危机中拯救人类，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_36",
+      "phase": 2,
+      "category": "story",
+      "note": "二代在突袭中救下船员，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_37",
+      "phase": 2,
+      "category": "story",
+      "note": "二代重返现役，剧情白送（开场）。"
+    },
+    {
+      "id": "Achievement_GOSCC_38",
+      "phase": 2,
+      "category": "story",
+      "note": "二代保卫人类殖民地免受攻击，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_39",
+      "phase": 2,
+      "category": "story",
+      "note": "二代完成对废弃外星舰船的调查，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_40",
+      "phase": 2,
+      "category": "story",
+      "note": "二代使用欧米伽 4 中继装置进入自杀任务，剧情白送。进入前先按下方决策点做完招募与忠诚。"
+    },
+    {
+      "id": "Achievement_GOSCC_41",
+      "phase": 2,
+      "category": "story",
+      "note": "二代在自杀任务中存活，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_42",
+      "phase": 2,
+      "category": "ending",
+      "note": "二代自杀任务中全体队员存活。必须先招募全部队员并完成其忠诚任务、upgrade 诺曼底，进入中继装置前备份存档，战术选错就读档重来；见下方决策点。",
+      "warning": true,
+      "checkpoint": "me2-suicide"
+    },
+    {
+      "id": "Achievement_GOSCC_43",
+      "phase": 2,
+      "category": "story",
+      "note": "二代获得桀斯（Geth）科技，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_44",
+      "phase": 2,
+      "category": "story",
+      "note": "二代成功招募「大天使」（Archangel，盖拉斯）。做完他的招募任务即可；自杀任务前必须招募，见下方决策点。",
+      "warning": true,
+      "checkpoint": "me2-suicide"
+    },
+    {
+      "id": "Achievement_GOSCC_45",
+      "phase": 2,
+      "category": "story",
+      "note": "二代成功招募「刺客」（Assassin，萨恩）。做完他的招募任务即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_46",
+      "phase": 2,
+      "category": "story",
+      "note": "二代成功招募异能罪犯（Convict，杰克）。做完她的招募任务即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_47",
+      "phase": 2,
+      "category": "story",
+      "note": "二代成功招募「审判者」（Justicar，萨玛拉）。做完她的招募任务即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_48",
+      "phase": 2,
+      "category": "story",
+      "note": "二代成功招募克洛根（Grunt）。做完他的招募任务即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_49",
+      "phase": 2,
+      "category": "story",
+      "note": "二代成功招募「教授」（Professor，莫丁）。做完他的招募任务即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_50",
+      "phase": 2,
+      "category": "story",
+      "note": "二代成功招募奎利人（塔莉）。做完她的招募任务即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_51",
+      "phase": 2,
+      "category": "normal",
+      "note": "二代黑入桀斯集合体。完成 Legion 的招募任务「A House Divided」即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_52",
+      "phase": 2,
+      "category": "normal",
+      "note": "二代获得克洛根的忠诚。完成 Grunt 的忠诚任务即可；自杀任务前要做完，见下方决策点。",
+      "warning": true,
+      "checkpoint": "me2-suicide"
+    },
+    {
+      "id": "Achievement_GOSCC_53",
+      "phase": 2,
+      "category": "normal",
+      "note": "二代获得「刺客」的忠诚。完成萨恩的忠诚任务即可；自杀任务前要做完，见下方决策点。",
+      "warning": true,
+      "checkpoint": "me2-suicide"
+    },
+    {
+      "id": "Achievement_GOSCC_54",
+      "phase": 2,
+      "category": "normal",
+      "note": "二代获得异能罪犯的忠诚。完成杰克的忠诚任务即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_55",
+      "phase": 2,
+      "category": "normal",
+      "note": "二代帮助「审判者」解决她的任务。完成萨玛拉的忠诚任务即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_56",
+      "phase": 2,
+      "category": "normal",
+      "note": "二代获得「大天使」的忠诚。完成盖拉斯的忠诚任务即可；自杀任务前要做完，见下方决策点。",
+      "warning": true,
+      "checkpoint": "me2-suicide"
+    },
+    {
+      "id": "Achievement_GOSCC_57",
+      "phase": 2,
+      "category": "normal",
+      "note": "二代获得 Cerberus 特工的忠诚。完成米兰达的忠诚任务即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_58",
+      "phase": 2,
+      "category": "normal",
+      "note": "二代获得「教授」的忠诚。完成莫丁的忠诚任务即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_59",
+      "phase": 2,
+      "category": "normal",
+      "note": "二代获得 Cerberus 军官的忠诚。完成雅各布的忠诚任务即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_60",
+      "phase": 2,
+      "category": "normal",
+      "note": "二代获得奎利人的忠诚。完成塔莉的忠诚任务即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_61",
+      "phase": 2,
+      "category": "boss",
+      "note": "二代击败巨型沙虫（Thresher Maw）。在塔尚卡的相关任务里召出并击杀即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_62",
+      "phase": 2,
+      "category": "grind",
+      "note": "二代用任意武器对人形目标完成 30 次爆头击杀。用狙击枪或手枪瞄准头部，流程中自然累计。"
+    },
+    {
+      "id": "Achievement_GOSCC_63",
+      "phase": 2,
+      "category": "grind",
+      "note": "二代用「焚烧」（Incinerate）烧毁 25 名敌人的护甲。对有护甲目标反复施放累计；见下方决策点。"
+    },
+    {
+      "id": "Achievement_GOSCC_64",
+      "phase": 2,
+      "category": "grind",
+      "note": "二代让 20 名敌人坠落或着火时尖叫。用异能把手雷式敌人抛下悬崖或点燃即可，残血敌人集中处理。"
+    },
+    {
+      "id": "Achievement_GOSCC_65",
+      "phase": 2,
+      "category": "grind",
+      "note": "二代用「过载」（Overload）瓦解 25 名敌人的护盾。对护盾目标反复施放累计；见下方决策点。"
+    },
+    {
+      "id": "Achievement_GOSCC_66",
+      "phase": 2,
+      "category": "grind",
+      "note": "二代用多种异能组合击中 20 个不同目标并触发连携效果。先用一种异能标记，再用另一种引爆，分散在 20 名敌人身上。"
+    },
+    {
+      "id": "Achievement_GOSCC_67",
+      "phase": 2,
+      "category": "grind",
+      "note": "二代用「扭曲」（Warp）摧毁 25 名敌人的屏障。对屏障目标反复施放累计；见下方决策点。"
+    },
+    {
+      "id": "Achievement_GOSCC_68",
+      "phase": 2,
+      "category": "normal",
+      "note": "二代完成 5 个通过扫描未探索星球发现的任务。星图扫描星球解锁隐藏任务后做完 5 个即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_69",
+      "phase": 2,
+      "category": "collectible",
+      "note": "二代访问一个未探索星团中 100% 的星球。把某个未探索星团里的每颗星球都扫描并访问一遍即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_70",
+      "phase": 2,
+      "category": "normal",
+      "note": "二代完成 1 个通过扫描未探索星球发现的任务。扫描星球触发隐藏任务后做完 1 个即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_71",
+      "phase": 2,
+      "category": "normal",
+      "note": "二代在诺曼底实验室完成任意研究项目。到船上的研究台做一次研究即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_72",
+      "phase": 2,
+      "category": "normal",
+      "note": "二代把一把武器完全升级。在武器工作台把某把武器升满所有升级项即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_73",
+      "phase": 2,
+      "category": "collectible",
+      "note": "二代解锁 15 条新的《质量效应2》档案条目。多看对话、读档案终端、扫描星球即可累计。"
+    },
+    {
+      "id": "Achievement_GOSCC_74",
+      "phase": 2,
+      "category": "normal",
+      "note": "二代进化（Evolve）任意一项技能。在技能菜单把某项技能进化一次即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_75",
+      "phase": 2,
+      "category": "normal",
+      "note": "二代获得雇佣兵（Zaeed）的忠诚。完成他的忠诚任务「复仇的代价」即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_76",
+      "phase": 2,
+      "category": "normal",
+      "note": "二代获得小偷（Kasumi）的忠诚。完成她的忠诚任务即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_77",
+      "phase": 2,
+      "category": "dlc",
+      "note": "二代在「领主之灾」（Project Overlord）中关闭失控的人工智能。传奇版已整合，星图接到该 DLC 任务后做完即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_78",
+      "phase": 2,
+      "category": "dlc",
+      "note": "二代对抗影子经纪人（Shadow Broker）。传奇版已整合该 DLC，做完对应任务即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_79",
+      "phase": 3,
+      "category": "story",
+      "note": "三代重返现役，剧情白送（开场）。导入二代角色接上这一部。"
+    },
+    {
+      "id": "Achievement_GOSCC_80",
+      "phase": 3,
+      "category": "story",
+      "note": "三代追捕一名刺客，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_81",
+      "phase": 3,
+      "category": "story",
+      "note": "三代让一名老军官登舰，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_82",
+      "phase": 3,
+      "category": "story",
+      "note": "三代摧毁从轨道投放的 Atlas 机甲，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_83",
+      "phase": 3,
+      "category": "story",
+      "note": "三代探索一座失落之城，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_84",
+      "phase": 3,
+      "category": "story",
+      "note": "三代在虫群中存活，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_85",
+      "phase": 3,
+      "category": "story",
+      "note": "三代破坏一艘无畏舰，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_86",
+      "phase": 3,
+      "category": "story",
+      "note": "三代呼叫一次轨道打击，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_87",
+      "phase": 3,
+      "category": "story",
+      "note": "三代瘫痪一组战斗机中队，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_88",
+      "phase": 3,
+      "category": "story",
+      "note": "三代赢得一场政治对峙，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_89",
+      "phase": 3,
+      "category": "story",
+      "note": "三代提取古代科技，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_90",
+      "phase": 3,
+      "category": "story",
+      "note": "三代击败一名老对手，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_91",
+      "phase": 3,
+      "category": "story",
+      "note": "三代向全银河系发出警告，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_92",
+      "phase": 3,
+      "category": "story",
+      "note": "三代发现敌人的怪物起源，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_93",
+      "phase": 3,
+      "category": "story",
+      "note": "三代阻止 Cerberus 的绑架行动，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_94",
+      "phase": 3,
+      "category": "story",
+      "note": "三代撤离一座科研设施，剧情白送。"
+    },
+    {
+      "id": "Achievement_GOSCC_95",
+      "phase": 3,
+      "category": "story",
+      "note": "三代发起最终进攻，剧情白送。这是不可返回点，推进前先按下方决策点清完支线。"
+    },
+    {
+      "id": "Achievement_GOSCC_96",
+      "phase": 3,
+      "category": "ending",
+      "note": "三代完成任务（通关）。若有历史不跳杯的情况，用最终战前备份存档读档重触发即可，见下方决策点。",
+      "warning": true,
+      "checkpoint": "insanity-trigger"
+    },
+    {
+      "id": "Achievement_GOSCC_97",
+      "phase": 3,
+      "category": "normal",
+      "note": "三代在单人战役中逛一次商店。到任意商店界面互动一次即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_98",
+      "phase": 3,
+      "category": "ending",
+      "note": "三代把大部分「银河战争」战力资产带到最终决战。最终进攻前多扫描星系、做完战争资产任务把战力堆高，推进后无法回头补；见下方决策点。",
+      "warning": true,
+      "checkpoint": "me3-no-return"
+    },
+    {
+      "id": "Achievement_GOSCC_99",
+      "phase": 3,
+      "category": "normal",
+      "note": "三代向收割者领空派遣 10 次探针回收人员或资源。在银河战争的收割者区域扫描并派遣探针累计 10 次即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_100",
+      "phase": 3,
+      "category": "normal",
+      "note": "三代改造（Modify）一把武器。在武器工作台给武器加装改造部件一次即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_101",
+      "phase": 3,
+      "category": "grind",
+      "note": "三代完成任意组合共 50 次异能连携或科技爆发。先用一种技能标记敌人再引爆，战斗中反复累计。"
+    },
+    {
+      "id": "Achievement_GOSCC_102",
+      "phase": 3,
+      "category": "normal",
+      "note": "三代把任意一项技能进化到 6 级。在技能菜单把某技能点满到最高阶即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_103",
+      "phase": 3,
+      "category": "normal",
+      "note": "三代在星图上逃离一次收割者。进入收割者领空后及时撤离即可触发。"
+    },
+    {
+      "id": "Achievement_GOSCC_104",
+      "phase": 3,
+      "category": "grind",
+      "note": "三代用「过载」（Overload）瓦解 100 名敌人的护盾。对护盾目标反复施放累计，见下方决策点。"
+    },
+    {
+      "id": "Achievement_GOSCC_105",
+      "phase": 3,
+      "category": "grind",
+      "note": "三代用异能把 100 名敌人 lifted off ground（掀离地面）。用上浮类异能反复对敌人施放累计，见下方决策点。"
+    },
+    {
+      "id": "Achievement_GOSCC_106",
+      "phase": 3,
+      "category": "grind",
+      "note": "三代用异能点燃 100 名敌人。用燃烧类异能反复施放累计，见下方决策点。"
+    },
+    {
+      "id": "Achievement_GOSCC_107",
+      "phase": 3,
+      "category": "boss",
+      "note": "三代在「蛮兵」（Brute）冲锋时将其击杀。等它开始冲过来的一瞬间集中火力打死即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_108",
+      "phase": 3,
+      "category": "grind",
+      "note": "三代在「守卫」（Guardian）举盾时从正面爆头击杀 10 个。用狙击枪对准举盾状态的守卫头部，累计 10 次。"
+    },
+    {
+      "id": "Achievement_GOSCC_109",
+      "phase": 3,
+      "category": "normal",
+      "note": "三代劫持一台 Atlas 机甲。特定任务里出现可劫持的 Atlas 时靠近互动即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_110",
+      "phase": 3,
+      "category": "boss",
+      "note": "三代击败一台「采集者」（Harvester）。在相关优先任务中遭遇并击杀即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_111",
+      "phase": 3,
+      "category": "collectible",
+      "note": "三代获得两件不可定制的护甲。通过 DLC 或特定奖励拿到两件固定护甲即可（如整合 DLC 赠送的套装）。"
+    },
+    {
+      "id": "Achievement_GOSCC_112",
+      "phase": 3,
+      "category": "normal",
+      "note": "三代把任意武器升到 10 级。选一把常用武器持续升级到满级即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_113",
+      "phase": 3,
+      "category": "story",
+      "note": "三代揭开一个古代秘密，剧情白送（亚特兰蒂斯相关主线节点）。"
+    },
+    {
+      "id": "Achievement_GOSCC_114",
+      "phase": 3,
+      "category": "dlc",
+      "note": "三代把欧米伽（Omega）从 Cerberus 占领下解放。传奇版已整合该 DLC，做完星图上的 Omega 任务线即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_115",
+      "phase": 3,
+      "category": "dlc",
+      "note": "三代及时阻止一个失控计划。传奇版已整合「堡垒」（Citadel）DLC，做完对应任务即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_116",
+      "phase": 3,
+      "category": "boss",
+      "note": "三代在普通、硬核或疯狂难度下击败一组幽灵（Spectre）级对手。在整合的竞技场模式里打赢对应的高难度对手组即可。"
+    },
+    {
+      "id": "Achievement_GOSCC_117",
+      "phase": 4,
+      "category": "normal",
+      "note": "在一代、二代或三代任意一部以疯狂难度、全程不改难度通关。开坑就选疯狂，见下方决策点与补救说明。",
+      "warning": true,
+      "checkpoint": "insanity-decision"
+    },
+    {
+      "id": "Achievement_GOSCC_118",
+      "phase": 4,
+      "category": "normal",
+      "note": "以疯狂难度通关三部中的两部，且都不改难度。疯狂 I 打完后再打一部即可；不跳杯用最终战前备份存档读档重触发，见下方决策点。",
+      "warning": true,
+      "checkpoint": "insanity-trigger"
+    },
+    {
+      "id": "Achievement_GOSCC_119",
+      "phase": 4,
+      "category": "ending",
+      "note": "以疯狂难度通关全部三部，且都不改难度。这是本作最高难度成就，三种疯狂难度成就要一起规划；不跳杯按下方决策点用存档读档逐部补触发。",
+      "warning": true,
+      "checkpoint": "insanity-trigger"
+    },
+    {
+      "id": "Achievement_GOSCC_120",
+      "phase": 4,
+      "category": "normal",
+      "note": "在一代、二代或三代建立一段恋爱关系，把关系推到确认场景即可；见下方决策点。",
+      "warning": true,
+      "checkpoint": "paramour"
+    },
+    {
+      "id": "Achievement_GOSCC_121",
+      "phase": 4,
+      "category": "normal",
+      "note": "在两部游戏中建立或重燃恋爱关系。二代三代认「看过恋爱场景」而非必须换对象，用读档重看场景即可补；见下方决策点。",
+      "warning": true,
+      "checkpoint": "paramour"
+    },
+    {
+      "id": "Achievement_GOSCC_122",
+      "phase": 4,
+      "category": "ending",
+      "note": "在三部游戏中都建立或重燃恋爱关系。三部的恋爱确认场景都要看完，三代场景必须在最终进攻前完成；见下方决策点。",
+      "warning": true,
+      "checkpoint": "paramour"
+    },
+    {
+      "id": "Achievement_GOSCC_123",
+      "phase": 4,
+      "category": "ending",
+      "note": "用同一个角色完成一代、二代、三代。开局建好角色后逐部导入，中途不要新建角色；见下方决策点。",
+      "warning": true,
+      "checkpoint": "same-shepherd"
+    },
+    {
+      "id": "Achievement_GOSCC_124",
+      "phase": 4,
+      "category": "grind",
+      "note": "在三部游戏中累计击杀 250 名敌人。跨角色跨周目都算，流程中自然达成；见下方决策点。"
+    },
+    {
+      "id": "Achievement_GOSCC_125",
+      "phase": 4,
+      "category": "grind",
+      "note": "在三部游戏中累计击杀 1000 名敌人。跨部累计，打通三部曲基本接近，见下方决策点。"
+    },
+    {
+      "id": "Achievement_GOSCC_126",
+      "phase": 4,
+      "category": "grind",
+      "note": "在三部游戏中累计击杀 2000 名敌人。本作最耗时的击杀项，跨部累计，可在三代高密度战斗里集中补；见下方决策点。"
+    },
+    {
+      "id": "Achievement_GOSCC_127",
+      "phase": 4,
+      "category": "grind",
+      "note": "在三部游戏中用近战累计击杀 100 名敌人。用士兵职业的近战重击在残血敌人身上集中补；见下方决策点。"
+    }
+  ]
+}

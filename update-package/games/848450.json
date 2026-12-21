@@ -1,50 +1,162 @@
 {
   "appid": "848450",
   "name": "深海迷航：冰点之下",
-  "curated": false,
-  "phases": [],
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "15-25（主线约 12-18 + 补齐制造与探索 3-7）",
+    "difficulty": 4,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://wiki.subnautica.com/bz/Achievements_(BZ)",
+    "updatedAt": "2026-12-18",
+    "summary": "本作 13 个成就全部绑定主线剧情与载具/设施制造，一周目就能全拿，没有互斥、没有多结局，通关后仍可继续在存档里自由探索补漏。最关键的一条纪律：这个存档一旦开过控制台命令，成就会被永久禁用，除非不存档直接退出——所以开坑别碰控制台。流程上，多数成就是跟着主线自然跳（找到吊舱、零号圣殿、修断桥、禁用通讯塔、造外星躯体、最后离开星球），剩下几条制造类成就需要先在世界里扫描到蓝图再做：雪狐号、海蛟号、防寒服、间谍企鹅、自动点唱机，建议每到一个新区域多扫残骸和建成件。「另有其人」要找到玛格丽特的小窝，跟着剧情给的航点走即可。结局成就「走向未知」是造好外星躯体后带 Al-An 离开星球，触发后仍可继续探索，但稳妥起见把这之前把其余成就都做完。"
+  },
+  "checkpoints": [
+    {
+      "id": "console-commands",
+      "severity": "critical",
+      "name": "开坑纪律 · 千万别开控制台命令，否则本存档成就永久禁用",
+      "warning": "本作只要打开控制台并使用命令，该存档的成就就会被永久禁用，除非输入命令后不保存直接退出游戏。这是开局就锁死的全局决策，一旦在正式存档里用了控制台，整周目白打。",
+      "beforeAchievements": [
+        "droppod",
+        "alan",
+        "frolo",
+        "body",
+        "ending"
+      ],
+      "action": "开坑就别按控制台键（默认 ~），也别用任何命令作弊。真要用控制台调试，请另开一个专门存档，且用完不保存直接退出；正式白金存档全程保持干净。"
+    },
+    {
+      "id": "blueprint-scanning",
+      "severity": "info",
+      "name": "制造类成就 · 先扫描蓝图再做，多逛残骸点",
+      "warning": "海蛟号、雪狐号、防寒服、间谍企鹅、自动点唱机这几条都要求先在世界里扫描到对应蓝图或材料，再回制造台制作。只埋头推主线容易卡在缺蓝图或缺材料上。",
+      "beforeAchievements": [
+        "snowfox",
+        "seatruck",
+        "jukebox",
+        "coldsuit",
+        "spypengling"
+      ],
+      "action": "每到一个新区域先四处扫描残骸、建成件和矿石，凑齐蓝图与材料再逐件制造；防寒服要在去北极前做好全套（含手套、头盔），手动装备上才算。"
+    },
+    {
+      "id": "ending-order",
+      "severity": "info",
+      "name": "结局 · 造好外星躯体后再离开星球，做完其余成就更稳",
+      "warning": "「走向未知」在造好外星躯体、带 Al-An 离开 4546B 时触发。触发后可继续探索补漏，不算永久错过，但为省事建议先清完其余 12 条再走。",
+      "beforeAchievements": [
+        "body",
+        "frolo",
+        "ending"
+      ],
+      "action": "先把制造类、探索类成就都做完，最后再建造外星躯体并选择离开星球，一条龙收尾，避免来回读档。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开局与基础生存",
+      "goal": "降落后找到吊舱，别碰控制台；熟悉扫描与制造台，做出全套防寒服为去北极做准备。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 主线推进与载具/设施制造",
+      "goal": "跟着主线到零号圣殿、修断桥、禁用通讯塔、找玛格丽特小窝；顺手扫描蓝图做出雪狐号、海蛟号、间谍企鹅与自动点唱机。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 结局线",
+      "goal": "完成卡拉解药清除冻结利维坦的细菌，集齐建筑师材料造出外星躯体，最后带 Al-An 离开星球拿结局成就。"
+    }
+  ],
   "achievements": [
     {
-      "id": "jukebox",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "alan",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
       "id": "droppod",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "降落后找到并进入坠落救生吊舱（扭曲桥区域），开局剧情白送。"
     },
     {
-      "id": "alan",
-      "phase": 0,
+      "id": "coldsuit",
+      "phase": 1,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "制作并手动装备全套防寒服（含服装、手套、头盔等部件）。去北极区域前必备，集齐材料在制造台做完即解锁。",
+      "warning": true,
+      "checkpoint": "blueprint-scanning"
     },
     {
-      "id": "droppod",
-      "phase": 0,
+      "id": "snowfox",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "扫描蓝图后在雪狐停泊台制造一台雪狐号悬浮摩托，并实际骑乘一次。",
+      "warning": true,
+      "checkpoint": "blueprint-scanning"
+    },
+    {
+      "id": "seatruck",
+      "phase": 2,
+      "category": "normal",
+      "note": "收集材料制造一辆海蛟号（Seatruck）。需先扫描到蓝图，主线中期自然能做。",
+      "warning": true,
+      "checkpoint": "blueprint-scanning"
     },
     {
       "id": "jukebox",
-      "phase": 0,
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "用居住舱建造器在基地内建造一台自动点唱机。蓝图靠扫描获得，做好放哪都行。"
+    },
+    {
+      "id": "spypengling",
+      "phase": 2,
+      "category": "normal",
+      "note": "扫描并制作一只间谍企鹅（可远程操控的侦察小工具），拿到蓝图后在制造台制作。"
+    },
+    {
+      "id": "bridge",
+      "phase": 2,
+      "category": "story",
+      "note": "在冰川湾（Phi Robotics 着陆点附近）用液压油修复断桥。液压油需先自己合成，主线相关。"
+    },
+    {
+      "id": "alan",
+      "phase": 2,
+      "category": "story",
+      "note": "前往零号圣殿启动下载序列，让 Al-An 进入 Robin 体内，主线剧情白送。"
+    },
+    {
+      "id": "marg",
+      "phase": 2,
+      "category": "normal",
+      "note": "在紫色喷口生物群系找到玛格丽特·梅达的小窝。跟着剧情解锁的「飞行员最后已知位置」航点走即可到达。"
+    },
+    {
+      "id": "radiotower",
+      "phase": 2,
+      "category": "story",
+      "note": "在玛格丽特基地扫描测试覆盖模块，制成后带到三角洲岛顶的阿尔特拉通讯塔，插入模块并选择进入测试模式，即禁用通讯。"
+    },
+    {
+      "id": "frolo",
+      "phase": 3,
+      "category": "story",
+      "note": "主线后期用卡拉解药清除冻结利维坦身上所有细菌脓包，完成 Sam 的研究线即解锁。"
+    },
+    {
+      "id": "body",
+      "phase": 3,
+      "category": "story",
+      "note": "集齐建筑师的三件物品（水晶洞穴与深渊百合洞穴等处的器官、骨架、布料），在制造台基地建造 Al-An 的外星躯体。"
+    },
+    {
+      "id": "ending",
+      "phase": 3,
+      "category": "ending",
+      "note": "造好外星躯体后带 Al-An 离开星球 4546B 前往建筑师星球，触发结局成就。触发后仍可继续探索，建议先把其余成就做完再走。",
+      "warning": true,
+      "checkpoint": "ending-order"
     }
   ]
 }

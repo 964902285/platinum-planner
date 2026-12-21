@@ -1,211 +1,433 @@
 {
   "appid": "883710",
-  "name": "Resident Evil 2",
-  "curated": false,
-  "phases": [],
+  "name": "生化危机2 重制版",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 4,
+    "estimatedHours": "30-45（表关里关共 4 遍收集 + 专家难度 2 遍 + 特殊模式，S 级需反复重打）",
+    "difficulty": 6,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": false,
+    "source": "https://www.gamersky.com/Item/1148371.aspx",
+    "updatedAt": "2026-12-17",
+    "summary": "本作白金难点在路线规划，不在操作。44 个成就分散在里昂与克莱尔各一条表关（A）和里关（B）里：通关里昂A解锁克莱尔B、通关克莱尔A解锁里昂B，真实结局须打通任意里关。想白金至少走 4 遍（两条表关加两条里关），实际常要 6 遍左右。核心策略是：先用简单难度跑完四条路线、边打边全收集（15 个浣熊先生给无限小刀、58 份文件、所有锁与保险箱、物品栏扩到最大，这些都跨存档累计，漏了以后补）；收集类成就里要注意『老练间谍』只准用电磁场显像器过艾达段落，和一个浣熊先生的位置冲突，务必先备份存档分两趟做；『广大空间』在专家难度会被吞掉 3 个槽位，只能在普通或简单难度集齐。BOSS 限时类（起重机秒 G2、克莱尔 4 分钟前解决 G4、里昂 5 分钟前解决超级暴君、打掉暴君帽子）都是角色专属且错过本次就没了，打之前备份存档。之后普通难度拿 S 级换无限弹药手枪，再用双无限武器过两名角色的专家难度拿无限冲锋枪。最后把不吃药、不开箱、14000 步合并到辅助难度一遍完成，再补第四幸存者、无路可逃和幽灵生还者三个额外模式即可白金。"
+  },
+  "checkpoints": [
+    {
+      "id": "scenario-order",
+      "severity": "info",
+      "name": "开坑规划 · 表关里关的解锁顺序与周目安排",
+      "warning": "里昂与克莱尔各有表关（A）和里关（B）：通关里昂A解锁克莱尔B，通关克莱尔A解锁里昂B；真实结局须打通任意里关。四条路线的收集品各不重复，白金至少要走 4 遍，实际常需 6 遍左右。",
+      "beforeAchievements": [
+        "NEW_ACHIEVEMENT_1_7",
+        "NEW_ACHIEVEMENT_1_8",
+        "NEW_ACHIEVEMENT_1_9"
+      ],
+      "action": "按顺序走里昂A→克莱尔A→里昂B→克莱尔B，简单难度先拿全收集。表里关谜题解法不同，照对应攻略走；每关去实验室前回头检查有没有漏的浣熊先生、文件和腰包。"
+    },
+    {
+      "id": "save-backup-bosses",
+      "severity": "caution",
+      "name": "BOSS 限时与特定方式成就 · 打前必备份存档",
+      "warning": "起重机一次击败 G 第二形态、克莱尔 4 分钟前击败 G 第四形态（时间充足）、里昂 5 分钟前击败超级暴君（转瞬之间）、射掉暴君帽子等都绑定特定角色和时机，过了这次就只能从头再来。其中时间限定成就不能选简单难度以外的评价方式混淆。",
+      "beforeAchievements": [
+        "NEW_ACHIEVEMENT_1_24",
+        "NEW_ACHIEVEMENT_1_29",
+        "NEW_ACHIEVEMENT_1_30",
+        "NEW_ACHIEVEMENT_1_23"
+      ],
+      "action": "在对应 BOSS 战前手动存档：打 G2 前站好起重机位置等它现身；克莱尔线留足 4 分钟以上再打 G4；里昂线留足 5 分钟以上再打超级暴君；暴君追击时抬头射帽。没达成就读档重试，不必重打整关。死亡后千万别选继续游戏，以免继承错误状态。"
+    },
+    {
+      "id": "ada-scanner",
+      "severity": "caution",
+      "name": "艾达段落 · 扫描器限定成就与浣熊冲突",
+      "warning": "『老练间谍』要求全程只用电磁场显像器完成艾达段落，不能开枪。而全浣熊收集里恰好有一只在这个段落，两者单次无法同时完成；雪莉『小小逃脱者』60 秒出卧室超时了也需要重来。",
+      "beforeAchievements": [
+        "NEW_ACHIEVEMENT_1_27",
+        "NEW_ACHIEVEMENT_1_28",
+        "NEW_ACHIEVEMENT_1_32"
+      ],
+      "action": "进艾达段落前备份存档：先只用扫描器通关拿『老练间谍』，再读档回头把那只浣熊先生打掉补『根除害兽』。雪莉段落 60 秒成就若超时也读档重试，积木谜题每局随机，多试几次即可。"
+    },
+    {
+      "id": "rank-s-expert",
+      "severity": "caution",
+      "name": "S 级与专家难度 · 先拿无限手枪再攻坚",
+      "warning": "里昂与克莱尔的 S 级评价（普通或专家难度）及专家难度通关共 4 个成就，都有严格时限：普通难度表关 3 小时 30 分、里关 3 小时；专家难度表关 2 小时 30 分、里关 2 小时。简单难度不算 S 级，超时或死亡重试都会报废本次。",
+      "beforeAchievements": [
+        "NEW_ACHIEVEMENT_1_34",
+        "NEW_ACHIEVEMENT_1_35",
+        "NEW_ACHIEVEMENT_1_36",
+        "NEW_ACHIEVEMENT_1_37"
+      ],
+      "action": "先在普通难度拿一次 S 级换无限弹药手枪，再打专家难度；专家过一名角色给无限冲锋枪，过两名角色拿齐成就。S 级可以暂停查攻略（暂停停表），熟悉路线后照速通视频走，超时就读档或重开该周目。"
+    },
+    {
+      "id": "restricted-runs",
+      "severity": "caution",
+      "name": "不吃药、不开箱、14000 步 · 合并成辅助难度一遍",
+      "warning": "『勤俭节约』不使用治疗物品、『极简主义者』不开启物品箱、『低碳足迹』单次通关不超 14000 步，都是单次通关条件，中途破例就得整遍重来。专家难度没有物品箱，但不建议在专家做这几条。",
+      "beforeAchievements": [
+        "NEW_ACHIEVEMENT_1_38",
+        "NEW_ACHIEVEMENT_1_39",
+        "NEW_ACHIEVEMENT_1_40"
+      ],
+      "action": "开一局辅助难度，用无限武器速通：全程不吃草药和喷雾、不打开任何物品箱、控制走位把步数压在 14000 内，三条一次拿下。破了任一条就读档或重来。"
+    },
+    {
+      "id": "collectibles",
+      "severity": "info",
+      "name": "收集品 · 跨存档累计，漏了慢慢补",
+      "warning": "15 个浣熊先生、58 份文件、所有锁与保险箱、物品栏扩到最大等都跨存档累计，不要求单周目完成，漏了以后补即可。物品栏最大槽位在专家难度会少 3 个，只能在普通或简单难度集齐。",
+      "beforeAchievements": [
+        "NEW_ACHIEVEMENT_1_32",
+        "NEW_ACHIEVEMENT_1_31",
+        "NEW_ACHIEVEMENT_1_33",
+        "NEW_ACHIEVEMENT_1_26",
+        "NEW_ACHIEVEMENT_1_25"
+      ],
+      "action": "每条路线照全收集攻略走，进度在统计界面可查。浣熊先生给无限耐久小刀，对打 G1 和暴君很有用；保险箱密码照攻略输入。物品栏最大槽位在非专家难度做完。"
+    },
+    {
+      "id": "extra-modes",
+      "severity": "info",
+      "name": "额外模式 · 第四幸存者、无路可逃、幽灵生还者",
+      "warning": "『死神』『警长历劫』『一个不留』分别要求通关第四幸存者、无路可逃（非新训）与在幽灵生还者模式摧毁全部隐藏浣熊，都是独立模式，随时可进，不影响主线。",
+      "beforeAchievements": [
+        "NEW_ACHIEVEMENT_1_41",
+        "NEW_ACHIEVEMENT_1_42",
+        "NEW_ACHIEVEMENT_1_43"
+      ],
+      "action": "在主线之余或白金收尾时进额外模式：第四幸存者多背版跑图，无路可逃选非新训难度，幽灵生还者对照 10 只隐藏浣熊位置逐个摧毁。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 表关全收集（里昂 A + 克莱尔 A，简单难度）",
+      "goal": "两条表关走简单难度熟悉流程并全收集：浣熊先生、文件、锁与保险箱、腰包扩容、女神像谜题。艾达与雪莉段落先备份存档，BOSS 限时成就当场补。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 里关全收集（里昂 B + 克莱尔 B）",
+      "goal": "打通两条里关解锁真实结局，补齐表里关各自独立的收集品；里昂线做 5 分钟前打超级暴君，克莱尔线做 4 分钟前打 G4。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · S 级与专家难度",
+      "goal": "普通难度 S 级换无限弹药手枪，再用双无限武器过两名角色的专家难度，拿 S 级与专家通关共 4 个成就和无限冲锋枪。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 限制条件与额外模式白金收尾",
+      "goal": "辅助难度一遍合并不吃药、不开箱、14000 步；补第四幸存者、无路可逃、幽灵生还者三个模式，白金达成。"
+    }
+  ],
   "achievements": [
     {
-      "id": "NEW_ACHIEVEMENT_1_8",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "NEW_ACHIEVEMENT_1_29",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "NEW_ACHIEVEMENT_1_38",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "NEW_ACHIEVEMENT_1_33",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "NEW_ACHIEVEMENT_1_5",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "NEW_ACHIEVEMENT_1_22",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "NEW_ACHIEVEMENT_1_7",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "NEW_ACHIEVEMENT_1_26",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "NEW_ACHIEVEMENT_1_6",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "NEW_ACHIEVEMENT_1_24",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "NEW_ACHIEVEMENT_1_4",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "NEW_ACHIEVEMENT_1_44",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "NEW_ACHIEVEMENT_1_20",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "NEW_ACHIEVEMENT_1_25",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "NEW_ACHIEVEMENT_1_36",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "NEW_ACHIEVEMENT_1_37",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "NEW_ACHIEVEMENT_1_40",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "NEW_ACHIEVEMENT_1_32",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "NEW_ACHIEVEMENT_1_39",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "NEW_ACHIEVEMENT_1_31",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "NEW_ACHIEVEMENT_1_43",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
       "id": "NEW_ACHIEVEMENT_1_1",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "抵达警察局，剧情开场白送。"
     },
     {
       "id": "NEW_ACHIEVEMENT_1_2",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "NEW_ACHIEVEMENT_1_24",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
-    },
-    {
-      "id": "NEW_ACHIEVEMENT_1_29",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "解开警察局的女神雕像谜题，按三个雕像的星座提示调好即可，剧情必得。"
     },
     {
       "id": "NEW_ACHIEVEMENT_1_3",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "逃出警察局，剧情白送。"
     },
     {
       "id": "NEW_ACHIEVEMENT_1_4",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "完成艾达的游戏段落。想同时拿『老练间谍』须只用扫描器，见下方决策点。",
+      "warning": true,
+      "checkpoint": "ada-scanner"
     },
     {
       "id": "NEW_ACHIEVEMENT_1_5",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 1,
+      "category": "story",
+      "note": "完成雪莉的游戏段落。想同时拿 60 秒逃脱成就需读档重试，见下方决策点。",
+      "warning": true,
+      "checkpoint": "ada-scanner"
     },
     {
       "id": "NEW_ACHIEVEMENT_1_6",
-      "phase": 0,
+      "phase": 1,
+      "category": "story",
+      "note": "逃离下水道，剧情白送。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_7",
+      "phase": 1,
+      "category": "story",
+      "note": "完成里昂的剧情（表关或里关通关即可），剧情白送。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_8",
+      "phase": 1,
+      "category": "story",
+      "note": "完成克莱尔的剧情（表关或里关通关即可），剧情白送。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_9",
+      "phase": 2,
+      "category": "ending",
+      "note": "见证真实结局：需打通任意一条里关（里昂 B 或克莱尔 B）才会出现。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_10",
+      "phase": 1,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "把两件物品组合在一起，教学阶段按提示合成一次草药或物品即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_11",
+      "phase": 1,
+      "category": "normal",
+      "note": "扩充一次物品栏槽位，捡到并使用第一个腰包时解锁。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_12",
+      "phase": 1,
+      "category": "normal",
+      "note": "改造一把武器，找到改装部件后在武器菜单改造任意武器一次即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_13",
+      "phase": 1,
+      "category": "normal",
+      "note": "用匕首击败一名敌人，靠近丧尸用刀划倒即可，拿到无限小刀后更方便。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_14",
+      "phase": 1,
+      "category": "normal",
+      "note": "被抓住时用次要武器（如小刀、手雷）进行反击，教学或流程中自然触发。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_15",
+      "phase": 1,
+      "category": "normal",
+      "note": "用木板封住一扇窗户，警察局里找到木板后互动一次即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_16",
+      "phase": 1,
+      "category": "normal",
+      "note": "摧毁一个浣熊先生玩偶，见到就打掉，全收集时共有 15 个。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_17",
+      "phase": 1,
+      "category": "normal",
+      "note": "打开一个便携式保险箱，找齐三枚旋钮图标后开一次即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_18",
+      "phase": 1,
+      "category": "normal",
+      "note": "打开一个转盘式保险箱，按提示拨动转盘开锁即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_19",
+      "phase": 1,
+      "category": "normal",
+      "note": "把榴弹喂给敌人后射击引爆它。先让敌人吞下榴弹再开枪，具体时机照攻略操作。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_20",
+      "phase": 1,
+      "category": "normal",
+      "note": "用次要武器（手榴弹、闪光弹等）一次击杀 3 名敌人，把丧尸引成一堆再丢。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_21",
+      "phase": 1,
+      "category": "normal",
+      "note": "射击空中状态的丧尸犬或舔食者，等它扑跳到空中时开枪打中即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_22",
+      "phase": 1,
+      "category": "normal",
+      "note": "用震爆或射击使舔食者的听觉失效，对着舔食者用相应的干扰手段即可。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_23",
+      "phase": 1,
+      "category": "missable",
+      "note": "射下暴君头上的帽子。暴君追击段落里瞄准头部帽子打掉，错过本次就没了，打前备份存档，见下方决策点。",
+      "warning": true,
+      "checkpoint": "save-backup-bosses"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_24",
+      "phase": 1,
+      "category": "boss",
+      "note": "用起重机一次击败 G 第二形态，里昂与克莱尔都可解。把 G2 引到起重机下再启动，见下方决策点。",
+      "warning": true,
+      "checkpoint": "save-backup-bosses"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_25",
+      "phase": 2,
+      "category": "collectible",
+      "note": "利用照片提示找到 2 个隐藏物品，拿到对应照片后在提示地点调查，跨存档累计。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_26",
+      "phase": 2,
+      "category": "collectible",
+      "note": "把物品栏槽位扩到最大，需集齐全部腰包扩容。专家难度会少 3 个槽位，只能在普通或简单难度完成，见下方决策点。",
+      "warning": true,
+      "checkpoint": "collectibles"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_27",
+      "phase": 1,
+      "category": "missable",
+      "note": "只使用电磁场显像器完成艾达段落，全程不能开枪，与一只浣熊先生的位置冲突，须备份存档分两趟做，见下方决策点。",
+      "warning": true,
+      "checkpoint": "ada-scanner"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_28",
+      "phase": 1,
+      "category": "missable",
+      "note": "雪莉段落中 60 秒内逃出卧室。积木谜题每局随机，超时就读档重试，见下方决策点。",
+      "warning": true,
+      "checkpoint": "ada-scanner"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_29",
+      "phase": 2,
+      "category": "missable",
+      "note": "克莱尔专属：距爆炸还剩至少 4 分钟时击败 G 第四形态。G4 战前备份存档，控制好输出节奏，见下方决策点。",
+      "warning": true,
+      "checkpoint": "save-backup-bosses"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_30",
+      "phase": 2,
+      "category": "missable",
+      "note": "里昂专属：距爆炸还剩至少 5 分钟时击败超级暴君。BOSS 战前备份存档，别磨太久，见下方决策点。",
+      "warning": true,
+      "checkpoint": "save-backup-bosses"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_31",
+      "phase": 2,
+      "category": "collectible",
+      "note": "阅读全部 58 份文件，跨存档累计。表里关各有自己的文件，统计界面可查进度，最后一遍里关缆车旁通常补齐。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_32",
+      "phase": 2,
+      "category": "collectible",
+      "note": "摧毁全部 15 只浣熊先生，跨存档累计，奖励无限耐久小刀。艾达段落那只与『老练间谍』冲突，见下方决策点。",
+      "warning": true,
+      "checkpoint": "ada-scanner"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_33",
+      "phase": 2,
+      "category": "collectible",
+      "note": "打开游戏中所有的锁和保险箱，跨存档累计。密码照攻略输入，别漏掉表里关不同位置的锁。"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_34",
+      "phase": 3,
+      "category": "ending",
+      "note": "在普通或专家难度以 S 级完成里昂剧情。普通难度表关限时 3 小时 30 分、里关 3 小时，可用暂停停表查攻略，见下方决策点。",
+      "warning": true,
+      "checkpoint": "rank-s-expert"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_35",
+      "phase": 3,
+      "category": "ending",
+      "note": "在普通或专家难度以 S 级完成克莱尔剧情。时限同里昂：表关 3 小时 30 分、里关 3 小时，见下方决策点。",
+      "warning": true,
+      "checkpoint": "rank-s-expert"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_36",
+      "phase": 3,
+      "category": "missable",
+      "note": "在专家难度完成里昂剧情。建议先用普通 S 级换无限弹药手枪再打，通关奖励无限冲锋枪，见下方决策点。",
+      "warning": true,
+      "checkpoint": "rank-s-expert"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_37",
+      "phase": 3,
+      "category": "missable",
+      "note": "在专家难度完成克莱尔剧情。专家难度里关比表关更难，带双无限武器更稳，见下方决策点。",
+      "warning": true,
+      "checkpoint": "rank-s-expert"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_38",
+      "phase": 4,
+      "category": "missable",
+      "note": "不使用任何治疗物品通关。建议辅助难度配无限武器一遍完成，中途用了就得重来，见下方决策点。",
+      "warning": true,
+      "checkpoint": "restricted-runs"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_39",
+      "phase": 4,
+      "category": "missable",
+      "note": "全程不开启物品箱通关。和另两条限制合并到辅助难度一遍做，开了箱子就得重来，见下方决策点。",
+      "warning": true,
+      "checkpoint": "restricted-runs"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_40",
+      "phase": 4,
+      "category": "missable",
+      "note": "单次通关移动不超过 14000 步。用无限武器速通、少绕路，配另两条限制一起拿，见下方决策点。",
+      "warning": true,
+      "checkpoint": "restricted-runs"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_41",
+      "phase": 4,
+      "category": "normal",
+      "note": "完成额外模式『第四幸存者』，多背版路线、熟记敌人位置即可通关，随时可进，见下方决策点。",
+      "warning": true,
+      "checkpoint": "extra-modes"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_42",
+      "phase": 4,
+      "category": "normal",
+      "note": "完成额外模式『无路可逃』剧情，注意必须选非新训难度才计入，见下方决策点。",
+      "warning": true,
+      "checkpoint": "extra-modes"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_43",
+      "phase": 4,
+      "category": "collectible",
+      "note": "在幽灵生还者模式摧毁全部隐藏浣熊先生（共 10 只），对照位置攻略逐个找，见下方决策点。",
+      "warning": true,
+      "checkpoint": "extra-modes"
+    },
+    {
+      "id": "NEW_ACHIEVEMENT_1_44",
+      "phase": 2,
+      "category": "collectible",
+      "note": "阅读 S.T.A.R.S. 成员吉尔留下的一封信，属里昂线收集品，看到就读，漏了回头再补。"
     }
   ]
 }

@@ -1,36 +1,516 @@
 {
   "appid": "960910",
   "name": "暴雨",
-  "curated": false,
-  "phases": [],
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 7,
+    "estimatedHours": "12-26（首遍约 6-8 小时，凑齐 18 结局约 7 个小周目多为末章选关，完美犯罪需从第 10 章重打约 3 小时；社区全成就实测约 26 小时）",
+    "difficulty": 7,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3034354926",
+    "updatedAt": "2026-12-17",
+    "summary": "互动电影式全成就：没有永久错过点，通关后开放章节选择，绝大多数成就都能回对应章节补，但不规划会多走很多冤枉路。核心策略是首遍就照「完美犯罪」打——杰登用 ARI 在犯罪现场、疯狂杰克、水族箱三章找齐线索，伊森五项试炼全成功，尽量让伊森、麦迪逊、杰登、谢尔比四人存活并救出肖恩，这样一趟就能拿下完美犯罪、深深沉迷、考验大师、四位英雄、孩子得救等全局成就。通关后再用章节选择刷 18 个结局（约 7 个小周目，多数从第 51、52、46、42 章读档的短流程），每次从「保存」进入并把结局播到片尾字幕才会计数。全作有十几组同一场景的二选一成就（冲动/自控、好警察/坏警察、金手指/屠夫、我是杀手/我不是杀手、不可原谅/真命天子、懦夫/触电、牺牲/聪明老爸等），以及若干整章零失误成就，靠章节选择读档换选项或重打该章即可，不必重开新游戏。最容易翻车的是完美犯罪——首遍没想到就得从第 10 章重打到结尾约 3 小时；其次是刷结局时忘了选「保存」白忙一场。"
+  },
+  "checkpoints": [
+    {
+      "id": "route-planning",
+      "severity": "info",
+      "name": "开坑规划 · 首遍照完美犯罪打，通关后靠章节选择补漏",
+      "warning": "本作 56 个成就里有大量同一场景的互斥选择（开不开枪、原不原谅等），还有 18 个结局要凑。没有永久错过点，通关后章节选择可以回头，但首遍不规划会多花很多冤枉时间。",
+      "beforeAchievements": [
+        "Trophy_55",
+        "Trophy_56",
+        "Trophy_52",
+        "Trophy_53"
+      ],
+      "action": "首遍按完美犯罪条件走：杰登找齐全部线索、伊森五项试炼全成功、四人尽量存活、救出肖恩，顺手拿到全局与章节成就。通关后再用章节选择刷结局和补互斥项，约 7 个小周目，多数从末几章读档即可。"
+    },
+    {
+      "id": "perfect-crime",
+      "severity": "caution",
+      "name": "完美犯罪 · 跨多章条件，首遍没想到就得从第 10 章重打",
+      "warning": "完美犯罪要求清掉曼弗雷德商店的全部痕迹，并让劳伦、哈桑、克拉玛三人死亡，还要杀掉麦迪逊和杰登、放走折纸杀人魔。这些决定散落在前中期章节，一周目几乎不可能偶然达成，是全作最容易漏的一个。",
+      "beforeAchievements": [
+        "Trophy_55",
+        "Trophy_5",
+        "Trophy_9",
+        "Trophy_42",
+        "Trophy_44"
+      ],
+      "action": "首遍就照条件走：进曼弗雷德店擦净音乐盒、前后门、酒杯、放大镜、黑白电话等所有痕迹；哈桑商店别劝走劫匪，让哈桑死；陷入困境别救劳伦，面对面别把药给克拉玛；后续章节让麦迪逊和杰登死亡。漏了就用章节选择从第 10 章重打到结尾，约 3 小时，不必重开新游戏。"
+    },
+    {
+      "id": "all-endings",
+      "severity": "caution",
+      "name": "全结局 · 章节选择必须选「保存」并播到片尾字幕",
+      "warning": "所有结局需要看齐 18 个结局（含尾声新闻报导）。从章节选择读档时如果不选「保存」，结尾不会记入结局清单；结局动画没播到片尾字幕也不算。这是最容易白刷的一个点。",
+      "beforeAchievements": [
+        "Trophy_56",
+        "Trophy_49",
+        "Trophy_27"
+      ],
+      "action": "每次从章节选择重玩先选「保存」，让结局完整播到片尾字幕再退出，跑马灯出现后即可关游戏。规划约 7 个小周目：首遍加上从第 51、52、46、42 章读档的短流程，按攻略组合四名角色各自的存活与死亡状态。"
+    },
+    {
+      "id": "mutually-exclusive",
+      "severity": "caution",
+      "name": "互斥选择 · 同一场景只能拿一边，读档换选项补另一边",
+      "warning": "冲动与自控、好警察与坏警察、金手指与屠夫、我是杀手与我不是杀手、不可原谅与真命天子、懦夫与触电、牺牲与聪明老爸等，都是同一场景的二选一，一遍只能拿其中一个。",
+      "beforeAchievements": [
+        "Trophy_13",
+        "Trophy_14",
+        "Trophy_22",
+        "Trophy_23",
+        "Trophy_24",
+        "Trophy_25",
+        "Trophy_31",
+        "Trophy_32",
+        "Trophy_39",
+        "Trophy_40",
+        "Trophy_20",
+        "Trophy_21",
+        "Trophy_45",
+        "Trophy_46"
+      ],
+      "action": "首遍先拿一边，另一边等通关后用章节选择回到对应章节、在抉择处读档换选项即可；章节内失败也能当场重启检查点。不必为成对成就重开整个游戏。"
+    },
+    {
+      "id": "perfect-qte",
+      "severity": "caution",
+      "name": "零失误成就 · 失手立即读档，别硬着头皮往下走",
+      "warning": "育儿大师、我不害怕、尊严犹存、无敌的斯考特、路德维希·冯、厨子等要求某一整章零失误，中途按错一个 QTE 就失败，继续推进只会浪费时间。",
+      "beforeAchievements": [
+        "Trophy_15",
+        "Trophy_37",
+        "Trophy_38",
+        "Trophy_43",
+        "Trophy_28",
+        "Trophy_36"
+      ],
+      "action": "这几章动手前先存一次档，按错立刻读档重来；通关后也能用章节选择回到该章单独补，成本很低。"
+    },
+    {
+      "id": "trials-clues",
+      "severity": "info",
+      "name": "试炼与线索 · 考验大师和深深沉迷的收集清单",
+      "warning": "考验大师要伊森五项试炼全部成功，深深沉迷要在犯罪现场、疯狂杰克、水族箱三章用 ARI 找齐线索；水族箱的加油站收据必须打赢折纸杀人魔才拿得到，漏一项就跳不了杯。",
+      "beforeAchievements": [
+        "Trophy_52",
+        "Trophy_53",
+        "Trophy_6",
+        "Trophy_17",
+        "Trophy_21"
+      ],
+      "action": "首遍照攻略逐章核对线索清单，疯狂杰克章节把酸液池留到最后调查以触发后续剧情；漏了用章节选择重做对应章节即可，不需要重开新游戏。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑规划",
+      "goal": "确认走「首遍完美犯罪 + 通关后章节选择补漏」路线。首遍就照完美犯罪条件行动，杰登找齐线索、伊森试炼全成功、尽量四人存活并救出肖恩；备好结局与线索清单，首遍不追求速度。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 首遍主线（完美犯罪开局 + 全局与章节成就）",
+      "goal": "完整打一遍，拿到完美犯罪、深深沉迷、考验大师、四位英雄、孩子得救、通关等全局成就，以及大部分章节内一次性成就和成对成就中的一边。重点：曼弗雷德店擦净痕迹、让劳伦与哈桑与克拉玛死亡、ARI 线索齐全、试炼全成功。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 章节选择刷全结局",
+      "goal": "通关后从第 51、52、46、42 等章节读档，规划约 7 个小周目凑齐 18 个结局（含尾声新闻报导）。每次选「保存」并播到片尾字幕。顺带拿一步之遥、举起手来等失败或被捕类成就。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 章节选择补互斥与失败类成就",
+      "goal": "对照清单补另一边的互斥成就（自控、懦夫、坏警察、屠夫、我是杀手、不可原谅、牺牲、疯杰克再见等）与零失误成就；失手当场读档，全部补齐后核对 56/56。"
+    }
+  ],
   "achievements": [
     {
+      "id": "Trophy_1",
+      "phase": 2,
+      "category": "story",
+      "note": "序章：依次完成折纸设计图、整理桌面、陪孩子玩耍三个互动，剧情结束即跳杯。"
+    },
+    {
       "id": "Trophy_2",
-      "phase": 0,
+      "phase": 2,
+      "category": "story",
+      "note": "感谢您支持互动戏剧，进入游戏后即白送解锁。"
+    },
+    {
+      "id": "Trophy_3",
+      "phase": 2,
       "category": "normal",
-      "note": "",
-      "warning": false
+      "note": "父亲和儿子章节：按计划陪肖恩玩耍，让他带着好心情上床睡觉，剧情对话出现即跳杯。"
+    },
+    {
+      "id": "Trophy_4",
+      "phase": 2,
+      "category": "normal",
+      "note": "肮脏之地章节：击败特洛伊，QTE 按屏幕提示连打成功即可。"
+    },
+    {
+      "id": "Trophy_5",
+      "phase": 2,
+      "category": "normal",
+      "note": "肮脏之地章节：和劳伦对话时选择引导她讲出儿子的事。完美犯罪需要劳伦死亡，两者分不同遍完成。"
+    },
+    {
+      "id": "Trophy_6",
+      "phase": 2,
+      "category": "collectible",
+      "note": "犯罪现场章节：用 ARI 逐项扫描，找齐现场所有与折纸杀人魔有关的线索，也是「深深沉迷」的前置之一。"
+    },
+    {
+      "id": "Trophy_7",
+      "phase": 2,
+      "category": "normal",
+      "note": "公园章节：和肖恩完成两种游戏并给他买糖果，全部做完即跳杯。"
+    },
+    {
+      "id": "Trophy_8",
+      "phase": 2,
+      "category": "normal",
+      "note": "欢迎诺曼章节：回忆环节选对肖恩在公园时的穿着即可。"
+    },
+    {
+      "id": "Trophy_9",
+      "phase": 2,
+      "category": "missable",
+      "note": "哈桑的商店章节：说服劫匪离开，保住哈桑。完美犯罪需要哈桑死亡，两者冲突，请分遍完成。"
+    },
+    {
+      "id": "Trophy_10",
+      "phase": 2,
+      "category": "missable",
+      "note": "狗仔队章节：避开记者视线不被发现地离开家。被发现就读档或章节选择重打本章。"
+    },
+    {
+      "id": "Trophy_11",
+      "phase": 2,
+      "category": "grind",
+      "note": "列克星敦车站章节：在人群中刻意撞倒至少 50 名路人，来回冲撞刷满数量，别急着推进剧情。"
+    },
+    {
+      "id": "Trophy_12",
+      "phase": 2,
+      "category": "missable",
+      "note": "列克星敦车站章节：第一次尝试就找对寄物柜。选错就读档重来，或章节选择重打本章。"
+    },
+    {
+      "id": "Trophy_13",
+      "phase": 2,
+      "category": "missable",
+      "note": "纳撒尼尔章节：朝纳撒尼尔开枪。与「自控」互斥，另一条等补漏阶段读档换选项。"
+    },
+    {
+      "id": "Trophy_14",
+      "phase": 4,
+      "category": "missable",
+      "note": "纳撒尼尔章节：不朝纳撒尼尔开枪。与「冲动」互斥，用章节选择读档换选项补。"
+    },
+    {
+      "id": "Trophy_15",
+      "phase": 2,
+      "category": "missable",
+      "note": "自杀与婴儿章节：照顾婴儿全程零失误。失手立刻读档，或章节选择重打本章。",
+      "warning": true,
+      "checkpoint": "perfect-qte"
+    },
+    {
+      "id": "Trophy_16",
+      "phase": 2,
+      "category": "missable",
+      "note": "受难章节：在高速公路上选择最佳路线。这是伊森试炼的一环，失误可读档重试。"
+    },
+    {
+      "id": "Trophy_17",
+      "phase": 2,
+      "category": "missable",
+      "note": "受难章节：成功完成受难考验，是「考验大师」的组成部分。"
+    },
+    {
+      "id": "Trophy_18",
+      "phase": 2,
+      "category": "normal",
+      "note": "室内市场章节：在冷库中击败科尔达，QTE 按提示完成即可。"
+    },
+    {
+      "id": "Trophy_19",
+      "phase": 2,
+      "category": "normal",
+      "note": "克拉玛的派对章节：击败戈迪的保镖，战斗 QTE 别失误。"
+    },
+    {
+      "id": "Trophy_20",
+      "phase": 4,
+      "category": "missable",
+      "note": "蝴蝶章节：放弃蝴蝶考验或让考验失败。与「触电」互斥，用章节选择重打换选项补。",
+      "warning": true,
+      "checkpoint": "mutually-exclusive"
+    },
+    {
+      "id": "Trophy_21",
+      "phase": 2,
+      "category": "missable",
+      "note": "蝴蝶章节：成功完成蝴蝶考验。想拿「考验大师」必须走这条。",
+      "warning": true,
+      "checkpoint": "mutually-exclusive"
+    },
+    {
+      "id": "Trophy_22",
+      "phase": 2,
+      "category": "missable",
+      "note": "审讯章节：阻止布莱克殴打杜普雷。与「坏警察」互斥，另一条靠章节选择补。",
+      "warning": true,
+      "checkpoint": "mutually-exclusive"
+    },
+    {
+      "id": "Trophy_23",
+      "phase": 4,
+      "category": "missable",
+      "note": "审讯章节：不阻止布莱克殴打杜普雷。用章节选择重打换选项补。",
+      "warning": true,
+      "checkpoint": "mutually-exclusive"
+    },
+    {
+      "id": "Trophy_24",
+      "phase": 2,
+      "category": "missable",
+      "note": "蜥蜴章节：用斧头、刀子或钳子剪断手指并给伤口消毒。与「屠夫」互斥。",
+      "warning": true,
+      "checkpoint": "mutually-exclusive"
+    },
+    {
+      "id": "Trophy_25",
+      "phase": 4,
+      "category": "missable",
+      "note": "蜥蜴章节：改用锯子或剪刀剪断手指。与「金手指」互斥，章节选择重打补。",
+      "warning": true,
+      "checkpoint": "mutually-exclusive"
+    },
+    {
+      "id": "Trophy_26",
+      "phase": 2,
+      "category": "missable",
+      "note": "逃亡章节：在地铁站甩掉布莱克成功逃脱。与被捕类成就互斥。"
+    },
+    {
+      "id": "Trophy_27",
+      "phase": 3,
+      "category": "missable",
+      "note": "逃亡或千钧一发章节：故意被布莱克逮捕。地铁站被捕后旅馆再被捕即可彻底被捕，顺便刷被捕类结局。",
+      "warning": true,
+      "checkpoint": "all-endings"
+    },
+    {
+      "id": "Trophy_28",
+      "phase": 2,
+      "category": "missable",
+      "note": "杰登蓝调章节：弹奏钢琴全程零失误，按节奏提示按键即可。",
+      "warning": true,
+      "checkpoint": "perfect-qte"
+    },
+    {
+      "id": "Trophy_29",
+      "phase": 2,
+      "category": "missable",
+      "note": "杰登蓝调章节：成功抵抗药剂。需先让伊森在地铁站逃脱，杰登才会进入抵抗剧情。"
+    },
+    {
+      "id": "Trophy_30",
+      "phase": 2,
+      "category": "missable",
+      "note": "逮捕章节：救出伊森前关掉审讯室的摄像头。布莱克提醒后摄像头会重开，记得再关一次。"
+    },
+    {
+      "id": "Trophy_31",
+      "phase": 4,
+      "category": "missable",
+      "note": "杀人鲨章节：杀死毒贩。与「我不是杀手！」互斥，章节选择重打换选项补。",
+      "warning": true,
+      "checkpoint": "mutually-exclusive"
+    },
+    {
+      "id": "Trophy_32",
+      "phase": 2,
+      "category": "missable",
+      "note": "杀人鲨章节：不杀死毒贩。走「考验大师」路线通常选这条。",
+      "warning": true,
+      "checkpoint": "mutually-exclusive"
+    },
+    {
+      "id": "Trophy_33",
+      "phase": 2,
+      "category": "missable",
+      "note": "医生章节：不喝医生给的饮料。可顺路去卧室拿帕科的卡片。"
+    },
+    {
+      "id": "Trophy_34",
+      "phase": 2,
+      "category": "missable",
+      "note": "医生章节：在医生返回前割断绳索逃出地下室。和「聪明姑娘」可在同一遍先后达成。"
+    },
+    {
+      "id": "Trophy_35",
+      "phase": 4,
+      "category": "missable",
+      "note": "疯杰克章节：逮捕疯杰克的 QTE 故意失败，让挖掘机把他反杀才跳杯；QTE 全成功直接逮捕反而不跳。"
+    },
+    {
+      "id": "Trophy_36",
+      "phase": 2,
+      "category": "missable",
+      "note": "发现章节：谢尔比会提示煎蛋时机，及时烹饪出一份美味煎蛋卷即可。",
+      "warning": true,
+      "checkpoint": "perfect-qte"
+    },
+    {
+      "id": "Trophy_37",
+      "phase": 2,
+      "category": "missable",
+      "note": "双胞胎章节：跟踪哥哥全程零失误，QTE 按提示完成。",
+      "warning": true,
+      "checkpoint": "perfect-qte"
+    },
+    {
+      "id": "Trophy_38",
+      "phase": 2,
+      "category": "missable",
+      "note": "性感女郎章节：跳脱衣舞期间脱衣不超过 1 件，看到灯具选项立刻选它砸灯。",
+      "warning": true,
+      "checkpoint": "perfect-qte"
+    },
+    {
+      "id": "Trophy_39",
+      "phase": 4,
+      "category": "missable",
+      "note": "千钧一发章节：发现麦迪逊身份后选择不原谅她。需先亲吻她触发身份暴露。",
+      "warning": true,
+      "checkpoint": "mutually-exclusive"
+    },
+    {
+      "id": "Trophy_40",
+      "phase": 2,
+      "category": "missable",
+      "note": "千钧一发章节：发现麦迪逊身份后选择原谅她。走恋人线结局需要这条。",
+      "warning": true,
+      "checkpoint": "mutually-exclusive"
+    },
+    {
+      "id": "Trophy_41",
+      "phase": 2,
+      "category": "missable",
+      "note": "千钧一发章节：从汽车旅馆警察包围中逃脱成功。与被捕类成就互斥。"
+    },
+    {
+      "id": "Trophy_42",
+      "phase": 2,
+      "category": "missable",
+      "note": "陷入困境章节：解开绳索后先在水下救出劳伦，再破窗逃生。直接破窗会错过。"
+    },
+    {
+      "id": "Trophy_43",
+      "phase": 2,
+      "category": "missable",
+      "note": "面对面章节：闯入克拉玛别墅全程 QTE 零失误，一枪未挨。",
+      "warning": true,
+      "checkpoint": "perfect-qte"
+    },
+    {
+      "id": "Trophy_44",
+      "phase": 2,
+      "category": "missable",
+      "note": "面对面章节：克拉玛心脏病发作后，去抽屉拿药并把药给他。"
+    },
+    {
+      "id": "Trophy_45",
+      "phase": 4,
+      "category": "missable",
+      "note": "老鼠章节：选择喝下毒药让伊森死亡。与找出肖恩藏身处的路线冲突，分遍完成。",
+      "warning": true,
+      "checkpoint": "mutually-exclusive"
+    },
+    {
+      "id": "Trophy_46",
+      "phase": 2,
+      "category": "missable",
+      "note": "老鼠章节：找出肖恩被藏匿的仓库地址。试炼做三到四项后会在车里拼地址，听音频辨汽笛声选水边那个点。",
+      "warning": true,
+      "checkpoint": "mutually-exclusive"
+    },
+    {
+      "id": "Trophy_47",
+      "phase": 2,
+      "category": "missable",
+      "note": "杀人魔的住处章节：打开电脑拿到地址，密码是「麦克斯」，然后躲进厨房冰箱从爆炸中求生。"
+    },
+    {
+      "id": "Trophy_48",
+      "phase": 2,
+      "category": "missable",
+      "note": "老旧仓库章节：杰登或麦迪逊在折纸杀人魔坠落前及时出手相救。"
+    },
+    {
+      "id": "Trophy_49",
+      "phase": 3,
+      "category": "missable",
+      "note": "老旧仓库章节：让所有角色都抵达最终局面但全部失败，除救肖恩那次外 QTE 全失败。",
+      "warning": true,
+      "checkpoint": "all-endings"
     },
     {
       "id": "Trophy_50",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "story",
+      "note": "完成 HEAVY RAIN 一周目，通关即跳杯。"
     },
     {
       "id": "Trophy_51",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 2,
+      "category": "missable",
+      "note": "四名角色全部存活完成故事。首遍按救人路线可顺带拿到。"
+    },
+    {
+      "id": "Trophy_52",
+      "phase": 2,
+      "category": "missable",
+      "note": "成功完成伊森的所有试炼，每项都要走成功分支，相关成对成就按上面说明选择。",
+      "warning": true,
+      "checkpoint": "trials-clues"
+    },
+    {
+      "id": "Trophy_53",
+      "phase": 2,
+      "category": "collectible",
+      "note": "用 ARI 在犯罪现场、疯狂杰克、水族箱三章找齐全部线索并找出折纸杀人魔；水族箱的加油站收据要打赢折纸杀人魔才拿得到。",
+      "warning": true,
+      "checkpoint": "trials-clues"
+    },
+    {
+      "id": "Trophy_54",
+      "phase": 2,
+      "category": "missable",
+      "note": "救出肖恩。老旧仓库章节由任一角色成功救出即跳杯。"
+    },
+    {
+      "id": "Trophy_55",
+      "phase": 2,
+      "category": "missable",
+      "note": "清掉曼弗雷德商店内所有痕迹，让劳伦、哈桑、克拉玛死亡，杀掉麦迪逊和杰登，放走折纸杀人魔。首遍很难想到，通常要从第 10 章重打到结尾约 3 小时，见下方决策点。",
+      "warning": true,
+      "checkpoint": "perfect-crime"
     },
     {
       "id": "Trophy_56",
-      "phase": 0,
-      "category": "normal",
-      "note": "",
-      "warning": false
+      "phase": 3,
+      "category": "grind",
+      "note": "发现并看完所有 18 个结局，含尾声新闻报导。从章节选择重玩必须选「保存」，且每个结局要播到片尾字幕才计入；约 7 个小周目，多数从末几章读档。",
+      "warning": true,
+      "checkpoint": "all-endings"
     }
   ]
 }

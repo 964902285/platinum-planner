@@ -1,0 +1,282 @@
+{
+  "appid": "1939970",
+  "name": "Nobody Wants to Die",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 1,
+    "estimatedHours": "5-6（单周目约 5-6h，靠 SL/备份存档拿双结局与互斥选择）",
+    "difficulty": 4,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": false,
+    "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3363239992",
+    "updatedAt": "2026-12-17",
+    "summary": "通关型叙事冒险，全程约 5-6 小时，一周目配合读档（SL）即可全成就，不必打二周目——但它没有章节选择，且对同一进程不重复留档，所以除剧情白送的成就外几乎全部是「一次性」互动点，错过就要靠备份存档读回，务必养成关键时刻备份的习惯。最容易翻车的只有三处：①「凶火/铁证悬案」二选一，选完立刻退出重进即可补另一个；②双结局（痛苦/噩梦终结）在最终桥上局长对峙后备份存档，靠丢枪或开枪分流；③第五章「电子情书」「光芒万丈」机会只有一次、威士忌要第四章拿第五章喝，漏了读档回溯。剧情成就必得，尾声「鬼来电」等片尾萨拉录音播完即可，别急着跳过。"
+  },
+  "checkpoints": [
+    {
+      "id": "sl-backup-plan",
+      "severity": "info",
+      "name": "开坑必读 · 一周目 + SL，关键互动前备份存档",
+      "warning": "本作无章节选择，且单一进程不会对同一段剧情重复留档，所有非流程必得成就都算「一次性」。存档在 C:\\Users\\[用户名]\\AppData\\Local\\detnoir\\Saved\\SaveGames，进每个新章节/做选择前先手动复制一份，漏了就能读回，不用重打全流程。",
+      "beforeAchievements": [
+        "Ending_Anguish",
+        "Ending_EndOfDeadlyDreams",
+        "DA2_YouveGotMail"
+      ],
+      "action": "以一周目为目标推进；每到一个互动/选择点前备份 SaveGames 文件夹。错过互动就读备份回溯，不用从头再来。"
+    },
+    {
+      "id": "exclusive-documents",
+      "severity": "caution",
+      "name": "第二章格林大厦 · 凶火 / 铁证悬案二选一",
+      "warning": "「凶火」（烧掉文件）与「铁证悬案」（留下文件）在同一份文件上互斥，选了一个另一个就拿不到——但选完立即退出继续即可回头补做另一个，不是永久错过。",
+      "beforeAchievements": [
+        "PA1_Firestarter",
+        "PA1_ColdCase"
+      ],
+      "action": "在最里侧办公桌读文件选烧毁拿「凶火」；立刻退出本次调查再继续，回到同一文件选放回拿「铁证悬案」。稳妥起见选择前先备份存档。"
+    },
+    {
+      "id": "two-endings",
+      "severity": "caution",
+      "name": "终章 · 双结局靠备份存档一次拿齐",
+      "warning": "「噩梦终结」（好结局）要求第三次调查板后与萨拉对话认为格林是凶手，且最终对峙丢掉手枪；「痛苦」（坏结局）只需不满足条件。两结局互斥，但备份存档后读档改选即可双双解锁，不必打两遍。",
+      "beforeAchievements": [
+        "Ending_Anguish",
+        "Ending_EndOfDeadlyDreams",
+        "Level_CentralPark"
+      ],
+      "action": "先按要求在调查板对话指认格林；推进到中央公园、前往命运三姐妹雕像的桥上与局长对峙剧情结束后备份存档。之后对峙选丢手枪得「噩梦终结」，读回备份选开枪得「痛苦」。"
+    },
+    {
+      "id": "one-time-interactions",
+      "severity": "caution",
+      "name": "分散各章 · 一次性互动点，漏了读档回溯",
+      "warning": "开局车内 6 物品、格林现场描述气味、脱污游戏、AI 管家留言、威士忌（第四章拿+第五章喝）、空中传单、扶树、雄鸡谜题都只在特定时点出现一次，过了节点无法折返，只能读备份存档。尤其第五章「电子情书」「光芒万丈」机会只有一次。",
+      "beforeAchievements": [
+        "Cinema_RestlessHands",
+        "PA1_ScentOfMistery",
+        "DA1_TheGame",
+        "DA1_OldBastard",
+        "SmallTalk_OldFashioned",
+        "DA2_YouveGotMail",
+        "DA2_RayOfLight",
+        "SaraBasement_ChickenOfJustice"
+      ],
+      "action": "按章节逐条对照做：开场车内互动玩偶/便条/药瓶/手枪/酒瓶/报纸；格林现场上楼展台配合描述；回家浴室脱污嘴仗全选第二项、再和 AI 管家二次对话；伊卡洛斯保险箱拿威士忌并在第五章车内喝；第五章回公寓外抓飘过的传单、吃药后扶起地上的树；萨拉家按攻略开/关灯解雄鸡谜题。每个点前后备份存档。"
+    },
+    {
+      "id": "epilogue-recording",
+      "severity": "info",
+      "name": "结局后 · 听完萨拉录音再退",
+      "warning": "「鬼来电」在任一结局播放开发者名单时，要等萨拉的录音完整播完才解锁；跳过名单回主菜单会拿不到。",
+      "beforeAchievements": [
+        "Epilogue_OneMissedCall"
+      ],
+      "action": "结局后耐心等片尾录音播完；若不小心按跳过，回主菜单点「继续」可重听一遍补解锁。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 开坑准备",
+      "goal": "确认一周目 + SL 路线；找到存档目录 SaveGames，学会在互动/选择前备份存档；备好一份一次性互动点清单。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 一周目主线（必得 + 一次性互动全拿）",
+      "goal": "约 5-6 小时。跟着剧情推进拿齐流程必得成就，同时逐章完成车内互动、描述气味、凶火/铁证悬案、脱污游戏、AI 留言、威士忌、传单、扶树、雄鸡谜题、调查板全内容等一次性成就，错过读档回溯。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 双结局与尾声",
+      "goal": "终章桥上备份存档，用丢枪/开枪分别解锁噩梦终结与痛苦；片尾等萨拉录音播完拿「鬼来电」。无需二周目。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "Level_Cinema",
+      "phase": 2,
+      "category": "story",
+      "note": "第一章时代广场「阴暗都市」，重返人生的剧情白送。"
+    },
+    {
+      "id": "Level_PA1",
+      "phase": 2,
+      "category": "story",
+      "note": "第二章格林大厦「谁怕格林？」，完成凶案现场调查剧情必得。"
+    },
+    {
+      "id": "Level_DA1",
+      "phase": 2,
+      "category": "story",
+      "note": "第三章詹姆斯家「房客」，调查剧情必得。"
+    },
+    {
+      "id": "Level_Icarus",
+      "phase": 2,
+      "category": "story",
+      "note": "第四章伊卡洛斯酒吧「我如伊卡洛斯」，飞艇调查剧情必得。"
+    },
+    {
+      "id": "Level_SmallTalk",
+      "phase": 2,
+      "category": "story",
+      "note": "第五章街道「灵魂大搜索」，与萨拉互相了解的剧情必得。"
+    },
+    {
+      "id": "Level_DASynchro",
+      "phase": 2,
+      "category": "story",
+      "note": "第五章「战栗黑洞」，剧情必得；保持理智别陷入疯狂即可。"
+    },
+    {
+      "id": "Level_PA2",
+      "phase": 2,
+      "category": "story",
+      "note": "第六章私人密室「夜深血红」，回到一切开始之地的剧情必得。"
+    },
+    {
+      "id": "Level_LibertySlums",
+      "phase": 2,
+      "category": "story",
+      "note": "第七章贫民窟「魔屋」，找到萨拉所在的剧情必得。"
+    },
+    {
+      "id": "Level_SaraBasement",
+      "phase": 2,
+      "category": "story",
+      "note": "第七章「阶梯下的黑暗」，继续调查萨拉地下室的线索，剧情必得。"
+    },
+    {
+      "id": "Level_Train",
+      "phase": 2,
+      "category": "story",
+      "note": "第八章火车事故现场「詹世浮生」，寻找看不见的线索，剧情必得。"
+    },
+    {
+      "id": "Level_CentralPark",
+      "phase": 2,
+      "category": "story",
+      "note": "第九章中央公园「简闺惊变」，在凶手之前找到玿玛，剧情必得（也是双结局备份点）。"
+    },
+    {
+      "id": "Level_IslandFinal",
+      "phase": 2,
+      "category": "story",
+      "note": "终章「与火同行」，寻找慰藉或不这么做，剧情必得。"
+    },
+    {
+      "id": "Ending_Anguish",
+      "phase": 3,
+      "category": "missable",
+      "note": "坏结局「痛苦」，回到黑暗：不满足好结局条件即可（最终对峙选择开枪）。与「噩梦终结」互斥，桥上备份存档后读档改选即可补齐。",
+      "warning": true,
+      "checkpoint": "two-endings"
+    },
+    {
+      "id": "Ending_EndOfDeadlyDreams",
+      "phase": 3,
+      "category": "missable",
+      "note": "好结局「噩梦终结」，寻找安宁：第三次调查板后与萨拉对话选「认为格林是凶手」，最终与玿玛对峙选「丢掉手枪」而非开枪。与「痛苦」互斥，靠备份存档双拿。",
+      "warning": true,
+      "checkpoint": "two-endings"
+    },
+    {
+      "id": "Epilogue_OneMissedCall",
+      "phase": 3,
+      "category": "story",
+      "note": "「鬼来电」，任一结局后片尾开发者名单播放时，等萨拉录音完整播完解锁；误跳过可回主菜单点「继续」重听。",
+      "warning": true,
+      "checkpoint": "epilogue-recording"
+    },
+    {
+      "id": "Cinema_RestlessHands",
+      "phase": 2,
+      "category": "missable",
+      "note": "「无息之手」，开篇初坐进车里时尽快与 6 件物品互动：玩偶、便条、药瓶、手枪、酒瓶、报纸。过了开场无法折返，错过读备份。",
+      "warning": true,
+      "checkpoint": "one-time-interactions"
+    },
+    {
+      "id": "PA1_ScentOfMistery",
+      "phase": 2,
+      "category": "missable",
+      "note": "「神秘的气味」，第二章格林凶案现场上楼与展台互动，配合萨拉描述巧克力的气味/情绪（同意描述即可，后续选项随意）。",
+      "warning": true,
+      "checkpoint": "one-time-interactions"
+    },
+    {
+      "id": "PA1_Firestarter",
+      "phase": 2,
+      "category": "missable",
+      "note": "「凶火」，第二章格林凶案现场最里侧办公桌读文件后选烧毁。与「铁证悬案」互斥，选完立即退出再继续可补另一个。",
+      "warning": true,
+      "checkpoint": "exclusive-documents"
+    },
+    {
+      "id": "PA1_ColdCase",
+      "phase": 2,
+      "category": "missable",
+      "note": "「铁证悬案」，同一份文件读后选留下/放回。与「凶火」互斥，选完立即退出再继续补做另一个。",
+      "warning": true,
+      "checkpoint": "exclusive-documents"
+    },
+    {
+      "id": "DA1_TheGame",
+      "phase": 2,
+      "category": "missable",
+      "note": "「心理游戏」，第三章首次回公寓后去浴室脱污，与邻居嘴仗全选第二项（左攻击、躲闪下勾拳、攻击颈部）获胜。",
+      "warning": true,
+      "checkpoint": "one-time-interactions"
+    },
+    {
+      "id": "DA1_OldBastard",
+      "phase": 2,
+      "category": "missable",
+      "note": "「无耻之徒」，完成格林凶案调查后首次回公寓被 AI 管家迎接，再与它对话一次听取老板留言。",
+      "warning": true,
+      "checkpoint": "one-time-interactions"
+    },
+    {
+      "id": "SmallTalk_OldFashioned",
+      "phase": 2,
+      "category": "missable",
+      "note": "「老土帽」，第四章伊卡洛斯飞艇调查到底打开保险箱选拿走威士忌，随后第五章钻回车内在副驾选喝掉它。两步缺一不可。",
+      "warning": true,
+      "checkpoint": "one-time-interactions"
+    },
+    {
+      "id": "DA2_YouveGotMail",
+      "phase": 2,
+      "category": "missable",
+      "note": "「电子情书」，完成伊卡洛斯飞艇调查、回到公寓外后，与空中飘过的传单互动抓住电台消息。本章机会只有一次，错过读备份。",
+      "warning": true,
+      "checkpoint": "one-time-interactions"
+    },
+    {
+      "id": "DA2_RayOfLight",
+      "phase": 2,
+      "category": "missable",
+      "note": "「光芒万丈」，完成伊卡洛斯飞艇调查、回公寓吃药后，把地上倒下的树扶回原位。机会只有一次，错过读备份。",
+      "warning": true,
+      "checkpoint": "one-time-interactions"
+    },
+    {
+      "id": "SaraBasement_ChickenOfJustice",
+      "phase": 2,
+      "category": "missable",
+      "note": "「正义雄鸡侠」，第七章萨拉家取药剧情后：进卧室走到尽头关台灯，打开屋内至少 2 处立式投影灯（打鸣鸡开灯、沉睡鸡关灯），再进铁网门上二楼尽头与雄鸡雕像互动。",
+      "warning": true,
+      "checkpoint": "one-time-interactions"
+    },
+    {
+      "id": "SaraBasement_NothingButTheTruth",
+      "phase": 2,
+      "category": "normal",
+      "note": "「真相至上」，第七章完成调查板的所有内容（三次调查板全部填满），剧情推进中留意补全。",
+      "warning": true,
+      "checkpoint": "sl-backup-plan"
+    }
+  ]
+}

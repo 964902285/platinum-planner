@@ -1,0 +1,468 @@
+{
+  "appid": "371660",
+  "name": "Far Cry® Primal",
+  "curated": true,
+  "meta": {
+    "minPlaythroughs": 2,
+    "estimatedHours": "30-45（普通难度主线与补漏 20-30 + 生存模式再打 10-15）",
+    "difficulty": 5,
+    "hasNewGamePlus": false,
+    "freeExplorationAfterEnding": true,
+    "source": "https://achievementguides.com/guides/far-cry-primal",
+    "updatedAt": "2026-12-17",
+    "summary": "本作没有枪械、载具和信号塔，一切靠长矛、棍棒、弓箭、火、猫头鹰和驯兽完成。普通流程里没有任何会永久错过的成就，通关后可在开放世界里自由补漏，还能重置哨站和要塞让敌人刷新，方便反复刷武器击杀和刷经验。路线分两大块：第一块是主线加普通模式的清图和刷量，一周目简单难度推完五类剧情与专家任务，把四位部落专家、四场大师兽王狩猎、各类武器击杀计数、哨站要塞占领、技能全升和小屋全升级做出雏形；要特别留意两点，一是远距离击杀成就最好在弓箭与长矛技能升满后、主线进入乌当领地刷洞穴守卫时完成，二是猫头鹰击杀必须在普通模式里攒够，生存模式里猫头鹰攻击不计入。第二块是 PC 版独有的四个生存模式成就，建议简单难度开着「再次重来」和「永久死亡」打一遍，一次可跳三个，最后再单独挑战专家难度加永久死亡那个最难成就。全作唯一的技术风险是四个兽王狩猎任务偶发不跳杯故障，每次狩猎前备份存档、跳杯后再继续即可化解。出了故障读档就能补救，不需要重开整个周目。"
+  },
+  "checkpoints": [
+    {
+      "id": "beast-hunts",
+      "severity": "caution",
+      "name": "四场兽王狩猎 · 不跳杯故障要备份存档",
+      "warning": "驯服血牙剑齿虎、巨疤熊、雪血狼以及与血牙长毛象打斗这四个任务，偶发完成后不跳成就的故障，多在狩猎途中死亡后触发。中文与英文攻略都点名了这个风险，若真遇到又没备份，可能要重开新周目。",
+      "beforeAchievements": [
+        "FCPrimal_Ach_13",
+        "FCPrimal_Ach_14",
+        "FCPrimal_Ach_15",
+        "FCPrimal_Ach_16"
+      ],
+      "action": "每场兽王狩猎开始前先手动备份存档，狩猎完成确认成就跳出后再继续。若遇到不跳杯，读回备份重打该场即可，无需重开周目。"
+    },
+    {
+      "id": "long-range",
+      "severity": "caution",
+      "name": "远距离击杀 · 技能满级加主线固定场景",
+      "warning": "「正中红心」要 70 米以上弓箭击杀，「正中目标」要 50 米以上长矛击杀。普通野外的远距离目标不好找，中文攻略推荐先把弓箭和长矛相关技能升满，在主线帮赛拉收集北黄叶、进入乌当领地任务里「杀死洞穴守卫」场景刷，那里有稳定的远距离目标。错过这段场景会难刷很多。",
+      "beforeAchievements": [
+        "FCPrimal_Ach_31",
+        "FCPrimal_Ach_32"
+      ],
+      "action": "推进进入乌当领地任务前，先把弓箭与长矛技能树点满；到杀死洞穴守卫场景时，用远程武器瞄准固定目标完成两次远距离击杀。若已错过，通关后重置哨站、找高处远距目标补。"
+    },
+    {
+      "id": "owl-banking",
+      "severity": "info",
+      "name": "猫头鹰击杀 · 必须在普通模式攒够",
+      "warning": "「长羽毛的朋友」要求用猫头鹰消灭 15 名敌人，且生存模式里的击杀分数不计数。如果留到生存模式去刷就会白费功夫。",
+      "beforeAchievements": [
+        "FCPrimal_Ach_35"
+      ],
+      "action": "在主线通关后、进入生存模式之前，派出猫头鹰对敌人发起 15 次咬杀凑齐。生存模式里遇到敌人不要再指望猫头鹰计数。"
+    },
+    {
+      "id": "survival-planning",
+      "severity": "info",
+      "name": "生存模式四成就 · 一遍跳三个的排期",
+      "warning": "PC 版有四个生存模式成就：普通通关、开「再次重来」通关、开「永久死亡」通关，以及专家难度加永久死亡的「适者生存」。最后一个成就描述本身就写着几乎没人做得到，难度最高，且四个成就彼此不冲突，可以规划着一起拿。",
+      "beforeAchievements": [
+        "FCPrimal_Ach_52",
+        "FCPrimal_Ach_53",
+        "FCPrimal_Ach_54",
+        "FCPrimal_Ach_55"
+      ],
+      "action": "先开一局简单难度生存模式，同时开启「再次重来」和「永久死亡」，通关可一次跳前三个成就；剩下「适者生存」再单独开专家难度加永久死亡挑战，死亡就从存盘点重来，多试几次即可。"
+    },
+    {
+      "id": "grind-counters",
+      "severity": "info",
+      "name": "武器击杀计数 · 只算人类敌人",
+      "warning": "棍棒、长矛、弓箭各 100 杀，加上火、毒、投石器、刺弹、投掷碎片、陷阱等计数项，是全作最主要的刷量部分。这些只统计敌方人类，杀野兽不计。通关后可重置哨站和要塞让敌人刷新，反复刷即可。",
+      "beforeAchievements": [
+        "FCPrimal_Ach_21",
+        "FCPrimal_Ach_22",
+        "FCPrimal_Ach_23",
+        "FCPrimal_Ach_24",
+        "FCPrimal_Ach_37"
+      ],
+      "action": "流程中轮流换武器补计数，缺得多的留到通关后重置哨站刷。军械士顺便升出一次做多支箭的技能，战斗和制作计数一起推进。"
+    },
+    {
+      "id": "expert-wenja",
+      "severity": "info",
+      "name": "技能全升与稀有皮 · 经验有上限",
+      "warning": "「专业温迦人」要点满全部八系技能，但游戏经验有上限，光靠主线升级不够，最后几点必须靠直接给技能点的支线任务；「房地产大亨」要所有小屋升满，缺的是随机出现的稀有白鹿皮、双角犀牛皮和红咬人鱼皮。",
+      "beforeAchievements": [
+        "FCPrimal_Ach_36",
+        "FCPrimal_Ach_20"
+      ],
+      "action": "做完全部橙色支线和族人任务拿技能点，仍不够就重置哨站重占刷经验直到满级，技能点刚好够点满。稀有皮在猎人视觉下会冒烟，遇白鹿压低姿态用弓箭射杀，犀牛与咬人鱼找稀有个体剥皮。"
+    }
+  ],
+  "phases": [
+    {
+      "id": 1,
+      "name": "阶段一 · 主线通关（简单难度）",
+      "goal": "简单难度推完主线，拿齐剧情、专家加入与主线任务成就。进乌当领地前点满弓箭和长矛技能，在洞穴守卫场景做掉远距离击杀。四场兽王狩猎前记得备份存档。"
+    },
+    {
+      "id": 2,
+      "name": "阶段二 · 驯兽与部落建设",
+      "goal": "完成四位专家任务与十二次专家任务，驯服七只野兽和一只稀有野兽，把部落人口堆到 20，建齐并升级全部小屋，治疗与骑乘驯兽完成相关计数。"
+    },
+    {
+      "id": 3,
+      "name": "阶段三 · 武器计数与技能",
+      "goal": "轮换棍棒、长矛、弓箭、火、毒等武器刷满各武器击杀计数，制作一百把武器箭矢，做完全部支线拿技能点，重置哨站刷经验点满全部技能。"
+    },
+    {
+      "id": 4,
+      "name": "阶段四 · 占领、收集与彩蛋",
+      "goal": "占领全部哨站和要塞，拾够 80 个收藏品、发掘 15 个隐藏地点，完成两处彩蛋（美洲虎守望台跳下、血蜥蜴隐藏洞穴）。进生存模式前把猫头鹰击杀攒够。"
+    },
+    {
+      "id": 5,
+      "name": "阶段五 · 生存模式与白金",
+      "goal": "简单难度同时开「再次重来」和「永久死亡」打一遍生存模式跳前三个成就，再单独打专家难度加永久死亡的「适者生存」，最后拿齐所有成就跳「顶级掠食者」。"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "FCPrimal_Ach_1",
+      "phase": 1,
+      "category": "story",
+      "note": "主线开场猎捕长毛象后存活下来，剧情白送。"
+    },
+    {
+      "id": "FCPrimal_Ach_2",
+      "phase": 1,
+      "category": "story",
+      "note": "完成「乌当的袭击」任务、击退乌当的攻击即可，剧情白送。"
+    },
+    {
+      "id": "FCPrimal_Ach_3",
+      "phase": 1,
+      "category": "story",
+      "note": "完成「被抓走的温迦人」任务、解救被俘的温迦人，剧情白送。"
+    },
+    {
+      "id": "FCPrimal_Ach_4",
+      "phase": 1,
+      "category": "story",
+      "note": "完成「进入乌当领土」任务、逃出乌当洞穴，剧情白送。"
+    },
+    {
+      "id": "FCPrimal_Ach_5",
+      "phase": 1,
+      "category": "story",
+      "note": "完成「库拉提的面具」任务、从埃吉拉人手上偷回面具，剧情白送。"
+    },
+    {
+      "id": "FCPrimal_Ach_6",
+      "phase": 1,
+      "category": "story",
+      "note": "完成「兄弟告急」任务，卡路许加入温迦部落时跳杯。"
+    },
+    {
+      "id": "FCPrimal_Ach_7",
+      "phase": 1,
+      "category": "story",
+      "note": "完成「万兽之王」任务，天语加入温迦部落时跳杯。"
+    },
+    {
+      "id": "FCPrimal_Ach_8",
+      "phase": 1,
+      "category": "story",
+      "note": "完成「欧罗斯之血」任务，沃戈加入温迦部落时跳杯。"
+    },
+    {
+      "id": "FCPrimal_Ach_9",
+      "phase": 1,
+      "category": "story",
+      "note": "完成「狩猎中」任务，结玛加入温迦部落时跳杯。"
+    },
+    {
+      "id": "FCPrimal_Ach_10",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成营地专家给出的主线任务共 12 次。跟着四位专家的任务线推进即可自然凑齐。"
+    },
+    {
+      "id": "FCPrimal_Ach_11",
+      "phase": 1,
+      "category": "story",
+      "note": "完成任务「巴妲里的殒落」，即烧毁太阳之女巴妲里，剧情白送。"
+    },
+    {
+      "id": "FCPrimal_Ach_12",
+      "phase": 1,
+      "category": "story",
+      "note": "完成任务「猎杀乌耳」，即乌当人的圣地任务，剧情白送。"
+    },
+    {
+      "id": "FCPrimal_Ach_13",
+      "phase": 2,
+      "category": "boss",
+      "note": "完成血牙剑齿虎的狩猎并驯服它。有跳杯故障风险，见下方决策点，狩猎前先备份存档。",
+      "warning": true,
+      "checkpoint": "beast-hunts"
+    },
+    {
+      "id": "FCPrimal_Ach_14",
+      "phase": 2,
+      "category": "boss",
+      "note": "完成巨疤熊的狩猎并驯服它。见下方决策点，先备份存档再打。",
+      "warning": true,
+      "checkpoint": "beast-hunts"
+    },
+    {
+      "id": "FCPrimal_Ach_15",
+      "phase": 2,
+      "category": "boss",
+      "note": "与血牙长毛象打斗并将其击败，不需驯服。见下方决策点，先备份存档。",
+      "warning": true,
+      "checkpoint": "beast-hunts"
+    },
+    {
+      "id": "FCPrimal_Ach_16",
+      "phase": 2,
+      "category": "boss",
+      "note": "完成雪血狼的狩猎并驯服它。见下方决策点，先备份存档再打。",
+      "warning": true,
+      "checkpoint": "beast-hunts"
+    },
+    {
+      "id": "FCPrimal_Ach_17",
+      "phase": 2,
+      "category": "normal",
+      "note": "建造或升级任意两间部落小屋，材料齐了就升。"
+    },
+    {
+      "id": "FCPrimal_Ach_18",
+      "phase": 2,
+      "category": "normal",
+      "note": "让温迦部落人口达到 20。随主线和招募族人推进会自然达成。"
+    },
+    {
+      "id": "FCPrimal_Ach_19",
+      "phase": 2,
+      "category": "normal",
+      "note": "在没有敌人的情况下召唤一只已驯服的野兽，亲手把它打到濒死并剥皮。"
+    },
+    {
+      "id": "FCPrimal_Ach_20",
+      "phase": 2,
+      "category": "collectible",
+      "note": "把全部小屋升到最高级，缺的是随机出现的稀有白鹿皮、双角犀牛皮和红咬人鱼皮，见下方决策点。",
+      "warning": true,
+      "checkpoint": "expert-wenja"
+    },
+    {
+      "id": "FCPrimal_Ach_21",
+      "phase": 3,
+      "category": "grind",
+      "note": "用任意击倒方式消灭 25 名敌人。只算敌方人类，流程中自然凑齐。"
+    },
+    {
+      "id": "FCPrimal_Ach_22",
+      "phase": 3,
+      "category": "grind",
+      "note": "用棍棒消灭 100 名敌人。只算人类，缺的量留到通关后重置哨站刷，见下方决策点。",
+      "warning": true,
+      "checkpoint": "grind-counters"
+    },
+    {
+      "id": "FCPrimal_Ach_23",
+      "phase": 3,
+      "category": "grind",
+      "note": "用长矛消灭 100 名敌人，投掷与刺击都算数。见下方决策点刷量。"
+    },
+    {
+      "id": "FCPrimal_Ach_24",
+      "phase": 3,
+      "category": "grind",
+      "note": "用弓箭消灭 100 名敌人。见下方决策点，配合制作多支箭的技能一起刷。"
+    },
+    {
+      "id": "FCPrimal_Ach_25",
+      "phase": 3,
+      "category": "grind",
+      "note": "用火消灭 50 名敌人，火箭和火弹都算。"
+    },
+    {
+      "id": "FCPrimal_Ach_26",
+      "phase": 3,
+      "category": "grind",
+      "note": "用投石器消灭 10 名敌人，近距离朝敌人掷石即可。"
+    },
+    {
+      "id": "FCPrimal_Ach_27",
+      "phase": 3,
+      "category": "normal",
+      "note": "骑乘任意野兽时消灭 25 名敌人。主线有两次强制骑乘长毛象的段落，也可骑驯兽攻击敌人完成。"
+    },
+    {
+      "id": "FCPrimal_Ach_28",
+      "phase": 3,
+      "category": "grind",
+      "note": "用毒物影响 25 名敌人，毒炸弹扔出去即可。"
+    },
+    {
+      "id": "FCPrimal_Ach_29",
+      "phase": 3,
+      "category": "grind",
+      "note": "用刺弹消灭 10 名敌人，从武器环投掷即可。"
+    },
+    {
+      "id": "FCPrimal_Ach_30",
+      "phase": 3,
+      "category": "grind",
+      "note": "用投掷碎片消灭 15 名敌人，石头碎片或狂暴碎片近距离掷出杀敌。"
+    },
+    {
+      "id": "FCPrimal_Ach_31",
+      "phase": 1,
+      "category": "normal",
+      "note": "在 50 米以上距离用长矛击杀目标。见下方决策点，技能满级后到乌当领地的洞穴守卫场景刷。",
+      "warning": true,
+      "checkpoint": "long-range"
+    },
+    {
+      "id": "FCPrimal_Ach_32",
+      "phase": 1,
+      "category": "normal",
+      "note": "在 70 米以上距离用箭矢击杀目标。见下方决策点，与长矛远击在同一场景一起做。",
+      "warning": true,
+      "checkpoint": "long-range"
+    },
+    {
+      "id": "FCPrimal_Ach_33",
+      "phase": 3,
+      "category": "grind",
+      "note": "用狩猎陷阱消灭 10 名敌人，在敌人经过的窄处铺设陷阱即可。"
+    },
+    {
+      "id": "FCPrimal_Ach_34",
+      "phase": 3,
+      "category": "normal",
+      "note": "用驯服的野兽除掉 50 名敌方目标，指挥驯兽攻击即可累积。"
+    },
+    {
+      "id": "FCPrimal_Ach_35",
+      "phase": 4,
+      "category": "normal",
+      "note": "用猫头鹰消灭 15 名敌人。见下方决策点，必须在普通模式攒够，生存模式的击杀不计数。",
+      "warning": true,
+      "checkpoint": "owl-banking"
+    },
+    {
+      "id": "FCPrimal_Ach_36",
+      "phase": 3,
+      "category": "grind",
+      "note": "学会全部八系技能。经验有上限，需做完全部给技能点的支线并重置哨站刷经验，见下方决策点。",
+      "warning": true,
+      "checkpoint": "expert-wenja"
+    },
+    {
+      "id": "FCPrimal_Ach_37",
+      "phase": 3,
+      "category": "grind",
+      "note": "用制作技能制作 100 把武器或箭矢。升出一次做多支箭的技能后很快达成。"
+    },
+    {
+      "id": "FCPrimal_Ach_38",
+      "phase": 4,
+      "category": "collectible",
+      "note": "彩蛋成就：找到隐藏地点美洲虎守望台，爬到山顶朝山下小湖跳下即可。"
+    },
+    {
+      "id": "FCPrimal_Ach_39",
+      "phase": 4,
+      "category": "normal",
+      "note": "占领 10 座哨站。流程中顺手占领，尽量潜行完成以保留敌人给后续刷量。"
+    },
+    {
+      "id": "FCPrimal_Ach_40",
+      "phase": 4,
+      "category": "normal",
+      "note": "占领全部 15 座哨站。与占领 10 座一起推进即可。"
+    },
+    {
+      "id": "FCPrimal_Ach_41",
+      "phase": 4,
+      "category": "boss",
+      "note": "占领全部要塞，清图结束后会触发 BOSS 动画，剧情白送。"
+    },
+    {
+      "id": "FCPrimal_Ach_42",
+      "phase": 2,
+      "category": "normal",
+      "note": "累计驯服 7 只野兽。把地图上可驯服的物种逐个驯一遍即可。"
+    },
+    {
+      "id": "FCPrimal_Ach_43",
+      "phase": 2,
+      "category": "normal",
+      "note": "驯服 1 只稀有野兽。遇到名字带「稀有」前缀、主角提示可驯服的野兽时驯服即可。"
+    },
+    {
+      "id": "FCPrimal_Ach_44",
+      "phase": 2,
+      "category": "grind",
+      "note": "治疗已驯服的野兽 25 次，野兽残血时喂肉即可。"
+    },
+    {
+      "id": "FCPrimal_Ach_45",
+      "phase": 4,
+      "category": "collectible",
+      "note": "拾取 80 个收藏品。全图约 180 个，只需约半数；蓝色标记的好找，洞穴里的又深又易迷路，建议通关后再清。"
+    },
+    {
+      "id": "FCPrimal_Ach_46",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成 15 次「帮助温迦人」小任务，地图上橙色任务标记，优先做附送技能点的。"
+    },
+    {
+      "id": "FCPrimal_Ach_47",
+      "phase": 4,
+      "category": "collectible",
+      "note": "发掘 15 个隐藏地点，推图过程中会自然解开大半。"
+    },
+    {
+      "id": "FCPrimal_Ach_48",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成 10 次「部落冲突」小任务，地图上橙色任务标记。"
+    },
+    {
+      "id": "FCPrimal_Ach_49",
+      "phase": 2,
+      "category": "normal",
+      "note": "完成 5 次「杀死野兽」小任务，地图上橙色任务标记，优先做附送技能点的。"
+    },
+    {
+      "id": "FCPrimal_Ach_50",
+      "phase": 4,
+      "category": "collectible",
+      "note": "彩蛋成就：找到隐藏地点「血蜥蜴」，在大树要塞左上方河道尾端的洞穴里看见霓虹蜥蜴即可。"
+    },
+    {
+      "id": "FCPrimal_Ach_51",
+      "phase": 5,
+      "category": "ending",
+      "note": "获得其余全部成就后跳杯，是本作的白金成就。"
+    },
+    {
+      "id": "FCPrimal_Ach_52",
+      "phase": 5,
+      "category": "ending",
+      "note": "以生存模式（难度不限）完成游戏。见下方决策点，可与另两个生存成就在同一次简单难度通关里一起拿。"
+    },
+    {
+      "id": "FCPrimal_Ach_53",
+      "phase": 5,
+      "category": "ending",
+      "note": "开启「再次重来」选项并以生存模式完成游戏。见下方决策点，与永久死亡一起开即可。"
+    },
+    {
+      "id": "FCPrimal_Ach_54",
+      "phase": 5,
+      "category": "ending",
+      "note": "开启「永久死亡」选项并以生存模式完成游戏。见下方决策点，简单难度开永久死亡可稳过。"
+    },
+    {
+      "id": "FCPrimal_Ach_55",
+      "phase": 5,
+      "category": "ending",
+      "note": "开启「永久死亡」并以专家难度完成生存模式，成就描述自称几乎无人做得到。见下方决策点，死亡就从存盘点重来，多试几次。"
+    }
+  ]
+}
